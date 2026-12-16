@@ -1,0 +1,30 @@
+# Cursed Reality · project state
+
+The supplied Heroic Productions **Modulo Update Part 1 (JJKA 1.82)** supersedes the Domain Update inventory. The historical plan and six original research documents describe a previous pack. Treat verified behavior, generated records and runnable tests as evidence. Asset counts alone establish no gameplay parity.
+
+## Starting point
+
+* The checkout at `b7b42315e4e04851ec62d74e162a2f298a9fa941` matches upstream main. A prior local README edit and split pack archives were present. Keep source packs read-only and outside the published mod.
+* JDK 21.0.13.1 Temurin, Gradle 8.14.3, ModDevGradle 2.0.148, NeoForge 21.1.219, Minecraft 1.21.1, Git 2.56.1, GitHub CLI 2.46.0. Use the connected account for GitHub operations. Credentials do not belong in project files.
+* Local build command `./gradlew build` on Java 21. Run with `--offline` only after priming all caches. For source regeneration set `JJA_ROOT` to the common parent of `Behaviour/JujutsuAwa` and `Resource/JujutsuAwa`. No Bedrock installation or raw pack is required to play the Java mod.
+
+## Verification gates
+
+| Phase | Evidence required | State at intake |
+|---|---|---|
+| 0 | Local and CI builds, inputs and version inventory | Local test pass, remote checks pending |
+| 1 | Current pack audit, characters, divergence and sources | 1.82 refresh in progress |
+| 2 | Decisions and launch / stress evidence | Existing libraries require validation |
+| 3 | State, simulation, camera, network, storage, multiplayer | Existing implementation incomplete |
+| 4 | Full port and reproducible baseline | Incomplete. Only Limitless has a technique initializer |
+| 5 | Cinematics, ergonomics and canonical extensions | Prior Java extensions exist, need separate verification |
+| 6 | Continuous builds, reviewed PRs and versioned releases | Verification workflow prepared |
+
+A phase remains open until its evidence is recorded. Do not cut parity or elevation release tags while their gates remain open.
+
+## Worklog · UTC
+
+* 2026-12-16 11:40 · Resumed the existing checkout on `chore/modulo-verification`. All three supplied ZIP archives passed CRC checks. Independent census counted 3,098 behavior and 7,204 resource files. [Attribution and digests](docs/ATTRIBUTION.md).
+* 11:40–11:42 · Dispatched 1-A inventory, systems and character extraction, 1-C canon comparison, 2-A ecosystem verification, 2-B presentation and camera, 3-A state and sync, 1-B / 4-A asset converter review. Source of truth is 1.82, both impact preferences. All reports require audit before integration.
+* 11:42 · Full baseline rebuild passed locally in 2m06s, 51 JUnit and 15 required server GameTests. [Initial checks](docs/qa/playtests/intake.md). Existing gameplay differs from documented targets. Prioritize playable kits and server authority.
+* 11:43 · Rechecked the 1.82 `scripts/traits.js` global 5% Six Eyes net spend, `tick.json` four drivers and manifest API versions. Started scripted dedicated server and graphical client baseline. Set up CI on pushes and pull requests.
