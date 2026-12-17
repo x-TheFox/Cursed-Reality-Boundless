@@ -10,3 +10,6 @@ __pycache__/
 *.pyc
 /tools/jja/.cache/
 run-harness-server/
+run-*/
+.env
+*.local.properties

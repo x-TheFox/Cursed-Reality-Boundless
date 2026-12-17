@@ -39,28 +39,42 @@ public final class MovePayloads {
     }
 
     /** Server → trackers: the move ended. Non-finished endings stop its animation and looping effects. */
-    public record End(int entityId, ResourceLocation moveId, MoveLogic.EndReason reason) implements CustomPacketPayload {
+    public record End(int entityId, ResourceLocation moveId, long seed, MoveLogic.EndReason reason) implements CustomPacketPayload {
         public static final Type<End> TYPE = new Type<>(CRB.id("move_end"));
         public static final StreamCodec<FriendlyByteBuf, End> STREAM_CODEC = StreamCodec.of((buf, p) -> {
             buf.writeVarInt(p.entityId);
             buf.writeResourceLocation(p.moveId);
+            buf.writeLong(p.seed);
             buf.writeEnum(p.reason);
-        }, buf -> new End(buf.readVarInt(), buf.readResourceLocation(), buf.readEnum(MoveLogic.EndReason.class)));
+        }, buf -> new End(buf.readVarInt(), buf.readResourceLocation(), buf.readLong(), buf.readEnum(MoveLogic.EndReason.class)));
 
         @Override
         public Type<? extends CustomPacketPayload> type() { return TYPE; }
     }
 
-    /** Server → trackers: cue-condition state changed mid-move (e.g. a hit landed → {@code tag=blackflashed}). */
+    /** Unicast permission for this invocation. Tracking the caster never grants camera control. */
+    public record Scene(int entityId, java.util.UUID caster, long seed, boolean join) implements CustomPacketPayload {
+        public static final Type<Scene> TYPE = new Type<>(CRB.id("scene"));
+        public static final StreamCodec<FriendlyByteBuf, Scene> STREAM_CODEC = StreamCodec.of((buf, p) -> {
+            buf.writeVarInt(p.entityId);
+            buf.writeUUID(p.caster);
+            buf.writeLong(p.seed);
+            buf.writeBoolean(p.join);
+        }, buf -> new Scene(buf.readVarInt(), buf.readUUID(), buf.readLong(), buf.readBoolean()));
+        public Type<? extends CustomPacketPayload> type() { return TYPE; }
+    }
+
+
     /** Server → trackers: a move's tags/scores changed, or its countdown jumped ({@code counter} is processed next). */
-    public record State(int entityId, List<String> tags, Map<String, Integer> scores, int counter) implements CustomPacketPayload {
+    public record State(int entityId, long seed, List<String> tags, Map<String, Integer> scores, int counter) implements CustomPacketPayload {
         public static final Type<State> TYPE = new Type<>(CRB.id("move_state"));
         public static final StreamCodec<FriendlyByteBuf, State> STREAM_CODEC = StreamCodec.of((buf, p) -> {
             buf.writeVarInt(p.entityId);
+            buf.writeLong(p.seed);
             buf.writeCollection(p.tags, FriendlyByteBuf::writeUtf);
             buf.writeMap(p.scores, FriendlyByteBuf::writeUtf, FriendlyByteBuf::writeVarInt);
             buf.writeVarInt(p.counter);
-        }, buf -> new State(buf.readVarInt(), buf.readList(FriendlyByteBuf::readUtf),
+        }, buf -> new State(buf.readVarInt(), buf.readLong(), buf.readList(FriendlyByteBuf::readUtf),
                 buf.readMap(HashMap::new, FriendlyByteBuf::readUtf, FriendlyByteBuf::readVarInt), buf.readVarInt()));
 
         @Override

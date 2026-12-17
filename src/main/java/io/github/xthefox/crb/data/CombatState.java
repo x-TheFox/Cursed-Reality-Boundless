@@ -46,6 +46,11 @@ public final class CombatState implements INBTSerializable<CompoundTag> {
     public void lockCamera(int ticks) { if (ticks > cameraLock) { if (cameraLock == 0) dirty = true; cameraLock = ticks; } }
     public void zone(int ticks) { if (ticks > zone) { zone = ticks; dirty = true; } }
 
+    public void unlockInputs() {
+        if (moveLock != 0 || cameraLock != 0) dirty = true;
+        moveLock = cameraLock = 0;
+    }
+
     public void clearStun() { if (stun != 0) { stun = 0; dirty = true; } }
     /** Sets Infinity's remaining ticks (JJA overwrites the score). 0 turns it off. */
     public void infinity(int ticks) { if (ticks != infinity) { infinity = Math.max(0, ticks); dirty = true; } }

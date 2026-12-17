@@ -52,6 +52,12 @@ public final class MoveEngine {
         long seed = caster.getRandom().nextLong();
         MoveInstance m = new MoveInstance(caster, moveId, variant, caster.level().getGameTime(), Math.max(1, duration), seed);
         m.tags().addAll(JjaTags.of(caster));
+        if (variant != null) m.tags().add(variant.form());
+        if (caster.hasData(CRBAttachments.SORCERER)) {
+            var profile = caster.getData(CRBAttachments.SORCERER);
+            m.scores().put("finger", profile.fingers());
+            m.scores().put("forms", profile.forms());
+        }
         // JJA's NPC and some player moves branch on a random `chance` score picked at the start
         m.scores().put("chance", 1 + m.random().nextInt(100));
         m.tags().addAll(extraTags);
@@ -116,7 +122,7 @@ public final class MoveEngine {
         boolean jumped = m.jumped;
         m.jumped = false;
         if (m.consumeStateDirty() || jumped) {
-            sendTrackingAndSelf(e, new MovePayloads.State(e.getId(), List.copyOf(m.tags()), Map.copyOf(m.scores()),
+            sendTrackingAndSelf(e, new MovePayloads.State(e.getId(), m.seed(), List.copyOf(m.tags()), Map.copyOf(m.scores()),
                     jumped ? m.counter : Integer.MIN_VALUE));
         }
     }
@@ -135,10 +141,11 @@ public final class MoveEngine {
         MoveInstance m = h.current;
         if (m == null) return;
         h.current = null;
+        if (reason != MoveLogic.EndReason.FINISHED) e.getData(CRBAttachments.COMBAT).unlockInputs();
         try {
             MoveLogics.get(m.moveId()).end(m, reason);
         } finally {
-            sendTrackingAndSelf(e, new MovePayloads.End(e.getId(), m.moveId(), reason));
+            sendTrackingAndSelf(e, new MovePayloads.End(e.getId(), m.moveId(), m.seed(), reason));
         }
     }
 
@@ -149,6 +156,13 @@ public final class MoveEngine {
                 PacketDistributor.sendToPlayer(viewer, startPayload(m));
             }
         });
+    }
+
+    /** Invite or release one confirmed participant once the move start has reached trackers. */
+    public static void scene(ServerPlayer viewer, MoveInstance move, boolean join) {
+        LivingEntity caster = move.caster();
+        if (viewer.level() != caster.level() || viewer == caster || !CRBNetwork.canReceive(viewer, MovePayloads.Scene.TYPE)) return;
+        PacketDistributor.sendToPlayer(viewer, new MovePayloads.Scene(caster.getId(), caster.getUUID(), move.seed(), join));
     }
 
     private static void broadcast(MoveInstance m) {
