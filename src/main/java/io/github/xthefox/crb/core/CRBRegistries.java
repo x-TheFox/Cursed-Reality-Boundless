@@ -28,9 +28,11 @@ public final class CRBRegistries {
     // Honored / Dishonored (named, clan or curse techniques)
     public static final DeferredHolder<Technique, Technique> LIMITLESS = tech("limitless", Rarity.HONORED, true, 6);
     public static final DeferredHolder<Technique, Technique> TEN_SHADOWS = tech("ten_shadows", Rarity.HONORED, true, 12);
-    public static final DeferredHolder<Technique, Technique> MYTHICAL_BEAST_AMBER = tech("mythical_beast_amber", Rarity.HONORED, true, 5);
+    public static final DeferredHolder<Technique, Technique> MYTHICAL_BEAST_AMBER = tech("mythical_beast_amber", Rarity.HONORED, true, 7);
     public static final DeferredHolder<Technique, Technique> DISASTER_FLAMES = tech("disaster_flames", Rarity.HONORED, true, 7);
     public static final DeferredHolder<Technique, Technique> IDLE_TRANSFIGURATION = tech("idle_transfiguration", Rarity.HONORED, true, 5);
+    public static final DeferredHolder<Technique, Technique> LIGHT = tech("light", Rarity.HONORED, true, 5);
+    public static final DeferredHolder<Technique, Technique> DELUSIONAL = tech("delusional", Rarity.UNROLLABLE, true, 1);
     // Exotic
     public static final DeferredHolder<Technique, Technique> JUDGEMAN = tech("judgeman", Rarity.EXOTIC, true, 5);
     public static final DeferredHolder<Technique, Technique> LOVE_TRAIN = tech("love_train", Rarity.EXOTIC, true, 5);

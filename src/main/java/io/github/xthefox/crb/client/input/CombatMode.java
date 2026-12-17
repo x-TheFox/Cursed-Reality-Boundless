@@ -54,7 +54,9 @@ public final class CombatMode {
     public static Modifiers modifiers() {
         LocalPlayer p = Minecraft.getInstance().player;
         if (p == null) return Modifiers.NONE;
-        return Modifiers.fromPitch(p.isShiftKeyDown(), !p.onGround(), p.getXRot());
+        var options = Minecraft.getInstance().options;
+        return Modifiers.fromPitch(p.isShiftKeyDown(), !p.onGround(), p.getXRot())
+                .withMovement(p.isSprinting() || options.keySprint.isDown(), options.keyDown.isDown(), options.keyJump.isDown());
     }
 
     public static Optional<Ability> abilityAt(int key) {

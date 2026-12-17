@@ -81,7 +81,7 @@ public final class CombatHud {
                     String s = String.format(cd >= 200 ? "%.0f" : "%.1f", cd / 20f);
                     g.drawCenteredString(font, s, x + SLOT / 2, y0 + 8, 0xFFFF7070);
                 }
-                if (d.energy() < v.energyCost()) g.renderOutline(x, y0, SLOT, SLOT, 0xFF802020);
+                if (d.energy() < v.energyRequired()) g.renderOutline(x, y0, SLOT, SLOT, 0xFF802020);
             }
         }
         // name of the variant the hovered stance would fire on key 1..5: show the first available
@@ -99,8 +99,10 @@ public final class CombatHud {
             if (!v.matches(mods) || d.forms() < v.minForms()) continue;
             boolean ok = true;
             for (String req : v.requirements()) {
-                ResourceLocation id = ResourceLocation.tryParse(req);
-                if (id == null || !d.has(id)) { ok = false; break; }
+                if (!io.github.xthefox.crb.ability.AbilityConditions.test(req, d, Minecraft.getInstance().player)) {
+                    ok = false;
+                    break;
+                }
             }
             if (ok) return v;
         }
