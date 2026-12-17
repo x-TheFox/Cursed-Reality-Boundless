@@ -18,6 +18,7 @@ import java.util.Optional;
 
 /** Handles {@link MovePayloads.AbilityInput}: picks the variant, charges it, starts the move. */
 public final class AbilityService {
+    public static final int CE_ART_KEY = 7;
     public static final int DOMAIN_KEY = 5;
     /** The combat style's arts (JJA: right-click with the style item). */
     public static final int STYLE_ART_KEY = 6;
@@ -75,13 +76,20 @@ public final class AbilityService {
     }
 
     public static void handle(ServerPlayer player, MovePayloads.AbilityInput input) {
-        if (input.key() < 0 || input.key() > STYLE_ART_KEY || input.page() < 0
+        if (input.key() < 0 || input.key() > CE_ART_KEY || input.page() < 0
                 || (input.modifierBits() & ~127) != 0 || !player.isAlive() || player.isSpectator()) return;
         long now = player.level().getGameTime();
         if (now - player.getData(CRBAttachments.LAST_INPUT) < MIN_INPUT_INTERVAL) return;
         player.setData(CRBAttachments.LAST_INPUT, now);
 
         SorcererData data = player.getData(CRBAttachments.SORCERER);
+        if (input.key() == DOMAIN_KEY && io.github.xthefox.crb.domain.Domains.withdraw(player)) return;
+        if (input.key() == CE_ART_KEY) {
+            io.github.xthefox.crb.domain.EnergyArts.press(player, Modifiers.fromBits(input.modifierBits()));
+            return;
+        }
+        if (input.key() == DOMAIN_KEY && (data.cooldown("clash") > 0 || data.cooldown("burnout") > 0)) return;
+        if (data.cooldown("confiscation") > 0 && input.key() != STYLE_ART_KEY) return;
         Optional<Ability> ability;
         if (input.key() == STYLE_ART_KEY) {
             ability = Optional.of(io.github.xthefox.crb.combat.CombatStyle.of(player).arts());

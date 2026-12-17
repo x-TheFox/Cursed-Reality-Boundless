@@ -68,6 +68,9 @@ public final class KitApplier {
             keep.addAll(data.traits());
             if (data.isVessel()) keep.add(CRBRegistries.SHRINE.getId());
         }
+        io.github.xthefox.crb.domain.Domains.withdraw(player);
+        io.github.xthefox.crb.domain.EnergyArts.clear(player);
+        io.github.xthefox.crb.move.MoveEngine.end(player, io.github.xthefox.crb.move.MoveLogic.EndReason.CANCELLED);
         releaseClaimsNotIn(player, data, keep, owners, msgs);
 
         for (ResourceLocation id : claims) {

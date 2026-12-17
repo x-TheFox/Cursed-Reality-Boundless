@@ -42,6 +42,7 @@ public final class ServerEvents {
         CombatState combat = player.getData(CRBAttachments.COMBAT);
 
         data.tickCooldowns();
+        io.github.xthefox.crb.domain.EnergyArts.tick(player, data);
         int sneak = player.isShiftKeyDown() ? SNEAK_TICKS.merge(player.getUUID(), 1, Integer::sum) : 0;
         if (sneak == 0) SNEAK_TICKS.remove(player.getUUID());
 
@@ -100,6 +101,9 @@ public final class ServerEvents {
                     && address.getAddress().isLoopbackAddress() && !p.server.getPlayerList().isOp(p.getGameProfile())) {
                 p.server.getPlayerList().op(p.getGameProfile());
             }
+            // Fields never persist across a disconnect or a server restart.
+            p.getData(CRBAttachments.SORCERER).setCooldown("domain", 0);
+            p.getData(CRBAttachments.SORCERER).setCooldown("clash", 0);
             p.getData(CRBAttachments.SORCERER).markDirty();
             io.github.xthefox.crb.combat.StatAttributes.apply(p);
             CRBNetwork.syncSorcerer(p);
@@ -109,7 +113,11 @@ public final class ServerEvents {
     @SubscribeEvent
     static void onLogout(PlayerEvent.PlayerLoggedOutEvent event) {
         SNEAK_TICKS.remove(event.getEntity().getUUID());
-        if (event.getEntity() instanceof ServerPlayer p) MoveEngine.end(p, MoveLogic.EndReason.CANCELLED);
+        if (event.getEntity() instanceof ServerPlayer p) {
+            io.github.xthefox.crb.domain.Domains.withdraw(p);
+            io.github.xthefox.crb.domain.EnergyArts.clear(p);
+            MoveEngine.end(p, MoveLogic.EndReason.CANCELLED);
+        }
     }
 
     @SubscribeEvent
@@ -145,6 +153,10 @@ public final class ServerEvents {
     @SubscribeEvent
     static void onDeath(LivingDeathEvent event) {
         LivingEntity e = event.getEntity();
+        if (e instanceof ServerPlayer p) {
+            io.github.xthefox.crb.domain.Domains.withdraw(p);
+            io.github.xthefox.crb.domain.EnergyArts.clear(p);
+        }
         if (!e.level().isClientSide() && e.hasData(CRBAttachments.MOVE)) MoveEngine.end(e, MoveLogic.EndReason.DIED);
     }
 

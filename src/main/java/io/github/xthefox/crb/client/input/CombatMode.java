@@ -91,6 +91,7 @@ public final class CombatMode {
         for (int i = 0; i < 6; i++) {
             while (hotbar[i].consumeClick()) cast(i);
         }
+        while (CRBKeys.CE_ART.consumeClick()) cast(AbilityService.CE_ART_KEY);
         while (CRBKeys.STYLE_ART.consumeClick()) cast(AbilityService.STYLE_ART_KEY);
         while (CRBKeys.DASH.consumeClick()) {
             var o = mc.options;
@@ -126,7 +127,7 @@ public final class CombatMode {
     }
 
     public static void cast(int key) {
-        if (abilityAt(key).isEmpty()) return;
+        if (key != AbilityService.CE_ART_KEY && abilityAt(key).isEmpty()) return;
         PacketDistributor.sendToServer(new MovePayloads.AbilityInput(page, key, modifiers().toBits()));
     }
 
