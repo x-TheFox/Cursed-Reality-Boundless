@@ -19,6 +19,7 @@ public final class CRB {
 
     public CRB(IEventBus modBus, ModContainer container) {
         CRBRegistries.register(modBus);
+        io.github.xthefox.crb.domain.Domains.register(modBus);
         CRBAttachments.register(modBus);
         io.github.xthefox.crb.projectile.ProjectileTypes.register(modBus);
         modBus.addListener(CRBNetwork::register);

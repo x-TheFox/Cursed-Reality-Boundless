@@ -120,6 +120,7 @@ public final class CRBClient {
 
     @SubscribeEvent
     static void renderers(net.neoforged.neoforge.client.event.EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer(io.github.xthefox.crb.domain.Domains.FIELD.get(), DomainRenderer::new);
         // invisible carriers: everything visible is the runner's particles
         event.registerEntityRenderer(io.github.xthefox.crb.projectile.ProjectileTypes.TECHNIQUE_PROJECTILE.get(),
                 net.minecraft.client.renderer.entity.NoopRenderer::new);

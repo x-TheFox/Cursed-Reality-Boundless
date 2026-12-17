@@ -107,8 +107,10 @@ public final class MoveEngine {
         m.lastTick = e.level().getGameTime();
         refreshLive(m);
         try {
-            MoveEffects.INSTANCE.apply(m);
-            MoveSim.INSTANCE.apply(m);
+            if (!io.github.xthefox.crb.domain.Domains.process(m)) {
+                MoveEffects.INSTANCE.apply(m);
+                MoveSim.INSTANCE.apply(m);
+            }
             if (h.current != m) return;
             MoveLogics.get(m.moveId()).tick(m, m.elapsed());
         } catch (RuntimeException ex) {

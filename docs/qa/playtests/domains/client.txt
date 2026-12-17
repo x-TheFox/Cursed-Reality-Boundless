@@ -1,0 +1,26 @@
+cmd tp @s 100 -60 -4 0 0
+cmd crb kit give @s crb:gojo true
+cmd summon minecraft:husk 100 -60 3 {NoAI:1b}
+look 0 0
+view back
+combat on
+wait 25
+cast 6 sneak
+wait 85
+shot void85
+wait 106
+look 0 -10
+wait 8
+shot void199
+wait 25
+cast 6
+wait 25
+shot voidexit
+cast 8
+wait 70
+shot ward
+cast 8 sneak
+wait 27
+shot rct
+wait 20
+quit
