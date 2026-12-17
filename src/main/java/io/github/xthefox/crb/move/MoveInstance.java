@@ -82,6 +82,12 @@ public final class MoveInstance {
     public void input(String kind) {
         inputs.add(kind);
     }
+    /** A scripted relocation changes the anchor for the remaining hold frames. */
+    public void pinHere() {
+        holdPos = caster.position();
+        holdTick = caster.level().getGameTime();
+    }
+
     public long seed() { return seed; }
     public RandomSource random() { return random; }
 

@@ -13,3 +13,4 @@
 | 009 | Simulated player treats !nocts as a literal required tag | 3 | Unit test | Model negative tags in the test fixture and check both outcomes |
 | 010 | Complete an Unlimited Void opening in a flat world | 1 | Domain lifecycle | Opening and cooldown alone do not keep the arena alive. Open |
 | 011 | Cast Don't Move and read the first particle | 2 | Particle rendering | Correct camera-facing U axis. [Verified in-game](playtests/abilities/word2.png) |
+| 012 | [CI](https://github.com/x-TheFox/Cursed-Reality-Boundless/actions/runs/50086156131) recorded a Spatial Warp target at 998 HP | 2 | Limitless | Target nearest the aim line in the first occupied search volume, lock its UUID, relocate the hold position and kick at counter 15. Two-target regression keeps the original damage assertion |
