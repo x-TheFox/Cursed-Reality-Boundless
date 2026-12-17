@@ -258,11 +258,12 @@ final class FxParticle extends Particle {
         Vector3f worldUp = new Vector3f(0, 1, 0);
         switch (def.facing) {
             case ROTATE_XYZ -> {
-                camera.rotation().transform(right.set(-1, 0, 0));
+                // Camera rotation already includes the yaw inversion. Positive X is screen right.
+                camera.rotation().transform(right.set(1, 0, 0));
                 camera.rotation().transform(up.set(0, 1, 0));
             }
             case ROTATE_Y -> {
-                camera.rotation().transform(right.set(-1, 0, 0));
+                camera.rotation().transform(right.set(1, 0, 0));
                 right.y = 0;
                 safeNormalize(right, new Vector3f(1, 0, 0));
                 up.set(worldUp);

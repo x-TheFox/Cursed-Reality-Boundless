@@ -1,0 +1,14 @@
+cmd crb kit give @s crb:inumaki true
+cmd crb cooldowns reset @s
+cmd tp @s 0 -60 -4 0 0
+combat on
+view back
+look 0 0
+wait 20
+cast 1
+waitmove 13
+shot word1
+waitmove 20
+shot word2
+wait 25
+quit

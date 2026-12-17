@@ -10,7 +10,6 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.AbstractClientPlayer;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.LivingEntity;
 
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
@@ -52,20 +51,20 @@ public final class AnimationCues {
         if (target.equals("self")) {
             play(m.entity(), anim, offset);
         } else if (target.startsWith("radius:")) {
-            // victims within the radius play the animation too (e.g. domain sure-hit "stunned" poses)
-            Entity caster = m.entity();
-            var level = Minecraft.getInstance().level;
-            if (caster == null || level == null) return;
-            double r = Double.parseDouble(target.substring(7));
-            for (Entity e : level.getEntities(caster, caster.getBoundingBox().inflate(r), e -> e instanceof LivingEntity)) {
-                if (e.distanceToSqr(caster) <= r * r) play(e, anim, offset);
-            }
-            play(caster, anim, offset);
+            // A radius alone never grants control of another player's body.
+            var player = Minecraft.getInstance().player;
+            if (player != null && m.mayDirectCamera() && m.localInAudience(cue, io.github.xthefox.crb.move.JjaTags.of(player))) play(player, anim, offset);
         }
     }
 
     public static void play(Entity entity, String animation, float startTick) {
         if (entity == null || animation.isEmpty()) return;
+        // JJA uses this sentinel to stop the pose. It has no animation resource.
+        if ("animation.cancel".equals(animation)) {
+            AnimationEffects.INSTANCE.stop(entity.getId());
+            if (entity instanceof AbstractClientPlayer player) controller(player).stopTriggeredAnimation();
+            return;
+        }
         AnimationEffects.INSTANCE.onAnimation(entity, animation, startTick);
         if (entity instanceof AbstractClientPlayer player) {
             controller(player).triggerAnimation(ResourceLocation.fromNamespaceAndPath(CRB.MOD_ID, animation), startTick);
