@@ -1,6 +1,8 @@
 package io.github.xthefox.crb.data;
 
 import io.github.xthefox.crb.core.CRBRegistries;
+import io.github.xthefox.crb.combat.EnergyRules;
+import io.github.xthefox.crb.progression.Traits;
 import io.github.xthefox.crb.progression.Grade;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
@@ -37,7 +39,10 @@ public final class SorcererData implements INBTSerializable<CompoundTag> {
     private int page;
     private final Set<ResourceLocation> traits = new LinkedHashSet<>();
     private final Map<String, Integer> cooldowns = new HashMap<>();
+    private final Map<String, Integer> counters = new HashMap<>();
     private boolean dirty = true;
+    private boolean recoveryPending;
+    private int energyAtTickStart = -1;
 
     // --- technique ---
     public ResourceLocation technique() { return technique; }
@@ -52,8 +57,41 @@ public final class SorcererData implements INBTSerializable<CompoundTag> {
     // --- energy ---
     public int energy() { return energy; }
     public int energyCap() { return energyCap; }
-    public void setEnergy(int e) { int v = Math.min(e, energyCap); if (v != energy) { energy = v; markDirty(); } }
-    public void addEnergy(int e) { setEnergy(energy + e); }
+    /** An explicit set (admin, kit or reset) starts a new accounting period. */
+    public void setEnergy(int e) {
+        energyAtTickStart = -1;
+        int value = Math.clamp(e, 0, energyCap);
+        if (value != energy) { energy = value; markDirty(); }
+    }
+
+    public void addEnergy(int delta) {
+        if (delta == 0) return;
+        if (energyAtTickStart < 0) energyAtTickStart = energy;
+        energy = Math.clamp((long) energy + delta, 0, energyCap);
+        if (delta < 0 || energy == energyCap) markDirty();
+        else recoveryPending = true;
+    }
+
+    public void settleEnergy(boolean publishRecovery) {
+        if (energyAtTickStart >= 0) {
+            energy = EnergyRules.settle(Math.min(energyCap, energyAtTickStart), energy, has(Traits.SIX_EYES));
+            energyAtTickStart = -1;
+        }
+        if (publishRecovery && recoveryPending) markDirty();
+    }
+
+    /** Durable technique resources such as absorbed energy and furnace heat. */
+    public int counter(String key) { return counters.getOrDefault(key, 0); }
+
+    public void setCounter(String key, int value) {
+        int next = Math.max(0, value);
+        if (next == counter(key)) return;
+        if (next > 0) counters.put(key, next);
+        else counters.remove(key);
+        markDirty();
+    }
+
+    public Map<String, Integer> counters() { return Map.copyOf(counters); }
     public void setEnergyCap(int cap) { energyCap = Math.max(0, cap); energy = Math.min(energy, energyCap); markDirty(); }
 
     // --- stats ---
@@ -103,7 +141,7 @@ public final class SorcererData implements INBTSerializable<CompoundTag> {
     // --- sync bookkeeping ---
     public boolean isDirty() { return dirty; }
     public void markDirty() { dirty = true; }
-    public void clearDirty() { dirty = false; }
+    public void clearDirty() { dirty = false; recoveryPending = false; }
 
     /** Resets everything except identity fields an operator might want to keep (used by Reset Ticket). */
     public void wipe() {
@@ -111,7 +149,8 @@ public final class SorcererData implements INBTSerializable<CompoundTag> {
         energy = 0; energyCap = DEFAULT_ENERGY_CAP;
         strength = endurance = agility = investPoints = exp = 0; level = 1;
         grade = Grade.GRADE_4; fingers = 0; vessel = false;
-        traits.clear(); cooldowns.clear();
+        traits.clear(); cooldowns.clear(); counters.clear();
+        energyAtTickStart = -1;
         markDirty();
     }
 
@@ -138,6 +177,9 @@ public final class SorcererData implements INBTSerializable<CompoundTag> {
         CompoundTag cd = new CompoundTag();
         cooldowns.forEach(cd::putInt);
         t.put("cooldowns", cd);
+        CompoundTag scores = new CompoundTag();
+        counters.forEach(scores::putInt);
+        t.put("counters", scores);
         return t;
     }
 
@@ -148,7 +190,13 @@ public final class SorcererData implements INBTSerializable<CompoundTag> {
         forms = t.getInt("forms");
         page = t.getInt("page");
         energyCap = t.contains("energyCap") ? t.getInt("energyCap") : DEFAULT_ENERGY_CAP;
-        energy = t.getInt("energy");
+        energyCap = Math.max(0, energyCap);
+        energy = Math.clamp(t.getInt("energy"), 0, energyCap);
+        energyAtTickStart = -1;
+        recoveryPending = false;
+        counters.clear();
+        CompoundTag scores = t.getCompound("counters");
+        for (String k : scores.getAllKeys()) setCounter(k, scores.getInt(k));
         strength = t.getInt("strength");
         endurance = t.getInt("endurance");
         agility = t.getInt("agility");

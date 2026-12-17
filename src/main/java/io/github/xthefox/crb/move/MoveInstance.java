@@ -26,6 +26,12 @@ public final class MoveInstance {
     private final RandomSource random;
     /** JJA-style tags and scores used by cue conditions ({@code tag=blackflashed}, {@code score:chance=2}). */
     private final Set<String> tags = new HashSet<>();
+    /** Participants are intentionally private to the server, never serialized in public cue state. */
+    final Set<java.util.UUID> viewers = new HashSet<>();
+
+    public boolean participant(LivingEntity viewer) {
+        return viewer == caster || viewers.contains(viewer.getUUID());
+    }
     private final Map<String, Integer> scores = new HashMap<>();
     /** Free-form state for the move's Java logic. */
     private final Map<String, Object> data = new HashMap<>();
@@ -76,6 +82,12 @@ public final class MoveInstance {
     public void input(String kind) {
         inputs.add(kind);
     }
+    /** A scripted relocation changes the anchor for the remaining hold frames. */
+    public void pinHere() {
+        holdPos = caster.position();
+        holdTick = caster.level().getGameTime();
+    }
+
     public long seed() { return seed; }
     public RandomSource random() { return random; }
 

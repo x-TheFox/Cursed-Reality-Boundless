@@ -1,0 +1,4540 @@
+{
+  "absorption": [
+    {
+      "item": "absorption1",
+      "icon": "items/absorption_icon1",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "absorption/absorption_click:1",
+          "form": "form1",
+          "name": "Power Punch",
+          "move": "absorption/absorption1",
+          "clock": "move",
+          "duration": 34,
+          "cost": 50,
+          "threshold": 50,
+          "cooldown": "ability1",
+          "ticks": 300,
+          "input": "00-----",
+          "gates": [
+            "absorption=5.."
+          ]
+        },
+        {
+          "source": "absorption/absorption_click:9",
+          "form": "form2",
+          "name": "Power Counter",
+          "move": "absorption/absorption2",
+          "clock": "move",
+          "duration": 21,
+          "cost": 75,
+          "threshold": 75,
+          "cooldown": "ability2",
+          "ticks": 80,
+          "input": "10-----",
+          "gates": [
+            "absorption=5.."
+          ]
+        },
+        {
+          "source": "absorption/absorption_click:17",
+          "form": "form3",
+          "name": "Power Leap",
+          "move": "absorption/absorption3",
+          "clock": "move",
+          "duration": 8,
+          "cost": 50,
+          "threshold": 50,
+          "cooldown": "ability3",
+          "ticks": 100,
+          "input": "01-----",
+          "gates": [
+            "absorption=5.."
+          ]
+        },
+        {
+          "source": "absorption/absorption_click:25",
+          "form": "form4",
+          "name": "Deepfry",
+          "move": "absorption/absorption4",
+          "clock": "move",
+          "duration": 36,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability4",
+          "ticks": 300,
+          "input": "11-----",
+          "gates": [
+            "absorption=15.."
+          ]
+        }
+      ]
+    },
+    {
+      "item": "absorption2",
+      "icon": "items/absorption_icon2",
+      "unlock": 2,
+      "domain": false,
+      "variants": [
+        {
+          "source": "absorption/absorption_click:33",
+          "form": "form5",
+          "name": "Power Bolt",
+          "move": "absorption/absorption5",
+          "clock": "move",
+          "duration": 31,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability5",
+          "ticks": 200,
+          "input": "00-----",
+          "gates": [
+            "absorption=10.."
+          ]
+        },
+        {
+          "source": "absorption/absorption_click:41",
+          "form": "form6",
+          "name": "Power Shock",
+          "move": "absorption/absorption6",
+          "clock": "move",
+          "duration": 47,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability6",
+          "ticks": 700,
+          "input": "10-----",
+          "gates": [
+            "absorption=20.."
+          ]
+        },
+        {
+          "source": "absorption/absorption_click:49",
+          "form": "form7",
+          "name": "Power Wave",
+          "move": "absorption/absorption7",
+          "clock": "move",
+          "duration": 31,
+          "cost": 250,
+          "threshold": 250,
+          "cooldown": "ability7",
+          "ticks": 900,
+          "input": "01-----",
+          "gates": [
+            "absorption=50.."
+          ]
+        }
+      ]
+    },
+    {
+      "item": "absorption3",
+      "icon": "items/absorption_icon3",
+      "unlock": 3,
+      "domain": false,
+      "variants": [
+        {
+          "source": "absorption/absorption_click:57",
+          "form": "form8",
+          "name": "Full Power Release",
+          "move": "absorption/absorption8",
+          "clock": "move",
+          "duration": 71,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "ability8",
+          "ticks": 2400,
+          "input": "00-----",
+          "gates": [
+            "absorption=100.."
+          ]
+        }
+      ]
+    }
+  ],
+  "boogie_woogie": [
+    {
+      "item": "boogie_woogie1",
+      "icon": "items/boogie_woogie_icon1",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "boogie_woogie/boogie_woogie_click:1",
+          "form": "form1",
+          "name": "Swap",
+          "move": "boogie_woogie/boogie1",
+          "clock": "move",
+          "duration": 9,
+          "cost": 20,
+          "threshold": 20,
+          "cooldown": "ability1",
+          "ticks": 20,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "boogie_woogie/boogie_woogie_click:8",
+          "form": "form2",
+          "name": "Swap Others",
+          "move": "boogie_woogie/boogie2",
+          "clock": "move",
+          "duration": 9,
+          "cost": 20,
+          "threshold": 20,
+          "cooldown": "ability2",
+          "ticks": 30,
+          "input": "10-----",
+          "gates": []
+        },
+        {
+          "source": "boogie_woogie/boogie_woogie_click:15",
+          "form": "form3",
+          "name": "Switch Kick",
+          "move": "boogie_woogie/boogie3",
+          "clock": "move",
+          "duration": 31,
+          "cost": 50,
+          "threshold": 20,
+          "cooldown": "ability3",
+          "ticks": 150,
+          "input": "01-----",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "boogie_woogie2",
+      "icon": "items/boogie_woogie_icon2",
+      "unlock": 2,
+      "domain": false,
+      "variants": [
+        {
+          "source": "boogie_woogie/boogie_woogie_click:22",
+          "form": "ask_brother",
+          "name": "Ask Brother",
+          "move": "boogie_woogie/ask_brother",
+          "clock": "move",
+          "duration": 101,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "ability12",
+          "ticks": 200,
+          "input": "-------",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "boogie_woogie3",
+      "icon": "items/boogie_woogie_icon3",
+      "unlock": 3,
+      "domain": false,
+      "variants": [
+        {
+          "source": "boogie_woogie/boogie_woogie_click:28",
+          "form": "form5",
+          "name": "Brother Swap",
+          "move": "boogie_woogie/boogie_bc1",
+          "clock": "move",
+          "duration": 9,
+          "cost": 20,
+          "threshold": 20,
+          "cooldown": "ability5",
+          "ticks": 20,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "boogie_woogie/boogie_woogie_click:35",
+          "form": "form6",
+          "name": "Jujutsu Jumping",
+          "move": "boogie_woogie/boogie_bc2",
+          "clock": "move",
+          "duration": 11,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability6",
+          "ticks": 500,
+          "input": "10-----",
+          "gates": []
+        },
+        {
+          "source": "boogie_woogie/boogie_woogie_click:42",
+          "form": "form7",
+          "name": "Stylistic Swap",
+          "move": "boogie_woogie/boogie_bc3",
+          "clock": "move",
+          "duration": 31,
+          "cost": 150,
+          "threshold": 150,
+          "cooldown": "ability7",
+          "ticks": 400,
+          "input": "01-----",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "boogie_fists",
+      "icon": "items/boogie_fists",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "boogie_woogie/combat_click:1",
+          "form": "wep1",
+          "name": "Hefty Blow",
+          "move": "boogie_woogie/combat1",
+          "clock": "move",
+          "duration": 31,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep1",
+          "ticks": 250,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "boogie_woogie/combat_click:6",
+          "form": "wep2",
+          "name": "Agile Sweep",
+          "move": "boogie_woogie/combat2",
+          "clock": "move",
+          "duration": 26,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep2",
+          "ticks": 200,
+          "input": "10-----",
+          "gates": []
+        },
+        {
+          "source": "boogie_woogie/combat_click:11",
+          "form": "wep3",
+          "name": "Divebomb",
+          "move": "boogie_woogie/combat3",
+          "clock": "move",
+          "duration": 36,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep3",
+          "ticks": 215,
+          "input": "01-----",
+          "gates": []
+        },
+        {
+          "source": "boogie_woogie/combat_click:16",
+          "form": "wep4",
+          "name": "Twinstrikes",
+          "move": "boogie_woogie/combat4",
+          "clock": "move",
+          "duration": 31,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep4",
+          "ticks": 250,
+          "input": "11-----",
+          "gates": []
+        }
+      ]
+    }
+  ],
+  "delusional": [
+    {
+      "item": "delusional2",
+      "icon": "items/delusional_icon2",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "delusional/delusional_click:1",
+          "form": "delusional1",
+          "name": "Love Tap",
+          "move": "delusional/ab1",
+          "clock": "move",
+          "duration": 41,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep1",
+          "ticks": 200,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "delusional/delusional_click:6",
+          "form": "delusional2",
+          "name": "Idol's Debut",
+          "move": "delusional/ab2",
+          "clock": "move",
+          "duration": 41,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep2",
+          "ticks": 240,
+          "input": "10-----",
+          "gates": []
+        },
+        {
+          "source": "delusional/delusional_click:11",
+          "form": "delusional3",
+          "name": "Hearts",
+          "move": "delusional/ab3",
+          "clock": "move",
+          "duration": 60,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep3",
+          "ticks": 220,
+          "input": "01-----",
+          "gates": []
+        },
+        {
+          "source": "delusional/delusional_click:16",
+          "form": "delusional4",
+          "name": "Climax Jumping",
+          "move": "delusional/ab4",
+          "clock": "move",
+          "duration": 61,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep4",
+          "ticks": 600,
+          "input": "11-----",
+          "gates": []
+        }
+      ]
+    }
+  ],
+  "explosive": [
+    {
+      "item": "explosive1",
+      "icon": "items/explosive1",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "explosive/explosive_click:1",
+          "form": "form1",
+          "name": "Palm Blast",
+          "move": "explosive/explosive1",
+          "clock": "move",
+          "duration": 31,
+          "cost": 80,
+          "threshold": 80,
+          "cooldown": "ability1",
+          "ticks": 140,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "explosive/explosive_click:8",
+          "form": "form2",
+          "name": "Explosive Release",
+          "move": "explosive/explosive2",
+          "clock": "move",
+          "duration": 31,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability2",
+          "ticks": 800,
+          "input": "10-----",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "explosive2",
+      "icon": "items/explosive2",
+      "unlock": 2,
+      "domain": false,
+      "variants": [
+        {
+          "source": "explosive/explosive_click:16",
+          "form": "form3",
+          "name": "Explosive Spit",
+          "move": "explosive/explosive3",
+          "clock": "move",
+          "duration": 16,
+          "cost": 50,
+          "threshold": 50,
+          "cooldown": "ability3",
+          "ticks": 60,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "explosive/explosive_click:23",
+          "form": "form4",
+          "name": "Devastating Arrow",
+          "move": "explosive/explosive4",
+          "clock": "move",
+          "duration": 41,
+          "cost": 250,
+          "threshold": 250,
+          "cooldown": "ability4",
+          "ticks": 800,
+          "input": "10-----",
+          "gates": []
+        },
+        {
+          "source": "explosive/explosive_click:30",
+          "form": "form5",
+          "name": "Detonation Orb",
+          "move": "explosive/explosive5",
+          "clock": "move",
+          "duration": 61,
+          "cost": 400,
+          "threshold": 400,
+          "cooldown": "ability5",
+          "ticks": 800,
+          "input": "01-----",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "explosive3",
+      "icon": "items/explosive3",
+      "unlock": 3,
+      "domain": false,
+      "variants": [
+        {
+          "source": "explosive/explosive_click:38",
+          "form": "form6",
+          "name": "Heatwave Slash",
+          "move": "explosive/explosive6",
+          "clock": "move",
+          "duration": 46,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability6",
+          "ticks": 400,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "explosive/explosive_click:45",
+          "form": "form7",
+          "name": "Flaming Wall",
+          "move": "explosive/explosive7",
+          "clock": "move",
+          "duration": 31,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability7",
+          "ticks": 350,
+          "input": "10-----",
+          "gates": []
+        }
+      ]
+    }
+  ],
+  "disaster_flames": [
+    {
+      "item": "flames1",
+      "icon": "items/flames1",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "flames/flames_click:1",
+          "form": "form1",
+          "name": "Wildfire Flames",
+          "move": "flames/flames1",
+          "clock": "move",
+          "duration": 41,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability1",
+          "ticks": 600,
+          "input": "00-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "flames/flames_click:8",
+          "form": "form1b",
+          "name": "Wildfire Flames",
+          "move": "flames/flames1b",
+          "clock": "move",
+          "duration": 31,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability1",
+          "ticks": 100,
+          "input": "01-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "flames/flames_click:15",
+          "form": "form1c",
+          "name": "Wildfire Flames",
+          "move": "flames/flames1c",
+          "clock": "move",
+          "duration": 61,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability1",
+          "ticks": 200,
+          "input": "10-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "flames/flames_click:22",
+          "form": "form1e",
+          "name": "Wildfire Flames",
+          "move": "flames/flames1e",
+          "clock": "move",
+          "duration": 152,
+          "cost": 800,
+          "threshold": 800,
+          "cooldown": "ability1",
+          "ticks": 2400,
+          "input": "11-----",
+          "gates": [
+            "!nocts"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "flames2",
+      "icon": "items/flames2",
+      "unlock": 2,
+      "domain": false,
+      "variants": [
+        {
+          "source": "flames/flames_click:29",
+          "form": "form2",
+          "name": "Ember Insects",
+          "move": "flames/flames2",
+          "clock": "move",
+          "duration": 11,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability3",
+          "ticks": 600,
+          "input": "00-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "flames/flames_click:36",
+          "form": "form2b",
+          "name": "Volcanic Geysers",
+          "move": "flames/flames2b",
+          "clock": "move",
+          "duration": 11,
+          "cost": 50,
+          "threshold": 50,
+          "cooldown": "ability4",
+          "ticks": 120,
+          "input": "10-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "flames/flames_click:43",
+          "form": "form2c",
+          "name": "Volcanic Geysers",
+          "move": "flames/flames2c",
+          "clock": "move",
+          "duration": 14,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability4",
+          "ticks": 600,
+          "input": "01-----",
+          "gates": [
+            "!nocts"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "flames3",
+      "icon": "items/flames3",
+      "unlock": 3,
+      "domain": false,
+      "variants": [
+        {
+          "source": "flames/flames_click:50",
+          "form": "form3",
+          "name": "Ranged Flames",
+          "move": "flames/flames3",
+          "clock": "move",
+          "duration": 66,
+          "cost": 75,
+          "threshold": 75,
+          "cooldown": "ability5",
+          "ticks": 80,
+          "input": "000----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "flames/flames_click:57",
+          "form": "form3b",
+          "name": "Ranged Flames",
+          "move": "flames/flames3b",
+          "clock": "move",
+          "duration": 46,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability5",
+          "ticks": 300,
+          "input": "010----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "flames/flames_click:64",
+          "form": "form3c",
+          "name": "Ranged Flames",
+          "move": "flames/flames3c",
+          "clock": "move",
+          "duration": 26,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability5",
+          "ticks": 80,
+          "input": "100----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "flames/flames_click:71",
+          "form": "form3d",
+          "name": "Pyro Cannon",
+          "move": "flames/flames3d",
+          "clock": "move",
+          "duration": 26,
+          "cost": 400,
+          "threshold": 400,
+          "cooldown": "ability6",
+          "ticks": 800,
+          "input": "101----",
+          "gates": [
+            "!nocts"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "flames4",
+      "icon": "items/flames4",
+      "unlock": 4,
+      "domain": false,
+      "variants": [
+        {
+          "source": "flames/flames_click:78",
+          "form": "form4",
+          "name": "Explosive Flames",
+          "move": "flames/flames4",
+          "clock": "move",
+          "duration": 21,
+          "cost": 125,
+          "threshold": 125,
+          "cooldown": "ability7",
+          "ticks": 80,
+          "input": "00-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "flames/flames_click:85",
+          "form": "form4b",
+          "name": "Explosive Flames",
+          "move": "flames/flames4b",
+          "clock": "move",
+          "duration": 46,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability7",
+          "ticks": 400,
+          "input": "01-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "flames/flames_click:92",
+          "form": "form4c",
+          "name": "Explosive Flames",
+          "move": "flames/flames4c",
+          "clock": "move",
+          "duration": 31,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability7",
+          "ticks": 400,
+          "input": "10-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "flames/flames_click:99",
+          "form": "form4d",
+          "name": "Stoic Bomb",
+          "move": "flames/flames4d",
+          "clock": "move",
+          "duration": 141,
+          "cost": 800,
+          "threshold": 800,
+          "cooldown": "ability8",
+          "ticks": 2400,
+          "input": "11-----",
+          "gates": [
+            "!nocts"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "flames5",
+      "icon": "items/flames5",
+      "unlock": 5,
+      "domain": false,
+      "variants": [
+        {
+          "source": "flames/flames_click:106",
+          "form": "form5b",
+          "name": "Molten Lava",
+          "move": "flames/flames5b",
+          "clock": "move",
+          "duration": 21,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability9",
+          "ticks": 500,
+          "input": "00-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "flames/flames_click:113",
+          "form": "form5",
+          "name": "Molten Lava",
+          "move": "flames/flames5",
+          "clock": "move",
+          "duration": 21,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability9",
+          "ticks": 600,
+          "input": "10-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "flames/flames_click:120",
+          "form": "form5c",
+          "name": "Molten Lava",
+          "move": "flames/flames5c",
+          "clock": "move",
+          "duration": 36,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability9",
+          "ticks": 500,
+          "input": "01-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "flames/flames_click:127",
+          "form": "form5d",
+          "name": "Molten Crush",
+          "move": "flames/flames5d",
+          "clock": "move",
+          "duration": 51,
+          "cost": 800,
+          "threshold": 800,
+          "cooldown": "ability10",
+          "ticks": 1300,
+          "input": "11-----",
+          "gates": [
+            "!nocts"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "flames6",
+      "icon": "items/flames6",
+      "unlock": 6,
+      "domain": false,
+      "variants": [
+        {
+          "source": "flames/flames_click:134",
+          "form": "form6",
+          "name": "Maximum Techniques",
+          "move": "flames/flames6",
+          "clock": "move",
+          "duration": 81,
+          "cost": 500,
+          "threshold": 500,
+          "cooldown": "ability11",
+          "ticks": 750,
+          "input": "00-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "flames/flames_click:141",
+          "form": "form6b",
+          "name": "Maximum Techniques",
+          "move": "flames/flames6b",
+          "clock": "move",
+          "duration": 41,
+          "cost": 800,
+          "threshold": 800,
+          "cooldown": "ability11",
+          "ticks": 2000,
+          "input": "01-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "flames/flames_click:150",
+          "form": "form6c",
+          "name": "Maximum Techniques",
+          "move": "flames/flames6c",
+          "clock": "move",
+          "duration": 321,
+          "cost": 1200,
+          "threshold": 1200,
+          "cooldown": "ability11",
+          "ticks": 12000,
+          "input": "10-----",
+          "gates": [
+            "!nocts",
+            "!cannot"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "flames7",
+      "icon": "items/flames7",
+      "unlock": 7,
+      "domain": true,
+      "variants": [
+        {
+          "source": "flames/flames_click:158",
+          "form": "form7",
+          "name": "Coffin of the Iron Mountain",
+          "move": "flames/flames7",
+          "clock": "domainstart",
+          "duration": 101,
+          "cost": 800,
+          "threshold": 800,
+          "cooldown": "domainCD",
+          "ticks": 12000,
+          "input": "00-----",
+          "gates": [
+            "!nocts"
+          ]
+        }
+      ]
+    }
+  ],
+  "heavenly_restriction": [
+    {
+      "item": "hr1",
+      "icon": "items/hr_icon2",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "hr/hr_click:1",
+          "form": "form1",
+          "name": "Liver Punch",
+          "move": "hr/hr1",
+          "clock": "move",
+          "duration": 19,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "ability1",
+          "ticks": 140,
+          "input": "00-----",
+          "gates": [
+            "strength=10.."
+          ]
+        },
+        {
+          "source": "hr/hr_click:5",
+          "form": "form2",
+          "name": "Deadly Strikes",
+          "move": "hr/hr2",
+          "clock": "move",
+          "duration": 61,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "ability2",
+          "ticks": 500,
+          "input": "11-----",
+          "gates": [
+            "agility=15..",
+            "strength=25.."
+          ]
+        },
+        {
+          "source": "hr/hr_click:9",
+          "form": "form3",
+          "name": "Vanishing Blow",
+          "move": "hr/hr3",
+          "clock": "move",
+          "duration": 111,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "ability3",
+          "ticks": 800,
+          "input": "01-----",
+          "gates": [
+            "agility=15..",
+            "strength=25.."
+          ]
+        },
+        {
+          "source": "hr/hr_click:13",
+          "form": "form4",
+          "name": "Dempsey Roll",
+          "move": "hr/hr4",
+          "clock": "move",
+          "duration": 351,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "ability4",
+          "ticks": 3600,
+          "input": "10-----",
+          "gates": [
+            "agility=15..",
+            "strength=30.."
+          ]
+        }
+      ]
+    },
+    {
+      "item": "hr2",
+      "icon": "items/hr_icon3",
+      "unlock": 2,
+      "domain": false,
+      "variants": [
+        {
+          "source": "hr/hr_click:18",
+          "form": "form5",
+          "name": "Swift Counter",
+          "move": "hr/hr5",
+          "clock": "move",
+          "duration": 66,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "ability5",
+          "ticks": 700,
+          "input": "00-----",
+          "gates": [
+            "agility=10.."
+          ]
+        },
+        {
+          "source": "hr/hr_click:22",
+          "form": "form6",
+          "name": "Swift Kick",
+          "move": "hr/hr6",
+          "clock": "move",
+          "duration": 41,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "ability6",
+          "ticks": 400,
+          "input": "11-----",
+          "gates": [
+            "agility=30..",
+            "strength=20.."
+          ]
+        },
+        {
+          "source": "hr/hr_click:26",
+          "form": "form7",
+          "name": "Preys Peril",
+          "move": "hr/hr7",
+          "clock": "move",
+          "duration": 61,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "ability7",
+          "ticks": 800,
+          "input": "01-----",
+          "gates": [
+            "agility=35..",
+            "strength=20.."
+          ]
+        },
+        {
+          "source": "hr/hr_click:30",
+          "form": "form8",
+          "name": "Flashstrike",
+          "move": "hr/hr8",
+          "clock": "move",
+          "duration": 91,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "ability8",
+          "ticks": 800,
+          "input": "10-----",
+          "gates": [
+            "agility=50..",
+            "strength=20.."
+          ]
+        }
+      ]
+    },
+    {
+      "item": "hr3",
+      "icon": "items/hr_icon4",
+      "unlock": 3,
+      "domain": false,
+      "variants": [
+        {
+          "source": "hr/hr_click:35",
+          "form": "form9",
+          "name": "Ground Slam",
+          "move": "hr/hr9",
+          "clock": "move",
+          "duration": 17,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "ability9",
+          "ticks": 450,
+          "input": "00-----",
+          "gates": [
+            "strength=30.."
+          ]
+        },
+        {
+          "source": "hr/hr_click:39",
+          "form": "form10",
+          "name": "Final Hunt",
+          "move": "hr/hr10",
+          "clock": "move",
+          "duration": 66,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "ability10",
+          "ticks": 900,
+          "input": "01-----",
+          "gates": [
+            "strength=40..",
+            "agility=10.."
+          ]
+        },
+        {
+          "source": "hr/hr_click:43",
+          "form": "form11",
+          "name": "Rock Kick",
+          "move": "hr/hr11",
+          "clock": "move",
+          "duration": 52,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "ability11",
+          "ticks": 300,
+          "input": "10-----",
+          "gates": [
+            "strength=40.."
+          ]
+        },
+        {
+          "source": "hr/hr_click:47",
+          "form": "form12",
+          "name": "Rubble Gatling",
+          "move": "hr/hr12",
+          "clock": "move",
+          "duration": 91,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "ability12",
+          "ticks": 4800,
+          "input": "11-----",
+          "gates": [
+            "strength=40..",
+            "agility=40.."
+          ]
+        }
+      ]
+    },
+    {
+      "item": "hr_combat",
+      "icon": "items/hr_icon1",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "hr/hr_clickfist:1",
+          "form": "wep1",
+          "name": "Strength Contest",
+          "move": "hr/deadly_strike",
+          "clock": "move",
+          "duration": 26,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep1",
+          "ticks": 250,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "hr/hr_clickfist:6",
+          "form": "wep2",
+          "name": "Dive Kick",
+          "move": "hr/dive_kick",
+          "clock": "move",
+          "duration": 23,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep2",
+          "ticks": 300,
+          "input": "01--1--",
+          "gates": [
+            "agility=5..",
+            "strength=5.."
+          ]
+        },
+        {
+          "source": "hr/hr_clickfist:11",
+          "form": "wep3",
+          "name": "Bone Splitter",
+          "move": "hr/bone_splitter",
+          "clock": "move",
+          "duration": 37,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep3",
+          "ticks": 600,
+          "input": "10-----",
+          "gates": [
+            "strength=10.."
+          ]
+        }
+      ]
+    }
+  ],
+  "idle_transfiguration": [
+    {
+      "item": "idle_transfig1",
+      "icon": "items/idle_transfiguration2",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "idle_transfig/idle_click:66",
+          "form": "form1",
+          "name": "Soul Transfiguration",
+          "move": "idle_transfig/soul_ab2",
+          "clock": "move",
+          "duration": 21,
+          "cost": 300,
+          "threshold": 300,
+          "cooldown": "ability1",
+          "ticks": 100,
+          "input": "10-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "idle_transfig/idle_click:73",
+          "form": "form2",
+          "name": "Soul Transfiguration",
+          "move": "idle_transfig/soul_ab3",
+          "clock": "move",
+          "duration": 61,
+          "cost": 300,
+          "threshold": 300,
+          "cooldown": "ability1",
+          "ticks": 300,
+          "input": "01-----",
+          "gates": [
+            "!nocts"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "idle_transfig2",
+      "icon": "items/idle_transfiguration3",
+      "unlock": 2,
+      "domain": false,
+      "variants": [
+        {
+          "source": "idle_transfig/idle_click:81",
+          "form": "form3",
+          "name": "Trident Rush",
+          "move": "idle_transfig/body_ab1",
+          "clock": "move",
+          "duration": 31,
+          "cost": 50,
+          "threshold": 50,
+          "cooldown": "ability2",
+          "ticks": 100,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "!instant_body"
+          ]
+        },
+        {
+          "source": "idle_transfig/idle_click:88",
+          "form": "form4",
+          "name": "Spike Pierce",
+          "move": "idle_transfig/body_ab2",
+          "clock": "move",
+          "duration": 41,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability3",
+          "ticks": 200,
+          "input": "01-----",
+          "gates": [
+            "!nocts",
+            "!instant_body"
+          ]
+        },
+        {
+          "source": "idle_transfig/idle_click:95",
+          "form": "form5",
+          "name": "Drill Breaker",
+          "move": "idle_transfig/body_ab3",
+          "clock": "move",
+          "duration": 86,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability4",
+          "ticks": 400,
+          "input": "10-----",
+          "gates": [
+            "!nocts",
+            "!instant_body"
+          ]
+        },
+        {
+          "source": "idle_transfig/idle_click:102",
+          "form": "form7",
+          "name": "Decoy Trick",
+          "move": "idle_transfig/body_ab5",
+          "clock": "move",
+          "duration": 101,
+          "cost": 300,
+          "threshold": 300,
+          "cooldown": "ability6",
+          "ticks": 400,
+          "input": "11-----",
+          "gates": [
+            "!nocts",
+            "!instant_body"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "idle_transfig3",
+      "icon": "items/idle_transfiguration4",
+      "unlock": 3,
+      "domain": false,
+      "variants": [
+        {
+          "source": "idle_transfig/idle_click:117",
+          "form": "form8",
+          "name": "Dual Clankers",
+          "move": "idle_transfig/human_ab1",
+          "clock": "move",
+          "duration": 31,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability7",
+          "ticks": 200,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "transfigured_human_count=2.."
+          ]
+        },
+        {
+          "source": "idle_transfig/idle_click:124",
+          "form": "form9",
+          "name": "Rifle",
+          "move": "idle_transfig/human_ab2",
+          "clock": "move",
+          "duration": 31,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability8",
+          "ticks": 200,
+          "input": "10-----",
+          "gates": [
+            "!nocts",
+            "!instant_body",
+            "transfigured_human_count=3.."
+          ]
+        },
+        {
+          "source": "idle_transfig/idle_click:131",
+          "form": "form10",
+          "name": "Body Repel",
+          "move": "idle_transfig/human_ab3",
+          "clock": "move",
+          "duration": 41,
+          "cost": 300,
+          "threshold": 300,
+          "cooldown": "ability9",
+          "ticks": 300,
+          "input": "01-----",
+          "gates": [
+            "!nocts",
+            "transfigured_human_count=2.."
+          ]
+        },
+        {
+          "source": "idle_transfig/idle_click:138",
+          "form": "form11",
+          "name": "Body Repel",
+          "move": "idle_transfig/human_ab4",
+          "clock": "move",
+          "duration": 61,
+          "cost": 500,
+          "threshold": 500,
+          "cooldown": "ability9",
+          "ticks": 800,
+          "input": "11-----",
+          "gates": [
+            "!nocts",
+            "transfigured_human_count=2.."
+          ]
+        }
+      ]
+    },
+    {
+      "item": "idle_transfig4",
+      "icon": "items/idle_transfiguration5",
+      "unlock": 4,
+      "domain": true,
+      "variants": [
+        {
+          "source": "idle_transfig/idle_click:146",
+          "form": "domain_start",
+          "name": "Self-Embodiment of Perfection",
+          "move": "idle_transfig/mahito_domain_start",
+          "clock": "domainstart",
+          "duration": 102,
+          "cost": 1000,
+          "threshold": 1000,
+          "cooldown": "domainCD",
+          "ticks": 12000,
+          "input": "00-----",
+          "gates": [
+            "!cantdomain",
+            "!instant_body"
+          ]
+        },
+        {
+          "source": "idle_transfig/idle_click:155",
+          "form": "domain_start2",
+          "name": "Self-Embodiment of Perfection",
+          "move": "idle_transfig/mahito_domain_start2",
+          "clock": "domainstart",
+          "duration": 102,
+          "cost": 500,
+          "threshold": 500,
+          "cooldown": "domainCD",
+          "ticks": 12000,
+          "input": "10-----",
+          "gates": [
+            "!cantdomain",
+            "!instant_body"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "idle_transfig5",
+      "icon": "items/idle_transfiguration6",
+      "unlock": 5,
+      "domain": false,
+      "variants": [
+        {
+          "source": "idle_transfig/idle_click:162",
+          "form": "form12",
+          "name": "Instant Spirit Body of Distorted Killing",
+          "move": "idle_transfig/instant_body_cutscene",
+          "clock": "cutscene",
+          "duration": 251,
+          "cost": 1000,
+          "threshold": 1000,
+          "cooldown": "form12",
+          "ticks": 0,
+          "input": "-------",
+          "gates": [
+            "!nocts",
+            "!instant_body",
+            "agility=50..",
+            "endurance=50..",
+            "blackflashlearn=1.."
+          ]
+        }
+      ]
+    },
+    {
+      "item": "idle_transfig_combat1",
+      "icon": "items/curse_fist",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "idle_transfig/idle_click:8",
+          "form": "wep1m",
+          "name": "Pistol Blow",
+          "move": "idle_transfig/base_ab1",
+          "clock": "move",
+          "duration": 24,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep1",
+          "ticks": 100,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "!instant_body"
+          ]
+        },
+        {
+          "source": "idle_transfig/idle_click:14",
+          "form": "wep2m",
+          "name": "Quad Stamp",
+          "move": "idle_transfig/base_ab2",
+          "clock": "move",
+          "duration": 26,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep2",
+          "ticks": 200,
+          "input": "01-----",
+          "gates": [
+            "!nocts",
+            "!instant_body"
+          ]
+        },
+        {
+          "source": "idle_transfig/idle_click:20",
+          "form": "wep3m",
+          "name": "Kiss",
+          "move": "idle_transfig/base_ab3",
+          "clock": "move",
+          "duration": 16,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep3",
+          "ticks": 300,
+          "input": "10-----",
+          "gates": [
+            "!nocts",
+            "!instant_body"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "idle_transfig_combat2",
+      "icon": "items/mahito_combat2",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "idle_transfig/idle_click:27",
+          "form": "wep1m",
+          "name": "Bisection",
+          "move": "idle_transfig/blade_ab1",
+          "clock": "move",
+          "duration": 24,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep1",
+          "ticks": 100,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "!instant_body"
+          ]
+        },
+        {
+          "source": "idle_transfig/idle_click:33",
+          "form": "wep2m",
+          "name": "Beyblade",
+          "move": "idle_transfig/blade_ab2",
+          "clock": "move",
+          "duration": 24,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep2",
+          "ticks": 200,
+          "input": "01-----",
+          "gates": [
+            "!nocts",
+            "!instant_body"
+          ]
+        },
+        {
+          "source": "idle_transfig/idle_click:39",
+          "form": "wep3m",
+          "name": "Rushing Blade",
+          "move": "idle_transfig/blade_ab3",
+          "clock": "move",
+          "duration": 41,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep3",
+          "ticks": 400,
+          "input": "10-----",
+          "gates": [
+            "!nocts"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "idle_transfig_combat3",
+      "icon": "items/mahito_combat3",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "idle_transfig/idle_click:46",
+          "form": "wep1m",
+          "name": "Malice",
+          "move": "idle_transfig/heavy_ab1",
+          "clock": "move",
+          "duration": 31,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep1",
+          "ticks": 100,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "!instant_body"
+          ]
+        },
+        {
+          "source": "idle_transfig/idle_click:52",
+          "form": "wep2m",
+          "name": "Brutal Force",
+          "move": "idle_transfig/heavy_ab2",
+          "clock": "move",
+          "duration": 51,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep2",
+          "ticks": 400,
+          "input": "10-----",
+          "gates": [
+            "!nocts",
+            "!instant_body"
+          ]
+        },
+        {
+          "source": "idle_transfig/idle_click:58",
+          "form": "wep3m",
+          "name": "Cursed Crash",
+          "move": "idle_transfig/heavy_ab3",
+          "clock": "move",
+          "duration": 38,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep3",
+          "ticks": 400,
+          "input": "01-----",
+          "gates": [
+            "!nocts",
+            "!instant_body"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "instant_body_combat",
+      "icon": "items/instant_body_combat",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "idle_transfig/idle_click:170",
+          "form": "wep1m",
+          "name": "Impale",
+          "move": "idle_transfig/instant_body/ab1",
+          "clock": "move",
+          "duration": 21,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep1",
+          "ticks": 100,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "instant_body"
+          ]
+        },
+        {
+          "source": "idle_transfig/idle_click:176",
+          "form": "wep2m",
+          "name": "Ruthless Strikes",
+          "move": "idle_transfig/instant_body/ab2",
+          "clock": "move",
+          "duration": 31,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep2",
+          "ticks": 200,
+          "input": "10-----",
+          "gates": [
+            "!nocts",
+            "instant_body"
+          ]
+        },
+        {
+          "source": "idle_transfig/idle_click:182",
+          "form": "wep3m",
+          "name": "Takedown",
+          "move": "idle_transfig/instant_body/ab3",
+          "clock": "move",
+          "duration": 51,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "wep3",
+          "ticks": 500,
+          "input": "01-----",
+          "gates": [
+            "!nocts",
+            "instant_body"
+          ]
+        },
+        {
+          "source": "idle_transfig/idle_click:188",
+          "form": "wep6m",
+          "name": "Truly a Curse",
+          "move": "idle_transfig/instant_body/ab6",
+          "clock": "move",
+          "duration": 176,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "ability11",
+          "ticks": 6000,
+          "input": "11-----",
+          "gates": [
+            "!nocts",
+            "instant_body"
+          ]
+        }
+      ]
+    }
+  ],
+  "judgeman": [
+    {
+      "item": "judgeman1",
+      "icon": "items/judgeman1",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "judgeman/judgeman_click:1",
+          "form": "form1",
+          "name": "Objection",
+          "move": "judgeman/judgeman1",
+          "clock": "move",
+          "duration": 16,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability1",
+          "ticks": 300,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "judgeman/judgeman_click:8",
+          "form": "form2",
+          "name": "Confiscation",
+          "move": "judgeman/judgeman2",
+          "clock": "move",
+          "duration": 36,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability2",
+          "ticks": 600,
+          "input": "10-----",
+          "gates": []
+        },
+        {
+          "source": "judgeman/judgeman_click:15",
+          "form": "form3",
+          "name": "Judgement Zone",
+          "move": "judgeman/judgeman3",
+          "clock": "move",
+          "duration": 41,
+          "cost": 300,
+          "threshold": 300,
+          "cooldown": "ability3",
+          "ticks": 1200,
+          "input": "01-----",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "judgeman2",
+      "icon": "items/judgeman2",
+      "unlock": 2,
+      "domain": true,
+      "variants": [
+        {
+          "source": "judgeman/judgeman_click:22",
+          "form": "form4",
+          "name": "Deadly Sentencing",
+          "move": "judgeman/deadlysentencing_start",
+          "clock": "domainstart",
+          "duration": 102,
+          "cost": 800,
+          "threshold": 800,
+          "cooldown": "domainCD",
+          "ticks": 12000,
+          "input": "00-----",
+          "gates": [
+            "!cantdomain"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "gavel1",
+      "icon": "items/gavel",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "judgeman/gavel_clicks:1",
+          "form": "wep1",
+          "name": "Heavy Smack",
+          "move": "judgeman/gavel1_ab1",
+          "clock": "move",
+          "duration": 21,
+          "cost": 40,
+          "threshold": 40,
+          "cooldown": "wep1",
+          "ticks": 140,
+          "input": "00--0--",
+          "gates": []
+        },
+        {
+          "source": "judgeman/gavel_clicks:8",
+          "form": "wep2",
+          "name": "Gavel Throw",
+          "move": "judgeman/gavel1_ab2",
+          "clock": "move",
+          "duration": 26,
+          "cost": 40,
+          "threshold": 40,
+          "cooldown": "wep2",
+          "ticks": 120,
+          "input": "10-----",
+          "gates": []
+        },
+        {
+          "source": "judgeman/gavel_clicks:15",
+          "form": "wep4",
+          "name": "Judgement Strike",
+          "move": "judgeman/gavel1_ab4",
+          "clock": "move",
+          "duration": 106,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "wep4",
+          "ticks": 1200,
+          "input": "00--1--",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "gavel2",
+      "icon": "items/gavel",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "judgeman/gavel_clicks:23",
+          "form": "wep1",
+          "name": "360 Sweep",
+          "move": "judgeman/gavel2_ab1",
+          "clock": "move",
+          "duration": 21,
+          "cost": 40,
+          "threshold": 40,
+          "cooldown": "wep1",
+          "ticks": 160,
+          "input": "00--0--",
+          "gates": []
+        },
+        {
+          "source": "judgeman/gavel_clicks:30",
+          "form": "wep2",
+          "name": "Spin Feint",
+          "move": "judgeman/gavel2_ab2",
+          "clock": "move",
+          "duration": 21,
+          "cost": 40,
+          "threshold": 40,
+          "cooldown": "wep2",
+          "ticks": 140,
+          "input": "10--0--",
+          "gates": []
+        },
+        {
+          "source": "judgeman/gavel_clicks:37",
+          "form": "wep3",
+          "name": "Cyclone Crush",
+          "move": "judgeman/gavel2_ab3",
+          "clock": "move",
+          "duration": 51,
+          "cost": 80,
+          "threshold": 80,
+          "cooldown": "wep3",
+          "ticks": 220,
+          "input": "01--0--",
+          "gates": []
+        },
+        {
+          "source": "judgeman/gavel_clicks:44",
+          "form": "wep4",
+          "name": "Rising Strike",
+          "move": "judgeman/gavel2_ab4",
+          "clock": "move",
+          "duration": 101,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "wep4",
+          "ticks": 1200,
+          "input": "00--1--",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "gavel3",
+      "icon": "items/gavel",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "judgeman/gavel_clicks:52",
+          "form": "wep1",
+          "name": "Thousand Ton Blow",
+          "move": "judgeman/gavel3_ab1",
+          "clock": "move",
+          "duration": 36,
+          "cost": 40,
+          "threshold": 40,
+          "cooldown": "wep1",
+          "ticks": 240,
+          "input": "00--0--",
+          "gates": []
+        },
+        {
+          "source": "judgeman/gavel_clicks:59",
+          "form": "wep2",
+          "name": "Heavy Combo",
+          "move": "judgeman/gavel3_ab2",
+          "clock": "move",
+          "duration": 45,
+          "cost": 40,
+          "threshold": 40,
+          "cooldown": "wep2",
+          "ticks": 300,
+          "input": "10--0--",
+          "gates": []
+        },
+        {
+          "source": "judgeman/gavel_clicks:66",
+          "form": "wep3",
+          "name": "Ground Slam",
+          "move": "judgeman/gavel3_ab3",
+          "clock": "move",
+          "duration": 36,
+          "cost": 80,
+          "threshold": 80,
+          "cooldown": "wep3",
+          "ticks": 240,
+          "input": "01--0--",
+          "gates": []
+        },
+        {
+          "source": "judgeman/gavel_clicks:73",
+          "form": "wep4",
+          "name": "Big Bonk",
+          "move": "judgeman/gavel3_ab4",
+          "clock": "move",
+          "duration": 81,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "wep4",
+          "ticks": 1200,
+          "input": "-1--1--",
+          "gates": []
+        }
+      ]
+    }
+  ],
+  "mythical_beast_amber": [
+    {
+      "item": "lightning1",
+      "icon": "items/lightning1",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "kashimo/lightning_click:1",
+          "form": "wep1",
+          "name": "Lightning Palm",
+          "move": "kashimo/lightning1a",
+          "clock": "move",
+          "duration": 21,
+          "cost": 70,
+          "threshold": 70,
+          "cooldown": "wep1",
+          "ticks": 140,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "!domainamplification"
+          ]
+        },
+        {
+          "source": "kashimo/lightning_click:8",
+          "form": "wep2",
+          "name": "Bolt Barrage",
+          "move": "kashimo/lightning1b",
+          "clock": "move",
+          "duration": 82,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "wep2",
+          "ticks": 800,
+          "input": "10-----",
+          "gates": [
+            "!nocts",
+            "!domainamplification"
+          ]
+        },
+        {
+          "source": "kashimo/lightning_click:15",
+          "form": "wep3",
+          "name": "Speedblitz",
+          "move": "kashimo/lightning1c",
+          "clock": "move",
+          "duration": 41,
+          "cost": 150,
+          "threshold": 150,
+          "cooldown": "wep3",
+          "ticks": 350,
+          "input": "01-----",
+          "gates": [
+            "!nocts",
+            "!domainamplification"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "lightning2",
+      "icon": "items/lightning2",
+      "unlock": 2,
+      "domain": false,
+      "variants": [
+        {
+          "source": "kashimo/lightning_click:23",
+          "form": "form1",
+          "name": "Lightning attack",
+          "move": "kashimo/lightning1r",
+          "clock": "move",
+          "duration": 21,
+          "cost": 75,
+          "threshold": 75,
+          "cooldown": "ability1",
+          "ticks": 40,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "!domainamplification"
+          ]
+        },
+        {
+          "source": "kashimo/lightning_click:30",
+          "form": "form1b",
+          "name": "Lightning attack",
+          "move": "kashimo/lightning2r",
+          "clock": "move",
+          "duration": 36,
+          "cost": 120,
+          "threshold": 120,
+          "cooldown": "ability1",
+          "ticks": 160,
+          "input": "10-----",
+          "gates": [
+            "!nocts",
+            "!domainamplification"
+          ]
+        },
+        {
+          "source": "kashimo/lightning_click:37",
+          "form": "form1c",
+          "name": "Lightning attack",
+          "move": "kashimo/lightning3r",
+          "clock": "move",
+          "duration": 81,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability1",
+          "ticks": 340,
+          "input": "01-----",
+          "gates": [
+            "!nocts",
+            "!domainamplification"
+          ]
+        },
+        {
+          "source": "kashimo/lightning_click:44",
+          "form": "form1d",
+          "name": "Lightning attack",
+          "move": "kashimo/lightning4r",
+          "clock": "move",
+          "duration": 91,
+          "cost": 600,
+          "threshold": 600,
+          "cooldown": "ability1",
+          "ticks": 700,
+          "input": "11-----",
+          "gates": [
+            "!nocts",
+            "!domainamplification"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "lightning3",
+      "icon": "items/lightning3",
+      "unlock": 3,
+      "domain": false,
+      "variants": [
+        {
+          "source": "kashimo/lightning_click:52",
+          "form": "form2",
+          "name": "Lightning Cloak",
+          "move": "kashimo/lightning2",
+          "clock": "move",
+          "duration": 72,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability2",
+          "ticks": 1200,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "!domainamplification"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "lightning4",
+      "icon": "items/lightning4",
+      "unlock": 4,
+      "domain": false,
+      "variants": [
+        {
+          "source": "kashimo/lightning_click:60",
+          "form": "beastawakening",
+          "name": "Mythical Beast Amber",
+          "move": "kashimo/beast_awaken",
+          "clock": "move",
+          "duration": 131,
+          "cost": 750,
+          "threshold": 750,
+          "cooldown": "ability3",
+          "ticks": 24000,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "!domainamplification"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "lightning5",
+      "icon": "items/lightning5",
+      "unlock": 5,
+      "domain": false,
+      "variants": [
+        {
+          "source": "kashimo/lightning_click:68",
+          "form": "form4a",
+          "name": "Cyclone Blitz",
+          "move": "kashimo/lightning_am1",
+          "clock": "move",
+          "duration": 41,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability4",
+          "ticks": 200,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "!domainamplification"
+          ]
+        },
+        {
+          "source": "kashimo/lightning_click:75",
+          "form": "form4b",
+          "name": "Rising Thunder",
+          "move": "kashimo/lightning_am2",
+          "clock": "move",
+          "duration": 81,
+          "cost": 250,
+          "threshold": 250,
+          "cooldown": "ability5",
+          "ticks": 200,
+          "input": "10-----",
+          "gates": [
+            "!nocts",
+            "!domainamplification"
+          ]
+        },
+        {
+          "source": "kashimo/lightning_click:82",
+          "form": "form4c",
+          "name": "Thunderclap",
+          "move": "kashimo/lightning_am3",
+          "clock": "move",
+          "duration": 106,
+          "cost": 300,
+          "threshold": 300,
+          "cooldown": "ability6",
+          "ticks": 600,
+          "input": "01-----",
+          "gates": [
+            "!nocts",
+            "!domainamplification"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "lightning6",
+      "icon": "items/lightning6",
+      "unlock": 6,
+      "domain": false,
+      "variants": [
+        {
+          "source": "kashimo/lightning_click:90",
+          "form": "form5a",
+          "name": "Energy Wave",
+          "move": "kashimo/lightning_am4",
+          "clock": "move",
+          "duration": 21,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability7",
+          "ticks": 400,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "!domainamplification"
+          ]
+        },
+        {
+          "source": "kashimo/lightning_click:98",
+          "form": "form5b",
+          "name": "Electro-Magnetic Hellfire",
+          "move": "kashimo/lightning_am5",
+          "clock": "move",
+          "duration": 121,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability8",
+          "ticks": 600,
+          "input": "01-----",
+          "gates": [
+            "!nocts",
+            "!domainamplification",
+            "mythicalbeastamber"
+          ]
+        },
+        {
+          "source": "kashimo/lightning_click:106",
+          "form": "form5c",
+          "name": "Electro-Magnetic Thunder Cannon",
+          "move": "kashimo/lightning_am6",
+          "clock": "move",
+          "duration": 201,
+          "cost": 350,
+          "threshold": 350,
+          "cooldown": "ability9",
+          "ticks": 12000,
+          "input": "10-----",
+          "gates": [
+            "!nocts",
+            "!domainamplification",
+            "mythicalbeastamber"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "lightning7",
+      "icon": "items/lightning7",
+      "unlock": 7,
+      "domain": true,
+      "variants": [
+        {
+          "source": "kashimo/lightning_click:114",
+          "form": "form6",
+          "name": "Domain Expansion",
+          "move": "kashimo/lightning6",
+          "clock": "domainstart",
+          "duration": 101,
+          "cost": 800,
+          "threshold": 800,
+          "cooldown": "domainCD",
+          "ticks": 12000,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "!domainamplification"
+          ]
+        }
+      ]
+    }
+  ],
+  "light": [
+    {
+      "item": "light1",
+      "icon": "items/light1",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "light/light_click:54",
+          "form": "form1",
+          "name": "Beam of Light",
+          "move": "light/light1",
+          "clock": "move",
+          "duration": 21,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability1",
+          "ticks": 40,
+          "input": "00-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "light/light_click:64",
+          "form": "form2",
+          "name": "Glimmering Shower",
+          "move": "light/light2",
+          "clock": "move",
+          "duration": 26,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability2",
+          "ticks": 200,
+          "input": "01-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "light/light_click:73",
+          "form": "form3",
+          "name": "Rapid-Fire",
+          "move": "light/light3",
+          "clock": "move",
+          "duration": 31,
+          "cost": 300,
+          "threshold": 300,
+          "cooldown": "ability3",
+          "ticks": 300,
+          "input": "10-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "light/light_click:83",
+          "form": "form5",
+          "name": "Web of Desolation",
+          "move": "light/light5",
+          "clock": "move",
+          "duration": 51,
+          "cost": 800,
+          "threshold": 800,
+          "cooldown": "ability5",
+          "ticks": 800,
+          "input": "11-----",
+          "gates": [
+            "!nocts"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "light2",
+      "icon": "items/light2",
+      "unlock": 2,
+      "domain": false,
+      "variants": [
+        {
+          "source": "light/light_click:97",
+          "form": "form6",
+          "name": "Solidifed Light",
+          "move": "light/light6",
+          "clock": "move",
+          "duration": 21,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability6",
+          "ticks": 80,
+          "input": "00-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "light/light_click:106",
+          "form": "form7",
+          "name": "Solidifed Light",
+          "move": "light/light7",
+          "clock": "move",
+          "duration": 21,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability6",
+          "ticks": 300,
+          "input": "10-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "light/light_click:115",
+          "form": "form8",
+          "name": "Solidifed Light",
+          "move": "light/light8",
+          "clock": "move",
+          "duration": 21,
+          "cost": 600,
+          "threshold": 600,
+          "cooldown": "ability6",
+          "ticks": 600,
+          "input": "01-----",
+          "gates": [
+            "!nocts"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "light3",
+      "icon": "items/light3",
+      "unlock": 3,
+      "domain": false,
+      "variants": [
+        {
+          "source": "light/light_click:132",
+          "form": "form9",
+          "name": "Lightspeed Kick",
+          "move": "light/lightspeed1",
+          "clock": "move",
+          "duration": 111,
+          "cost": 1000,
+          "threshold": 1000,
+          "cooldown": "ability9",
+          "ticks": 2400,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "!burnt_leg",
+            "!cannot"
+          ]
+        },
+        {
+          "source": "light/light_click:141",
+          "form": "form10",
+          "name": "Lightspeed Dance",
+          "move": "light/lightspeed2",
+          "clock": "move",
+          "duration": 101,
+          "cost": 2000,
+          "threshold": 1000,
+          "cooldown": "ability10",
+          "ticks": 3400,
+          "input": "10-----",
+          "gates": [
+            "!nocts",
+            "!burnt_leg",
+            "!cannot"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "light4",
+      "icon": "items/light4",
+      "unlock": 4,
+      "domain": false,
+      "variants": [
+        {
+          "source": "light/light_click:156",
+          "form": "form11",
+          "name": "Seeking Shadows",
+          "move": "light/darkness1",
+          "clock": "move",
+          "duration": 61,
+          "cost": 700,
+          "threshold": 700,
+          "cooldown": "ability11",
+          "ticks": 2400,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "!domainactive",
+            "!cannot"
+          ]
+        },
+        {
+          "source": "light/light_click:165",
+          "form": "form12",
+          "name": "Total Eclipse",
+          "move": "light/darkness2",
+          "clock": "move",
+          "duration": 201,
+          "cost": 2000,
+          "threshold": 2000,
+          "cooldown": "ability12",
+          "ticks": 2400,
+          "input": "10-----",
+          "gates": [
+            "!nocts",
+            "!domainactive",
+            "!cannot"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "light5",
+      "icon": "items/light5",
+      "unlock": 5,
+      "domain": true,
+      "variants": [
+        {
+          "source": "light/light_click:183",
+          "form": "domain_start",
+          "name": "Inverse Crossing",
+          "move": "light/light_domain_start",
+          "clock": "domainstart",
+          "duration": 102,
+          "cost": 1000,
+          "threshold": 1000,
+          "cooldown": "domainCD",
+          "ticks": 12000,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "!cantdomain"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "light_fists",
+      "icon": "items/light_fist",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "light/light_click:5",
+          "form": "wep1",
+          "name": "Divine Implosion",
+          "move": "light/divine_implosion",
+          "clock": "move",
+          "duration": 26,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "wep1",
+          "ticks": 200,
+          "input": "00-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "light/light_click:15",
+          "form": "wep2",
+          "name": "Blinding Light",
+          "move": "light/blinding_light",
+          "clock": "move",
+          "duration": 101,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "wep2",
+          "ticks": 400,
+          "input": "01-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "light/light_click:25",
+          "form": "wep3",
+          "name": "Radiant Nyoibo",
+          "move": "light/radiant_nyoibo",
+          "clock": "move",
+          "duration": 71,
+          "cost": 300,
+          "threshold": 300,
+          "cooldown": "wep3",
+          "ticks": 200,
+          "input": "10-----",
+          "gates": [
+            "!nocts"
+          ]
+        }
+      ]
+    }
+  ],
+  "limitless": [
+    {
+      "item": "limitless1",
+      "icon": "items/limitless1",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "limitless/limitless_click:2",
+          "form": "form1",
+          "name": "Infinity",
+          "move": "limitless/limitless1",
+          "clock": "move",
+          "duration": 15,
+          "cost": 50,
+          "threshold": 50,
+          "cooldown": "ability1",
+          "ticks": 1200,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "limitless/limitless_click:10",
+          "form": "form1b",
+          "name": "Infinite Pressure",
+          "move": "limitless/limitless1b",
+          "clock": "move",
+          "duration": 81,
+          "cost": 60,
+          "threshold": 60,
+          "cooldown": "ability1",
+          "ticks": 500,
+          "input": "1------",
+          "gates": []
+        },
+        {
+          "source": "limitless/limitless_click:18",
+          "form": "form1c",
+          "name": "Infinity: Levitation",
+          "move": "limitless/limitless1c",
+          "clock": "move",
+          "duration": 15,
+          "cost": 50,
+          "threshold": 50,
+          "cooldown": "form1c",
+          "ticks": 0,
+          "input": "01-----",
+          "gates": [
+            "!nocts"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "limitless2",
+      "icon": "items/limitless3",
+      "unlock": 2,
+      "domain": false,
+      "variants": [
+        {
+          "source": "limitless/limitless_click:24",
+          "form": "form2",
+          "name": "Lapse Blue",
+          "move": "limitless/limitless2",
+          "clock": "move",
+          "duration": 15,
+          "cost": 50,
+          "threshold": 50,
+          "cooldown": "ability2",
+          "ticks": 250,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "limitless/limitless_click:32",
+          "form": "form2c",
+          "name": "Lapse Blue",
+          "move": "limitless/limitless2c",
+          "clock": "move",
+          "duration": 21,
+          "cost": 50,
+          "threshold": 50,
+          "cooldown": "ability2",
+          "ticks": 240,
+          "input": "01-----",
+          "gates": []
+        },
+        {
+          "source": "limitless/limitless_click:41",
+          "form": "form2b",
+          "name": "Maximum Output: Blue",
+          "move": "limitless/limitless2b",
+          "clock": "move",
+          "duration": 141,
+          "cost": 250,
+          "threshold": 250,
+          "cooldown": "ability2",
+          "ticks": 400,
+          "input": "1-1----",
+          "gates": []
+        },
+        {
+          "source": "limitless/limitless_click:50",
+          "form": "form2e",
+          "name": "Enchanted Lapse Blue",
+          "move": "limitless/limitless2e",
+          "clock": "move",
+          "duration": 66,
+          "cost": 300,
+          "threshold": 300,
+          "cooldown": "ability7",
+          "ticks": 500,
+          "input": "1-0----",
+          "gates": [
+            "sixeyes"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "limitless3",
+      "icon": "items/limitless2",
+      "unlock": 3,
+      "domain": false,
+      "variants": [
+        {
+          "source": "limitless/limitless_click:60",
+          "form": "form3",
+          "name": "Reversal Red",
+          "move": "limitless/limitless3",
+          "clock": "move",
+          "duration": 41,
+          "cost": 30,
+          "threshold": 30,
+          "cooldown": "ability3",
+          "ticks": 300,
+          "input": "000----",
+          "gates": []
+        },
+        {
+          "source": "limitless/limitless_click:68",
+          "form": "form3b",
+          "name": "Reversal Red",
+          "move": "limitless/limitless3b",
+          "clock": "move",
+          "duration": 16,
+          "cost": 15,
+          "threshold": 15,
+          "cooldown": "ability3",
+          "ticks": 80,
+          "input": "0-1----",
+          "gates": []
+        },
+        {
+          "source": "limitless/limitless_click:76",
+          "form": "form3c",
+          "name": "Maximum Output: Red",
+          "move": "limitless/limitless3c",
+          "clock": "move",
+          "duration": 51,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability3",
+          "ticks": 500,
+          "input": "010----",
+          "gates": []
+        },
+        {
+          "source": "limitless/limitless_click:84",
+          "form": "form3e",
+          "name": "Enchanted Reversal Red",
+          "move": "limitless/limitless3e",
+          "clock": "move",
+          "duration": 66,
+          "cost": 300,
+          "threshold": 300,
+          "cooldown": "ability8",
+          "ticks": 500,
+          "input": "1------",
+          "gates": [
+            "sixeyes"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "limitless4",
+      "icon": "items/limitless4",
+      "unlock": 4,
+      "domain": false,
+      "variants": [
+        {
+          "source": "limitless/limitless_click:94",
+          "form": "form4",
+          "name": "Spatial Blitz",
+          "move": "limitless/limitless4",
+          "clock": "move",
+          "duration": 16,
+          "cost": 45,
+          "threshold": 45,
+          "cooldown": "ability4",
+          "ticks": 80,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "limitless/limitless_click:102",
+          "form": "form4b",
+          "name": "Spatial Burst",
+          "move": "limitless/limitless4b",
+          "clock": "move",
+          "duration": 15,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability4",
+          "ticks": 600,
+          "input": "10-----",
+          "gates": []
+        },
+        {
+          "source": "limitless/limitless_click:111",
+          "form": "form4c",
+          "name": "Spatial Warp",
+          "move": "limitless/limitless4c",
+          "clock": "move",
+          "duration": 36,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability4",
+          "ticks": 250,
+          "input": "01-----",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "limitless5",
+      "icon": "items/limitless5",
+      "unlock": 5,
+      "domain": false,
+      "variants": [
+        {
+          "source": "limitless/limitless_click:120",
+          "form": "form5",
+          "name": "Hollow Purple",
+          "move": "limitless/limitless5",
+          "clock": "move",
+          "duration": 101,
+          "cost": 80,
+          "threshold": 80,
+          "cooldown": "ability5",
+          "ticks": 800,
+          "input": "0-0----",
+          "gates": []
+        },
+        {
+          "source": "limitless/limitless_click:129",
+          "form": "form5b",
+          "name": "Hollow Purple: Incantation",
+          "move": "limitless/limitless5b",
+          "clock": "move",
+          "duration": 481,
+          "cost": 150,
+          "threshold": 150,
+          "cooldown": "ability5",
+          "ticks": 2400,
+          "input": "1--0---",
+          "gates": []
+        },
+        {
+          "source": "limitless/limitless_click:137",
+          "form": "form5c",
+          "name": "200% Hollow Purple",
+          "move": "limitless/limitless5c",
+          "clock": "move",
+          "duration": 321,
+          "cost": 3500,
+          "threshold": 3500,
+          "cooldown": "ability5",
+          "ticks": 6000,
+          "input": "0-1----",
+          "gates": []
+        },
+        {
+          "source": "limitless/limitless_click:146",
+          "form": "form5d",
+          "name": "Hollow Purple: Limitless",
+          "move": "limitless/limitless5d",
+          "clock": "move",
+          "duration": 481,
+          "cost": 7500,
+          "threshold": 7500,
+          "cooldown": "ability12",
+          "ticks": 32000,
+          "input": "1--1---",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "limitless6",
+      "icon": "items/limitless6",
+      "unlock": 6,
+      "domain": true,
+      "variants": [
+        {
+          "source": "limitless/limitless_click:158",
+          "form": "form6",
+          "name": "Unlimited Void",
+          "move": "limitless/limitless6",
+          "clock": "domainstart",
+          "duration": 102,
+          "cost": 800,
+          "threshold": 800,
+          "cooldown": "domainCD",
+          "ticks": 12000,
+          "input": "00-----",
+          "gates": [
+            "!cantdomain"
+          ]
+        },
+        {
+          "source": "limitless/limitless_click:166",
+          "form": "form6c",
+          "name": "Unlimited Void",
+          "move": "limitless/limitless6a",
+          "clock": "domainstart",
+          "duration": 102,
+          "cost": 800,
+          "threshold": 800,
+          "cooldown": "domainCD",
+          "ticks": 12000,
+          "input": "10-----",
+          "gates": [
+            "!cantdomain"
+          ]
+        },
+        {
+          "source": "limitless/limitless_click:174",
+          "form": "form6b",
+          "name": "Unlimited Void",
+          "move": "limitless/limitless6b",
+          "clock": "move",
+          "duration": 101,
+          "cost": 300,
+          "threshold": 300,
+          "cooldown": "domainCD",
+          "ticks": 7200,
+          "input": "01-----",
+          "gates": [
+            "!cantdomain"
+          ]
+        }
+      ]
+    }
+  ],
+  "love_train": [
+    {
+      "item": "lovetrain1",
+      "icon": "items/lovetrain1",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "lovetrain/lovetrain_click:1",
+          "form": "form1",
+          "name": "Shutter Doors",
+          "move": "lovetrain/lovetrain1",
+          "clock": "move",
+          "duration": 21,
+          "cost": 50,
+          "threshold": 50,
+          "cooldown": "ability1",
+          "ticks": 140,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "lovetrain/lovetrain_click:8",
+          "form": "form1b",
+          "name": "Shutter Doors",
+          "move": "lovetrain/lovetrain1b",
+          "clock": "move",
+          "duration": 21,
+          "cost": 120,
+          "threshold": 120,
+          "cooldown": "ability1",
+          "ticks": 400,
+          "input": "01-----",
+          "gates": []
+        },
+        {
+          "source": "lovetrain/lovetrain_click:15",
+          "form": "form1c",
+          "name": "Shutter Doors",
+          "move": "lovetrain/lovetrain1c",
+          "clock": "move",
+          "duration": 21,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability1",
+          "ticks": 200,
+          "input": "10-----",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "lovetrain2",
+      "icon": "items/lovetrain2",
+      "unlock": 2,
+      "domain": false,
+      "variants": [
+        {
+          "source": "lovetrain/lovetrain_click:23",
+          "form": "form2",
+          "name": "Pachinko Balls",
+          "move": "lovetrain/lovetrain2",
+          "clock": "move",
+          "duration": 36,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability2",
+          "ticks": 220,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "lovetrain/lovetrain_click:30",
+          "form": "form2b",
+          "name": "Pachinko Balls",
+          "move": "lovetrain/lovetrain2b",
+          "clock": "move",
+          "duration": 21,
+          "cost": 120,
+          "threshold": 120,
+          "cooldown": "ability2",
+          "ticks": 250,
+          "input": "01-----",
+          "gates": []
+        },
+        {
+          "source": "lovetrain/lovetrain_click:37",
+          "form": "form2c",
+          "name": "Pachinko Balls",
+          "move": "lovetrain/lovetrain2c",
+          "clock": "move",
+          "duration": 36,
+          "cost": 300,
+          "threshold": 300,
+          "cooldown": "ability2",
+          "ticks": 400,
+          "input": "10-----",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "lovetrain3",
+      "icon": "items/lovetrain3",
+      "unlock": 3,
+      "domain": false,
+      "variants": [
+        {
+          "source": "lovetrain/lovetrain_click:45",
+          "form": "form3",
+          "name": "Slot Slam",
+          "move": "lovetrain/lovetrain3",
+          "clock": "move",
+          "duration": 21,
+          "cost": 250,
+          "threshold": 250,
+          "cooldown": "ability3",
+          "ticks": 400,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "lovetrain/lovetrain_click:52",
+          "form": "form3b",
+          "name": "Slot Slam",
+          "move": "lovetrain/lovetrain3b",
+          "clock": "move",
+          "duration": 31,
+          "cost": 150,
+          "threshold": 150,
+          "cooldown": "ability3",
+          "ticks": 400,
+          "input": "10-----",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "lovetrain4",
+      "icon": "items/lovetrain4",
+      "unlock": 4,
+      "domain": false,
+      "variants": [
+        {
+          "source": "lovetrain/lovetrain_click:60",
+          "form": "form4",
+          "name": "Cargo Haul",
+          "move": "lovetrain/lovetrain4",
+          "clock": "move",
+          "duration": 37,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability4",
+          "ticks": 500,
+          "input": "00-----",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "lovetrain5",
+      "icon": "items/lovetrain5",
+      "unlock": 5,
+      "domain": true,
+      "variants": [
+        {
+          "source": "lovetrain/lovetrain_click:68",
+          "form": "form5",
+          "name": "Idle Death Gamble",
+          "move": "lovetrain/idledeathgamble",
+          "clock": "domainstart",
+          "duration": 101,
+          "cost": 800,
+          "threshold": 800,
+          "cooldown": "domainCD",
+          "ticks": 4000,
+          "input": "00-----",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "lovetrain_fists",
+      "icon": "items/fist",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "lovetrain/lovetrain_clickfist:1",
+          "form": "wep1",
+          "name": "Lucky Fist",
+          "move": "lovetrain/lucky_fist",
+          "clock": "move",
+          "duration": 31,
+          "cost": 50,
+          "threshold": 50,
+          "cooldown": "wep1",
+          "ticks": 200,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "lovetrain/lovetrain_clickfist:8",
+          "form": "wep2",
+          "name": "Fever Combo",
+          "move": "lovetrain/fever_combo",
+          "clock": "move",
+          "duration": 111,
+          "cost": 80,
+          "threshold": 80,
+          "cooldown": "wep2",
+          "ticks": 600,
+          "input": "10-----",
+          "gates": []
+        },
+        {
+          "source": "lovetrain/lovetrain_clicks:8",
+          "form": "wep3",
+          "name": "Devastating Blow",
+          "move": "lovetrain/devastating_blow",
+          "clock": "move",
+          "duration": 25,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "wep3",
+          "ticks": 400,
+          "input": "01--1--",
+          "gates": []
+        }
+      ]
+    }
+  ],
+  "ten_shadows": [
+    {
+      "item": "shikigami1",
+      "icon": "items/shikigami1",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "shikigami/shikigami_click:1",
+          "form": "form1",
+          "name": "Rabbit Shikigami",
+          "move": "shikigami/shikigami1_fight",
+          "clock": "move",
+          "duration": 40,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability1",
+          "ticks": 6000,
+          "input": "0------",
+          "gates": [
+            "!rabbit_tame"
+          ]
+        },
+        {
+          "source": "shikigami/shikigami_click:8",
+          "form": "form1",
+          "name": "Rabbit Shikigami",
+          "move": "shikigami/shikigami1",
+          "clock": "move",
+          "duration": 40,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability1",
+          "ticks": 2600,
+          "input": "0------",
+          "gates": [
+            "rabbit_tame"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "shikigami2",
+      "icon": "items/shikigami2",
+      "unlock": 2,
+      "domain": false,
+      "variants": [
+        {
+          "source": "shikigami/shikigami_click:16",
+          "form": "form2",
+          "name": "Toad Shikigami",
+          "move": "shikigami/shikigami2_fight",
+          "clock": "move",
+          "duration": 40,
+          "cost": 80,
+          "threshold": 80,
+          "cooldown": "ability2",
+          "ticks": 6000,
+          "input": "0------",
+          "gates": [
+            "!toad_tame"
+          ]
+        },
+        {
+          "source": "shikigami/shikigami_click:23",
+          "form": "form2",
+          "name": "Toad Shikigami",
+          "move": "shikigami/shikigami2",
+          "clock": "move",
+          "duration": 40,
+          "cost": 80,
+          "threshold": 80,
+          "cooldown": "ability2",
+          "ticks": 700,
+          "input": "0------",
+          "gates": [
+            "toad_tame"
+          ]
+        },
+        {
+          "source": "shikigami/shikigami_click:30",
+          "form": "form2b",
+          "name": "Toad Shikigami",
+          "move": "shikigami/shikigami2b",
+          "clock": "move",
+          "duration": 22,
+          "cost": 20,
+          "threshold": 20,
+          "cooldown": "ability2",
+          "ticks": 60,
+          "input": "1------",
+          "gates": [
+            "toad_tame"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "shikigami3",
+      "icon": "items/shikigami3",
+      "unlock": 3,
+      "domain": false,
+      "variants": [
+        {
+          "source": "shikigami/shikigami_click:38",
+          "form": "form3",
+          "name": "Divine Dogs Shikigami",
+          "move": "shikigami/shikigami3_fight",
+          "clock": "move",
+          "duration": 40,
+          "cost": 120,
+          "threshold": 120,
+          "cooldown": "ability3",
+          "ticks": 6000,
+          "input": "0------",
+          "gates": [
+            "!dog_tame"
+          ]
+        },
+        {
+          "source": "shikigami/shikigami_click:45",
+          "form": "form3",
+          "name": "Divine Dogs Shikigami",
+          "move": "shikigami/shikigami3",
+          "clock": "move",
+          "duration": 40,
+          "cost": 120,
+          "threshold": 120,
+          "cooldown": "ability3",
+          "ticks": 2400,
+          "input": "0------",
+          "gates": [
+            "dog_tame"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "shikigami4",
+      "icon": "items/shikigami4",
+      "unlock": 4,
+      "domain": false,
+      "variants": [
+        {
+          "source": "shikigami/shikigami_click:53",
+          "form": "form4",
+          "name": "Nue Shikigami",
+          "move": "shikigami/shikigami4_fight",
+          "clock": "move",
+          "duration": 41,
+          "cost": 60,
+          "threshold": 60,
+          "cooldown": "ability4",
+          "ticks": 6000,
+          "input": "0------",
+          "gates": [
+            "!nue_tame"
+          ]
+        },
+        {
+          "source": "shikigami/shikigami_click:60",
+          "form": "form4",
+          "name": "Nue Shikigami",
+          "move": "shikigami/shikigami4",
+          "clock": "move",
+          "duration": 21,
+          "cost": 60,
+          "threshold": 60,
+          "cooldown": "ability4",
+          "ticks": 200,
+          "input": "0------",
+          "gates": [
+            "nue_tame"
+          ]
+        },
+        {
+          "source": "shikigami/shikigami_click:67",
+          "form": "form4b",
+          "name": "Nue Shikigami",
+          "move": "shikigami/shikigami4b",
+          "clock": "move",
+          "duration": 21,
+          "cost": 120,
+          "threshold": 120,
+          "cooldown": "ability4",
+          "ticks": 300,
+          "input": "1------",
+          "gates": [
+            "nue_tame"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "shikigami5",
+      "icon": "items/shikigami5",
+      "unlock": 5,
+      "domain": false,
+      "variants": [
+        {
+          "source": "shikigami/shikigami_click:75",
+          "form": "form5",
+          "name": "Great Serpent Shikigami",
+          "move": "shikigami/shikigami5_fight",
+          "clock": "move",
+          "duration": 41,
+          "cost": 120,
+          "threshold": 120,
+          "cooldown": "ability5",
+          "ticks": 6000,
+          "input": "0------",
+          "gates": [
+            "!serpent_tame"
+          ]
+        },
+        {
+          "source": "shikigami/shikigami_click:82",
+          "form": "form5",
+          "name": "Great Serpent Shikigami",
+          "move": "shikigami/shikigami5",
+          "clock": "move",
+          "duration": 41,
+          "cost": 120,
+          "threshold": 120,
+          "cooldown": "ability5",
+          "ticks": 2500,
+          "input": "0------",
+          "gates": [
+            "serpent_tame"
+          ]
+        },
+        {
+          "source": "shikigami/shikigami_click:89",
+          "form": "form5b",
+          "name": "Great Serpent Shikigami",
+          "move": "shikigami/shikigami5b",
+          "clock": "move",
+          "duration": 21,
+          "cost": 70,
+          "threshold": 70,
+          "cooldown": "ability5",
+          "ticks": 600,
+          "input": "1------",
+          "gates": [
+            "serpent_tame"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "shikigami6",
+      "icon": "items/shikigami6",
+      "unlock": 6,
+      "domain": false,
+      "variants": [
+        {
+          "source": "shikigami/shikigami_click:97",
+          "form": "form6",
+          "name": "Piercing Ox Shikigami",
+          "move": "shikigami/shikigami6_fight",
+          "clock": "move",
+          "duration": 40,
+          "cost": 140,
+          "threshold": 140,
+          "cooldown": "ability6",
+          "ticks": 6000,
+          "input": "0------",
+          "gates": [
+            "!ox_tame"
+          ]
+        },
+        {
+          "source": "shikigami/shikigami_click:104",
+          "form": "form6",
+          "name": "Piercing Ox Shikigami",
+          "move": "shikigami/shikigami6",
+          "clock": "move",
+          "duration": 31,
+          "cost": 140,
+          "threshold": 140,
+          "cooldown": "ability6",
+          "ticks": 500,
+          "input": "0------",
+          "gates": [
+            "ox_tame"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "shikigami7",
+      "icon": "items/shikigami7",
+      "unlock": 7,
+      "domain": false,
+      "variants": [
+        {
+          "source": "shikigami/shikigami_click:112",
+          "form": "form7",
+          "name": "Max Elephant Shikigami",
+          "move": "shikigami/shikigami7_fight",
+          "clock": "move",
+          "duration": 40,
+          "cost": 325,
+          "threshold": 325,
+          "cooldown": "ability7",
+          "ticks": 6000,
+          "input": "0------",
+          "gates": [
+            "!elephant_tame"
+          ]
+        },
+        {
+          "source": "shikigami/shikigami_click:119",
+          "form": "form7",
+          "name": "Max Elephant Shikigami",
+          "move": "shikigami/shikigami7",
+          "clock": "move",
+          "duration": 40,
+          "cost": 325,
+          "threshold": 325,
+          "cooldown": "ability7",
+          "ticks": 6000,
+          "input": "00-----",
+          "gates": [
+            "elephant_tame"
+          ]
+        },
+        {
+          "source": "shikigami/shikigami_click:126",
+          "form": "form7b",
+          "name": "Max Elephant Shikigami",
+          "move": "shikigami/shikigami7b",
+          "clock": "move",
+          "duration": 41,
+          "cost": 150,
+          "threshold": 150,
+          "cooldown": "ability7",
+          "ticks": 500,
+          "input": "-1-----",
+          "gates": [
+            "elephant_tame"
+          ]
+        },
+        {
+          "source": "shikigami/shikigami_click:133",
+          "form": "form7c",
+          "name": "Max Elephant Shikigami",
+          "move": "shikigami/shikigami7c",
+          "clock": "move",
+          "duration": 40,
+          "cost": 250,
+          "threshold": 250,
+          "cooldown": "ability7",
+          "ticks": 300,
+          "input": "1------",
+          "gates": [
+            "elephant_tame"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "shikigami8",
+      "icon": "items/shikigami8",
+      "unlock": 8,
+      "domain": false,
+      "variants": [
+        {
+          "source": "shikigami/shikigami_click:141",
+          "form": "form8",
+          "name": "Round Deer Shikigami",
+          "move": "shikigami/shikigami8_fight",
+          "clock": "move",
+          "duration": 40,
+          "cost": 500,
+          "threshold": 500,
+          "cooldown": "ability8",
+          "ticks": 6000,
+          "input": "0------",
+          "gates": [
+            "!deer_tame"
+          ]
+        },
+        {
+          "source": "shikigami/shikigami_click:148",
+          "form": "form8",
+          "name": "Round Deer Shikigami",
+          "move": "shikigami/shikigami8",
+          "clock": "move",
+          "duration": 40,
+          "cost": 500,
+          "threshold": 500,
+          "cooldown": "ability8",
+          "ticks": 3200,
+          "input": "00-----",
+          "gates": [
+            "deer_tame"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "shikigami10",
+      "icon": "items/shikigami10",
+      "unlock": 10,
+      "domain": false,
+      "variants": [
+        {
+          "source": "shikigami/shikigami_click:164",
+          "form": "form10",
+          "name": "Divine General Mahoraga",
+          "move": "shikigami/shikigami10_fight",
+          "clock": "move",
+          "duration": 706,
+          "cost": 750,
+          "threshold": 750,
+          "cooldown": "ability11",
+          "ticks": 12000,
+          "input": "0------",
+          "gates": [
+            "!mahoraga_tame"
+          ]
+        },
+        {
+          "source": "shikigami/shikigami_click:171",
+          "form": "form10",
+          "name": "Divine General Mahoraga",
+          "move": "shikigami/shikigami10",
+          "clock": "move",
+          "duration": 41,
+          "cost": 750,
+          "threshold": 750,
+          "cooldown": "ability11",
+          "ticks": 12000,
+          "input": "0------",
+          "gates": [
+            "mahoraga_tame"
+          ]
+        },
+        {
+          "source": "shikigami/shikigami_click:178",
+          "form": "form10b",
+          "name": "Divine General Mahoraga",
+          "move": "shikigami/shikigami10b",
+          "clock": "move",
+          "duration": 41,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability11",
+          "ticks": 260,
+          "input": "1------",
+          "gates": [
+            "mahoraga_tame"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "shikigami11",
+      "icon": "items/shikigami11",
+      "unlock": 11,
+      "domain": false,
+      "variants": [
+        {
+          "source": "shikigami/shikigami_click:156",
+          "form": "form11",
+          "name": "Merged Beast: Agito",
+          "move": "shikigami/shikigami11",
+          "clock": "move",
+          "duration": 41,
+          "cost": 600,
+          "threshold": 600,
+          "cooldown": "ability10",
+          "ticks": 7200,
+          "input": "0------",
+          "gates": [
+            "deer_tame",
+            "nue_tame",
+            "serpent_tame"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "shikigami12",
+      "icon": "items/shikigami12",
+      "unlock": 12,
+      "domain": true,
+      "variants": [
+        {
+          "source": "shikigami/shikigami_click:186",
+          "form": "form12",
+          "name": "Chimera Shadow Garden",
+          "move": "shikigami/shikigami12",
+          "clock": "domainstart",
+          "duration": 102,
+          "cost": 500,
+          "threshold": 500,
+          "cooldown": "domainCD",
+          "ticks": 10000,
+          "input": "0------",
+          "gates": [
+            "!cantdomain"
+          ]
+        },
+        {
+          "source": "shikigami/shikigami_click:197",
+          "form": "form12b",
+          "name": "Chimera Shadow Garden",
+          "move": "shikigami/shikigami12b",
+          "clock": "domainstart",
+          "duration": 102,
+          "cost": 800,
+          "threshold": 800,
+          "cooldown": "domainCD",
+          "ticks": 14000,
+          "input": "1------",
+          "gates": [
+            "!cantdomain"
+          ]
+        }
+      ]
+    }
+  ],
+  "cursed_speech": [
+    {
+      "item": "speech1",
+      "icon": "items/cursed_speech1",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "speech/speech_click:1",
+          "form": "form1",
+          "name": "Don't Move",
+          "move": "speech/ab1",
+          "clock": "move",
+          "duration": 31,
+          "cost": 75,
+          "threshold": 75,
+          "cooldown": "ability1",
+          "ticks": 400,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "speech/speech_click:8",
+          "form": "form2",
+          "name": "Run Away",
+          "move": "speech/ab2",
+          "clock": "move",
+          "duration": 31,
+          "cost": 75,
+          "threshold": 75,
+          "cooldown": "ability2",
+          "ticks": 400,
+          "input": "01-----",
+          "gates": []
+        },
+        {
+          "source": "speech/speech_click:15",
+          "form": "form3",
+          "name": "Return",
+          "move": "speech/ab3",
+          "clock": "move",
+          "duration": 31,
+          "cost": 150,
+          "threshold": 150,
+          "cooldown": "ability3",
+          "ticks": 400,
+          "input": "10-----",
+          "gates": []
+        },
+        {
+          "source": "speech/speech_click:22",
+          "form": "form4",
+          "name": "Sleep",
+          "move": "speech/ab4",
+          "clock": "move",
+          "duration": 51,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability4",
+          "ticks": 400,
+          "input": "11-----",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "speech4",
+      "icon": "items/cursed_speech4",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "speech/speech_click:57",
+          "form": "form11",
+          "name": "Sh*t Yourself",
+          "move": "speech/ab11",
+          "clock": "move",
+          "duration": 56,
+          "cost": 5000,
+          "threshold": 5000,
+          "cooldown": "ability11",
+          "ticks": 600,
+          "input": "-------",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "speech2",
+      "icon": "items/cursed_speech2",
+      "unlock": 2,
+      "domain": false,
+      "variants": [
+        {
+          "source": "speech/speech_click:29",
+          "form": "form6",
+          "name": "Break",
+          "move": "speech/ab6",
+          "clock": "move",
+          "duration": 26,
+          "cost": 75,
+          "threshold": 75,
+          "cooldown": "ability6",
+          "ticks": 100,
+          "input": "00-----",
+          "gates": []
+        },
+        {
+          "source": "speech/speech_click:36",
+          "form": "form7",
+          "name": "Blast Away",
+          "move": "speech/ab7",
+          "clock": "move",
+          "duration": 51,
+          "cost": 150,
+          "threshold": 150,
+          "cooldown": "ability7",
+          "ticks": 400,
+          "input": "01-----",
+          "gates": []
+        },
+        {
+          "source": "speech/speech_click:43",
+          "form": "form8",
+          "name": "Get Crushed",
+          "move": "speech/ab8",
+          "clock": "move",
+          "duration": 31,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "ability8",
+          "ticks": 600,
+          "input": "10-----",
+          "gates": []
+        },
+        {
+          "source": "speech/speech_click:50",
+          "form": "form9",
+          "name": "Plummet",
+          "move": "speech/ab9",
+          "clock": "move",
+          "duration": 71,
+          "cost": 500,
+          "threshold": 500,
+          "cooldown": "ability9",
+          "ticks": 600,
+          "input": "11-----",
+          "gates": []
+        }
+      ]
+    },
+    {
+      "item": "speech3",
+      "icon": "items/cursed_speech3",
+      "unlock": 3,
+      "domain": true,
+      "variants": [
+        {
+          "source": "speech/speech_click:64",
+          "form": "form12",
+          "name": "Resonant Chamber",
+          "move": "speech/speech_domain_start",
+          "clock": "domainstart",
+          "duration": 102,
+          "cost": 1000,
+          "threshold": 1000,
+          "cooldown": "domainCD",
+          "ticks": 12000,
+          "input": "00-----",
+          "gates": [
+            "!cantdomain"
+          ]
+        }
+      ]
+    }
+  ],
+  "shrine": [
+    {
+      "item": "sukuna1",
+      "icon": "items/sukuna1",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "sukuna/sukuna_click:3",
+          "form": "form1s",
+          "name": "Dismantle",
+          "move": "sukuna/attacks/dismantles/ab1",
+          "clock": "move",
+          "duration": 11,
+          "cost": 50,
+          "threshold": 50,
+          "cooldown": "sukuna_ab1",
+          "ticks": 50,
+          "input": "000----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "sukuna/sukuna_click:11",
+          "form": "form1sb",
+          "name": "Dismantle",
+          "move": "sukuna/attacks/dismantles/ab1b",
+          "clock": "move",
+          "duration": 66,
+          "cost": 50,
+          "threshold": 50,
+          "cooldown": "sukuna_ab1",
+          "ticks": 480,
+          "input": "011---0",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "sukuna/sukuna_click:19",
+          "form": "form1sd",
+          "name": "Dissect",
+          "move": "sukuna/attacks/dismantles/ab1d",
+          "clock": "move",
+          "duration": 36,
+          "cost": 75,
+          "threshold": 75,
+          "cooldown": "sukuna_ab2",
+          "ticks": 150,
+          "input": "01--001",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "sukuna/sukuna_click:27",
+          "form": "form1se",
+          "name": "Dissect",
+          "move": "sukuna/attacks/dismantles/ab1e",
+          "clock": "move",
+          "duration": 41,
+          "cost": 75,
+          "threshold": 75,
+          "cooldown": "sukuna_ab2",
+          "ticks": 150,
+          "input": "01--011",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "sukuna/sukuna_click:35",
+          "form": "form2s",
+          "name": "Rapid Dismantle",
+          "move": "sukuna/attacks/dismantles/ab2",
+          "clock": "move",
+          "duration": 31,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "sukuna_ab3",
+          "ticks": 800,
+          "input": "10-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "sukuna/sukuna_click:43",
+          "form": "form2sb",
+          "name": "Rapid Dismantle",
+          "move": "sukuna/attacks/dismantles/ab2b",
+          "clock": "move",
+          "duration": 13,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "sukuna_ab3",
+          "ticks": 200,
+          "input": "11----0",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "sukuna/sukuna_click:51",
+          "form": "form2sd",
+          "name": "Heavy Dismantle",
+          "move": "sukuna/attacks/dismantles/ab2d",
+          "clock": "move",
+          "duration": 31,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "sukuna_ab4",
+          "ticks": 1200,
+          "input": "010-1-1",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "sukuna/sukuna_click:59",
+          "form": "form2se",
+          "name": "Heavy Dismantle",
+          "move": "sukuna/attacks/dismantles/ab2e",
+          "clock": "move",
+          "duration": 66,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "sukuna_ab4",
+          "ticks": 1200,
+          "input": "011-1-1",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "sukuna/sukuna_click:68",
+          "form": "form3s",
+          "name": "Maximum Output Dismantle",
+          "move": "sukuna/attacks/dismantles/maximum_output_charge",
+          "clock": "move",
+          "duration": 66,
+          "cost": 500,
+          "threshold": 500,
+          "cooldown": "sukuna_ab6",
+          "ticks": 800,
+          "input": "11----1",
+          "gates": [
+            "!nocts",
+            "finger=10.."
+          ]
+        }
+      ]
+    },
+    {
+      "item": "sukuna2",
+      "icon": "items/sukuna2",
+      "unlock": 2,
+      "domain": false,
+      "variants": [
+        {
+          "source": "sukuna/sukuna_click:76",
+          "form": "form4s",
+          "name": "Cleave",
+          "move": "sukuna/attacks/cleaves/cleave",
+          "clock": "move",
+          "duration": 11,
+          "cost": 30,
+          "threshold": 30,
+          "cooldown": "sukuna_ab7",
+          "ticks": 30,
+          "input": "000----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "sukuna/sukuna_click:83",
+          "form": "form4s2",
+          "name": "Cleave",
+          "move": "sukuna/attacks/cleaves/cleave_counter",
+          "clock": "move",
+          "duration": 16,
+          "cost": 30,
+          "threshold": 30,
+          "cooldown": "sukuna_ab7",
+          "ticks": 100,
+          "input": "001----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "sukuna/sukuna_click:90",
+          "form": "form4sb",
+          "name": "Cleave",
+          "move": "sukuna/attacks/cleaves/layered_cleave",
+          "clock": "move",
+          "duration": 26,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "sukuna_ab7",
+          "ticks": 100,
+          "input": "01-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "sukuna/sukuna_click:97",
+          "form": "form4sc",
+          "name": "Spiderweb Cleave",
+          "move": "sukuna/attacks/cleaves/spiderweb",
+          "clock": "move",
+          "duration": 41,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "sukuna_ab8",
+          "ticks": 600,
+          "input": "10-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "sukuna/sukuna_click:106",
+          "form": "form5s",
+          "name": "Maximum Output Cleave",
+          "move": "sukuna/attacks/cleaves/maximum_output_charge",
+          "clock": "move",
+          "duration": 66,
+          "cost": 500,
+          "threshold": 500,
+          "cooldown": "sukuna_ab6",
+          "ticks": 800,
+          "input": "11-----",
+          "gates": [
+            "!nocts",
+            "finger=10.."
+          ]
+        }
+      ]
+    },
+    {
+      "item": "sukuna3",
+      "icon": "items/sukuna3",
+      "unlock": 3,
+      "domain": true,
+      "variants": [
+        {
+          "source": "sukuna/sukuna_click:113",
+          "form": "sukunadomain1",
+          "name": "Malevolent Shrine",
+          "move": "sukuna/attacks/domains/shrine/start",
+          "clock": "domainstart",
+          "duration": 121,
+          "cost": 500,
+          "threshold": 500,
+          "cooldown": "domainCD",
+          "ticks": 12000,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "health_percent=16.."
+          ]
+        },
+        {
+          "source": "sukuna/sukuna_click:121",
+          "form": "sukunadomain2",
+          "name": "Malevolent Kitchen",
+          "move": "sukuna/attacks/domains/kitchen/start",
+          "clock": "domainstart",
+          "duration": 121,
+          "cost": 2500,
+          "threshold": 2500,
+          "cooldown": "domainCD",
+          "ticks": 16000,
+          "input": "10-----",
+          "gates": [
+            "!nocts",
+            "finger=15..",
+            "health_percent=16.."
+          ]
+        },
+        {
+          "source": "sukuna/sukuna_click:129",
+          "form": "sukunadomain3",
+          "name": "Incomplete Shrine",
+          "move": "sukuna/attacks/domains/incomplete/start",
+          "clock": "domainstart",
+          "duration": 121,
+          "cost": 1500,
+          "threshold": 1500,
+          "cooldown": "sukuna_ab12",
+          "ticks": 32000,
+          "input": "01-----",
+          "gates": [
+            "!nocts",
+            "health_percent=1..25",
+            "body_transformation=1..4"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "sukuna4",
+      "icon": "items/sukuna4",
+      "unlock": 4,
+      "domain": false,
+      "variants": [
+        {
+          "source": "sukuna/sukuna_click:146",
+          "form": "fuga_use",
+          "name": "Divine Flames",
+          "move": "sukuna/attacks/fuga/divine_flames",
+          "clock": "move",
+          "duration": 56,
+          "cost": 1000,
+          "threshold": 1000,
+          "cooldown": "sukuna_ab10",
+          "ticks": 8000,
+          "input": "00-----",
+          "gates": [
+            "!nocts",
+            "fugaready",
+            "finger=15.."
+          ]
+        }
+      ]
+    },
+    {
+      "item": "sukuna5",
+      "icon": "items/sukuna5",
+      "unlock": 5,
+      "domain": false,
+      "variants": [
+        {
+          "source": "sukuna/sukuna_click:154",
+          "form": "form8s",
+          "name": "World Cutting Slash",
+          "move": "sukuna/attacks/worldslash/chant",
+          "clock": "move",
+          "duration": 21,
+          "cost": 200,
+          "threshold": 200,
+          "cooldown": "sukuna_ab11",
+          "ticks": 40,
+          "input": "00-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "sukuna/sukuna_click:161",
+          "form": "form6s",
+          "name": "World Cutting Slash",
+          "move": "sukuna/attacks/worldslash/world_slash1",
+          "clock": "move",
+          "duration": 136,
+          "cost": 3333,
+          "threshold": 3333,
+          "cooldown": "sukuna_ab11",
+          "ticks": 7200,
+          "input": "10-----",
+          "gates": [
+            "!nocts",
+            "calamity"
+          ]
+        },
+        {
+          "source": "sukuna/sukuna_click:168",
+          "form": "form7s",
+          "name": "World Cutting Slash",
+          "move": "sukuna/attacks/worldslash/world_slash2",
+          "clock": "move",
+          "duration": 136,
+          "cost": 3333,
+          "threshold": 3333,
+          "cooldown": "sukuna_ab11",
+          "ticks": 7200,
+          "input": "01-----",
+          "gates": [
+            "!nocts",
+            "calamity"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "heian_transformation",
+      "icon": "items/sukuna_heian",
+      "unlock": 6,
+      "domain": false,
+      "variants": [
+        {
+          "source": "sukuna/sukuna_click:176",
+          "form": "heian_awakening",
+          "name": "Heian Awakening",
+          "move": "sukuna/heian_awakening",
+          "clock": "sukunacutscene",
+          "duration": 701,
+          "cost": 0,
+          "threshold": 0,
+          "cooldown": "heian_awakening",
+          "ticks": 0,
+          "input": "-------",
+          "gates": [
+            "!nocts",
+            "sukunacursedtool",
+            "!heian_era",
+            "finger=20..",
+            "endurance=50.."
+          ]
+        }
+      ]
+    }
+  ],
+  "soul_shrine": [
+    {
+      "item": "soul_shrine1",
+      "icon": "items/soul_shrine1",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "yuji/use_attack:3",
+          "form": "form1",
+          "name": "Soul Dismantle",
+          "move": "yuji/soul_ab1",
+          "clock": "move",
+          "duration": 26,
+          "cost": 75,
+          "threshold": 75,
+          "cooldown": "ability1",
+          "ticks": 200,
+          "input": "00-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "yuji/use_attack:13",
+          "form": "form2",
+          "name": "Ankle Dismantler",
+          "move": "yuji/soul_ab2",
+          "clock": "move",
+          "duration": 16,
+          "cost": 75,
+          "threshold": 75,
+          "cooldown": "ability2",
+          "ticks": 200,
+          "input": "10-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "yuji/use_attack:22",
+          "form": "form3",
+          "name": "Severing Blitz",
+          "move": "yuji/soul_ab3",
+          "clock": "move",
+          "duration": 21,
+          "cost": 400,
+          "threshold": 400,
+          "cooldown": "ability3",
+          "ticks": 900,
+          "input": "01-----",
+          "gates": [
+            "!nocts"
+          ]
+        },
+        {
+          "source": "yuji/use_attack:31",
+          "form": "form5",
+          "name": "Fracture Flash",
+          "move": "yuji/soul_ab5",
+          "clock": "move",
+          "duration": 31,
+          "cost": 600,
+          "threshold": 600,
+          "cooldown": "ability5",
+          "ticks": 2000,
+          "input": "11-----",
+          "gates": [
+            "!nocts"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "yuji_blood_manipulation",
+      "icon": "items/blood_manipulation",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "yuji/use_attack:71",
+          "form": "form6",
+          "name": "Crimson Pursuit",
+          "move": "yuji/blood/blood5",
+          "clock": "move",
+          "duration": 91,
+          "cost": 1000,
+          "threshold": 1000,
+          "cooldown": "ability6",
+          "ticks": 1000,
+          "input": "11-----",
+          "gates": [
+            "!nocts"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "soul_dismantle",
+      "icon": "items/soul_dismantles",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "yuji/use_attack:90",
+          "form": "form10",
+          "name": "D I S M A N T L E",
+          "move": "yuji/modulo/soul_dismantle5",
+          "clock": "move",
+          "duration": 91,
+          "cost": 1000,
+          "threshold": 1000,
+          "cooldown": "ability10",
+          "ticks": 1200,
+          "input": "11-----",
+          "gates": [
+            "!nocts"
+          ]
+        }
+      ]
+    },
+    {
+      "item": "soul_shrine2",
+      "icon": "items/soul_shrine2",
+      "unlock": 2,
+      "domain": true,
+      "variants": [
+        {
+          "source": "yuji/use_attack:54",
+          "form": "form12",
+          "name": "Soul Shrine",
+          "move": "yuji/yuji_domain_start",
+          "clock": "domainstart",
+          "duration": 101,
+          "cost": 500,
+          "threshold": 500,
+          "cooldown": "domainCD",
+          "ticks": 12000,
+          "input": "00-----",
+          "gates": [
+            "!nocts"
+          ]
+        }
+      ]
+    }
+  ],
+  "pain_killer": [
+    {
+      "item": "painkiller1",
+      "icon": "items/painkiller_icon",
+      "unlock": 1,
+      "domain": false,
+      "variants": [
+        {
+          "source": "small_cts/painkiller_use:1",
+          "form": "form1",
+          "name": "Self - Apply",
+          "move": "small_cts/painkiller_self",
+          "clock": "move",
+          "duration": 21,
+          "cost": 50,
+          "threshold": 50,
+          "cooldown": "ability1",
+          "ticks": 300,
+          "input": "0------",
+          "gates": [
+            "!nocts",
+            "!domainamplification",
+            "!painkiller=1.."
+          ]
+        },
+        {
+          "source": "small_cts/painkiller_use:8",
+          "form": "form2",
+          "name": "Other - Apply",
+          "move": "small_cts/painkiller_other",
+          "clock": "move",
+          "duration": 21,
+          "cost": 100,
+          "threshold": 100,
+          "cooldown": "ability2",
+          "ticks": 300,
+          "input": "1------",
+          "gates": [
+            "!nocts",
+            "!domainamplification"
+          ]
+        }
+      ]
+    }
+  ]
+}

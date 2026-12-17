@@ -157,7 +157,7 @@
  },
  "boogie_woogie/ask_brother": {
   "id": "crb:boogie_woogie/ask_brother",
-  "start": 10002,
+  "start": 101,
   "cues": 59,
   "key": "move"
  },
@@ -889,25 +889,25 @@
  },
  "delusional/ab1": {
   "id": "crb:delusional/ab1",
-  "start": 42,
+  "start": 41,
   "cues": 11,
   "key": "move"
  },
  "delusional/ab2": {
   "id": "crb:delusional/ab2",
-  "start": 1001,
+  "start": 41,
   "cues": 43,
   "key": "move"
  },
  "delusional/ab3": {
   "id": "crb:delusional/ab3",
-  "start": 61,
+  "start": 60,
   "cues": 32,
   "key": "move"
  },
  "delusional/ab4": {
   "id": "crb:delusional/ab4",
-  "start": 1001,
+  "start": 61,
   "cues": 79,
   "key": "move"
  },
@@ -1825,7 +1825,7 @@
  },
  "hr/bone_splitter": {
   "id": "crb:hr/bone_splitter",
-  "start": 122,
+  "start": 37,
   "cues": 42,
   "key": "move"
  },
@@ -1843,7 +1843,7 @@
  },
  "hr/dive_kick": {
   "id": "crb:hr/dive_kick",
-  "start": 4,
+  "start": 23,
   "cues": 34,
   "key": "move"
  },
@@ -1945,13 +1945,13 @@
  },
  "idle_transfig/blade_ab1": {
   "id": "crb:idle_transfig/blade_ab1",
-  "start": 25,
+  "start": 24,
   "cues": 16,
   "key": "move"
  },
  "idle_transfig/blade_ab2": {
   "id": "crb:idle_transfig/blade_ab2",
-  "start": 25,
+  "start": 24,
   "cues": 17,
   "key": "move"
  },
@@ -1999,19 +1999,19 @@
  },
  "idle_transfig/heavy_ab1": {
   "id": "crb:idle_transfig/heavy_ab1",
-  "start": 32,
+  "start": 31,
   "cues": 19,
   "key": "move"
  },
  "idle_transfig/heavy_ab2": {
   "id": "crb:idle_transfig/heavy_ab2",
-  "start": 52,
+  "start": 51,
   "cues": 33,
   "key": "move"
  },
  "idle_transfig/heavy_ab3": {
   "id": "crb:idle_transfig/heavy_ab3",
-  "start": 39,
+  "start": 38,
   "cues": 46,
   "key": "move"
  },
@@ -2059,13 +2059,13 @@
  },
  "idle_transfig/instant_body/ab2": {
   "id": "crb:idle_transfig/instant_body/ab2",
-  "start": 32,
+  "start": 31,
   "cues": 43,
   "key": "move"
  },
  "idle_transfig/instant_body/ab3": {
   "id": "crb:idle_transfig/instant_body/ab3",
-  "start": 1002,
+  "start": 51,
   "cues": 34,
   "key": "move"
  },
@@ -2089,7 +2089,7 @@
  },
  "idle_transfig/instant_body_cutscene": {
   "id": "crb:idle_transfig/instant_body_cutscene",
-  "start": 252,
+  "start": 251,
   "cues": 23,
   "key": "cutscene"
  },
@@ -2101,13 +2101,13 @@
  },
  "idle_transfig/mahito_domain_start": {
   "id": "crb:idle_transfig/mahito_domain_start",
-  "start": 1000,
+  "start": 102,
   "cues": 15,
   "key": "domainstart"
  },
  "idle_transfig/mahito_domain_start2": {
   "id": "crb:idle_transfig/mahito_domain_start2",
-  "start": 10001,
+  "start": 102,
   "cues": 37,
   "key": "domainstart"
  },
@@ -2185,7 +2185,7 @@
  },
  "judgeman/gavel1_ab1": {
   "id": "crb:judgeman/gavel1_ab1",
-  "start": 20,
+  "start": 21,
   "cues": 16,
   "key": "move"
  },
@@ -2215,7 +2215,7 @@
  },
  "judgeman/gavel2_ab2": {
   "id": "crb:judgeman/gavel2_ab2",
-  "start": 20,
+  "start": 21,
   "cues": 15,
   "key": "move"
  },
@@ -2527,7 +2527,7 @@
  },
  "light/light_domain_start": {
   "id": "crb:light/light_domain_start",
-  "start": 1000,
+  "start": 102,
   "cues": 16,
   "key": "domainstart"
  },
@@ -2785,7 +2785,7 @@
  },
  "lovetrain/fever_combo": {
   "id": "crb:lovetrain/fever_combo",
-  "start": 110,
+  "start": 111,
   "cues": 40,
   "key": "move"
  },
@@ -2863,7 +2863,7 @@
  },
  "lovetrain/lucky_fist": {
   "id": "crb:lovetrain/lucky_fist",
-  "start": 28,
+  "start": 31,
   "cues": 37,
   "key": "move"
  },
@@ -3679,7 +3679,7 @@
  },
  "shikigami/shikigami10": {
   "id": "crb:shikigami/shikigami10",
-  "start": 40,
+  "start": 41,
   "cues": 16,
   "key": "move"
  },
@@ -3775,7 +3775,7 @@
  },
  "shikigami/shikigami5": {
   "id": "crb:shikigami/shikigami5",
-  "start": 40,
+  "start": 41,
   "cues": 11,
   "key": "move"
  },
@@ -3841,19 +3841,19 @@
  },
  "small_cts/painkiller_other": {
   "id": "crb:small_cts/painkiller_other",
-  "start": 18,
+  "start": 21,
   "cues": 21,
   "key": "move"
  },
  "small_cts/painkiller_self": {
   "id": "crb:small_cts/painkiller_self",
-  "start": 18,
+  "start": 21,
   "cues": 21,
   "key": "move"
  },
  "speech/ab1": {
   "id": "crb:speech/ab1",
-  "start": 2,
+  "start": 31,
   "cues": 13,
   "key": "move"
  },
@@ -3865,25 +3865,25 @@
  },
  "speech/ab11": {
   "id": "crb:speech/ab11",
-  "start": 57,
+  "start": 56,
   "cues": 13,
   "key": "move"
  },
  "speech/ab2": {
   "id": "crb:speech/ab2",
-  "start": 2,
+  "start": 31,
   "cues": 10,
   "key": "move"
  },
  "speech/ab3": {
   "id": "crb:speech/ab3",
-  "start": 2,
+  "start": 31,
   "cues": 9,
   "key": "move"
  },
  "speech/ab4": {
   "id": "crb:speech/ab4",
-  "start": 2,
+  "start": 51,
   "cues": 9,
   "key": "move"
  },
@@ -3895,25 +3895,25 @@
  },
  "speech/ab6": {
   "id": "crb:speech/ab6",
-  "start": 2,
+  "start": 26,
   "cues": 12,
   "key": "move"
  },
  "speech/ab7": {
   "id": "crb:speech/ab7",
-  "start": 2,
+  "start": 51,
   "cues": 14,
   "key": "move"
  },
  "speech/ab8": {
   "id": "crb:speech/ab8",
-  "start": 2,
+  "start": 31,
   "cues": 13,
   "key": "move"
  },
  "speech/ab9": {
   "id": "crb:speech/ab9",
-  "start": 2,
+  "start": 71,
   "cues": 10,
   "key": "move"
  },
@@ -3925,7 +3925,7 @@
  },
  "speech/speech_domain_start": {
   "id": "crb:speech/speech_domain_start",
-  "start": 1000,
+  "start": 102,
   "cues": 16,
   "key": "domainstart"
  },
@@ -4027,7 +4027,7 @@
  },
  "sukuna/attacks/cleaves/maximum_output_charge": {
   "id": "crb:sukuna/attacks/cleaves/maximum_output_charge",
-  "start": 5531,
+  "start": 66,
   "cues": 226,
   "key": "move"
  },
@@ -4039,13 +4039,13 @@
  },
  "sukuna/attacks/dismantles/ab1": {
   "id": "crb:sukuna/attacks/dismantles/ab1",
-  "start": 6,
+  "start": 11,
   "cues": 7,
   "key": "move"
  },
  "sukuna/attacks/dismantles/ab1b": {
   "id": "crb:sukuna/attacks/dismantles/ab1b",
-  "start": 61,
+  "start": 66,
   "cues": 11,
   "key": "move"
  },
@@ -4063,19 +4063,19 @@
  },
  "sukuna/attacks/dismantles/ab1e": {
   "id": "crb:sukuna/attacks/dismantles/ab1e",
-  "start": 40,
+  "start": 41,
   "cues": 17,
   "key": "move"
  },
  "sukuna/attacks/dismantles/ab2": {
   "id": "crb:sukuna/attacks/dismantles/ab2",
-  "start": 29,
+  "start": 31,
   "cues": 13,
   "key": "move"
  },
  "sukuna/attacks/dismantles/ab2b": {
   "id": "crb:sukuna/attacks/dismantles/ab2b",
-  "start": 11,
+  "start": 13,
   "cues": 8,
   "key": "move"
  },
@@ -4087,19 +4087,19 @@
  },
  "sukuna/attacks/dismantles/ab2d": {
   "id": "crb:sukuna/attacks/dismantles/ab2d",
-  "start": 29,
+  "start": 31,
   "cues": 16,
   "key": "move"
  },
  "sukuna/attacks/dismantles/ab2e": {
   "id": "crb:sukuna/attacks/dismantles/ab2e",
-  "start": 65,
+  "start": 66,
   "cues": 18,
   "key": "move"
  },
  "sukuna/attacks/dismantles/maximum_output_charge": {
   "id": "crb:sukuna/attacks/dismantles/maximum_output_charge",
-  "start": 1001,
+  "start": 66,
   "cues": 70,
   "key": "move"
  },
@@ -4111,7 +4111,7 @@
  },
  "sukuna/attacks/domains/incomplete/start": {
   "id": "crb:sukuna/attacks/domains/incomplete/start",
-  "start": 1000,
+  "start": 121,
   "cues": 20,
   "key": "domainstart"
  },
@@ -4123,7 +4123,7 @@
  },
  "sukuna/attacks/domains/kitchen/start": {
   "id": "crb:sukuna/attacks/domains/kitchen/start",
-  "start": 1000,
+  "start": 121,
   "cues": 20,
   "key": "domainstart"
  },
@@ -4141,7 +4141,7 @@
  },
  "sukuna/attacks/domains/shrine/start": {
   "id": "crb:sukuna/attacks/domains/shrine/start",
-  "start": 1000,
+  "start": 121,
   "cues": 15,
   "key": "domainstart"
  },
@@ -4177,7 +4177,7 @@
  },
  "sukuna/attacks/fuga/divine_flames": {
   "id": "crb:sukuna/attacks/fuga/divine_flames",
-  "start": 7001,
+  "start": 56,
   "cues": 271,
   "key": "move"
  },
@@ -4195,13 +4195,13 @@
  },
  "sukuna/attacks/worldslash/world_slash1": {
   "id": "crb:sukuna/attacks/worldslash/world_slash1",
-  "start": 137,
+  "start": 136,
   "cues": 95,
   "key": "move"
  },
  "sukuna/attacks/worldslash/world_slash2": {
   "id": "crb:sukuna/attacks/worldslash/world_slash2",
-  "start": 1001,
+  "start": 136,
   "cues": 157,
   "key": "move"
  },
@@ -4225,7 +4225,7 @@
  },
  "sukuna/heian_awakening": {
   "id": "crb:sukuna/heian_awakening",
-  "start": 8,
+  "start": 701,
   "cues": 75,
   "key": "sukunacutscene"
  },
@@ -4309,25 +4309,25 @@
  },
  "yuji/modulo/soul_dismantle5": {
   "id": "crb:yuji/modulo/soul_dismantle5",
-  "start": 1001,
+  "start": 91,
   "cues": 54,
   "key": "move"
  },
  "yuji/soul_ab1": {
   "id": "crb:yuji/soul_ab1",
-  "start": 101,
+  "start": 26,
   "cues": 30,
   "key": "move"
  },
  "yuji/soul_ab2": {
   "id": "crb:yuji/soul_ab2",
-  "start": 1001,
+  "start": 16,
   "cues": 42,
   "key": "move"
  },
  "yuji/soul_ab3": {
   "id": "crb:yuji/soul_ab3",
-  "start": 1001,
+  "start": 21,
   "cues": 56,
   "key": "move"
  },
@@ -4339,7 +4339,7 @@
  },
  "yuji/soul_ab5": {
   "id": "crb:yuji/soul_ab5",
-  "start": 1001,
+  "start": 31,
   "cues": 96,
   "key": "move"
  },
@@ -4363,7 +4363,7 @@
  },
  "yuji/yuji_domain_start": {
   "id": "crb:yuji/yuji_domain_start",
-  "start": 1000,
+  "start": 101,
   "cues": 15,
   "key": "domainstart"
  }

@@ -38,6 +38,8 @@ public final class Traits {
     // Common
     public static final ResourceLocation ENHANCED_STRENGTH = CRB.id("enhanced_strength");
     public static final ResourceLocation QUICK_FEET = CRB.id("quick_feet");
+    public static final ResourceLocation EXTRAORDINARY_OUTPUT = CRB.id("extraordinary_output");
+    public static final ResourceLocation MECHAMARU = CRB.id("heavenly_restriction_mechamaru");
     public static final ResourceLocation FASTER_CHARGE = CRB.id("faster_charge");
     public static final ResourceLocation ALLEY_CAT = CRB.id("alley_cat");
     // Body / clan / state tags used by JJA logic

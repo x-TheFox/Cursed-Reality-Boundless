@@ -62,8 +62,7 @@ public final class AbilityService {
         @Override public int cooldown(String key) { return data.cooldown(key); }
         @Override public int forms() { return data.forms(); }
         @Override public boolean has(String tag) {
-            ResourceLocation id = ResourceLocation.tryParse(tag);
-            return id != null && data.has(id);
+            return AbilityConditions.test(tag, data, player);
         }
         @Override public float costScale(Variant v) {
             float scale = 1f;
@@ -76,6 +75,8 @@ public final class AbilityService {
     }
 
     public static void handle(ServerPlayer player, MovePayloads.AbilityInput input) {
+        if (input.key() < 0 || input.key() > STYLE_ART_KEY || input.page() < 0
+                || (input.modifierBits() & ~127) != 0 || !player.isAlive() || player.isSpectator()) return;
         long now = player.level().getGameTime();
         if (now - player.getData(CRBAttachments.LAST_INPUT) < MIN_INPUT_INTERVAL) return;
         player.setData(CRBAttachments.LAST_INPUT, now);
@@ -87,12 +88,14 @@ public final class AbilityService {
         } else {
             if (!data.hasTechnique()) return;
             Technique tech = CRBRegistries.technique(data.technique());
+            if (input.page() >= tech.pages()) return;
             ability = input.key() == DOMAIN_KEY ? tech.domain()
-                    : tech.abilityAt(Math.floorMod(input.page(), tech.pages()), input.key());
+                    : tech.abilityAt(input.page(), input.key());
         }
         if (ability.isEmpty()) return;
 
         Modifiers mods = Modifiers.fromBits(input.modifierBits());
+        if (mods.lookDown() && mods.lookUp()) return;
         // JJA re-press: pressing the running move's ability again (any stance) launches a charge, picks a chant
         var running = MoveEngine.active(player);
         if (running.isPresent() && ability.get().id().equals(running.get().get("ability", ""))

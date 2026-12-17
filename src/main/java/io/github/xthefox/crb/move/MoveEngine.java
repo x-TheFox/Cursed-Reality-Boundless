@@ -154,6 +154,7 @@ public final class MoveEngine {
         active(caster).ifPresent(m -> {
             if (CRBNetwork.canReceive(viewer, MovePayloads.Start.TYPE)) {
                 PacketDistributor.sendToPlayer(viewer, startPayload(m));
+                if (m.participant(viewer)) scene(viewer, m, true);
             }
         });
     }
@@ -161,7 +162,11 @@ public final class MoveEngine {
     /** Invite or release one confirmed participant once the move start has reached trackers. */
     public static void scene(ServerPlayer viewer, MoveInstance move, boolean join) {
         LivingEntity caster = move.caster();
-        if (viewer.level() != caster.level() || viewer == caster || !CRBNetwork.canReceive(viewer, MovePayloads.Scene.TYPE)) return;
+        if (viewer == caster) return;
+        if (!join) move.viewers.remove(viewer.getUUID());
+        if (viewer.level() != caster.level()) return;
+        if (join) move.viewers.add(viewer.getUUID());
+        if (!CRBNetwork.canReceive(viewer, MovePayloads.Scene.TYPE)) return;
         PacketDistributor.sendToPlayer(viewer, new MovePayloads.Scene(caster.getId(), caster.getUUID(), move.seed(), join));
     }
 

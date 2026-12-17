@@ -855,7 +855,9 @@ SPECIAL_DURATIONS = {"dash": 12, "evade": 21, "blackflash1": 10, "blackflash2": 
 
 def known_durations():
     mv = json.loads((RESEARCH / "catalog" / "movesets.json").read_text())
+    from abilities import known_starts
     out = dict(SPECIAL_DURATIONS)
+    out.update(known_starts())
     for rows in mv.values():
         for r in rows:
             if r.get("function") and r.get("duration"):

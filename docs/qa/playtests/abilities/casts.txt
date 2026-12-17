@@ -1,0 +1,52 @@
+cmd gamerule sendCommandFeedback false
+cmd time set noon
+cmd weather clear
+cmd tp @s 0 -60 -4 0 0
+cmd tp Observer -6 -60 -3 -70 6
+cmd crb kit give @s crb:jogo true
+cmd summon minecraft:iron_golem 0 -60 1 {NoAI:1b}
+look 0 0
+combat on
+view back
+wait 36
+shot jogo
+cast 1
+wait 16
+shot flames16
+wait 13
+shot flames29
+wait 26
+cmd crb kit give @s crb:sukuna true
+cmd tp @s 0 -60 -4 0 0
+cmd summon minecraft:iron_golem 0 -60 3 {NoAI:1b}
+wait 15
+shot shrine
+cast 1 sneak
+wait 12
+shot shrine12
+wait 18
+shot shrine30
+wait 20
+cmd crb kit give @s crb:inumaki true
+cmd tp @s 0 -60 -4 0 0
+wait 15
+shot speech
+cast 1
+wait 15
+shot speech15
+wait 28
+cmd crb kit give @s crb:gojo true
+cmd crb cooldowns reset @s
+cmd tp @s 0 -60 -4 0 0
+wait 14
+cast 6
+wait 18
+shot void18
+wait 38
+shot void56
+wait 36
+shot void92
+wait 38
+shot void130
+wait 8
+quit

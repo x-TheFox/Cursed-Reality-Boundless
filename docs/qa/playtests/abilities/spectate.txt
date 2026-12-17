@@ -1,0 +1,24 @@
+combat off
+view first
+wait 80
+shot moves0
+wait 35
+shot moves1
+wait 42
+shot moves2
+wait 38
+shot moves3
+wait 44
+shot moves4
+wait 46
+shot moves5
+wait 42
+shot moves6
+wait 41
+shot moves7
+wait 37
+shot moves8
+wait 38
+shot moves9
+wait 70
+quit

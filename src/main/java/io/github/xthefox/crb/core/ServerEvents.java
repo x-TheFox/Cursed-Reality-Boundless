@@ -45,24 +45,16 @@ public final class ServerEvents {
         int sneak = player.isShiftKeyDown() ? SNEAK_TICKS.merge(player.getUUID(), 1, Integer::sum) : 0;
         if (sneak == 0) SNEAK_TICKS.remove(player.getUUID());
 
-        int before = data.energy();
+        boolean hr = data.has(Traits.HEAVENLY_RESTRICTION)
+                || data.technique().equals(CRBRegistries.HEAVENLY_RESTRICTION.getId());
         int gain = EnergyRules.gainThisTick(new EnergyRules.Context(
-                data.energyCap(),
-                combat.stunned() || combat.movementLocked(),
-                false, false,
-                data.has(Traits.HEAVENLY_RESTRICTION),
-                data.has(Traits.SIX_EYES),
-                data.has(Traits.FASTER_CHARGE),
-                sneak,
-                player.level().getGameTime()));
-        if (gain > 0 && data.energy() < data.energyCap()) {
-            // energy changes are frequent; send them on a cadence instead of every tick
-            int newEnergy = Math.min(data.energyCap(), before + gain);
-            boolean wasDirty = data.isDirty();
-            data.setEnergy(newEnergy);
-            if (!wasDirty && player.tickCount % ENERGY_SYNC_INTERVAL != 0 && newEnergy < data.energyCap()) data.clearDirty();
-        }
-
+                data.energyCap(), combat.stunned() || combat.movementLocked() || MoveEngine.isBusy(player),
+                data.cooldown("domain") > 0, data.cooldown("clash") > 0, hr,
+                data.cooldown("burnout") > 0 || data.cooldown("frenzy") > 0 || data.cooldown("outta_ce") > 0,
+                data.has(Traits.FASTER_CHARGE), data.has(Traits.EXTRAORDINARY_OUTPUT), data.has(Traits.MECHAMARU),
+                sneak, player.level().getGameTime()));
+        if (gain > 0 && data.energy() < data.energyCap()) data.addEnergy(gain);
+        data.settleEnergy(player.tickCount % ENERGY_SYNC_INTERVAL == 0);
         io.github.xthefox.crb.combat.StatAttributes.tickSprint(player);
         if (data.isDirty()) {
             io.github.xthefox.crb.combat.StatAttributes.apply(player);

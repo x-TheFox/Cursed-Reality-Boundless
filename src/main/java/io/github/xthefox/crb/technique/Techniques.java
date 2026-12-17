@@ -21,7 +21,8 @@ public final class Techniques {
     /** Idempotent so tests can call it. */
     public static synchronized void init() {
         if (done) return;
-        done = true;
+        AbilityBook.install();
         Limitless.init();
+        done = true;
     }
 }

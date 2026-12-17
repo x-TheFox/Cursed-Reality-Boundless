@@ -11,6 +11,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.resources.ResourceManager;
 import net.minecraft.server.packs.resources.ResourceManagerReloadListener;
 import net.minecraft.world.effect.MobEffect;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
@@ -83,7 +84,7 @@ public final class MoveEffects implements ResourceManagerReloadListener {
         for (Effect e : list) {
             if (v < e.lo() || v > e.hi()) continue;
             if (!CueConditions.test(e.cond(), m.condTags(), m.condScores())) continue;
-            for (LivingEntity target : audience(caster, e.audience())) {
+            for (LivingEntity target : audience(m, e)) {
                 if (!e.audienceCond().isEmpty() && !CueConditions.test(e.audienceCond(), JjaTags.of(target), Map.of())) continue;
                 if (e.clear()) {
                     if (e.effect() == null) target.removeAllEffects();
@@ -95,15 +96,29 @@ public final class MoveEffects implements ResourceManagerReloadListener {
         }
     }
 
-    private static List<? extends LivingEntity> audience(LivingEntity caster, String audience) {
+    /** Only confirmed participants can receive scene effects. Gameplay areas remain server queries. */
+    private static List<? extends LivingEntity> audience(MoveInstance move, Effect effect) {
+        var caster = move.caster();
+        String audience = effect.audience();
         if (audience.equals("self")) return List.of(caster);
-        if (audience.equals("all")) return caster.level().players();
-        if (audience.startsWith("radius:")) {
-            double r = Double.parseDouble(audience.substring(7));
-            // Bedrock @a: players only
-            return caster.level().getEntitiesOfClass(Player.class, caster.getBoundingBox().inflate(r),
-                    p -> p.distanceToSqr(caster) <= r * r);
+        boolean world = audience.equals("all");
+        if (!world && !audience.startsWith("radius:")) return List.of();
+        double radius = world ? Double.POSITIVE_INFINITY : Double.parseDouble(audience.substring(7));
+        boolean personal = world || MobEffects.BLINDNESS.equals(effect.effect())
+                || MobEffects.DARKNESS.equals(effect.effect()) || MobEffects.INVISIBILITY.equals(effect.effect())
+                || (effect.effect() == null && !move.moveId().getPath().startsWith("small_cts/painkiller"));
+        if (personal) {
+            List<LivingEntity> result = new ArrayList<>();
+            if (caster instanceof Player) result.add(caster);
+            for (var id : move.viewers) {
+                var player = caster.level().getPlayerByUUID(id);
+                if (player != null && !player.isSpectator() && player.distanceToSqr(caster) <= radius * radius) {
+                    result.add(player);
+                }
+            }
+            return result;
         }
-        return List.of();
+        return caster.level().getEntitiesOfClass(Player.class, caster.getBoundingBox().inflate(radius),
+                p -> !p.isSpectator() && p.distanceToSqr(caster) <= radius * radius);
     }
 }

@@ -135,10 +135,15 @@ public final class LimitlessGameTests {
     public static void spatialWarpLandsBehindTheTarget(GameTestHelper h) {
         noGriefing(h);
         ServerPlayer p = gojo(h);
+        LivingEntity side = dummy(h, p.position().add(1.5, 0, 2), 180);
         LivingEntity z = dummy(h, p.position().add(0, 0, 3), 180); // facing Gojo, inside the plot
+        // Both bodies are in the first search volume. Only the centered one should be locked.
+        h.runAfterDelay(14, () -> h.assertTrue(MoveEngine.active(p).map(m ->
+                z.getUUID().equals(m.get("warp", null))).orElse(false), "warp selects the centered body"));
         MoveEngine.start(p, CRB.id("limitless/limitless4c"), 36);
         h.runAfterDelay(14, () -> h.assertTrue(p.getZ() > z.getZ(), "Gojo is behind the target (" + p.getZ() + " vs " + z.getZ() + ")"));
         h.runAfterDelay(24, () -> {
+            side.discard();
             h.assertTrue(z.getHealth() <= 1000 - 8, "the warp kick lands (health " + z.getHealth() + ")");
             z.discard();
             h.succeed();

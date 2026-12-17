@@ -11,14 +11,17 @@ import java.util.Set;
  * @param airborne      required airborne state
  * @param lookDown      required looking-down state (JJA {@code tag=!uplook})
  * @param lookUp        required looking-straight-up state (JJA {@code tag=lookingup})
- * @param energyCost    cursed energy removed on start (also the minimum required)
+ * @param energyCost    cursed energy removed on start
  * @param cooldownKey   shared cooldown bucket (JJA {@code ability1..12}, {@code domainCD})
  * @param cooldownTicks cooldown applied on start
  * @param moveId        move script / logic id the variant runs
  * @param durationTicks length of the move timeline
  * @param requirements  tags the user must have (e.g. {@code six_eyes}, {@code rct}); see {@link AbilityUser#has}
  * @param minForms      technique mastery level needed (JJA {@code forms})
- * @param energyRequired cursed energy needed to cast, when more than the cost (JJA {@code Energy=7500..} with a 150 cost)
+ * @param sprint         sprint gesture
+ * @param back           backward movement gesture
+ * @param jumpHeld       jump held (distinct from falling)
+ * @param energyRequired minimum current energy to start the move
  */
 public record Variant(
         String form,
@@ -27,6 +30,9 @@ public record Variant(
         Tri airborne,
         Tri lookDown,
         Tri lookUp,
+        Tri sprint,
+        Tri back,
+        Tri jumpHeld,
         int energyCost,
         String cooldownKey,
         int cooldownTicks,
@@ -38,7 +44,7 @@ public record Variant(
 ) {
     public boolean matches(Modifiers m) {
         return sneak.test(m.sneak()) && airborne.test(m.airborne()) && lookDown.test(m.lookDown())
-                && lookUp.test(m.lookUp());
+                && lookUp.test(m.lookUp()) && sprint.test(m.sprint()) && back.test(m.back()) && jumpHeld.test(m.jumpHeld());
     }
 
     public static Builder builder(String form, String moveId) {
@@ -50,7 +56,8 @@ public record Variant(
         private final String moveId;
         private String nameKey;
         private Tri sneak = Tri.NO, airborne = Tri.NO, lookDown = Tri.ANY, lookUp = Tri.ANY;
-        private int energy, energyRequired, cooldown, duration, minForms;
+        private Tri sprint = Tri.ANY, back = Tri.ANY, jumpHeld = Tri.ANY;
+        private int energy, energyRequired = -1, cooldown, duration, minForms;
         private String cooldownKey;
         private Set<String> requirements = Set.of();
 
@@ -66,6 +73,9 @@ public record Variant(
         public Builder airborne(Tri t) { this.airborne = t; return this; }
         public Builder lookDown(Tri t) { this.lookDown = t; return this; }
         public Builder lookUp(Tri t) { this.lookUp = t; return this; }
+        public Builder sprint(Tri t) { this.sprint = t; return this; }
+        public Builder back(Tri t) { this.back = t; return this; }
+        public Builder jumpHeld(Tri t) { this.jumpHeld = t; return this; }
         public Builder energy(int e) { this.energy = e; return this; }
         public Builder energyRequired(int e) { this.energyRequired = e; return this; }
         public Builder cooldown(String key, int ticks) { this.cooldownKey = key; this.cooldown = ticks; return this; }
@@ -74,8 +84,8 @@ public record Variant(
         public Builder minForms(int forms) { this.minForms = forms; return this; }
 
         public Variant build() {
-            return new Variant(form, nameKey, sneak, airborne, lookDown, lookUp, energy, cooldownKey, cooldown, moveId,
-                    duration, requirements, minForms, Math.max(energy, energyRequired));
+            return new Variant(form, nameKey, sneak, airborne, lookDown, lookUp, sprint, back, jumpHeld, energy, cooldownKey, cooldown, moveId,
+                    duration, requirements, minForms, energyRequired < 0 ? energy : energyRequired);
         }
     }
 }

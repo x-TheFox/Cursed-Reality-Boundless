@@ -19,6 +19,7 @@ import java.util.Set;
 public final class JjaTags {
     /** Technique registry path → JJA technique tag. */
     private static final Map<String, String> TECHNIQUE_TAGS = Map.ofEntries(
+            Map.entry("light", "light"), Map.entry("delusional", "delusional"),
             Map.entry("limitless", "limitless"), Map.entry("ten_shadows", "shikigami"),
             Map.entry("mythical_beast_amber", "lightning"), Map.entry("disaster_flames", "flames"),
             Map.entry("idle_transfiguration", "idle_transfig"), Map.entry("judgeman", "judgeman"),
@@ -56,7 +57,15 @@ public final class JjaTags {
         for (ResourceLocation t : d.traits()) {
             String tag = TRAIT_TAGS.get(t);
             if (tag != null) tags.add(tag);
+            else if ("crb".equals(t.getNamespace()) && (t.getPath().endsWith("_tame") ||
+                    t.getPath().equals("calamity") || t.getPath().equals("sukunacursedtool"))) tags.add(t.getPath());
         }
+        for (String flag : java.util.List.of("instant_body", "mythicalbeastamber", "burnt_leg", "nocts")) {
+            if (d.cooldown(flag) > 0) tags.add(flag);
+        }
+        if (d.cooldown("domain") > 0) tags.add("domainactive");
+        if (d.cooldown("amplification") > 0) tags.add("domainamplification");
+        if (d.counter("fuga") >= 500) tags.add("fugaready");
         return tags;
     }
 }

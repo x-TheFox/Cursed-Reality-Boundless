@@ -109,30 +109,36 @@ final class LimitlessMoves {
      */
     static void warp(MoveInstance m, int t) {
         LivingEntity c = m.caster();
-        if (t == 11) {
+        if (m.counter() == 25) {
             LivingEntity target = null;
             Vec3 look = c.getLookAngle();
             Vec3 p = c.getEyePosition().add(look.scale(5.05));
             for (int i = 0; i < 10 && target == null; i++, p = p.add(look.scale(5))) {
                 List<LivingEntity> near = Hits.sphere(c, p, 4.99);
-                if (!near.isEmpty()) target = near.getFirst();
+                // Never depend on chunk iteration order. Favor the crosshair, then the nearer body.
+                Vec3 eye = c.getEyePosition();
+                target = near.stream().min(java.util.Comparator
+                        .comparingDouble((LivingEntity e) -> e.getEyePosition().subtract(eye).cross(look).lengthSqr())
+                        .thenComparingDouble(c::distanceToSqr)
+                        .thenComparingInt(Entity::getId)).orElse(null);
             }
             if (target == null) {
                 MoveEngine.end(c, MoveLogic.EndReason.CANCELLED);
                 return;
             }
-            m.put("warp", target.getId());
+            m.put("warp", target.getUUID());
             m.tag("warp", true);
         }
-        Integer id = m.get("warp", null);
-        if (id == null || t < 11 || t > 21) return;
-        if (!(c.level().getEntity(id) instanceof LivingEntity target) || !target.isAlive()) {
+        java.util.UUID id = m.get("warp", null);
+        if (id == null || m.counter() > 25 || m.counter() < 15) return;
+        if (!(((ServerLevel) c.level()).getEntity(id) instanceof LivingEntity target) || !target.isAlive()) {
             MoveEngine.end(c, MoveLogic.EndReason.CANCELLED);
             return;
         }
         Vec3 behind = CuePositions.local(target.position(), target.getYRot(), target.getXRot(), 0.3, 0.4, -1);
         teleport(c, behind, target.getEyePosition());
-        if (t == 21) {
+        m.pinHere();
+        if (m.counter() == 15 && c.distanceToSqr(target) <= 9) {
             CombatDamage.deal(c, target, new CombatDamage.Hit(8 + CombatDamage.strengthBonus(c), DamageKind.BLUNT, 20, 3, 8));
             if (c.level() instanceof ServerLevel sl) HelperEntities.INSTANCE.apply(sl, "ds:knockback", c.position(), c, c);
         }
