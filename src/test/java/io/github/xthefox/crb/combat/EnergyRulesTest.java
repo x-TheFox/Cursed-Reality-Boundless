@@ -5,35 +5,43 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class EnergyRulesTest {
-    static EnergyRules.Context ctx(int cap, boolean busy, boolean hr, boolean sixEyes, boolean faster, int sneak, long time) {
-        return new EnergyRules.Context(cap, busy, false, false, hr, sixEyes, faster, sneak, time);
+    private static int gain(int cap, int sneak, long time) {
+        return EnergyRules.gainThisTick(new EnergyRules.Context(cap, false, false, false, false,
+                false, false, false, false, sneak, time));
     }
 
-    @Test
-    void passiveRegenFillsCapInNinetySeconds() {
-        // 300 cap → ceil(300/90) = 4 per second
-        assertEquals(4, EnergyRules.gainThisTick(ctx(300, false, false, false, false, 0, 20)));
-        assertEquals(0, EnergyRules.gainThisTick(ctx(300, false, false, false, false, 0, 21)));
+    @Test void passiveClockAndThreshold() {
+        assertEquals(0, gain(300, 0, 20));
+        assertEquals(2, gain(300, 0, 60));
+        assertEquals(1, gain(240, 0, 120));
+        assertEquals(42, gain(10000, 0, 60));
+        assertEquals(100, gain(10001, 0, 60));
     }
 
-    @Test
-    void chargeRateScalesWithCap() {
-        assertEquals(1, EnergyRules.gainThisTick(ctx(100, false, false, false, false, 5, 1)));
-        assertEquals(3, EnergyRules.gainThisTick(ctx(300, false, false, false, false, 5, 1)));
-        assertEquals(8, EnergyRules.gainThisTick(ctx(1000, false, false, false, false, 5, 1)));
-        assertEquals(10, EnergyRules.gainThisTick(ctx(1000, false, false, false, true, 5, 1)));
-        assertEquals(0, EnergyRules.gainThisTick(ctx(1000, false, false, false, false, 4, 1)), "needs 5 sneak ticks");
+    @Test void crouchChargeScalesWithCapAndStacksWithPassive() {
+        assertEquals(1, gain(149, 5, 1));
+        assertEquals(2, gain(150, 5, 1));
+        assertEquals(3, gain(250, 5, 1));
+        assertEquals(5, gain(500, 5, 1));
+        assertEquals(8, gain(1000, 5, 1));
+        assertEquals(0, gain(1000, 4, 1));
+        assertEquals(13, gain(1000, 5, 60));
+        assertEquals(25, EnergyRules.gainThisTick(new EnergyRules.Context(1000, false, true, false, false,
+                false, true, true, true, 5, 60)));
     }
 
-    @Test
-    void sixEyesBonus() {
-        assertEquals(5, EnergyRules.gainThisTick(ctx(100, false, false, true, false, 0, 2)));
-        assertEquals(1 + 7, EnergyRules.gainThisTick(ctx(100, false, false, true, false, 5, 2)));
+    @Test void sixEyesSettlesNetLossOnly() {
+        assertEquals(300, EnergyRules.settle(300, 281, true));
+        assertEquals(299, EnergyRules.settle(300, 280, true));
+        assertEquals(296, EnergyRules.settle(300, 220, true));
+        assertEquals(220, EnergyRules.settle(300, 220, false));
+        assertEquals(310, EnergyRules.settle(300, 310, true));
     }
 
-    @Test
-    void heavenlyRestrictionAndBusyBlockRegen() {
-        assertEquals(0, EnergyRules.gainThisTick(ctx(300, false, true, false, false, 10, 20)));
-        assertEquals(0, EnergyRules.gainThisTick(ctx(300, true, false, true, false, 10, 20)));
+    @Test void restrictions() {
+        for (int i = 0; i < 4; i++) {
+            assertEquals(0, EnergyRules.gainThisTick(new EnergyRules.Context(300, i == 0, false,
+                    i == 1, i == 2, i == 3, true, false, false, 10, 60)));
+        }
     }
 }

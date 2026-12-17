@@ -18,7 +18,7 @@ public interface AbilityUser {
 
     boolean canAct();
 
-    /** Multiplier on a variant's cursed-energy cost and requirement (Six Eyes' efficiency). */
+    /** Optional server rule for custom costs. Six Eyes is applied later, during settlement. */
     default float costScale(Variant v) {
         return 1f;
     }
