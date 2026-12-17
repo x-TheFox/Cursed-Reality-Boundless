@@ -102,7 +102,10 @@ public final class ServerEvents {
     static void onLogin(PlayerEvent.PlayerLoggedInEvent event) {
         if (event.getEntity() instanceof ServerPlayer p) {
             // development harness only: let the scripted client run operator commands
-            if (Boolean.getBoolean("crb.devAutoOp") && !p.server.getPlayerList().isOp(p.getGameProfile())) {
+            if (!net.neoforged.fml.loading.FMLEnvironment.production
+                    && p.getGameProfile().getName().equals(System.getProperty("crb.devOperator"))
+                    && p.connection.getRemoteAddress() instanceof java.net.InetSocketAddress address
+                    && address.getAddress().isLoopbackAddress() && !p.server.getPlayerList().isOp(p.getGameProfile())) {
                 p.server.getPlayerList().op(p.getGameProfile());
             }
             p.getData(CRBAttachments.SORCERER).markDirty();
@@ -114,16 +117,29 @@ public final class ServerEvents {
     @SubscribeEvent
     static void onLogout(PlayerEvent.PlayerLoggedOutEvent event) {
         SNEAK_TICKS.remove(event.getEntity().getUUID());
+        if (event.getEntity() instanceof ServerPlayer p) MoveEngine.end(p, MoveLogic.EndReason.CANCELLED);
     }
 
     @SubscribeEvent
     static void onRespawn(PlayerEvent.PlayerRespawnEvent event) {
-        if (event.getEntity() instanceof ServerPlayer p) CRBNetwork.syncSorcerer(p);
+        if (event.getEntity() instanceof ServerPlayer p) {
+            MoveEngine.end(p, MoveLogic.EndReason.CANCELLED);
+            p.getData(CRBAttachments.COMBAT).unlockInputs();
+            io.github.xthefox.crb.combat.StatAttributes.apply(p);
+            CRBNetwork.syncSorcerer(p);
+            CRBNetwork.syncCombatTo(p, p);
+        }
     }
 
     @SubscribeEvent
     static void onChangeDimension(PlayerEvent.PlayerChangedDimensionEvent event) {
-        if (event.getEntity() instanceof ServerPlayer p) CRBNetwork.syncSorcerer(p);
+        if (event.getEntity() instanceof ServerPlayer p) {
+            MoveEngine.end(p, MoveLogic.EndReason.CANCELLED);
+            p.getData(CRBAttachments.COMBAT).unlockInputs();
+            io.github.xthefox.crb.combat.StatAttributes.apply(p);
+            CRBNetwork.syncSorcerer(p);
+            CRBNetwork.syncCombatTo(p, p);
+        }
     }
 
     @SubscribeEvent

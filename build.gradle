@@ -47,14 +47,14 @@ neoForge {
             server()
             gameDirectory = project.file('run-harness-server')
             programArgument '--nogui'
-            systemProperty 'crb.devAutoOp', 'true'
+            systemProperty 'crb.devOperator', 'Dev'
         }
         harnessClient {
             client()
-            gameDirectory = project.file('run')
+            gameDirectory = project.file('run-' + (project.findProperty('crbPlayer') ?: 'Dev'))
             systemProperty 'crb.devHarness', project.findProperty('crbHarness') ?: ''
             systemProperty 'crb.fxDebug', project.findProperty('crbFxDebug') ?: 'false'
-            programArguments.addAll '--quickPlayMultiplayer', 'localhost:25565', '--username', 'Dev'
+            programArguments.addAll '--quickPlayMultiplayer', '127.0.0.1:25565', '--username', project.findProperty('crbPlayer') ?: 'Dev'
         }
         gameTestServer {
             type = 'gameTestServer'
@@ -100,7 +100,7 @@ tasks.matching { it.name == 'runHarnessServer' }.configureEach {
         dir.mkdirs()
         new File(dir, 'eula.txt').text = 'eula=true\n'
         def props = new File(dir, 'server.properties')
-        if (!props.exists()) props.text = 'online-mode=false\nspawn-protection=0\nlevel-type=minecraft\\:flat\ngamemode=creative\nspawn-monsters=false\nmotd=CRB harness\n'
+        if (!props.exists()) props.text = 'server-ip=127.0.0.1\nonline-mode=false\nspawn-protection=0\nlevel-type=minecraft\\:flat\ngamemode=creative\nspawn-monsters=false\nmotd=CRB harness\n'
     }
 }
 

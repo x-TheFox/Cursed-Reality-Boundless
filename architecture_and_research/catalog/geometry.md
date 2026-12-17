@@ -1,6 +1,6 @@
 # Geometry models
 
-Total: **357**
+Total: **380**
 
 | id | tex | bones | file |
 |---|---|---|---|
@@ -38,6 +38,8 @@ Total: **357**
 | `geometry.yuji_plushie` | 128x128 | 15 | models/blocks/yuji_plushie.json |
 | `geometry.yuki_plushie` | 128x128 | 15 | models/blocks/yuki_plushie.geo.json |
 | `geometry.yuta_plushie` | 128x128 | 15 | models/blocks/yuta_plushie.json |
+| `geometry.afterimage` | 16x16 | 83 | models/entity/afterimage.geo.json |
+| `geometry.afterimage` | 16x16 | 85 | models/entity/afterimageanimate.json |
 | `geometry.amberbeast` | 32x32 | 7 | models/entity/amberbeast1.geo.json |
 | `geometry.amberbeastfull` | 32x32 | 15 | models/entity/amberbeastfull.geo.json |
 | `geometry.amberbeast` | 32x32 | 23 | models/entity/amberbeastmain.geo.json |
@@ -47,6 +49,7 @@ Total: **357**
 | `geometry.awakened_uniform` | 64x64 | 20 | models/entity/awakened_uniform.json |
 | `geometry.belt` | 32x32 | 11 | models/entity/belt.geo.json |
 | `geometry.birch_tree` | 32x32 | 1 | models/entity/birch_tree.geo.json |
+| `geometry.bloodline` | 128x128 | 11 | models/entity/bloodline.geo.json |
 | `geometry.bluelemon` | 64x64 | 26 | models/entity/bluelemon.geo.json |
 | `geometry.body_explode` | 16x16 | 25 | models/entity/body_explode.json |
 | `geometry.book` | 32x32 | 8 | models/entity/book.geo.json |
@@ -79,7 +82,7 @@ Total: **357**
 | `geometry.grasshopper_curse` | 128x128 | 49 | models/entity/curses/grasshopper_curse.geo.json |
 | `geometry.gremlin_curse1` | 32x32 | 7 | models/entity/curses/gremlin_curse1.geo.json |
 | `geometry.hair_curse` | 256x256 | 13 | models/entity/curses/hair_curse.geo.json |
-| `geometry.jogo` | 64x64 | 12 | models/entity/curses/jogo.geo.json |
+| `geometry.jogo` | 64x64 | 14 | models/entity/curses/jogo.geo.json |
 | `geometry.kaiju_curse` | 512x512 | 119 | models/entity/curses/kaiju_curse.geo.json |
 | `geometry.kiss_fish` | 64x64 | 4 | models/entity/curses/kiss_fish.geo.json |
 | `geometry.leech_curse` | 32x32 | 6 | models/entity/curses/leech_curse.geo.json |
@@ -91,22 +94,25 @@ Total: **357**
 | `geometry.ray` | 32x32 | 7 | models/entity/curses/ray.geo.json |
 | `geometry.sharko` | 256x256 | 28 | models/entity/curses/sharko.geo.json |
 | `geometry.snail_curse` | 64x64 | 12 | models/entity/curses/snail_curse.geo.json |
-| `geometry.volcano_head` | 64x64 | 4 | models/entity/curses/volcano_head.geo.json |
 | `geometry.watcher` | 64x64 | 53 | models/entity/curses/watcher.geo.json |
 | `geometry.dackmug` | 128x128 | 5 | models/entity/dackmug.geo.json |
 | `geometry.geyser` | 512x512 | 3 | models/entity/disaster_flames/geyser.geo.json |
 | `geometry.iron_mountain` | 512x512 | 24 | models/entity/disaster_flames/iron_mountain.geo.json |
 | `geometry.iron_mountain_clashing` | 512x512 | 15 | models/entity/disaster_flames/iron_mountain_clashing.geo.json |
-| `geometry.maximum_meteor` | 128x128 | 45 | models/entity/disaster_flames/meteor.geo.json |
+| `geometry.maximum_meteor` | 128x64 | 45 | models/entity/disaster_flames/meteor_geo.json |
+| `geometry.maximum_meteor_outline` | 256x64 | 14 | models/entity/disaster_flames/meteor_geo.json |
+| `geometry.maximum_meteor_outline2` | 256x64 | 14 | models/entity/disaster_flames/meteor_geo.json |
 | `geometry.molten_hands` | 128x128 | 3 | models/entity/disaster_flames/molten_hands.geo.json |
-| `geometry.domain_inside_barrier` | 16x16 | 1 | models/entity/domain_inside_barrier.geo.json |
+| `geometry.volcano_head` | 64x64 | 4 | models/entity/disaster_flames/volcano_head.geo.json |
+| `geometry.domain_inside_barrier` | 16x16 | 2 | models/entity/domain_inside_barrier.geo.json |
 | `geometry.domain_barrier` | 16x16 | 1 | models/entity/domain_stuff/domain_barrier.geo.json |
 | `geometry.domain_barrier_inside` | 16x16 | 1 | models/entity/domain_stuff/domain_barrier_inside.geo.json |
-| `geometry.storm_spear` | 128x128 | 26 | models/entity/door.geo.json |
 | `geometry.storm_spear` | 128x128 | 26 | models/entity/door.json |
 | `geometry.duke` | 64x64 | 12 | models/entity/duke.geo.json |
 | `geometry.bag_head` | 64x64 | 11 | models/entity/entities/bag_head.geo.json |
 | `geometry.cursed_egg` | 128x128 | 2 | models/entity/entities/cursed_egg.geo.json |
+| `geometry.dabura` | 128x128 | 108 | models/entity/entities/dabura.geo.json |
+| `geometry.dabura_face` | 16x16 | 3 | models/entity/entities/dabura_face.geo.json |
 | `geometry.finger_bearer` | 64x64 | 76 | models/entity/entities/finger_bearer.geo.json |
 | `geometry.hakari` | 128x128 | 12 | models/entity/entities/hakari.geo.json |
 | `geometry.haruta` | 64x64 | 11 | models/entity/entities/haruta.geo.json |
@@ -124,13 +130,14 @@ Total: **357**
 | `geometry.megumi_v2` | 128x128 | 11 | models/entity/entities/megumi_v2.geo.json |
 | `geometry.megumi_v3` | 128x128 | 10 | models/entity/entities/megumi_v3.geo.json |
 | `geometry.miwa` | 128x128 | 8 | models/entity/entities/miwa.geo.json |
+| `geometry.modulo_yuji` | 128x128 | 62 | models/entity/entities/modulo_yuji.geo.json |
 | `geometry.outfitmale_sorcerer` | 128x128 | 7 | models/entity/entities/outfitmale_sorcerer.json |
 | `geometry.principle_yaga` | 128x128 | 11 | models/entity/entities/principle_yaga.geo.json |
 | `geometry.q_uniform` | 128x128 | 7 | models/entity/entities/q_uniform.geo.json |
 | `geometry.q_uniform2` | 128x128 | 7 | models/entity/entities/q_uniform2.geo.json |
 | `geometry.riko_amanai` | 128x128 | 26 | models/entity/entities/riko_amanai.geo.json |
-| `geometry.student_gojo` | 64x64 | 11 | models/entity/entities/student_gojo.geo.json |
-| `geometry.student_gojo2` | 64x64 | 11 | models/entity/entities/student_gojo2.geo.json |
+| `geometry.student_gojo` | 64x64 | 19 | models/entity/entities/student_gojo.geo.json |
+| `geometry.student_gojo2` | 64x64 | 19 | models/entity/entities/student_gojo2.geo.json |
 | `geometry.takada_chan` | 128x128 | 25 | models/entity/entities/takada_chan.geo.json |
 | `geometry.takada_chan_face` | 128x128 | 3 | models/entity/entities/takada_chan_face.geo.json |
 | `geometry.todo` | 64x64 | 60 | models/entity/entities/todo.geo.json |
@@ -159,6 +166,7 @@ Total: **357**
 | `geometry.sukuna_robes` | 64x64 | 6 | models/entity/fits/sukuna_robes.json |
 | `geometry.sukuna_torso` | 64x64 | 55 | models/entity/fits/sukuna_torso.geo.json |
 | `geometry.yuji_fit` | 128x128 | 7 | models/entity/fits/yuji_fit.geo.json |
+| `geometry.yuji_hoodie` | 64x64 | 7 | models/entity/fits/yuji_hoodie.json |
 | `geometry.forest_scene` | 2048x2048 | 141 | models/entity/forest_scene.geo.json |
 | `geometry.front_vfx_locators` | 128x128 | 1 | models/entity/front_vfx_locators.geo.json |
 | `geometry.glocks` | 16x16 | 49 | models/entity/glocks.geo.json |
@@ -180,6 +188,9 @@ Total: **357**
 | `geometry.knife` | 128x128 | 2 | models/entity/knife.json |
 | `geometry.knives1` | 128x128 | 2 | models/entity/knives1.json |
 | `geometry.legacy_scythe` | 64x64 | 5 | models/entity/legacy_scythe.geo.json |
+| `geometry.inverse_crossing` | 256x256 | 96 | models/entity/light/inverse_crossing.geo.json |
+| `geometry.light_pole` | 16x16 | 1 | models/entity/light/light_pole.geo.json |
+| `geometry.lightbeams` | 64x64 | 78 | models/entity/light/lightbeams.geo.json |
 | `geometry.cargo1` | 512x512 | 1 | models/entity/lovetrain/cargo.geo.json |
 | `geometry.deathgamble` | 256x256 | 224 | models/entity/lovetrain/deathgamble.geo.json |
 | `geometry.joystick` | 256x256 | 25 | models/entity/lovetrain/joystick.geo.json |
@@ -227,9 +238,11 @@ Total: **357**
 | `geometry.maki` | 64x64 | 22 | models/entity/maki.geo.json |
 | `geometry.mango` | 16x16 | 1 | models/entity/mango.geo.json |
 | `geometry.impact_frame` | 16x16 | 1 | models/entity/materials/impact_frame.geo.json |
+| `geometry.impact_spin` | 16x16 | 3 | models/entity/materials/impact_spin.geo.json |
 | `geometry.inversionbox` | 512x512 | 1 | models/entity/materials/inversionbox.geo.json |
 | `geometry.inversionbox2` | 512x512 | 1 | models/entity/materials/inversionbox2.geo.json |
 | `geometry.inversionbox_big` | 512x512 | 1 | models/entity/materials/inversionbox_big.geo.json |
+| `geometry.inversionbox_med` | 512x512 | 1 | models/entity/materials/inversionbox_med.geo.json |
 | `geometry.megaphone` | 64x64 | 4 | models/entity/megaphone.geo.json |
 | `geometry.mob_model` | 64x64 | 31 | models/entity/mob_model.geo.json |
 | `geometry.mysterious_artifact` | 64x64 | 22 | models/entity/mysterious_artifact.geo.json |
@@ -240,6 +253,9 @@ Total: **357**
 | `geometry.orb` | 64x64 | 17 | models/entity/orb.geo.json |
 | `geometry.organs` | 64x64 | 8 | models/entity/organs.geo.json |
 | `geometry.particle_locator` | 64x64 | 2 | models/entity/particle_locator.geo.json |
+| `geometry.cutscene_air` | 128x128 | 4 | models/entity/particles/cutscene_air.geo.json |
+| `geometry.cutscene_impact` | 64x64 | 2 | models/entity/particles/cutscene_impact.geo.json |
+| `geometry.cutscene_impact2` | 64x64 | 2 | models/entity/particles/cutscene_impact2.geo.json |
 | `geometry.phone` | 16x16 | 9 | models/entity/phone.geo.json |
 | `geometry.principle_yaga` | 128x128 | 11 | models/entity/principle_yaga.geo.json |
 | `geometry.propmodel` | 64x64 | 13 | models/entity/propmodel.geo.json |
@@ -252,6 +268,7 @@ Total: **357**
 | `geometry.cursed_eye_drop` | 64x64 | 16 | models/entity/relics/cursed_eye_drop.geo.json |
 | `geometry.dread_bell` | 32x32 | 7 | models/entity/relics/dread_bell.geo.json |
 | `geometry.dread_bell_drop` | 32x32 | 2 | models/entity/relics/dread_bell_drop.geo.json |
+| `geometry.prison_realm` | 128x128 | 92 | models/entity/relics/prison_realm.geo.json |
 | `geometry.sukuna_finger` | 64x64 | 9 | models/entity/relics/sukuna_finger.geo.json |
 | `geometry.sukuna_finger_drop` | 64x64 | 3 | models/entity/relics/sukuna_finger_drop.geo.json |
 | `geometry.resonant_chamber` | 128x128 | 3 | models/entity/resonant_chamber.geo.json |
@@ -263,19 +280,20 @@ Total: **357**
 | `geometry.rock_wall` | 128x128 | 13 | models/entity/rock_wall.geo.json |
 | `geometry.agito` | 256x256 | 26 | models/entity/shikigami/block.geo.json |
 | `geometry.bull` | 128x128 | 25 | models/entity/shikigami/bull.geo.json |
-| `geometry.chimera_spine` | 1024x1024 | 26 | models/entity/shikigami/chimera_spine.geo.json |
+| `geometry.chimera_spine` | 1024x1024 | 25 | models/entity/shikigami/chimera_spine.geo.json |
 | `geometry.divine_wolf` | 128x128 | 25 | models/entity/shikigami/divine_wolf.geo.json |
 | `geometry.maxelephant` | 128x128 | 44 | models/entity/shikigami/elephant.geo.json |
 | `geometry.extermination_sword` | 256x256 | 7 | models/entity/shikigami/extermination_sword.geo.json |
 | `geometry.extermination_swordretracted` | 256x256 | 7 | models/entity/shikigami/extermination_swordretracted.geo.json |
 | `geometry.exterminationsword_drop` | 256x256 | 7 | models/entity/shikigami/exterminationsword_drop.geo.json |
+| `geometry.mahoraga_limb` | 256x256 | 3 | models/entity/shikigami/mahoraga_limb.geo.json |
 | `geometry.mahoraga_ritual1` | 128x128 | 205 | models/entity/shikigami/mahoraga_ritual1.geo.json |
 | `geometry.mahoraga_wheel` | 256x256 | 6 | models/entity/shikigami/mahoraga_wheel.geo.json |
 | `geometry.mahoraga_wheel1` | 256x256 | 6 | models/entity/shikigami/mahoraga_wheel1.geo.json |
 | `geometry.mahoraga_wheel2` | 256x256 | 7 | models/entity/shikigami/mahoraga_wheel2.geo.json |
 | `geometry.nue` | 64x64 | 23 | models/entity/shikigami/nue.geo.json |
 | `geometry.killer_bunny` | 64x32 | 9 | models/entity/shikigami/rabbit.geo.json |
-| `geometry.mahoraga` | 256x256 | 48 | models/entity/shikigami/rabbits.geo.json |
+| `geometry.mahoraga` | 256x256 | 51 | models/entity/shikigami/rabbits.geo.json |
 | `geometry.rounddeer` | 256x256 | 24 | models/entity/shikigami/rounddeer.geo.json |
 | `geometry.serpent` | 128x128 | 26 | models/entity/shikigami/serpent.json |
 | `geometry.shadowtoads` | 128x128 | 97 | models/entity/shikigami/shadowtoads.geo.json |
@@ -285,17 +303,20 @@ Total: **357**
 | `geometry.sixeyes` | 128x256 | 13 | models/entity/sixeyes.geo.json |
 | `geometry.sixeyes2` | 128x128 | 13 | models/entity/sixeyes2.geo.json |
 | `geometry.sixeyesb` | 128x256 | 13 | models/entity/sixeyesb.geo.json |
+| `geometry.slash_template` | 256x1859.1773 | 3 | models/entity/slash_template.json |
 | `geometry.soulking_katana` | 64x64 | 53 | models/entity/soulking_katana.geo.json |
 | `geometry.special_charm` | 32x32 | 6 | models/entity/special_charm.geo.json |
 | `geometry.special_charm2` | 32x32 | 6 | models/entity/special_charm2.geo.json |
 | `geometry.speech_tattoos` | 64x64 | 3 | models/entity/speech_tattoos.json |
+| `geometry.stone_rocks` | 32x16 | 14 | models/entity/stone_rocks.geo.json |
+| `geometry.storm_spear` | 128x128 | 26 | models/entity/storm_spear.geo.json |
 | `geometry.strange_vile` | 16x16 | 8 | models/entity/strange_vile.geo.json |
 | `geometry.strange_vile_drop` | 16x16 | 2 | models/entity/strange_vile_drop.geo.json |
 | `geometry.fuga_scythe` | 128x128 | 14 | models/entity/sukuna/fuga_scythe.geo.json |
 | `geometry.fuga_spear` | 32x32 | 7 | models/entity/sukuna/fuga_spear.json |
 | `geometry.heian_shrine` | 1024x1024 | 195 | models/entity/sukuna/heian_shrine.geo.json |
 | `geometry.heian_sukuna` | 64x64 | 62 | models/entity/sukuna/heian_sukuna.geo.json |
-| `geometry.hollow_basket` | 16x16 | 17 | models/entity/sukuna/hollow_basket.geo.json |
+| `geometry.hollow_basket` | 16x16 | 3 | models/entity/sukuna/hollow_basket.geo.json |
 | `geometry.malevolent_shrine` | 256x256 | 126 | models/entity/sukuna/malevolent_shrine.geo.json |
 | `geometry.sukuna_innate_domain` | 512x512 | 469 | models/entity/sukuna/sukuna_innate_domain.json |
 | `geometry.tablet` | 32x32 | 4 | models/entity/tablet.geo.json |
@@ -344,6 +365,7 @@ Total: **357**
 | `geometry.sharpened_cloud_drop` | 128x128 | 15 | models/entity/weapons/sharpened_cloud_drop.geo.json |
 | `geometry.sharpened_cloud_impaled` | 128x128 | 7 | models/entity/weapons/sharpened_cloud_impaled.geo.json |
 | `geometry.slaughter_demon` | 64x64 | 32 | models/entity/weapons/slaughter_demon.geo.json |
+| `geometry.slaughter_demon2` | 64x64 | 4 | models/entity/weapons/slaughter_demon2.geo.json |
 | `geometry.soul_sword` | 64x64 | 5 | models/entity/weapons/soul_sword.geo.json |
 | `geometry.soul_sword_back` | 64x64 | 6 | models/entity/weapons/soul_sword_back.geo.json |
 | `geometry.soul_sword_drop` | 64x64 | 21 | models/entity/weapons/soul_sword_drop.geo.json |
@@ -355,7 +377,8 @@ Total: **357**
 | `geometry.windhorn` | 64x64 | 1 | models/entity/windhorn.geo.json |
 | `geometry.woman_model` | 64x64 | 22 | models/entity/woman_model.geo.json |
 | `geometry.woman_model2` | 64x64 | 20 | models/entity/woman_model2.geo.json |
-| `geometry.yuji` | 128x128 | 8 | models/entity/yuji.geo.json |
+| `geometry.x_snip` | 256x1859.1773 | 13 | models/entity/x_snip.geo.json |
+| `geometry.yuji` | 128x128 | 53 | models/entity/yuji.geo.json |
 | `geometry.yuji_domain` | 4096x4096 | 2 | models/entity/yuji_domain.geo.json |
 | `geometry.yuji_domain_clashing` | 4096x4096 | 1 | models/entity/yuji_domain_clashing.geo.json |
 | `geometry.yuji_face` | 32x32 | 7 | models/entity/yuji_face.geo.json |

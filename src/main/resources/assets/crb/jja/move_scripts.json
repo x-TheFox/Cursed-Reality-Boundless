@@ -128,25 +128,25 @@
  "blackflash1": {
   "id": "crb:blackflash1",
   "start": 10,
-  "cues": 28,
+  "cues": 27,
   "key": "blackflashing"
  },
  "blackflash2": {
   "id": "crb:blackflash2",
   "start": 10,
-  "cues": 30,
+  "cues": 29,
   "key": "blackflashing"
  },
  "blackflash3": {
   "id": "crb:blackflash3",
   "start": 10,
-  "cues": 32,
+  "cues": 31,
   "key": "blackflashing"
  },
  "blackflash4": {
   "id": "crb:blackflash4",
   "start": 10,
-  "cues": 32,
+  "cues": 31,
   "key": "blackflashing"
  },
  "blackflash_finisher_gojo": {
@@ -164,13 +164,13 @@
  "boogie_woogie/boogie1": {
   "id": "crb:boogie_woogie/boogie1",
   "start": 9,
-  "cues": 5,
+  "cues": 7,
   "key": "move"
  },
  "boogie_woogie/boogie2": {
   "id": "crb:boogie_woogie/boogie2",
   "start": 9,
-  "cues": 5,
+  "cues": 7,
   "key": "move"
  },
  "boogie_woogie/boogie3": {
@@ -188,25 +188,25 @@
  "boogie_woogie/boogie_bc1": {
   "id": "crb:boogie_woogie/boogie_bc1",
   "start": 9,
-  "cues": 5,
+  "cues": 7,
   "key": "move"
  },
  "boogie_woogie/boogie_bc2": {
   "id": "crb:boogie_woogie/boogie_bc2",
   "start": 11,
-  "cues": 49,
+  "cues": 51,
   "key": "move"
  },
  "boogie_woogie/boogie_bc3": {
   "id": "crb:boogie_woogie/boogie_bc3",
   "start": 31,
-  "cues": 16,
+  "cues": 17,
   "key": "move"
  },
  "boogie_woogie/boogie_bc4": {
   "id": "crb:boogie_woogie/boogie_bc4",
   "start": 1001,
-  "cues": 76,
+  "cues": 77,
   "key": "move"
  },
  "boogie_woogie/combat1": {
@@ -236,7 +236,7 @@
  "boogie_woogie/plus_ultra": {
   "id": "crb:boogie_woogie/plus_ultra",
   "start": 10002,
-  "cues": 246,
+  "cues": 214,
   "key": "move"
  },
  "bosses/file/3beam": {
@@ -821,6 +821,12 @@
   "cues": 17,
   "key": "move"
  },
+ "burnt_leg": {
+  "id": "crb:burnt_leg",
+  "start": 3,
+  "cues": 1,
+  "key": "move"
+ },
  "cancel_attack": {
   "id": "crb:cancel_attack",
   "start": 2,
@@ -854,7 +860,7 @@
  "ce/rctself": {
   "id": "crb:ce/rctself",
   "start": 41,
-  "cues": 18,
+  "cues": 20,
   "key": "move"
  },
  "ce/simpledomain": {
@@ -866,7 +872,19 @@
  "dash": {
   "id": "crb:dash",
   "start": 12,
-  "cues": 32,
+  "cues": 29,
+  "key": "Dash"
+ },
+ "dash_clash": {
+  "id": "crb:dash_clash",
+  "start": 52,
+  "cues": 19,
+  "key": "cutscene"
+ },
+ "dash_roll": {
+  "id": "crb:dash_roll",
+  "start": 11,
+  "cues": 2,
   "key": "Dash"
  },
  "delusional/ab1": {
@@ -890,19 +908,19 @@
  "delusional/ab4": {
   "id": "crb:delusional/ab4",
   "start": 1001,
-  "cues": 81,
+  "cues": 79,
   "key": "move"
  },
  "delusional/ab5": {
   "id": "crb:delusional/ab5",
   "start": 985,
-  "cues": 43,
+  "cues": 54,
   "key": "move"
  },
  "delusional/delusional_cutscene": {
   "id": "crb:delusional/delusional_cutscene",
-  "start": 192,
-  "cues": 20,
+  "start": 204,
+  "cues": 16,
   "key": "move"
  },
  "duke_ab1": {
@@ -1064,7 +1082,7 @@
  "fighting/calamity_claws/left_right": {
   "id": "crb:fighting/calamity_claws/left_right",
   "start": 46,
-  "cues": 38,
+  "cues": 39,
   "key": "move"
  },
  "fighting/calamity_claws/palm_strike": {
@@ -1502,7 +1520,7 @@
  "fighting/sharpenedcloud/overwhelming_intensity": {
   "id": "crb:fighting/sharpenedcloud/overwhelming_intensity",
   "start": 1001,
-  "cues": 67,
+  "cues": 68,
   "key": "move"
  },
  "fighting/sharpenedcloud/puncture": {
@@ -1591,8 +1609,8 @@
  },
  "fighting/yuji/dive_kick": {
   "id": "crb:fighting/yuji/dive_kick",
-  "start": 4,
-  "cues": 27,
+  "start": 6,
+  "cues": 26,
   "key": "move"
  },
  "fighting/yuji/divergent_strike": {
@@ -1604,7 +1622,7 @@
  "fighting/yuji/fierce_barrage": {
   "id": "crb:fighting/yuji/fierce_barrage",
   "start": 51,
-  "cues": 49,
+  "cues": 71,
   "key": "move"
  },
  "fighting/yuji/manji_kick": {
@@ -1622,7 +1640,7 @@
  "fighting/yuji/triple_kick": {
   "id": "crb:fighting/yuji/triple_kick",
   "start": 101,
-  "cues": 27,
+  "cues": 38,
   "key": "move"
  },
  "flames/firepalm": {
@@ -1730,7 +1748,7 @@
  "flames/flames4d": {
   "id": "crb:flames/flames4d",
   "start": 141,
-  "cues": 119,
+  "cues": 118,
   "key": "move"
  },
  "flames/flames5": {
@@ -1820,7 +1838,7 @@
  "hr/deadly_strike": {
   "id": "crb:hr/deadly_strike",
   "start": 26,
-  "cues": 15,
+  "cues": 18,
   "key": "move"
  },
  "hr/dive_kick": {
@@ -1838,7 +1856,7 @@
  "hr/hr10": {
   "id": "crb:hr/hr10",
   "start": 66,
-  "cues": 32,
+  "cues": 43,
   "key": "move"
  },
  "hr/hr11": {
@@ -1856,7 +1874,7 @@
  "hr/hr2": {
   "id": "crb:hr/hr2",
   "start": 61,
-  "cues": 70,
+  "cues": 73,
   "key": "move"
  },
  "hr/hr3": {
@@ -1874,7 +1892,7 @@
  "hr/hr5": {
   "id": "crb:hr/hr5",
   "start": 66,
-  "cues": 19,
+  "cues": 22,
   "key": "move"
  },
  "hr/hr6": {
@@ -2054,7 +2072,7 @@
  "idle_transfig/instant_body/ab4": {
   "id": "crb:idle_transfig/instant_body/ab4",
   "start": 1001,
-  "cues": 61,
+  "cues": 62,
   "key": "move"
  },
  "idle_transfig/instant_body/ab5": {
@@ -2156,13 +2174,13 @@
  "judgeman/deadlysentencing": {
   "id": "crb:judgeman/deadlysentencing",
   "start": 91,
-  "cues": 158,
+  "cues": 155,
   "key": "domain"
  },
  "judgeman/deadlysentencing_start": {
   "id": "crb:judgeman/deadlysentencing_start",
   "start": 102,
-  "cues": 15,
+  "cues": 17,
   "key": "domainstart"
  },
  "judgeman/gavel1_ab1": {
@@ -2336,7 +2354,7 @@
  "kashimo/lightning1r": {
   "id": "crb:kashimo/lightning1r",
   "start": 21,
-  "cues": 21,
+  "cues": 34,
   "key": "move"
  },
  "kashimo/lightning2": {
@@ -2423,6 +2441,126 @@
   "cues": 5,
   "key": "move"
  },
+ "light/blinding_light": {
+  "id": "crb:light/blinding_light",
+  "start": 101,
+  "cues": 33,
+  "key": "move"
+ },
+ "light/celestial_downfall": {
+  "id": "crb:light/celestial_downfall",
+  "start": 1001,
+  "cues": 26,
+  "key": "move"
+ },
+ "light/darkness1": {
+  "id": "crb:light/darkness1",
+  "start": 61,
+  "cues": 19,
+  "key": "move"
+ },
+ "light/darkness2": {
+  "id": "crb:light/darkness2",
+  "start": 201,
+  "cues": 52,
+  "key": "move"
+ },
+ "light/divine_implosion": {
+  "id": "crb:light/divine_implosion",
+  "start": 26,
+  "cues": 20,
+  "key": "move"
+ },
+ "light/light1": {
+  "id": "crb:light/light1",
+  "start": 21,
+  "cues": 7,
+  "key": "move"
+ },
+ "light/light2": {
+  "id": "crb:light/light2",
+  "start": 26,
+  "cues": 35,
+  "key": "move"
+ },
+ "light/light3": {
+  "id": "crb:light/light3",
+  "start": 31,
+  "cues": 30,
+  "key": "move"
+ },
+ "light/light4": {
+  "id": "crb:light/light4",
+  "start": 1002,
+  "cues": 26,
+  "key": "move"
+ },
+ "light/light5": {
+  "id": "crb:light/light5",
+  "start": 51,
+  "cues": 9,
+  "key": "move"
+ },
+ "light/light6": {
+  "id": "crb:light/light6",
+  "start": 21,
+  "cues": 7,
+  "key": "move"
+ },
+ "light/light7": {
+  "id": "crb:light/light7",
+  "start": 21,
+  "cues": 5,
+  "key": "move"
+ },
+ "light/light8": {
+  "id": "crb:light/light8",
+  "start": 21,
+  "cues": 5,
+  "key": "move"
+ },
+ "light/light_domain": {
+  "id": "crb:light/light_domain",
+  "start": 22,
+  "cues": 24,
+  "key": "domain"
+ },
+ "light/light_domain_start": {
+  "id": "crb:light/light_domain_start",
+  "start": 1000,
+  "cues": 16,
+  "key": "domainstart"
+ },
+ "light/lightspeed1": {
+  "id": "crb:light/lightspeed1",
+  "start": 111,
+  "cues": 133,
+  "key": "move"
+ },
+ "light/lightspeed2": {
+  "id": "crb:light/lightspeed2",
+  "start": 101,
+  "cues": 28,
+  "key": "move"
+ },
+ "light/mahoraga_cutscene": {
+  "id": "crb:light/mahoraga_cutscene",
+  "start": 1001,
+  "cues": 79,
+  "key": "cutscene"
+ },
+ "light/phase2_cutscene": {
+  "id": "crb:light/phase2_cutscene",
+  "start": 1022,
+  "cues": 64,
+  "key": "cutscene"
+ },
+ "light/radiant_nyoibo": {
+  "id": "crb:light/radiant_nyoibo",
+  "start": 71,
+  "cues": 45,
+  "key": "move"
+ },
  "limitless/bluefists": {
   "id": "crb:limitless/bluefists",
   "start": 21,
@@ -2432,7 +2570,7 @@
  "limitless/fury_barrage": {
   "id": "crb:limitless/fury_barrage",
   "start": 121,
-  "cues": 28,
+  "cues": 44,
   "key": "move"
  },
  "limitless/gojo_domain": {
@@ -2451,6 +2589,12 @@
   "id": "crb:limitless/infinity_backhand",
   "start": 31,
   "cues": 21,
+  "key": "move"
+ },
+ "limitless/lawnmower": {
+  "id": "crb:limitless/lawnmower",
+  "start": 10001,
+  "cues": 98,
   "key": "move"
  },
  "limitless/levitate_purple": {
@@ -2516,7 +2660,7 @@
  "limitless/limitless3c": {
   "id": "crb:limitless/limitless3c",
   "start": 51,
-  "cues": 10,
+  "cues": 17,
   "key": "move"
  },
  "limitless/limitless3e": {
@@ -2564,7 +2708,7 @@
  "limitless/limitless5d": {
   "id": "crb:limitless/limitless5d",
   "start": 481,
-  "cues": 65,
+  "cues": 66,
   "key": "move"
  },
  "limitless/limitless6": {
@@ -2583,6 +2727,12 @@
   "id": "crb:limitless/limitless6b",
   "start": 101,
   "cues": 29,
+  "key": "move"
+ },
+ "limitless/limitless_barrage": {
+  "id": "crb:limitless/limitless_barrage",
+  "start": 1002,
+  "cues": 94,
   "key": "move"
  },
  "limitless/pointblank": {
@@ -2609,10 +2759,22 @@
   "cues": 12,
   "key": "move"
  },
+ "limitless/twister_counter": {
+  "id": "crb:limitless/twister_counter",
+  "start": 1001,
+  "cues": 70,
+  "key": "move"
+ },
+ "limitless/violation_palm": {
+  "id": "crb:limitless/violation_palm",
+  "start": 10001,
+  "cues": 72,
+  "key": "move"
+ },
  "lovetrain/brutal_barrage": {
   "id": "crb:lovetrain/brutal_barrage",
   "start": 81,
-  "cues": 25,
+  "cues": 21,
   "key": "move"
  },
  "lovetrain/devastating_blow": {
@@ -2624,13 +2786,13 @@
  "lovetrain/fever_combo": {
   "id": "crb:lovetrain/fever_combo",
   "start": 110,
-  "cues": 37,
+  "cues": 40,
   "key": "move"
  },
  "lovetrain/hakari_dance": {
   "id": "crb:lovetrain/hakari_dance",
-  "start": 431,
-  "cues": 64,
+  "start": 56,
+  "cues": 59,
   "key": "cutscene"
  },
  "lovetrain/idledeathgamble": {
@@ -2642,7 +2804,7 @@
  "lovetrain/idledeathgamble2": {
   "id": "crb:lovetrain/idledeathgamble2",
   "start": 441,
-  "cues": 126,
+  "cues": 130,
   "key": "domain"
  },
  "lovetrain/lovetrain1": {
@@ -2703,6 +2865,12 @@
   "id": "crb:lovetrain/lucky_fist",
   "start": 28,
   "cues": 37,
+  "key": "move"
+ },
+ "mahoraga_domain_break": {
+  "id": "crb:mahoraga_domain_break",
+  "start": 122,
+  "cues": 23,
   "key": "move"
  },
  "mobs/cursed_doll/dash_punch": {
@@ -2995,8 +3163,8 @@
  },
  "mobs/jogo": {
   "id": "crb:mobs/jogo",
-  "start": 2,
-  "cues": 0,
+  "start": 11,
+  "cues": 7,
   "key": "move"
  },
  "mobs/kashimo": {
@@ -3047,6 +3215,12 @@
   "cues": 0,
   "key": "move"
  },
+ "mobs/sorcerers/modulo_yuji/yuji": {
+  "id": "crb:mobs/sorcerers/modulo_yuji/yuji",
+  "start": 1001,
+  "cues": 0,
+  "key": "move"
+ },
  "mobs/sorcerers/student_gojo/blue_m1s": {
   "id": "crb:mobs/sorcerers/student_gojo/blue_m1s",
   "start": 4,
@@ -3079,7 +3253,7 @@
  },
  "mobs/sorcerers/todo/todo": {
   "id": "crb:mobs/sorcerers/todo/todo",
-  "start": 2,
+  "start": 1000,
   "cues": 0,
   "key": "move"
  },
@@ -3158,8 +3332,14 @@
  "shikigami/megumi_domain2": {
   "id": "crb:shikigami/megumi_domain2",
   "start": 461,
-  "cues": 28,
+  "cues": 29,
   "key": "domain"
+ },
+ "shikigami/shikigami/agito": {
+  "id": "crb:shikigami/shikigami/agito",
+  "start": 6,
+  "cues": 0,
+  "key": "move"
  },
  "shikigami/shikigami/agito/atk1": {
   "id": "crb:shikigami/shikigami/agito/atk1",
@@ -3229,8 +3409,8 @@
  },
  "shikigami/shikigami/mahoraga/barrage_windup": {
   "id": "crb:shikigami/shikigami/mahoraga/barrage_windup",
-  "start": 41,
-  "cues": 2,
+  "start": 1001,
+  "cues": 15,
   "key": "move"
  },
  "shikigami/shikigami/mahoraga/charge_punch": {
@@ -3290,13 +3470,49 @@
  "shikigami/shikigami/mahoraga/kick2": {
   "id": "crb:shikigami/shikigami/mahoraga/kick2",
   "start": 75,
-  "cues": 21,
+  "cues": 22,
   "key": "move"
  },
  "shikigami/shikigami/mahoraga/punch1": {
   "id": "crb:shikigami/shikigami/mahoraga/punch1",
   "start": 31,
   "cues": 3,
+  "key": "move"
+ },
+ "shikigami/shikigami/mahoraga/regen/large_regen1": {
+  "id": "crb:shikigami/shikigami/mahoraga/regen/large_regen1",
+  "start": 47,
+  "cues": 6,
+  "key": "move"
+ },
+ "shikigami/shikigami/mahoraga/regen/medium_regen1": {
+  "id": "crb:shikigami/shikigami/mahoraga/regen/medium_regen1",
+  "start": 23,
+  "cues": 5,
+  "key": "move"
+ },
+ "shikigami/shikigami/mahoraga/regen/medium_regen2": {
+  "id": "crb:shikigami/shikigami/mahoraga/regen/medium_regen2",
+  "start": 23,
+  "cues": 6,
+  "key": "move"
+ },
+ "shikigami/shikigami/mahoraga/regen/small_regen1": {
+  "id": "crb:shikigami/shikigami/mahoraga/regen/small_regen1",
+  "start": 14,
+  "cues": 4,
+  "key": "move"
+ },
+ "shikigami/shikigami/mahoraga/regen/small_regen2": {
+  "id": "crb:shikigami/shikigami/mahoraga/regen/small_regen2",
+  "start": 14,
+  "cues": 4,
+  "key": "move"
+ },
+ "shikigami/shikigami/mahoraga/regen/small_regen3": {
+  "id": "crb:shikigami/shikigami/mahoraga/regen/small_regen3",
+  "start": 14,
+  "cues": 4,
   "key": "move"
  },
  "shikigami/shikigami/mahoraga/rocktoss": {
@@ -3344,7 +3560,7 @@
  "shikigami/shikigami/mahoraga/tp_headslam": {
   "id": "crb:shikigami/shikigami/mahoraga/tp_headslam",
   "start": 28,
-  "cues": 7,
+  "cues": 11,
   "key": "move"
  },
  "shikigami/shikigami/mahoraga/water_burst": {
@@ -3373,14 +3589,14 @@
  },
  "shikigami/shikigami/mahoragaboss": {
   "id": "crb:shikigami/shikigami/mahoragaboss",
-  "start": 8,
-  "cues": 2,
+  "start": 2,
+  "cues": 13,
   "key": "move"
  },
  "shikigami/shikigami/mahoragatamed": {
   "id": "crb:shikigami/shikigami/mahoragatamed",
-  "start": 8,
-  "cues": 2,
+  "start": 2,
+  "cues": 4,
   "key": "move"
  },
  "shikigami/shikigami/maxelephant": {
@@ -3470,7 +3686,7 @@
  "shikigami/shikigami10_fight": {
   "id": "crb:shikigami/shikigami10_fight",
   "start": 706,
-  "cues": 26,
+  "cues": 56,
   "key": "move"
  },
  "shikigami/shikigami10b": {
@@ -3524,13 +3740,19 @@
  "shikigami/shikigami3": {
   "id": "crb:shikigami/shikigami3",
   "start": 40,
-  "cues": 11,
+  "cues": 19,
   "key": "move"
  },
  "shikigami/shikigami3_fight": {
   "id": "crb:shikigami/shikigami3_fight",
   "start": 40,
   "cues": 10,
+  "key": "move"
+ },
+ "shikigami/shikigami3b": {
+  "id": "crb:shikigami/shikigami3b",
+  "start": 40,
+  "cues": 11,
   "key": "move"
  },
  "shikigami/shikigami4": {
@@ -3716,7 +3938,7 @@
  "sukuna/attacks/basic_combat/demonic_blitz": {
   "id": "crb:sukuna/attacks/basic_combat/demonic_blitz",
   "start": 2001,
-  "cues": 115,
+  "cues": 116,
   "key": "move"
  },
  "sukuna/attacks/basic_combat/demonic_blows": {
@@ -3740,7 +3962,7 @@
  "sukuna/attacks/basic_combat/step": {
   "id": "crb:sukuna/attacks/basic_combat/step",
   "start": 51,
-  "cues": 21,
+  "cues": 36,
   "key": "move"
  },
  "sukuna/attacks/basic_combat/takedown": {
@@ -3782,13 +4004,13 @@
  "sukuna/attacks/cleaves/carving_combo": {
   "id": "crb:sukuna/attacks/cleaves/carving_combo",
   "start": 191,
-  "cues": 91,
+  "cues": 95,
   "key": "move"
  },
  "sukuna/attacks/cleaves/cleave": {
   "id": "crb:sukuna/attacks/cleaves/cleave",
   "start": 11,
-  "cues": 14,
+  "cues": 17,
   "key": "move"
  },
  "sukuna/attacks/cleaves/cleave_counter": {
@@ -3806,13 +4028,13 @@
  "sukuna/attacks/cleaves/maximum_output_charge": {
   "id": "crb:sukuna/attacks/cleaves/maximum_output_charge",
   "start": 5531,
-  "cues": 223,
+  "cues": 226,
   "key": "move"
  },
  "sukuna/attacks/cleaves/spiderweb": {
   "id": "crb:sukuna/attacks/cleaves/spiderweb",
   "start": 41,
-  "cues": 22,
+  "cues": 23,
   "key": "move"
  },
  "sukuna/attacks/dismantles/ab1": {
@@ -3896,7 +4118,7 @@
  "sukuna/attacks/domains/kitchen/cutscene": {
   "id": "crb:sukuna/attacks/domains/kitchen/cutscene",
   "start": 221,
-  "cues": 65,
+  "cues": 66,
   "key": "domain"
  },
  "sukuna/attacks/domains/kitchen/start": {
@@ -3914,7 +4136,7 @@
  "sukuna/attacks/domains/shrine/cutscene": {
   "id": "crb:sukuna/attacks/domains/shrine/cutscene",
   "start": 221,
-  "cues": 53,
+  "cues": 61,
   "key": "domain"
  },
  "sukuna/attacks/domains/shrine/start": {
@@ -3956,7 +4178,7 @@
  "sukuna/attacks/fuga/divine_flames": {
   "id": "crb:sukuna/attacks/fuga/divine_flames",
   "start": 7001,
-  "cues": 269,
+  "cues": 271,
   "key": "move"
  },
  "sukuna/attacks/worldslash/chant": {
@@ -3979,8 +4201,8 @@
  },
  "sukuna/attacks/worldslash/world_slash2": {
   "id": "crb:sukuna/attacks/worldslash/world_slash2",
-  "start": 982,
-  "cues": 156,
+  "start": 1001,
+  "cues": 157,
   "key": "move"
  },
  "sukuna/finger_eaten": {
@@ -4037,6 +4259,12 @@
   "cues": 13,
   "key": "sukunacutscene"
  },
+ "yuji/blood/blood5": {
+  "id": "crb:yuji/blood/blood5",
+  "start": 91,
+  "cues": 16,
+  "key": "move"
+ },
  "yuji/brutal_quake": {
   "id": "crb:yuji/brutal_quake",
   "start": 87,
@@ -4059,6 +4287,30 @@
   "id": "crb:yuji/final_flash",
   "start": 1002,
   "cues": 133,
+  "key": "move"
+ },
+ "yuji/modulo/fade_flash": {
+  "id": "crb:yuji/modulo/fade_flash",
+  "start": 1001,
+  "cues": 33,
+  "key": "move"
+ },
+ "yuji/modulo/rasen_cleave": {
+  "id": "crb:yuji/modulo/rasen_cleave",
+  "start": 1001,
+  "cues": 30,
+  "key": "move"
+ },
+ "yuji/modulo/soul_dismantle4": {
+  "id": "crb:yuji/modulo/soul_dismantle4",
+  "start": 72,
+  "cues": 57,
+  "key": "move"
+ },
+ "yuji/modulo/soul_dismantle5": {
+  "id": "crb:yuji/modulo/soul_dismantle5",
+  "start": 1001,
+  "cues": 54,
   "key": "move"
  },
  "yuji/soul_ab1": {

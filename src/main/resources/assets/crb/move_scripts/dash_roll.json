@@ -1,0 +1,1 @@
+{"source":"dash_roll","key":"Dash","start":11,"cues":[{"lo":10,"hi":10,"type":"sound","sound":"mob.enderdragon.flap","audience":"all","at":[{"rel":[0.0,0.0,0.0]}],"volume":0.33,"pitch":0.5,"cond":["tag=!infinitydash"]},{"lo":10,"hi":10,"type":"sound","sound":"random.whoosh","audience":"all","at":[{"rel":[0.0,0.0,0.0]}],"volume":0.33,"pitch":0.5,"cond":["tag=!infinitydash"]}]}

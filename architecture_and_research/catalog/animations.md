@@ -1,12 +1,13 @@
 # Animations
 
-Total: **1469**
+Total: **1677**
 
 | id | len (s) | loop | bones | sfx | pfx | file |
 |---|---|---|---|---|---|---|
 | `animation.front_vfx.test1` | 1 |  | 0 | 0 | 1 | animations/!front_vfx_locators.animation.json |
 | `animation.front_vfx.rapid_assault_dash1` | 1 |  | 0 | 0 | 1 | animations/!front_vfx_locators.animation.json |
 | `animation.front_vfx.rapid_assault_dash2` | 1 |  | 0 | 0 | 4 | animations/!front_vfx_locators.animation.json |
+| `animation.shadowgarden.idle` | 10 | True | 10 | 0 | 30 | animations/10shadows.animation.json |
 | `animation.rabbit_spawn` | 2 | True | 6 | 0 | 0 | animations/10shadows.animation.json |
 | `animation.dog_spawn` | 2 | True | 6 | 0 | 0 | animations/10shadows.animation.json |
 | `animation.nue_spawn` | 1 | True | 6 | 0 | 0 | animations/10shadows.animation.json |
@@ -24,6 +25,8 @@ Total: **1469**
 | `animation.chimera_domain2` | 10 | True | 7 | 2 | 0 | animations/10shadows.animation.json |
 | `animation.chimera_domain3` | 22.05 | True | 7 | 3 | 0 | animations/10shadows.animation.json |
 | `animation.chimera_domain_standby` | 0.2 | True | 7 | 0 | 0 | animations/10shadows.animation.json |
+| `animation.mahoraga_summon_air_falling` | 1 | True | 7 | 0 | 0 | animations/10shadows.animation.json |
+| `animation.mahoraga_summon_air_falling2` | 15 | True | 7 | 0 | 0 | animations/10shadows.animation.json |
 | `animation.absorption.ab1` | 1.75 | True | 5 | 0 | 40 | animations/absorption.animation.json |
 | `animation.absorption.ab2` | 1 | True | 5 | 0 | 0 | animations/absorption.animation.json |
 | `animation.absorption.ab2b` | 1 | True | 6 | 0 | 14 | animations/absorption.animation.json |
@@ -33,6 +36,16 @@ Total: **1469**
 | `animation.absorption.ab6` | 2.25 | True | 6 | 0 | 56 | animations/absorption.animation.json |
 | `animation.absorption.ab7` | 1.5 | True | 6 | 0 | 0 | animations/absorption.animation.json |
 | `animation.absorption.ab8` | 2.9417 | True | 8 | 0 | 13 | animations/absorption.animation.json |
+| `animation.cannonanimate.new` | 5 |  | 1 | 0 | 1 | animations/afterimagetemplate.animation.json |
+| `animation.afterimage.yuji_punch1` | 5 |  | 8 | 0 | 2 | animations/afterimagetemplate.animation.json |
+| `animation.afterimage.yuji_punch2` | 5 |  | 8 | 0 | 2 | animations/afterimagetemplate.animation.json |
+| `animation.afterimage.yuji_punch3` | 5 |  | 8 | 0 | 2 | animations/afterimagetemplate.animation.json |
+| `animation.afterimage.yuji_ab6_afterimage1` | 5 |  | 9 | 0 | 1 | animations/afterimagetemplate.animation.json |
+| `animation.afterimage.yuji_ab6_afterimage2` | 5 |  | 6 | 0 | 1 | animations/afterimagetemplate.animation.json |
+| `animation.afterimage.yuji_ab6_afterimage1b` | 5 |  | 6 | 0 | 1 | animations/afterimagetemplate.animation.json |
+| `animation.afterimage.yuji_ab6_afterimage_barrage` | 10 |  | 12 | 0 | 3 | animations/afterimagetemplate.animation.json |
+| `animation.aizoaizo` | 11.6667 | True | 4 | 0 | 0 | animations/aizoaizo.animation.json |
+| `animation.aizoaizo2` | 11.6667 | True | 4 | 0 | 0 | animations/aizoaizo.animation.json |
 | `animation.amberbeastfull.idle` | 0.29 | True | 4 | 0 | 21 | animations/amberbeast.animation.json |
 | `animation.amberbeastfull2.idle` | 0.29 | True | 3 | 0 | 21 | animations/amberbeast.animation.json |
 | `animation.amberbeast.idle` | 0.29 | True | 20 | 0 | 8 | animations/amberbeast.animation.json |
@@ -63,6 +76,7 @@ Total: **1469**
 | `animation.basic_attack4` | 0.875 | True | 6 | 0 | 1 | animations/basic_combat.animation.json |
 | `animation.braindamage` | 2 | True | 6 | 0 | 0 | animations/basic_combat.animation.json |
 | `animation.simple_domain_use` | 3.25 | True | 6 | 0 | 0 | animations/basic_combat.animation.json |
+| `animation.beam_orbit` | 30 |  | 2 | 0 | 0 | animations/beam_orbit.animation.json |
 | `animation.beru.invisible` | 0.5 | True | 2 | 0 | 0 | animations/beru.animation.json |
 | `animation.beru.idle` | 3.0417 | True | 25 | 0 | 0 | animations/beru.animation.json |
 | `animation.beru.idle_awaken` | 3.0417 | True | 45 | 0 | 0 | animations/beru.animation.json |
@@ -131,6 +145,26 @@ Total: **1469**
 | `animation.yuji_domain2` | 2.9583 | True | 6 | 0 | 0 | animations/black_fists.animation.json |
 | `animation.gojo_blackflash` | 21.54167 | True | 7 | 2 | 37 | animations/blackflashes.animation.json |
 | `animation.gojo_blackflash_hit` | 28 | True | 6 | 1 | 0 | animations/blackflashes.animation.json |
+| `animation.blood_orbs_idle3` | 15 | True | 3 | 0 | 31 | animations/blood_orbs.animation.json |
+| `animation.blood_orbs_idle2` | 15 | True | 2 | 0 | 31 | animations/blood_orbs.animation.json |
+| `animation.blood_orbs_idle1` | 15 | True | 1 | 0 | 31 | animations/blood_orbs.animation.json |
+| `animation.converge1` | 0.5 |  | 4 | 0 | 10 | animations/blood_orbs.animation.json |
+| `animation.converge2` | 0.5 |  | 4 | 0 | 10 | animations/blood_orbs.animation.json |
+| `animation.converge3` | 0.5 |  | 4 | 0 | 10 | animations/blood_orbs.animation.json |
+| `animation.converge4` | 0.5 |  | 2 | 0 | 0 | animations/blood_orbs.animation.json |
+| `animation.diluted_1` | 2 |  | 1 | 0 | 1 | animations/blood_orbs.animation.json |
+| `animation.diluted_2` | 2 |  | 1 | 0 | 1 | animations/blood_orbs.animation.json |
+| `animation.diluted_3` | 2 |  | 1 | 0 | 1 | animations/blood_orbs.animation.json |
+| `animation.diluted_all` | 2 |  | 3 | 0 | 1 | animations/blood_orbs.animation.json |
+| `animation.diluted_all1` | 2 |  | 2 | 0 | 1 | animations/blood_orbs.animation.json |
+| `animation.supernova_throw1` | 0.5 |  | 4 | 0 | 5 | animations/blood_orbs.animation.json |
+| `animation.supernova_throw2` | 0.5 |  | 4 | 0 | 5 | animations/blood_orbs.animation.json |
+| `animation.supernova_throw3` | 0.5 |  | 4 | 0 | 5 | animations/blood_orbs.animation.json |
+| `animation.supernova_counter` | 2 |  | 3 | 0 | 0 | animations/blood_orbs.animation.json |
+| `animation.supernova_vfx` | 0.0417 | True | 0 | 0 | 1 | animations/blood_orbs.animation.json |
+| `animation.piercing_blood` | 3.5 |  | 12 | 0 | 30 | animations/blood_orbs.animation.json |
+| `animation.piercing_blood_end` | 0.25 |  | 12 | 0 | 0 | animations/blood_orbs.animation.json |
+| `animation.blood_getsuga` | 0.2917 | True | 0 | 0 | 1 | animations/blood_projectiles.animation.json |
 | `animation.body_explode` | 2 | True | 25 | 0 | 0 | animations/body_explode.animation.json |
 | `animation.todo.attack1` | 1.0417 | False | 6 | 0 | 0 | animations/boogie_woogie.animation.json |
 | `animation.todo.attack2` | 1.0417 | False | 6 | 0 | 0 | animations/boogie_woogie.animation.json |
@@ -231,10 +265,52 @@ Total: **1469**
 | `animation.cursed_speech.domain` | 4 | True | 6 | 0 | 0 | animations/cursed_speech.animation.json |
 | `animation.cursed_speech.domain2` | 4 | True | 6 | 0 | 0 | animations/cursed_speech.animation.json |
 | `animation.cursed_speech.domain_hold` | 1 | True | 6 | 0 | 0 | animations/cursed_speech.animation.json |
-| `animation.divergent_enable` | 2 | True | 7 | 0 | 6 | animations/cursedenergy.animation.json |
+| `animation.divergent_enable` | 2.5 | True | 7 | 0 | 6 | animations/cursedenergy.animation.json |
 | `animation.rct_self` | 2 | True | 2 | 0 | 26 | animations/cursedenergy.animation.json |
+| `animation.rct_self_leg` | 2 | True | 6 | 0 | 26 | animations/cursedenergy.animation.json |
 | `animation.rct_obtain` | 10 | True | 7 | 1 | 0 | animations/cursedenergy.animation.json |
 | `animation.basket_enable` | 1 | True | 8 | 0 | 0 | animations/cursedenergy.animation.json |
+| `animation.dabura.idle` | 5 | True | 40 | 0 | 0 | animations/dabura.animation.json |
+| `animation.dabura.attack1` | 1 |  | 6 | 0 | 0 | animations/dabura.animation.json |
+| `animation.dabura.attack2` | 1 |  | 6 | 0 | 0 | animations/dabura.animation.json |
+| `animation.dabura.attack3` | 1 |  | 7 | 0 | 4 | animations/dabura.animation.json |
+| `animation.dabura.attack4` | 1 |  | 7 | 0 | 4 | animations/dabura.animation.json |
+| `animation.dabura.attack5` | 1.25 |  | 7 | 0 | 16 | animations/dabura.animation.json |
+| `animation.light_nyoibo` | 3.5208 |  | 9 | 0 | 38 | animations/dabura.animation.json |
+| `animation.blinding_light` | 1.75 |  | 7 | 0 | 15 | animations/dabura.animation.json |
+| `animation.blinding_light2` | 0.75 |  | 7 | 0 | 0 | animations/dabura.animation.json |
+| `animation.divine_implosion` | 1.25 |  | 7 | 0 | 19 | animations/dabura.animation.json |
+| `animation.dabura.light1` | 1.0833 |  | 3 | 0 | 14 | animations/dabura.animation.json |
+| `animation.dabura.light1b` | 1.0833 |  | 3 | 0 | 14 | animations/dabura.animation.json |
+| `animation.dabura.light2` | 1.2083 |  | 14 | 0 | 50 | animations/dabura.animation.json |
+| `animation.dabura.light3` | 1.5208 |  | 6 | 0 | 0 | animations/dabura.animation.json |
+| `animation.dabura.light3b` | 3.4083 |  | 14 | 0 | 185 | animations/dabura.animation.json |
+| `animation.dabura.light4` | 5 |  | 7 | 0 | 125 | animations/dabura.animation.json |
+| `animation.dabura.light5` | 2.5 |  | 6 | 0 | 0 | animations/dabura.animation.json |
+| `animation.dabura.light7` | 1.5 |  | 3 | 0 | 0 | animations/dabura.animation.json |
+| `animation.dabura.light_comb4` | 1 | True | 6 | 0 | 0 | animations/dabura.animation.json |
+| `animation.dabura.light_comb4b` | 2.6667 | True | 9 | 0 | 36 | animations/dabura.animation.json |
+| `animation.dabura.barraging_down` | 1.1667 | True | 48 | 0 | 29 | animations/dabura.animation.json |
+| `animation.dabura.idle2` | 5 | True | 46 | 0 | 0 | animations/dabura.animation.json |
+| `animation.dabura.phase2a` | 11 |  | 7 | 0 | 0 | animations/dabura.animation.json |
+| `animation.dabura.phase2b` | 10 |  | 7 | 0 | 0 | animations/dabura.animation.json |
+| `animation.dabura.phase2c` | 10 |  | 8 | 0 | 1 | animations/dabura.animation.json |
+| `animation.dabura.lightspeed_charge` | 5.5 |  | 6 | 0 | 68 | animations/dabura.animation.json |
+| `animation.dabura.lightspeed_punch` | 5.5 |  | 6 | 0 | 68 | animations/dabura.animation.json |
+| `animation.dabura.lightspeed_kickoff1` | 30.0208 |  | 6 | 0 | 2 | animations/dabura.animation.json |
+| `animation.dabura.lightspeed_repeating` | 3 |  | 6 | 0 | 0 | animations/dabura.animation.json |
+| `animation.dabura.lightspeed_kick1` | 8.5208 |  | 6 | 0 | 47 | animations/dabura.animation.json |
+| `animation.dabura.lightspeed_kick2b` | 4.0417 |  | 6 | 0 | 3 | animations/dabura.animation.json |
+| `animation.dabura.lightspeed_kick2` | 8.5208 |  | 6 | 0 | 0 | animations/dabura.animation.json |
+| `animation.dabura.lightspeed_kick3` | 8.5208 |  | 6 | 0 | 0 | animations/dabura.animation.json |
+| `animation.dabura.darkness1` | 3.7917 |  | 6 | 0 | 61 | animations/dabura.animation.json |
+| `animation.seeking_dark` | 0.0208 |  | 0 | 0 | 2 | animations/dabura.animation.json |
+| `animation.dabura.darkness2` | 10 |  | 8 | 0 | 108 | animations/dabura.animation.json |
+| `animation.dabura.domain` | 5 |  | 7 | 0 | 15 | animations/dabura.animation.json |
+| `animation.dabura.domain_idle` | 5 |  | 7 | 0 | 0 | animations/dabura.animation.json |
+| `animation.yin_yang_start` | 2.25 |  | 3 | 0 | 25 | animations/dabura.animation.json |
+| `animation.dabura.domain_idle2` | 1 |  | 7 | 0 | 0 | animations/dabura.animation.json |
+| `animation.dabura.domain_kill` | 2 |  | 5 | 0 | 0 | animations/dabura.animation.json |
 | `animation.deadly_sentencing` | 6 |  | 5 | 1 | 0 | animations/deadly_sentencing.animation.json |
 | `animation.delusional_cutscene` | 10 | True | 8 | 0 | 1 | animations/delusional.animation.json |
 | `animation.delusional_cutscene2` | 7.5 | True | 6 | 0 | 0 | animations/delusional.animation.json |
@@ -278,7 +354,7 @@ Total: **1469**
 | `animation.flames.ab2` | 1.85 | True | 5 | 0 | 27 | animations/disaster_flames.animation.json |
 | `animation.flames.ab3` | 3.25 | True | 5 | 0 | 27 | animations/disaster_flames.animation.json |
 | `animation.flames.ab3b` | 0.0833 | True | 2 | 0 | 2 | animations/disaster_flames.animation.json |
-| `animation.flames.ab4` | 3.25 | True | 6 | 0 | 29 | animations/disaster_flames.animation.json |
+| `animation.flames.ab4` | 3.25 | True | 7 | 0 | 29 | animations/disaster_flames.animation.json |
 | `animation.flames.ab5` | 2.7917 | True | 6 | 0 | 12 | animations/disaster_flames.animation.json |
 | `animation.flames.ab5b` | 0.25 | True | 6 | 0 | 4 | animations/disaster_flames.animation.json |
 | `animation.flames.ab5b2` | 1 | True | 6 | 0 | 1 | animations/disaster_flames.animation.json |
@@ -318,12 +394,13 @@ Total: **1469**
 | `animation.molten_crusher` | 2.5208 | True | 6 | 0 | 0 | animations/disaster_flames.animation.json |
 | `animation.sun_bomb` | 4.0208 | True | 7 | 0 | 133 | animations/disaster_flames.animation.json |
 | `animation.crimson_sun` | 2.25 | True | 7 | 0 | 0 | animations/disaster_flames.animation.json |
-| `animation.crimson_sun2` | 8.7917 | True | 7 | 0 | 18 | animations/disaster_flames.animation.json |
+| `animation.crimson_sun2` | 8.7917 | True | 8 | 0 | 18 | animations/disaster_flames.animation.json |
 | `animation.crimson_sun_stun` | 10.25 | True | 7 | 0 | 0 | animations/disaster_flames.animation.json |
-| `animation.maximum_meteor` | 16 | True | 7 | 3 | 0 | animations/disaster_flames.animation.json |
-| `animation.jogo_domain` | 3.5 | True | 7 | 0 | 0 | animations/disaster_flames.animation.json |
-| `animation.jogo_domain_hold` | 0.5 | True | 6 | 0 | 0 | animations/disaster_flames.animation.json |
-| `animation.jogo_domain2` | 10 | True | 6 | 1 | 0 | animations/disaster_flames.animation.json |
+| `animation.maximum_meteor` | 16 | True | 8 | 3 | 0 | animations/disaster_flames.animation.json |
+| `animation.jogo_domain` | 3.5 | True | 8 | 0 | 0 | animations/disaster_flames.animation.json |
+| `animation.jogo_domain_hold` | 0.5 | True | 7 | 0 | 0 | animations/disaster_flames.animation.json |
+| `animation.jogo_domain2` | 10 | True | 7 | 1 | 0 | animations/disaster_flames.animation.json |
+| `animation.volcanic_flick` | 0.8 | True | 3 | 0 | 0 | animations/disaster_flames_twin_geysers.animation.json |
 | `animation.dismantle_test2` | 0.0417 | True | 0 | 0 | 1 | animations/dismantle_test.animation.json |
 | `animation.yuji_domain_clashing` | 0.0833 | True | 1 | 0 | 3 | animations/domain_stuff/clashing_animations.animation.json |
 | `animation.speech_clashing` | 0.25 | True | 0 | 0 | 7 | animations/domain_stuff/clashing_animations.animation.json |
@@ -346,8 +423,8 @@ Total: **1469**
 | `animation.conflict_essence.idle` | 0.5 | True | 4 | 0 | 0 | animations/essenceofconflict.animation.json |
 | `animation.executioners_sword.idle` | 1.2917 | True | 7 | 0 | 32 | animations/executioners_sword.animation.json |
 | `animation.fat_sukuna.anim` | 20.04167 | True | 6 | 1 | 0 | animations/fat_sukuna.animation.json |
-| `animation.finger_bearer.hit1` | 0.10417 | True | 3 | 0 | 1 | animations/finger_bearer.animation.json |
-| `animation.finger_bearer.hit2` | 0.10417 | True | 2 | 0 | 1 | animations/finger_bearer.animation.json |
+| `animation.finger_bearer.hit1` | 0.2083 | True | 5 | 0 | 1 | animations/finger_bearer.animation.json |
+| `animation.finger_bearer.hit2` | 0.2083 | True | 5 | 0 | 1 | animations/finger_bearer.animation.json |
 | `animation.finger_bearer.palm_blast1` | 1.54167 | True | 4 | 0 | 7 | animations/finger_bearer.animation.json |
 | `animation.finger_bearer.shockwave` | 1.54167 | True | 6 | 0 | 0 | animations/finger_bearer.animation.json |
 | `animation.finger_bearer.arrow` | 2.5 | True | 6 | 0 | 49 | animations/finger_bearer.animation.json |
@@ -366,6 +443,7 @@ Total: **1469**
 | `animation.finger_bearer.tp_punch` | 1.63333 | True | 6 | 0 | 0 | animations/finger_bearer.animation.json |
 | `animation.finger_bearer.mugetsu` | 1.51667 | True | 6 | 0 | 0 | animations/finger_bearer.animation.json |
 | `animation.flyhead` | 0.5 | True | 5 | 0 | 0 | animations/flyhead1.animation.json |
+| `animation.galaxy_tube.new` | 3 | True | 1 | 0 | 0 | animations/galaxy_tube.animation.json |
 | `animation.gavel.medium` | 0.0833 | True | 2 | 0 | 0 | animations/gavel.animation.json |
 | `animation.gavel_throw.idle` | 0.25 | True | 1 | 0 | 0 | animations/gavel.animation.json |
 | `animation.geyser.floor` | 0.6667 |  | 1 | 0 | 0 | animations/geyser.animation.json |
@@ -434,6 +512,7 @@ Total: **1469**
 | `animation.hidden_inventory_attack` | 5.75 | True | 7 | 0 | 0 | animations/hidden_inventory_cutscenes.animation.json |
 | `animation.hidden_inventory_dodge` | 3.5 | True | 6 | 0 | 0 | animations/hidden_inventory_cutscenes.animation.json |
 | `animation.honored_one_scene` | 63.9583 | True | 6 | 1 | 37 | animations/hidden_inventory_cutscenes.animation.json |
+| `animation.impact_spin.spin` | 1 | True | 1 | 0 | 0 | animations/impact_spin.animation.json |
 | `animation.instant_body.idle` | 3 | True | 34 | 0 | 0 | animations/instant_body.animation.json |
 | `animation.instant_body.sprint` | 3.0417 | True | 35 | 0 | 0 | animations/instant_body.animation.json |
 | `animation.instant_body.walk` | 1.9792 | True | 33 | 0 | 0 | animations/instant_body.animation.json |
@@ -465,9 +544,12 @@ Total: **1469**
 | `animation.instant_body.ab6b_mahito3` | 7.4271 |  | 6 | 1 | 30 | animations/instant_body.animation.json |
 | `animation.instant_body.ab6b_victim3` | 7.2396 |  | 6 | 0 | 0 | animations/instant_body.animation.json |
 | `animation.instant_body_formation.idle` | 3 |  | 41 | 0 | 0 | animations/instant_body_formation.animation.json |
+| `animation.inverse_crossing_clash` | 100 | True | 39 | 0 | 103 | animations/inverse_crossing.animation.json |
+| `animation.inverse_crossing` | 100 | True | 6 | 0 | 19 | animations/inverse_crossing.animation.json |
 | `animation.invisible` | 0.25 | True | 2 | 0 | 0 | animations/invisible.animation.json |
 | `animation.iron_mountain.form` | 7.0417 | True | 15 | 0 | 22 | animations/iron_mountain.animation.json |
 | `animation.iron_mountain.ambience` | 7 | True | 0 | 0 | 13 | animations/iron_mountain.animation.json |
+| `animation.itadori_yuuuji` | 4 | True | 6 | 0 | 0 | animations/itadori_yuuuji.animation.json |
 | `animation.gavel1.idle` | 0.125 | True | 2 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.gavel1.ab1` | 0.9375 | True | 8 | 0 | 1 | animations/judgeman.animation.json |
 | `animation.gavel1.ab2` | 1.25 | True | 5 | 0 | 0 | animations/judgeman.animation.json |
@@ -476,10 +558,10 @@ Total: **1469**
 | `animation.gavel1.ab4` | 5.25 | True | 8 | 0 | 2 | animations/judgeman.animation.json |
 | `animation.gavel1.ab4b` | 4.75 | True | 8 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.gavel1.ab5` | 0.5 | True | 8 | 0 | 0 | animations/judgeman.animation.json |
-| `animation.gavel1.attack1` | 0.625 | True | 7 | 0 | 1 | animations/judgeman.animation.json |
-| `animation.gavel1.attack2` | 0.625 | True | 7 | 0 | 1 | animations/judgeman.animation.json |
-| `animation.gavel1.attack3` | 0.6667 | True | 7 | 0 | 1 | animations/judgeman.animation.json |
-| `animation.gavel1.attack4` | 0.6667 | True | 7 | 0 | 1 | animations/judgeman.animation.json |
+| `animation.gavel1.attack1` | 1 | True | 7 | 0 | 1 | animations/judgeman.animation.json |
+| `animation.gavel1.attack2` | 1.0417 | True | 7 | 0 | 1 | animations/judgeman.animation.json |
+| `animation.gavel1.attack3` | 1 | True | 7 | 0 | 1 | animations/judgeman.animation.json |
+| `animation.gavel1.attack4` | 1 | True | 7 | 0 | 1 | animations/judgeman.animation.json |
 | `animation.gavel1.attack5` | 1.25 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.gavel2.idle` | 0.125 | True | 2 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.gavel2.ab1` | 1.0833 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
@@ -487,20 +569,20 @@ Total: **1469**
 | `animation.gavel2.ab3` | 2.5208 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.gavel2.ab4` | 5 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.gavel2.ab4b` | 3.7708 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
-| `animation.gavel2.attack1` | 0.75 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
-| `animation.gavel2.attack2` | 0.75 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
-| `animation.gavel2.attack3` | 0.625 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
-| `animation.gavel2.attack4` | 0.625 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
+| `animation.gavel2.attack1` | 1 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
+| `animation.gavel2.attack2` | 1 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
+| `animation.gavel2.attack3` | 1 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
+| `animation.gavel2.attack4` | 1 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.gavel2.attack5` | 1.1583 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.gavel3.idle` | 0.125 | True | 2 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.gavel3.ab1` | 2.3333 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.gavel3.ab2` | 2.2083 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.gavel3.ab3` | 2 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.gavel3.ab4` | 4 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
-| `animation.gavel3.attack1` | 1.375 | True | 7 | 0 | 1 | animations/judgeman.animation.json |
-| `animation.gavel3.attack2` | 1.375 | True | 7 | 0 | 1 | animations/judgeman.animation.json |
-| `animation.gavel3.attack3` | 1 | True | 7 | 0 | 1 | animations/judgeman.animation.json |
-| `animation.gavel3.attack4` | 2 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
+| `animation.gavel3.attack1` | 2 | True | 7 | 0 | 1 | animations/judgeman.animation.json |
+| `animation.gavel3.attack2` | 2 | True | 7 | 0 | 1 | animations/judgeman.animation.json |
+| `animation.gavel3.attack3` | 2 | True | 7 | 0 | 1 | animations/judgeman.animation.json |
+| `animation.gavel3.attack4` | 2.25 | True | 7 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.objection` | 0.75 | True | 6 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.objection2` | 0.7583 | True | 6 | 0 | 4 | animations/judgeman.animation.json |
 | `animation.confisgate` | 1.75 | True | 6 | 0 | 10 | animations/judgeman.animation.json |
@@ -508,7 +590,7 @@ Total: **1469**
 | `animation.judgement` | 1.9583 | True | 6 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.judgeman.domain` | 2 | True | 6 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.judgeman.domain_hold` | 0.25 | True | 6 | 0 | 0 | animations/judgeman.animation.json |
-| `animation.judgeman.domain2` | 12.0417 | True | 6 | 0 | 0 | animations/judgeman.animation.json |
+| `animation.judgeman.domain2` | 12.0417 | True | 6 | 3 | 0 | animations/judgeman.animation.json |
 | `animation.judge_evidence` | 6.0417 | True | 6 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.judge_evidence2` | 6.0417 | True | 6 | 0 | 0 | animations/judgeman.animation.json |
 | `animation.judge_ending1` | 6 | True | 6 | 0 | 0 | animations/judgeman.animation.json |
@@ -586,6 +668,10 @@ Total: **1469**
 | `animation.leech_curse.idle` | 2 | True | 3 | 0 | 0 | animations/leech_curse.animation.json |
 | `animation.leech_curse.move` | 0.75 | True | 5 | 0 | 0 | animations/leech_curse.animation.json |
 | `animation.leech_curse.move2` | 1.5 | True | 5 | 0 | 0 | animations/leech_curse.animation.json |
+| `animation.light_cutscene1` | 12.6875 |  | 7 | 0 | 74 | animations/light_beam_clash_animations.json |
+| `animation.lightbeams.web` | 20 |  | 82 | 0 | 30 | animations/lightbeams.geo.animation.json |
+| `animation.light_pole.idle` | 0.0833 | True | 1 | 0 | 0 | animations/lightbeams.geo.animation.json |
+| `animation.light_stacked` | 20 |  | 63 | 0 | 0 | animations/lightbeams.geo.animation.json |
 | `animation.jfk` | 3.75 |  | 6 | 1 | 0 | animations/limitless.animation.json |
 | `animation.shootup` | 5 | True | 7 | 1 | 59 | animations/limitless.animation.json |
 | `animation.spatial_blitz` | 1 |  | 2 | 0 | 0 | animations/limitless.animation.json |
@@ -617,7 +703,7 @@ Total: **1469**
 | `animation.stunned2` | 0.5 |  | 8 | 0 | 0 | animations/limitless.animation.json |
 | `animation.stunned3` | 0.5 |  | 8 | 0 | 0 | animations/limitless.animation.json |
 | `animation.infinity_backhand` | 1.475 |  | 7 | 0 | 0 | animations/limitless.animation.json |
-| `animation.shockwave_punch` | 1 |  | 7 | 0 | 0 | animations/limitless.animation.json |
+| `animation.shockwave_punch` | 1 |  | 7 | 0 | 3 | animations/limitless.animation.json |
 | `animation.fury_barrage` | 6.125 |  | 8 | 0 | 4 | animations/limitless.animation.json |
 | `animation.limitless_attack1` | 1.05 |  | 8 | 0 | 1 | animations/limitless.animation.json |
 | `animation.limitless_attack2` | 0.8 |  | 8 | 0 | 1 | animations/limitless.animation.json |
@@ -652,6 +738,33 @@ Total: **1469**
 | `animation.pointblank` | 1.075 |  | 8 | 0 | 0 | animations/limitless.animation.json |
 | `animation.blue_infuse` | 1.075 |  | 8 | 0 | 0 | animations/limitless.animation.json |
 | `animation.bluefist.idle` | 0.5 | True | 0 | 0 | 7 | animations/limitless.animation.json |
+| `animation.limitless_m_attack1` | 1.25 |  | 6 | 0 | 1 | animations/limitless.animation.json |
+| `animation.limitless_m_attack2` | 1.25 |  | 7 | 0 | 1 | animations/limitless.animation.json |
+| `animation.limitless_m_attack3` | 1.25 |  | 7 | 0 | 1 | animations/limitless.animation.json |
+| `animation.limitless_m_attack4` | 1.25 |  | 6 | 0 | 1 | animations/limitless.animation.json |
+| `animation.limitless_m_attack5` | 1.25 |  | 7 | 0 | 1 | animations/limitless.animation.json |
+| `animation.limitless_m_attack6` | 1 |  | 7 | 0 | 4 | animations/limitless.animation.json |
+| `animation.gojo_ms1` | 0.5 |  | 6 | 0 | 0 | animations/limitless.animation.json |
+| `animation.gojo_ms1b` | 3.7 |  | 7 | 0 | 17 | animations/limitless.animation.json |
+| `animation.gojo_ms1_hit` | 3.7 |  | 6 | 0 | 0 | animations/limitless.animation.json |
+| `animation.gojo_ms1b_finisher` | 3.7 |  | 6 | 0 | 0 | animations/limitless.animation.json |
+| `animation.gojo_ms1b_finisher2` | 3.76 |  | 6 | 2 | 142 | animations/limitless.animation.json |
+| `animation.gojo_ms2` | 0.75 |  | 6 | 0 | 0 | animations/limitless.animation.json |
+| `animation.gojo_ms2b` | 3.5 |  | 7 | 0 | 9 | animations/limitless.animation.json |
+| `animation.gojo_ms2_hit` | 3.1 |  | 6 | 0 | 0 | animations/limitless.animation.json |
+| `animation.gojo_ms3` | 1.25 |  | 6 | 0 | 1 | animations/limitless.animation.json |
+| `animation.gojo_ms3b1` | 2.8125 |  | 6 | 0 | 25 | animations/limitless.animation.json |
+| `animation.gojo_ms3_hit1` | 0.15 | True | 6 | 0 | 0 | animations/limitless.animation.json |
+| `animation.gojo_ms3b2` | 2.25 |  | 7 | 0 | 6 | animations/limitless.animation.json |
+| `animation.gojo_ms3_hit2` | 2.5 |  | 6 | 0 | 0 | animations/limitless.animation.json |
+| `animation.gojo_ms3b3` | 2.0208 |  | 7 | 0 | 13 | animations/limitless.animation.json |
+| `animation.gojo_ms3b3_tp` | 0.5 |  | 6 | 0 | 0 | animations/limitless.animation.json |
+| `animation.gojo_ms3_hit3` | 3 |  | 6 | 0 | 0 | animations/limitless.animation.json |
+| `animation.gojo_ms3_throw1` | 2.75 |  | 13 | 0 | 6 | animations/limitless.animation.json |
+| `animation.gojo_ms3_throw2` | 2.75 |  | 6 | 0 | 0 | animations/limitless.animation.json |
+| `animation.gojo_ms4` | 0.75 |  | 6 | 0 | 0 | animations/limitless.animation.json |
+| `animation.gojo_ms4b` | 6.275 |  | 7 | 0 | 63 | animations/limitless.animation.json |
+| `animation.gojo_ms4_hit` | 6.275 |  | 6 | 0 | 0 | animations/limitless.animation.json |
 | `animation.lizard_curse.idle` | 2.0833 | True | 14 | 0 | 0 | animations/lizard_curse.animation.json |
 | `animation.lizard_curse.move` | 0.5417 | True | 21 | 0 | 0 | animations/lizard_curse.animation.json |
 | `animation.lizard_curse.move2` | 1.5 | True | 21 | 0 | 0 | animations/lizard_curse.animation.json |
@@ -659,7 +772,7 @@ Total: **1469**
 | `animation.longshroom_curse.move2` | 1.25 | True | 14 | 0 | 0 | animations/longroom_curse.animation.json |
 | `animation.longshroom_curse.idle` | 1.5 | True | 10 | 0 | 0 | animations/longroom_curse.animation.json |
 | `animation.cargo.idle` | 12.29167 | True | 1 | 0 | 0 | animations/lovetrain/cargo.animation.json |
-| `animation.deathgamble.idle` | 0.08333 | True | 19 | 0 | 1 | animations/lovetrain/deathgamble.animation.json |
+| `animation.deathgamble.idle` | 0.0833 | True | 19 | 0 | 1 | animations/lovetrain/deathgamble.animation.json |
 | `animation.shutter_doors.appear1` | 2 | True | 2 | 0 | 1 | animations/lovetrain/shutter_doors.animation.json |
 | `animation.shutter_doors.appear2` | 4.5 | True | 2 | 0 | 1 | animations/lovetrain/shutter_doors.animation.json |
 | `animation.shutter_doors.appear_close` | 2.45833 | True | 2 | 0 | 0 | animations/lovetrain/shutter_doors.animation.json |
@@ -674,9 +787,10 @@ Total: **1469**
 | `animation.hakari_attack1` | 0.75 | True | 6 | 0 | 1 | animations/lovetrain.animation.json |
 | `animation.hakari_attack2` | 0.75 | True | 6 | 0 | 1 | animations/lovetrain.animation.json |
 | `animation.hakari_attack3` | 0.75 | True | 6 | 0 | 1 | animations/lovetrain.animation.json |
-| `animation.hakari_attack4` | 0.75 | True | 6 | 0 | 1 | animations/lovetrain.animation.json |
-| `animation.hakari_attack5` | 1.29167 | True | 6 | 0 | 1 | animations/lovetrain.animation.json |
+| `animation.hakari_attack4` | 0.6667 | True | 6 | 0 | 1 | animations/lovetrain.animation.json |
+| `animation.hakari_attack5` | 1.2917 | True | 6 | 0 | 1 | animations/lovetrain.animation.json |
 | `animation.big_pachinko` | 5.16667 | True | 1 | 0 | 0 | animations/lovetrain.animation.json |
+| `animation.big_pachinko2` | 5.1667 | True | 1 | 0 | 0 | animations/lovetrain.animation.json |
 | `animation.lovetrain.shutter_doors1` | 1.29167 | True | 5 | 0 | 0 | animations/lovetrain.animation.json |
 | `animation.lovetrain.shutter_doors2` | 1.29167 | True | 5 | 0 | 0 | animations/lovetrain.animation.json |
 | `animation.lovetrain.pachinko_strike` | 2 | True | 6 | 0 | 1 | animations/lovetrain.animation.json |
@@ -690,13 +804,13 @@ Total: **1469**
 | `animation.slot_slam3` | 4.5 | True | 6 | 1 | 0 | animations/lovetrain.animation.json |
 | `animation.slot_slam4` | 4.5 | True | 6 | 1 | 0 | animations/lovetrain.animation.json |
 | `animation.slot_slam5` | 5 | True | 6 | 1 | 0 | animations/lovetrain.animation.json |
-| `animation.brutal_barrage` | 4.02083 | True | 5 | 0 | 65 | animations/lovetrain.animation.json |
+| `animation.brutal_barrage` | 4.0208 | True | 5 | 0 | 65 | animations/lovetrain.animation.json |
 | `animation.mahito.dying` | 2 | True | 6 | 0 | 0 | animations/mahito.animation.json |
-| `animation.mahito.blades_idle` | 2 | True | 8 | 0 | 0 | animations/mahito.animation.json |
-| `animation.mahito.blades_sprint` | 0.3333 | True | 13 | 0 | 0 | animations/mahito.animation.json |
-| `animation.mahito.heavy_idle` | 2.5 | True | 4 | 0 | 0 | animations/mahito.animation.json |
-| `animation.mahito.heavy_walk` | 1.2 | True | 4 | 0 | 0 | animations/mahito.animation.json |
-| `animation.mahito.heavy_sprint` | 0.4 | True | 4 | 0 | 0 | animations/mahito.animation.json |
+| `animation.mahito.blades_idle` | 2 | True | 9 | 0 | 0 | animations/mahito.animation.json |
+| `animation.mahito.blades_sprint` | 0.3333 | True | 14 | 0 | 0 | animations/mahito.animation.json |
+| `animation.mahito.heavy_idle` | 2.5 | True | 5 | 0 | 0 | animations/mahito.animation.json |
+| `animation.mahito.heavy_walk` | 1.2 | True | 5 | 0 | 0 | animations/mahito.animation.json |
+| `animation.mahito.heavy_sprint` | 0.4 | True | 5 | 0 | 0 | animations/mahito.animation.json |
 | `animation.mahito.attack1` | 1.2 |  | 9 | 0 | 0 | animations/mahito.animation.json |
 | `animation.mahito.attack2` | 1.2 |  | 11 | 0 | 0 | animations/mahito.animation.json |
 | `animation.mahito.attack3` | 1.25 |  | 10 | 0 | 0 | animations/mahito.animation.json |
@@ -786,6 +900,12 @@ Total: **1469**
 | `animation.meguna_pose` | 1 | True | 6 | 0 | 0 | animations/meguna.animation.json |
 | `animation.meteor` | 78.0417 | True | 33 | 0 | 56 | animations/meteor.animation.json |
 | `animation.meteor2` | 0.2083 | True | 33 | 0 | 1 | animations/meteor.animation.json |
+| `animation.shoulder_clash` | 1.3 |  | 5 | 0 | 0 | animations/mobility.animation.json |
+| `animation.blocking` | 1 |  | 6 | 0 | 0 | animations/mobility.animation.json |
+| `animation.invisible_true` | 1 |  | 2 | 0 | 0 | animations/mobility.animation.json |
+| `animation.recover` | 2.4792 |  | 6 | 0 | 0 | animations/mobility.animation.json |
+| `animation.tank_200` | 0.5 |  | 6 | 0 | 0 | animations/mobility.animation.json |
+| `animation.roll` | 0.5 |  | 6 | 0 | 0 | animations/mobility.animation.json |
 | `animation.shaking` | 0.0167 | True | 5 | 0 | 0 | animations/mobility.animation.json |
 | `animation.glock.aim` | 1.0833 | True | 1 | 0 | 0 | animations/mobility.animation.json |
 | `animation.glock.shoot` | 1.0833 | True | 1 | 0 | 1 | animations/mobility.animation.json |
@@ -804,6 +924,13 @@ Total: **1469**
 | `animation.jump` | 0.70833 | True | 5 | 0 | 0 | animations/mobility.animation.json |
 | `animation.stunned2` | 0.4583 | True | 6 | 0 | 0 | animations/mobility.animation.json |
 | `animation.stunned3` | 0.75 | True | 6 | 0 | 0 | animations/mobility.animation.json |
+| `animation.stunned_b` | 0.4583 | True | 4 | 0 | 0 | animations/mobility.animation.json |
+| `animation.stunned_big1` | 2 | True | 4 | 0 | 0 | animations/mobility.animation.json |
+| `animation.stunned_big2` | 2 | True | 4 | 0 | 0 | animations/mobility.animation.json |
+| `animation.stunned_big3` | 2 | True | 4 | 0 | 0 | animations/mobility.animation.json |
+| `animation.stunned_big4` | 1.0833 | True | 4 | 0 | 0 | animations/mobility.animation.json |
+| `animation.stunned_c` | 0.4583 | True | 4 | 0 | 0 | animations/mobility.animation.json |
+| `animation.stunned_d` | 0.4583 | True | 4 | 0 | 0 | animations/mobility.animation.json |
 | `animation.wallbang` | 2 | True | 6 | 0 | 0 | animations/mobility.animation.json |
 | `animation.double_jump` | 0.29167 | True | 5 | 0 | 0 | animations/mobility.animation.json |
 | `animation.updash` | 1.125 | True | 7 | 0 | 0 | animations/mobility.animation.json |
@@ -813,15 +940,79 @@ Total: **1469**
 | `animation.dash_left` | 0.5 | True | 7 | 0 | 1 | animations/mobility.animation.json |
 | `animation.dash_right` | 0.5 | True | 7 | 0 | 1 | animations/mobility.animation.json |
 | `animation.dash_back` | 0.75 | True | 8 | 0 | 0 | animations/mobility.animation.json |
+| `animation.dash_back_nonchalant` | 0.75 | True | 6 | 0 | 0 | animations/mobility.animation.json |
 | `animation.dash_back_tall` | 0.75 | True | 8 | 0 | 0 | animations/mobility.animation.json |
 | `animation.charge_dash` | 1.225 | True | 8 | 0 | 0 | animations/mobility.animation.json |
 | `animation.charge_dash_parried` | 0.95 | True | 6 | 0 | 0 | animations/mobility.animation.json |
 | `animation.fall` | 0.125 | True | 9 | 0 | 0 | animations/mobility.animation.json |
 | `animation.slamdown` | 0.5 | True | 9 | 0 | 0 | animations/mobility.animation.json |
+| `animation.modulo_fist.attack1` | 1 |  | 6 | 0 | 9 | animations/modulo_yuji.animation.json |
+| `animation.modulo_fist.attack2` | 1 |  | 6 | 0 | 5 | animations/modulo_yuji.animation.json |
+| `animation.modulo_fist.attack3` | 0.75 |  | 6 | 0 | 5 | animations/modulo_yuji.animation.json |
+| `animation.modulo_fist.attack4` | 1 |  | 7 | 0 | 8 | animations/modulo_yuji.animation.json |
+| `animation.modulo_fist.attack5` | 1 |  | 7 | 0 | 4 | animations/modulo_yuji.animation.json |
+| `animation.modulo_fist.attack6` | 1 |  | 7 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.weave_dodge1` | 0.75 |  | 5 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.weave_dodge2` | 0.75 |  | 5 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.weave_dodge3` | 0.75 |  | 5 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.weave_dodge4` | 0.75 |  | 5 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.weave_dodge5` | 0.75 |  | 5 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.weave_dodge6` | 0.75 |  | 5 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.parry_punch` | 2.75 |  | 8 | 0 | 30 | animations/modulo_yuji.animation.json |
+| `animation.parry_punched` | 2.75 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.rasencleave` | 1.9896 |  | 10 | 0 | 49 | animations/modulo_yuji.animation.json |
+| `animation.rasencleave2` | 1.5 |  | 9 | 0 | 13 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab3` | 1 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab3b` | 4.0781 |  | 15 | 0 | 62 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab3b2` | 4 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab3b_finisher` | 2 |  | 7 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab3b_finisher2` | 5 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab4` | 1.1563 |  | 6 | 0 | 2 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab4b` | 3 |  | 7 | 0 | 58 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab4b2` | 2.75 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab5` | 1 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab5b` | 1 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6` | 3.1406 |  | 6 | 0 | 1 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6_air_takedown` | 5 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6b` | 5 |  | 9 | 0 | 27 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6c` | 5 |  | 12 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6c2` | 5 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6d` | 7.3906 |  | 11 | 0 | 38 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6d2` | 7.3281 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6d3` | 5 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6e` | 9.9844 |  | 8 | 0 | 84 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6e2` | 9.9844 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6f` | 5 |  | 11 | 0 | 119 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6f2` | 6.6406 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6g` | 10 |  | 7 | 3 | 44 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6h` | 10 |  | 12 | 0 | 2 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6h2` | 10 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6_barrage` | 10 |  | 12 | 1 | 35 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6_barraged1` | 10 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6_barraged2` | 10 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6_barraged3` | 10 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6_barraged4` | 10 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6_final1` | 10 |  | 7 | 0 | 65 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6_final2` | 10 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.modulo_yuji.fist_ab6_final3` | 1 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.click` | 3.75 |  | 9 | 0 | 1 | animations/modulo_yuji.animation.json |
+| `animation.yuji_dismantle` | 6 |  | 10 | 0 | 7 | animations/modulo_yuji.animation.json |
+| `animation.crimson_pursuit` | 4.5 |  | 9 | 0 | 45 | animations/modulo_yuji.animation.json |
+| `animation.crimson_getsuga` | 1.5 |  | 8 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.crimson_kamehameha` | 3 |  | 12 | 0 | 46 | animations/modulo_yuji.animation.json |
+| `animation.flick` | 0.5 |  | 1 | 0 | 1 | animations/modulo_yuji.animation.json |
+| `animation.fade_trimmer` | 1 |  | 7 | 0 | 3 | animations/modulo_yuji.animation.json |
+| `animation.fade_trimmer2` | 2.75 |  | 8 | 0 | 10 | animations/modulo_yuji.animation.json |
+| `animation.close_shave` | 2 |  | 9 | 0 | 11 | animations/modulo_yuji.animation.json |
+| `animation.yuji_divide` | 1 |  | 6 | 0 | 0 | animations/modulo_yuji.animation.json |
+| `animation.yuji_fuga` | 7.5 |  | 10 | 0 | 85 | animations/modulo_yuji.animation.json |
 | `animation.mountain_buster.idle` | 3 | True | 3 | 0 | 0 | animations/mountain_buster.animation.json |
 | `animation.mysterious_artifact.idle_normal` | 2 | True | 5 | 0 | 0 | animations/mysterious_artifact.animation.json |
 | `animation.mysterious_artifact.idle_activated` | 9 | True | 7 | 0 | 0 | animations/mysterious_artifact.animation.json |
 | `animation.omega_scythe.idle` | 2.9167 | True | 7 | 0 | 36 | animations/omegascythe.animation.json |
+| `animation.yuji_warmup_cutscene_impact` | 4 |  | 7 | 0 | 3 | animations/particles/cutscene_impact.animation.json |
+| `animation.yuji_warmup_cutscene_impact2` | 10.0313 |  | 8 | 0 | 3 | animations/particles/cutscene_impact.animation.json |
+| `animation.yuji_warmup_cutscene_impact3` | 10.0313 |  | 8 | 0 | 3 | animations/particles/cutscene_impact.animation.json |
 | `animation.divergentfists.idle` | 0.04167 | True | 0 | 0 | 1 | animations/particles/divergentfists.idle.json |
 | `animation.divergentfists_green.idle` | 0.04167 | True | 0 | 0 | 1 | animations/particles/divergentfists.idle.json |
 | `animation.divergentfists_red.idle` | 0.0417 | True | 0 | 0 | 1 | animations/particles/divergentfists.idle.json |
@@ -972,10 +1163,12 @@ Total: **1469**
 | `animation.divinedog.slash_attack` | 0.875 | True | 13 | 0 | 2 | animations/shikigami/divine_wolf.animation.json |
 | `animation.killer_bunny.baby_transform` |  | True | 1 | 0 | 0 | animations/shikigami/killer_bunny.animation.json |
 | `animation.killer_bunny.move` |  | True | 9 | 0 | 0 | animations/shikigami/killer_bunny.animation.json |
+| `animation.mahoraga_limb.idle` | 0.5 | True | 1 | 4 | 24 | animations/shikigami/mahoraga_limb.animation.json |
 | `animation.mahoraga.cutscene2_player` | 7.5 | True | 6 | 0 | 0 | animations/shikigami/mahoraga_player_interaction.animation.json |
 | `animation.mahoraga.punch_barrage_player` | 6.5 | True | 6 | 0 | 0 | animations/shikigami/mahoraga_player_interaction.animation.json |
 | `animation.mahoraga.punch_barrage_win2` | 2.01042 | True | 6 | 0 | 1 | animations/shikigami/mahoraga_player_interaction.animation.json |
 | `animation.mahoraga_ritual1` | 11.29167 | True | 5 | 0 | 4 | animations/shikigami/mahoraga_ritual1.animation.json |
+| `animation.mahoraga_ritual2` | 11.2917 | True | 13 | 0 | 0 | animations/shikigami/mahoraga_ritual1.animation.json |
 | `animation.maxelephant.move` | 1 | True | 8 | 0 | 0 | animations/shikigami/maxelephant.animation.json |
 | `animation.maxelephant.static` | 1 | True | 8 | 0 | 0 | animations/shikigami/maxelephant.animation.json |
 | `animation.maxelephant.hose` | 3.5 | True | 15 | 1 | 31 | animations/shikigami/maxelephant.animation.json |
@@ -984,16 +1177,17 @@ Total: **1469**
 | `animation.nue.dive` | 5.75 | True | 7 | 0 | 1 | animations/shikigami/nue.animation.json |
 | `animation.nue.shockwave` | 5.75 | True | 10 | 0 | 1 | animations/shikigami/nue.animation.json |
 | `animation.mahoraga.move` | 1.6042 | True | 20 | 2 | 9 | animations/shikigami/rabbits.animation.json |
-| `animation.mahoraga.sprint` | 0.60417 | True | 26 | 2 | 7 | animations/shikigami/rabbits.animation.json |
-| `animation.mahoraga.static` | 1.52083 | True | 33 | 0 | 7 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.sprint` | 0.6042 | True | 26 | 2 | 7 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.static` | 1.5208 | True | 33 | 0 | 7 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.parry` | 0.2708 | True | 36 | 0 | 0 | animations/shikigami/rabbits.animation.json |
 | `animation.mahoraga.adaption` | 4 | True | 34 | 0 | 7 | animations/shikigami/rabbits.animation.json |
 | `animation.mahoraga.small_adaption` | 1.25 | True | 34 | 0 | 6 | animations/shikigami/rabbits.animation.json |
-| `animation.mahoraga.walking` | 10.27083 | True | 31 | 10 | 29 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.walking` | 10.2708 | True | 32 | 10 | 29 | animations/shikigami/rabbits.animation.json |
 | `animation.mahoraga.outtamywaymf` | 3.70833 | True | 30 | 0 | 0 | animations/shikigami/rabbits.animation.json |
 | `animation.mahoraga.slash_down` | 1 | True | 27 | 0 | 6 | animations/shikigami/rabbits.animation.json |
 | `animation.mahoraga.summon` | 21.2292 | True | 43 | 0 | 12 | animations/shikigami/rabbits.animation.json |
 | `animation.mahoraga.water_burst` | 1.875 | True | 27 | 0 | 11 | animations/shikigami/rabbits.animation.json |
-| `animation.mahoraga.death` | 2.85417 | True | 28 | 0 | 0 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.death` | 2.8542 | True | 32 | 0 | 0 | animations/shikigami/rabbits.animation.json |
 | `animation.mahoraga.sprint_slashes` | 1.25 | True | 27 | 2 | 11 | animations/shikigami/rabbits.animation.json |
 | `animation.mahoraga.slash1` | 1 | True | 27 | 0 | 8 | animations/shikigami/rabbits.animation.json |
 | `animation.mahoraga.quick_slash` | 0.29167 | True | 27 | 0 | 8 | animations/shikigami/rabbits.animation.json |
@@ -1016,7 +1210,8 @@ Total: **1469**
 | `animation.mahoraga.charge_punch` | 1.5 | True | 27 | 0 | 10 | animations/shikigami/rabbits.animation.json |
 | `animation.mahoraga.punch_barrage_win1` | 2 | True | 27 | 0 | 2 | animations/shikigami/rabbits.animation.json |
 | `animation.mahoraga.punch_barrage_windup` | 1.9792 | True | 27 | 0 | 20 | animations/shikigami/rabbits.animation.json |
-| `animation.mahoraga.punch_barrage` | 7.04167 | True | 27 | 0 | 0 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.punch_barrage_windup_fakeout` | 0.75 | True | 27 | 0 | 2 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.punch_barrage` | 7.0417 | True | 27 | 0 | 0 | animations/shikigami/rabbits.animation.json |
 | `animation.mahoraga.grab_drag` | 3.25 | True | 27 | 2 | 19 | animations/shikigami/rabbits.animation.json |
 | `animation.mahoraga.kick_slam` | 1.64583 | True | 27 | 0 | 2 | animations/shikigami/rabbits.animation.json |
 | `animation.mahoraga.kick_slam2` | 2.66667 | True | 27 | 0 | 15 | animations/shikigami/rabbits.animation.json |
@@ -1024,6 +1219,18 @@ Total: **1469**
 | `animation.mahoraga.ground_pound` | 1.5 | True | 27 | 0 | 8 | animations/shikigami/rabbits.animation.json |
 | `animation.mahoraga.shrine_cutscene` | 37.7083 | True | 29 | 0 | 0 | animations/shikigami/rabbits.animation.json |
 | `animation.mahoraga.on_floor` | 1 | True | 20 | 0 | 0 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.fall_spawned` | 5 | True | 33 | 0 | 10 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.small_regen1` | 0.74 | True | 28 | 0 | 11 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.small_regen2` | 0.74 | True | 28 | 0 | 8 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.small_regen3` | 0.6 | True | 28 | 0 | 7 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.medium_regen1` | 1.24 | True | 30 | 0 | 20 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.medium_regen2` | 1.4 | True | 30 | 0 | 35 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.large_regen1` | 2.48 | True | 31 | 0 | 40 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.domain_break` | 6 | True | 39 | 0 | 3 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.trapped` | 3.5 | True | 36 | 0 | 8 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.dabura_cutscene1` | 6.9167 | True | 27 | 0 | 0 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.dabura_cutscene2` | 22.0208 | True | 27 | 0 | 0 | animations/shikigami/rabbits.animation.json |
+| `animation.mahoraga.adapt_rapid` | 3.0417 | True | 34 | 0 | 14 | animations/shikigami/rabbits.animation.json |
 | `animation.rock.idle` | 4.5 | True | 1 | 0 | 0 | animations/shikigami/rock.animation.json |
 | `animation.rounddeer.move` | 1.25 | True | 6 | 0 | 0 | animations/shikigami/rounddeer.animation.json |
 | `animation.rounddeer.static` | 1.25 | True | 6 | 0 | 0 | animations/shikigami/rounddeer.animation.json |
@@ -1053,15 +1260,15 @@ Total: **1469**
 | `animation.soul_isomer.punch2` | 2.25 |  | 6 | 4 | 0 | animations/soul_isomer.animation.json |
 | `animation.soul_sword.run` | 0.16667 | True | 4 | 0 | 0 | animations/soul_sword.animation.json |
 | `animation.soul_sword.idle` | 0.16667 | True | 2 | 0 | 0 | animations/soul_sword.animation.json |
-| `animation.soul_sword.attack1` | 0.75 | True | 7 | 0 | 2 | animations/soul_sword.animation.json |
 | `animation.soul_sword.ab1` | 1.5 | True | 7 | 0 | 2 | animations/soul_sword.animation.json |
 | `animation.soul_sword.ab2` | 1.5 | True | 8 | 0 | 2 | animations/soul_sword.animation.json |
 | `animation.soul_sword.ab3` | 1.25 | True | 8 | 0 | 0 | animations/soul_sword.animation.json |
-| `animation.soul_sword.ab4` | 2.66667 | True | 8 | 0 | 1 | animations/soul_sword.animation.json |
+| `animation.soul_sword.ab4` | 2.6667 | True | 8 | 0 | 1 | animations/soul_sword.animation.json |
 | `animation.soul_sword.ab5` | 3.04167 | True | 8 | 0 | 0 | animations/soul_sword.animation.json |
 | `animation.soul_sword.ab3finish` | 2.5 | True | 8 | 0 | 0 | animations/soul_sword.animation.json |
 | `animation.soul_sword.ab3finish2` | 12.04167 | True | 6 | 0 | 0 | animations/soul_sword.animation.json |
 | `animation.throughout_heaven` | 0.08333 | True | 0 | 0 | 3 | animations/soul_sword.animation.json |
+| `animation.soul_sword.attack1` | 0.75 | True | 7 | 0 | 2 | animations/soul_sword.animation.json |
 | `animation.soul_sword.attack2` | 0.75 | True | 7 | 0 | 2 | animations/soul_sword.animation.json |
 | `animation.soul_sword.attack3` | 0.75 | True | 7 | 0 | 2 | animations/soul_sword.animation.json |
 | `animation.soul_sword.attack4` | 0.75 | True | 7 | 0 | 2 | animations/soul_sword.animation.json |
@@ -1088,31 +1295,31 @@ Total: **1469**
 | `animation.incomplete_shrine2` | 13.625 | True | 8 | 1 | 66 | animations/sukuna/domain_expansions.animation.json |
 | `animation.incomplete_shrine_appear` | 13.625 | True | 25 | 0 | 0 | animations/sukuna/domain_expansions.animation.json |
 | `animation.heian_sukuna.idle` | 30.2 | True | 8 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
-| `animation.heian_sukuna.walk` | 1 | True | 7 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
+| `animation.heian_sukuna.walk` | 1 | True | 5 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
 | `animation.heian_sukuna.sprint` | 0.3333 | True | 7 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
 | `animation.heian_sukuna.jump` | 7.8333 |  | 8 | 0 | 4 | animations/sukuna/heian_sukuna.animation.json |
 | `animation.heian_sukuna.falling` | 0.9167 | True | 8 | 0 | 4 | animations/sukuna/heian_sukuna.animation.json |
+| `animation.hiten.idle` | 30.2 | True | 11 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
+| `animation.hiten.walk` | 1.0208 | True | 7 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
+| `animation.hiten.sprint` | 1 | True | 9 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
+| `animation.hiten.jump` | 7.8333 |  | 11 | 0 | 4 | animations/sukuna/heian_sukuna.animation.json |
+| `animation.hiten.falling` | 0.9167 | True | 10 | 0 | 4 | animations/sukuna/heian_sukuna.animation.json |
 | `animation.heian_sukuna.attack1` | 1.25 | True | 9 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
 | `animation.heian_sukuna.attack2` | 1.25 | True | 9 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
 | `animation.heian_sukuna.attack3` | 1.25 | True | 9 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
 | `animation.heian_sukuna.attack4` | 1.25 | True | 9 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
 | `animation.heian_sukuna.attack5` | 1.25 | True | 9 | 0 | 41 | animations/sukuna/heian_sukuna.animation.json |
-| `animation.heian_sukuna.double_impact` | 2.25 | True | 9 | 0 | 5 | animations/sukuna/heian_sukuna.animation.json |
+| `animation.heian_sukuna.double_impact` | 2.25 | True | 8 | 0 | 5 | animations/sukuna/heian_sukuna.animation.json |
 | `animation.heian_sukuna.demonic_counter` | 0.75 | True | 9 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
-| `animation.heian_sukuna.demonic_counter2` | 2.925 | True | 9 | 0 | 19 | animations/sukuna/heian_sukuna.animation.json |
+| `animation.heian_sukuna.demonic_counter2` | 2.925 | True | 7 | 0 | 19 | animations/sukuna/heian_sukuna.animation.json |
 | `animation.heian_sukuna.demonic_leap` | 1.8333 | True | 9 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
 | `animation.heian_sukuna.demonic_leap2` | 1.2917 | True | 9 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
-| `animation.heian_sukuna.overwhelming_power` | 5.7708 | True | 11 | 0 | 12 | animations/sukuna/heian_sukuna.animation.json |
-| `animation.forced_roles` | 4.5 | True | 9 | 0 | 34 | animations/sukuna/heian_sukuna.animation.json |
+| `animation.heian_sukuna.overwhelming_power` | 5.7708 | True | 9 | 0 | 12 | animations/sukuna/heian_sukuna.animation.json |
+| `animation.forced_roles` | 4.5 | True | 7 | 0 | 34 | animations/sukuna/heian_sukuna.animation.json |
 | `animation.forced_roles_barraging` | 20 | True | 10 | 0 | 322 | animations/sukuna/heian_sukuna.animation.json |
 | `animation.forced_roles_blocking` | 21.5833 | True | 6 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
 | `animation.forced_roles_hit` | 10.5417 | True | 6 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
-| `animation.forced_roles_blackflash` | 8.5833 | True | 9 | 1 | 97 | animations/sukuna/heian_sukuna.animation.json |
-| `animation.hiten.idle` | 30.2 | True | 11 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
-| `animation.hiten.walk` | 1.0208 | True | 9 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
-| `animation.hiten.sprint` | 1 | True | 9 | 0 | 0 | animations/sukuna/heian_sukuna.animation.json |
-| `animation.hiten.jump` | 7.8333 |  | 11 | 0 | 4 | animations/sukuna/heian_sukuna.animation.json |
-| `animation.hiten.falling` | 0.9167 | True | 10 | 0 | 4 | animations/sukuna/heian_sukuna.animation.json |
+| `animation.forced_roles_blackflash` | 8.5833 | True | 7 | 1 | 97 | animations/sukuna/heian_sukuna.animation.json |
 | `animation.malevolent_shrine.form` | 10 | True | 21 | 0 | 0 | animations/sukuna/malevolent_shrine.animation.json |
 | `animation.sukuna_finger.eat` | 7.25 | True | 4 | 0 | 0 | animations/sukuna/sukuna_awakenings.animation.json |
 | `animation.sukuna_finger.reject` | 6 | True | 7 | 0 | 0 | animations/sukuna/sukuna_awakenings.animation.json |
@@ -1350,21 +1557,21 @@ Total: **1469**
 | `animation.hand_sword.ab1` | 1.25 | True | 6 | 0 | 0 | animations/weapons/hand_sword.animation.json |
 | `animation.hand_sword.ab2` | 0.8333 | True | 6 | 0 | 0 | animations/weapons/hand_sword.animation.json |
 | `animation.hand_sword.ab3` | 1.5833 | True | 7 | 0 | 3 | animations/weapons/hand_sword.animation.json |
-| `animation.hiten.attack1` | 1.0417 | False | 13 | 0 | 1 | animations/weapons/hiten.animation.json |
-| `animation.hiten.attack2` | 1.0417 | False | 13 | 1 | 1 | animations/weapons/hiten.animation.json |
-| `animation.hiten.attack3` | 1.5417 | False | 13 | 0 | 23 | animations/weapons/hiten.animation.json |
-| `animation.hiten.attack4` | 1.5208 | False | 14 | 2 | 2 | animations/weapons/hiten.animation.json |
-| `animation.hiten.attack5` | 1.75 | False | 12 | 20 | 3 | animations/weapons/hiten.animation.json |
-| `animation.hiten.ab1` | 1.5417 | False | 13 | 0 | 24 | animations/weapons/hiten.animation.json |
-| `animation.hiten.ab2` | 1.375 | False | 13 | 0 | 1 | animations/weapons/hiten.animation.json |
+| `animation.hiten.attack1` | 1.0417 |  | 11 | 0 | 1 | animations/weapons/hiten.animation.json |
+| `animation.hiten.attack2` | 1.0417 |  | 11 | 1 | 1 | animations/weapons/hiten.animation.json |
+| `animation.hiten.attack3` | 1.5417 |  | 11 | 0 | 23 | animations/weapons/hiten.animation.json |
+| `animation.hiten.attack4` | 1.5208 |  | 12 | 2 | 2 | animations/weapons/hiten.animation.json |
+| `animation.hiten.attack5` | 1.75 |  | 10 | 20 | 3 | animations/weapons/hiten.animation.json |
+| `animation.hiten.ab1` | 1.5417 |  | 11 | 0 | 24 | animations/weapons/hiten.animation.json |
+| `animation.hiten.ab2` | 1.375 |  | 11 | 0 | 1 | animations/weapons/hiten.animation.json |
 | `animation.hiten.ab2b` | 0.9792 |  | 0 | 0 | 0 | animations/weapons/hiten.animation.json |
-| `animation.hiten.ab3` | 1.75 | False | 13 | 0 | 0 | animations/weapons/hiten.animation.json |
-| `animation.hiten.ab4` | 2.7083 | False | 13 | 0 | 0 | animations/weapons/hiten.animation.json |
-| `animation.hiten.ab5` | 2.9792 | False | 12 | 0 | 4 | animations/weapons/hiten.animation.json |
-| `animation.hiten.ab6` | 3.2292 | False | 12 | 20 | 0 | animations/weapons/hiten.animation.json |
+| `animation.hiten.ab3` | 1.75 |  | 11 | 0 | 0 | animations/weapons/hiten.animation.json |
+| `animation.hiten.ab4` | 2.7083 |  | 11 | 0 | 0 | animations/weapons/hiten.animation.json |
+| `animation.hiten.ab5` | 2.9792 |  | 10 | 0 | 4 | animations/weapons/hiten.animation.json |
+| `animation.hiten.ab6` | 3.2292 |  | 10 | 20 | 0 | animations/weapons/hiten.animation.json |
 | `animation.hiten_spear` | 0.4375 | True | 0 | 0 | 1 | animations/weapons/hiten.animation.json |
-| `animation.hiten.leap` | 10.1667 | True | 12 | 13 | 83 | animations/weapons/hiten.animation.json |
-| `animation.hiten.leap2` | 0.5417 | True | 12 | 0 | 1 | animations/weapons/hiten.animation.json |
+| `animation.hiten.leap` | 10.1667 | True | 10 | 13 | 83 | animations/weapons/hiten.animation.json |
+| `animation.hiten.leap2` | 0.5417 | True | 10 | 0 | 1 | animations/weapons/hiten.animation.json |
 | `animation.iverted_spear.idle` | 0.20833 | True | 2 | 0 | 0 | animations/weapons/inverted_spear.animation.json |
 | `animation.iverted_spear.attack1` | 0.54167 | True | 7 | 0 | 1 | animations/weapons/inverted_spear.animation.json |
 | `animation.iverted_spear.ab1` | 1.20833 | True | 7 | 0 | 1 | animations/weapons/inverted_spear.animation.json |
@@ -1376,6 +1583,7 @@ Total: **1469**
 | `animation.iverted_spear.attack3` | 0.75 | True | 7 | 0 | 1 | animations/weapons/inverted_spear.animation.json |
 | `animation.iverted_spear.attack4` | 0.75 | True | 7 | 0 | 1 | animations/weapons/inverted_spear.animation.json |
 | `animation.iverted_spear.attack5` | 1 | True | 7 | 0 | 2 | animations/weapons/inverted_spear.animation.json |
+| `animation.iverted_spear.blocking` | 0.5 | True | 9 | 0 | 0 | animations/weapons/inverted_spear.animation.json |
 | `animation.kamutoke_parry` | 0.25 | True | 3 | 0 | 0 | animations/weapons/kamutoke.animation.json |
 | `animation.kamutoke_parry2` | 1.0417 | True | 3 | 0 | 0 | animations/weapons/kamutoke.animation.json |
 | `animation.kamutoke_ab1` | 1 | True | 5 | 0 | 0 | animations/weapons/kamutoke.animation.json |

@@ -15,10 +15,10 @@
     "move",
     34
    ],
-   "name": "Power Punch",
+   "name": null,
    "function": "absorption/absorption1",
    "timeline_max_tick": 33,
-   "timeline_lines": 77
+   "timeline_lines": 61
   },
   {
    "form": "form2",
@@ -34,10 +34,10 @@
     "move",
     21
    ],
-   "name": "Power Counter",
+   "name": null,
    "function": "absorption/absorption2",
    "timeline_max_tick": 15,
-   "timeline_lines": 51
+   "timeline_lines": 33
   },
   {
    "form": "form3",
@@ -53,10 +53,10 @@
     "move",
     8
    ],
-   "name": "Power Leap",
+   "name": null,
    "function": "absorption/absorption3",
    "timeline_max_tick": 8,
-   "timeline_lines": 26
+   "timeline_lines": 18
   },
   {
    "form": "form4",
@@ -72,10 +72,10 @@
     "move",
     36
    ],
-   "name": "Power Leap",
+   "name": null,
    "function": "absorption/absorption4",
    "timeline_max_tick": 35,
-   "timeline_lines": 63
+   "timeline_lines": 47
   },
   {
    "form": "form5",
@@ -91,10 +91,10 @@
     "move",
     31
    ],
-   "name": "Power Bolt",
+   "name": null,
    "function": "absorption/absorption5",
    "timeline_max_tick": 31,
-   "timeline_lines": 35
+   "timeline_lines": 21
   },
   {
    "form": "form6",
@@ -110,10 +110,10 @@
     "move",
     47
    ],
-   "name": "Power Shock",
+   "name": null,
    "function": "absorption/absorption6",
    "timeline_max_tick": 46,
-   "timeline_lines": 32
+   "timeline_lines": 19
   },
   {
    "form": "form7",
@@ -129,10 +129,10 @@
     "move",
     31
    ],
-   "name": "Power Wave",
+   "name": null,
    "function": "absorption/absorption7",
    "timeline_max_tick": 31,
-   "timeline_lines": 73
+   "timeline_lines": 60
   },
   {
    "form": "form8",
@@ -148,10 +148,10 @@
     "move",
     71
    ],
-   "name": "Power Punch",
+   "name": null,
    "function": "absorption/absorption8",
    "timeline_max_tick": 71,
-   "timeline_lines": 66
+   "timeline_lines": 51
   }
  ],
  "boogie_woogie/boogie_woogie_click": [
@@ -169,10 +169,10 @@
     "move",
     9
    ],
-   "name": "Swap",
+   "name": null,
    "function": "boogie_woogie/boogie1",
    "timeline_max_tick": 8,
-   "timeline_lines": 27
+   "timeline_lines": 20
   },
   {
    "form": "form2",
@@ -188,10 +188,10 @@
     "move",
     9
    ],
-   "name": "Swap Others",
+   "name": null,
    "function": "boogie_woogie/boogie2",
    "timeline_max_tick": 8,
-   "timeline_lines": 32
+   "timeline_lines": 23
   },
   {
    "form": "form3",
@@ -207,10 +207,10 @@
     "move",
     31
    ],
-   "name": "Switch Kick",
+   "name": null,
    "function": "boogie_woogie/boogie3",
    "timeline_max_tick": 1001,
-   "timeline_lines": 55
+   "timeline_lines": 41
   },
   {
    "form": "ask_brother",
@@ -245,10 +245,10 @@
     "move",
     9
    ],
-   "name": "Brother Swap",
+   "name": null,
    "function": "boogie_woogie/boogie_bc1",
    "timeline_max_tick": 8,
-   "timeline_lines": 33
+   "timeline_lines": 22
   },
   {
    "form": "form6",
@@ -264,10 +264,10 @@
     "move",
     11
    ],
-   "name": "Jujutsu Jumping",
+   "name": null,
    "function": "boogie_woogie/boogie_bc2",
    "timeline_max_tick": 1000,
-   "timeline_lines": 143
+   "timeline_lines": 107
   },
   {
    "form": "form7",
@@ -283,10 +283,10 @@
     "move",
     31
    ],
-   "name": "Stylistic Swap",
+   "name": null,
    "function": "boogie_woogie/boogie_bc3",
    "timeline_max_tick": 1001,
-   "timeline_lines": 102
+   "timeline_lines": 69
   }
  ],
  "boogie_woogie/combat_click": [
@@ -304,7 +304,7 @@
     "move",
     31
    ],
-   "name": "Hefty Blow",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -323,7 +323,7 @@
     "move",
     26
    ],
-   "name": "Agile Sweep",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -342,7 +342,7 @@
     "move",
     36
    ],
-   "name": "Divebomb",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -361,7 +361,7 @@
     "move",
     31
    ],
-   "name": "Twinstrikes",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -382,7 +382,7 @@
     "move",
     41
    ],
-   "name": "Love Tap",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -401,7 +401,7 @@
     "move",
     41
    ],
-   "name": "Idol's Debut",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -420,7 +420,7 @@
     "move",
     60
    ],
-   "name": "Hearts",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -439,7 +439,7 @@
     "move",
     61
    ],
-   "name": "Climax Jumping",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -460,10 +460,10 @@
     "move",
     31
    ],
-   "name": "Palm Blast",
+   "name": null,
    "function": "explosive/explosive1",
    "timeline_max_tick": 30,
-   "timeline_lines": 38
+   "timeline_lines": 27
   },
   {
    "form": "form2",
@@ -479,10 +479,10 @@
     "move",
     31
    ],
-   "name": "Explosive Release",
+   "name": null,
    "function": "explosive/explosive2",
    "timeline_max_tick": 30,
-   "timeline_lines": 50
+   "timeline_lines": 38
   },
   {
    "form": "form3",
@@ -498,10 +498,10 @@
     "move",
     16
    ],
-   "name": "Explosive Spit",
+   "name": null,
    "function": "explosive/explosive3",
    "timeline_max_tick": 15,
-   "timeline_lines": 24
+   "timeline_lines": 17
   },
   {
    "form": "form4",
@@ -517,10 +517,10 @@
     "move",
     41
    ],
-   "name": "Devastating Arrow",
+   "name": null,
    "function": "explosive/explosive4",
    "timeline_max_tick": 40,
-   "timeline_lines": 30
+   "timeline_lines": 21
   },
   {
    "form": "form5",
@@ -536,10 +536,10 @@
     "move",
     61
    ],
-   "name": "Devastating Arrow",
+   "name": null,
    "function": "explosive/explosive5",
    "timeline_max_tick": 55,
-   "timeline_lines": 36
+   "timeline_lines": 27
   },
   {
    "form": "form6",
@@ -555,10 +555,10 @@
     "move",
     46
    ],
-   "name": "Heatwave Slash",
+   "name": null,
    "function": "explosive/explosive6",
    "timeline_max_tick": 45,
-   "timeline_lines": 46
+   "timeline_lines": 35
   },
   {
    "form": "form7",
@@ -574,10 +574,10 @@
     "move",
     31
    ],
-   "name": "Flaming Wall",
+   "name": null,
    "function": "explosive/explosive7",
    "timeline_max_tick": 30,
-   "timeline_lines": 22
+   "timeline_lines": 15
   }
  ],
  "fighting/hr/hr_click": [
@@ -598,7 +598,7 @@
    "name": "Liver Punch",
    "function": "hr/hr1",
    "timeline_max_tick": 18,
-   "timeline_lines": 62
+   "timeline_lines": 48
   },
   {
    "form": "form2",
@@ -617,7 +617,7 @@
    "name": "Deadly Strikes",
    "function": "hr/hr2",
    "timeline_max_tick": 60,
-   "timeline_lines": 167
+   "timeline_lines": 137
   },
   {
    "form": "form3",
@@ -636,7 +636,7 @@
    "name": "Vanishing Blow",
    "function": "hr/hr3",
    "timeline_max_tick": 110,
-   "timeline_lines": 109
+   "timeline_lines": 85
   },
   {
    "form": "form4",
@@ -655,7 +655,7 @@
    "name": "Dempsey Roll",
    "function": "hr/hr4",
    "timeline_max_tick": 350,
-   "timeline_lines": 338
+   "timeline_lines": 296
   },
   {
    "form": "form5",
@@ -674,7 +674,7 @@
    "name": "Swift Counter",
    "function": "hr/hr5",
    "timeline_max_tick": 65,
-   "timeline_lines": 58
+   "timeline_lines": 49
   },
   {
    "form": "form6",
@@ -693,7 +693,7 @@
    "name": "Swift Kick",
    "function": "hr/hr6",
    "timeline_max_tick": 40,
-   "timeline_lines": 93
+   "timeline_lines": 74
   },
   {
    "form": "form7",
@@ -712,7 +712,7 @@
    "name": "Preys Peril",
    "function": "hr/hr7",
    "timeline_max_tick": 60,
-   "timeline_lines": 187
+   "timeline_lines": 161
   },
   {
    "form": "form8",
@@ -731,7 +731,7 @@
    "name": "Flashstrike",
    "function": "hr/hr8",
    "timeline_max_tick": 90,
-   "timeline_lines": 51
+   "timeline_lines": 40
   },
   {
    "form": "form9",
@@ -750,7 +750,7 @@
    "name": "Ground Slam",
    "function": "hr/hr9",
    "timeline_max_tick": 16,
-   "timeline_lines": 44
+   "timeline_lines": 36
   },
   {
    "form": "form10",
@@ -769,7 +769,7 @@
    "name": "Final Hunt",
    "function": "hr/hr10",
    "timeline_max_tick": 65,
-   "timeline_lines": 80
+   "timeline_lines": 91
   },
   {
    "form": "form11",
@@ -788,7 +788,7 @@
    "name": "Rock Kick",
    "function": "hr/hr11",
    "timeline_max_tick": 51,
-   "timeline_lines": 85
+   "timeline_lines": 73
   },
   {
    "form": "form12",
@@ -807,7 +807,7 @@
    "name": "Rubble Gatling",
    "function": "hr/hr12",
    "timeline_max_tick": 90,
-   "timeline_lines": 113
+   "timeline_lines": 99
   }
  ],
  "flames/flames_click": [
@@ -825,10 +825,10 @@
     "move",
     41
    ],
-   "name": "Wildfire Flames",
+   "name": null,
    "function": "flames/flames1",
    "timeline_max_tick": 40,
-   "timeline_lines": 30
+   "timeline_lines": 26
   },
   {
    "form": "form1b",
@@ -844,10 +844,10 @@
     "move",
     31
    ],
-   "name": "Wildfire Flames",
+   "name": null,
    "function": "flames/flames1b",
    "timeline_max_tick": 30,
-   "timeline_lines": 18
+   "timeline_lines": 13
   },
   {
    "form": "form1c",
@@ -863,10 +863,10 @@
     "move",
     61
    ],
-   "name": "Wildfire Flames",
+   "name": null,
    "function": "flames/flames1c",
    "timeline_max_tick": 60,
-   "timeline_lines": 47
+   "timeline_lines": 38
   },
   {
    "form": "form1e",
@@ -882,10 +882,10 @@
     "move",
     152
    ],
-   "name": "Wildfire Flames",
+   "name": null,
    "function": "flames/flames1e",
    "timeline_max_tick": 151,
-   "timeline_lines": 61
+   "timeline_lines": 45
   },
   {
    "form": "form2",
@@ -894,17 +894,17 @@
    "energy": 100,
    "energy_req": 100,
    "cooldown": [
-    "ability2",
+    "ability3",
     600
    ],
    "duration": [
     "move",
     11
    ],
-   "name": "Ember Insects",
+   "name": null,
    "function": "flames/flames2",
    "timeline_max_tick": 10,
-   "timeline_lines": 38
+   "timeline_lines": 31
   },
   {
    "form": "form2b",
@@ -913,7 +913,7 @@
    "energy": 50,
    "energy_req": 50,
    "cooldown": [
-    "ability3",
+    "ability4",
     120
    ],
    "duration": [
@@ -923,7 +923,7 @@
    "name": "Volcanic Geysers",
    "function": "flames/flames2b",
    "timeline_max_tick": 10,
-   "timeline_lines": 28
+   "timeline_lines": 17
   },
   {
    "form": "form2c",
@@ -932,17 +932,17 @@
    "energy": 200,
    "energy_req": 200,
    "cooldown": [
-    "ability3",
+    "ability4",
     600
    ],
    "duration": [
     "move",
     14
    ],
-   "name": "Volcanic Geysers",
+   "name": null,
    "function": "flames/flames2c",
    "timeline_max_tick": 13,
-   "timeline_lines": 60
+   "timeline_lines": 47
   },
   {
    "form": "form3",
@@ -951,17 +951,17 @@
    "energy": 75,
    "energy_req": 75,
    "cooldown": [
-    "ability3",
+    "ability5",
     80
    ],
    "duration": [
     "move",
     66
    ],
-   "name": "Ranged Flames",
+   "name": null,
    "function": "flames/flames3",
    "timeline_max_tick": 65,
-   "timeline_lines": 72
+   "timeline_lines": 61
   },
   {
    "form": "form3b",
@@ -970,17 +970,17 @@
    "energy": 100,
    "energy_req": 100,
    "cooldown": [
-    "ability3",
+    "ability5",
     300
    ],
    "duration": [
     "move",
     46
    ],
-   "name": "Ranged Flames",
+   "name": null,
    "function": "flames/flames3b",
    "timeline_max_tick": 45,
-   "timeline_lines": 55
+   "timeline_lines": 41
   },
   {
    "form": "form3c",
@@ -989,17 +989,17 @@
    "energy": 200,
    "energy_req": 200,
    "cooldown": [
-    "ability3",
+    "ability5",
     80
    ],
    "duration": [
     "move",
     26
    ],
-   "name": "Ranged Flames",
+   "name": null,
    "function": "flames/flames3c",
    "timeline_max_tick": 25,
-   "timeline_lines": 23
+   "timeline_lines": 19
   },
   {
    "form": "form3d",
@@ -1008,17 +1008,17 @@
    "energy": 400,
    "energy_req": 400,
    "cooldown": [
-    "ability4",
+    "ability6",
     800
    ],
    "duration": [
     "move",
     26
    ],
-   "name": "Pyro Cannon",
+   "name": null,
    "function": "flames/flames3d",
    "timeline_max_tick": 25,
-   "timeline_lines": 39
+   "timeline_lines": 28
   },
   {
    "form": "form4",
@@ -1027,17 +1027,17 @@
    "energy": 125,
    "energy_req": 125,
    "cooldown": [
-    "ability5",
+    "ability7",
     80
    ],
    "duration": [
     "move",
     21
    ],
-   "name": "Explosive Flames",
+   "name": null,
    "function": "flames/flames4",
    "timeline_max_tick": 20,
-   "timeline_lines": 89
+   "timeline_lines": 74
   },
   {
    "form": "form4b",
@@ -1046,17 +1046,17 @@
    "energy": 200,
    "energy_req": 200,
    "cooldown": [
-    "ability5",
+    "ability7",
     400
    ],
    "duration": [
     "move",
     46
    ],
-   "name": "Explosive Flames",
+   "name": null,
    "function": "flames/flames4b",
    "timeline_max_tick": 45,
-   "timeline_lines": 80
+   "timeline_lines": 66
   },
   {
    "form": "form4c",
@@ -1065,17 +1065,17 @@
    "energy": 200,
    "energy_req": 200,
    "cooldown": [
-    "ability5",
+    "ability7",
     400
    ],
    "duration": [
     "move",
     31
    ],
-   "name": "Explosive Flames",
+   "name": null,
    "function": "flames/flames4c",
    "timeline_max_tick": 30,
-   "timeline_lines": 97
+   "timeline_lines": 81
   },
   {
    "form": "form4d",
@@ -1084,17 +1084,17 @@
    "energy": 800,
    "energy_req": 800,
    "cooldown": [
-    "ability6",
+    "ability8",
     2400
    ],
    "duration": [
     "move",
     141
    ],
-   "name": "Stoic Bomb",
+   "name": null,
    "function": "flames/flames4d",
    "timeline_max_tick": 999,
-   "timeline_lines": 201
+   "timeline_lines": 168
   },
   {
    "form": "form5b",
@@ -1103,17 +1103,17 @@
    "energy": 100,
    "energy_req": 100,
    "cooldown": [
-    "ability7",
+    "ability9",
     500
    ],
    "duration": [
     "move",
     21
    ],
-   "name": "Molten Lava",
+   "name": null,
    "function": "flames/flames5b",
    "timeline_max_tick": 20,
-   "timeline_lines": 35
+   "timeline_lines": 28
   },
   {
    "form": "form5",
@@ -1122,17 +1122,17 @@
    "energy": 200,
    "energy_req": 200,
    "cooldown": [
-    "ability7",
+    "ability9",
     600
    ],
    "duration": [
     "move",
     21
    ],
-   "name": "Molten Lava",
+   "name": null,
    "function": "flames/flames5",
    "timeline_max_tick": 20,
-   "timeline_lines": 14
+   "timeline_lines": 10
   },
   {
    "form": "form5c",
@@ -1141,17 +1141,17 @@
    "energy": 200,
    "energy_req": 200,
    "cooldown": [
-    "ability7",
+    "ability9",
     500
    ],
    "duration": [
     "move",
     36
    ],
-   "name": "Molten Lava",
+   "name": null,
    "function": "flames/flames5c",
    "timeline_max_tick": 35,
-   "timeline_lines": 34
+   "timeline_lines": 27
   },
   {
    "form": "form5d",
@@ -1160,17 +1160,17 @@
    "energy": 800,
    "energy_req": 800,
    "cooldown": [
-    "ability8",
+    "ability10",
     1300
    ],
    "duration": [
     "move",
     51
    ],
-   "name": "Molten Crush",
+   "name": null,
    "function": "flames/flames5d",
    "timeline_max_tick": 50,
-   "timeline_lines": 74
+   "timeline_lines": 59
   },
   {
    "form": "form6",
@@ -1179,17 +1179,17 @@
    "energy": 500,
    "energy_req": 500,
    "cooldown": [
-    "ability9",
+    "ability11",
     750
    ],
    "duration": [
     "move",
     81
    ],
-   "name": "Maximum Techniques",
+   "name": null,
    "function": "flames/flames6",
    "timeline_max_tick": 80,
-   "timeline_lines": 80
+   "timeline_lines": 75
   },
   {
    "form": "form6b",
@@ -1198,17 +1198,17 @@
    "energy": 800,
    "energy_req": 800,
    "cooldown": [
-    "ability9",
+    "ability11",
     2000
    ],
    "duration": [
     "move",
     41
    ],
-   "name": "Maximum Techniques",
+   "name": null,
    "function": "flames/flames6b",
    "timeline_max_tick": 1184,
-   "timeline_lines": 138
+   "timeline_lines": 108
   },
   {
    "form": "form6c",
@@ -1217,17 +1217,17 @@
    "energy": 1200,
    "energy_req": 1200,
    "cooldown": [
-    "ability9",
+    "ability11",
     12000
    ],
    "duration": [
     "move",
     321
    ],
-   "name": "Maximum Techniques",
+   "name": null,
    "function": "flames/flames6c",
    "timeline_max_tick": 320,
-   "timeline_lines": 100
+   "timeline_lines": 75
   },
   {
    "form": "form7",
@@ -1243,10 +1243,10 @@
     "domainstart",
     101
    ],
-   "name": "Domain Expansion",
+   "name": null,
    "function": "flames/flames7",
    "timeline_max_tick": 1002,
-   "timeline_lines": 76
+   "timeline_lines": 53
   }
  ],
  "hr/hr_click": [
@@ -1264,10 +1264,10 @@
     "move",
     19
    ],
-   "name": "Liver Punch",
+   "name": null,
    "function": "hr/hr1",
    "timeline_max_tick": 18,
-   "timeline_lines": 62
+   "timeline_lines": 48
   },
   {
    "form": "form2",
@@ -1283,10 +1283,10 @@
     "move",
     61
    ],
-   "name": "Deadly Strikes",
+   "name": null,
    "function": "hr/hr2",
    "timeline_max_tick": 60,
-   "timeline_lines": 167
+   "timeline_lines": 137
   },
   {
    "form": "form3",
@@ -1302,10 +1302,10 @@
     "move",
     111
    ],
-   "name": "Vanishing Blow",
+   "name": null,
    "function": "hr/hr3",
    "timeline_max_tick": 110,
-   "timeline_lines": 109
+   "timeline_lines": 85
   },
   {
    "form": "form4",
@@ -1321,10 +1321,10 @@
     "move",
     351
    ],
-   "name": "Dempsey Roll",
+   "name": null,
    "function": "hr/hr4",
    "timeline_max_tick": 350,
-   "timeline_lines": 338
+   "timeline_lines": 296
   },
   {
    "form": "form5",
@@ -1340,10 +1340,10 @@
     "move",
     66
    ],
-   "name": "Swift Counter",
+   "name": null,
    "function": "hr/hr5",
    "timeline_max_tick": 65,
-   "timeline_lines": 58
+   "timeline_lines": 49
   },
   {
    "form": "form6",
@@ -1359,10 +1359,10 @@
     "move",
     41
    ],
-   "name": "Swift Kick",
+   "name": null,
    "function": "hr/hr6",
    "timeline_max_tick": 40,
-   "timeline_lines": 93
+   "timeline_lines": 74
   },
   {
    "form": "form7",
@@ -1378,10 +1378,10 @@
     "move",
     61
    ],
-   "name": "Preys Peril",
+   "name": null,
    "function": "hr/hr7",
    "timeline_max_tick": 60,
-   "timeline_lines": 187
+   "timeline_lines": 161
   },
   {
    "form": "form8",
@@ -1397,10 +1397,10 @@
     "move",
     91
    ],
-   "name": "Flashstrike",
+   "name": null,
    "function": "hr/hr8",
    "timeline_max_tick": 90,
-   "timeline_lines": 51
+   "timeline_lines": 40
   },
   {
    "form": "form9",
@@ -1416,10 +1416,10 @@
     "move",
     17
    ],
-   "name": "Ground Slam",
+   "name": null,
    "function": "hr/hr9",
    "timeline_max_tick": 16,
-   "timeline_lines": 44
+   "timeline_lines": 36
   },
   {
    "form": "form10",
@@ -1435,10 +1435,10 @@
     "move",
     66
    ],
-   "name": "Final Hunt",
+   "name": null,
    "function": "hr/hr10",
    "timeline_max_tick": 65,
-   "timeline_lines": 80
+   "timeline_lines": 91
   },
   {
    "form": "form11",
@@ -1454,10 +1454,10 @@
     "move",
     52
    ],
-   "name": "Rock Kick",
+   "name": null,
    "function": "hr/hr11",
    "timeline_max_tick": 51,
-   "timeline_lines": 85
+   "timeline_lines": 73
   },
   {
    "form": "form12",
@@ -1473,10 +1473,10 @@
     "move",
     91
    ],
-   "name": "Rubble Gatling",
+   "name": null,
    "function": "hr/hr12",
    "timeline_max_tick": 90,
-   "timeline_lines": 113
+   "timeline_lines": 99
   }
  ],
  "idle_transfig/idle_click": [
@@ -1494,10 +1494,10 @@
     "move",
     24
    ],
-   "name": "Pistol Blow",
+   "name": null,
    "function": "idle_transfig/base_ab1",
    "timeline_max_tick": 24,
-   "timeline_lines": 33
+   "timeline_lines": 22
   },
   {
    "form": "wep2m",
@@ -1513,10 +1513,10 @@
     "move",
     26
    ],
-   "name": "Quad Stamp",
+   "name": null,
    "function": "idle_transfig/base_ab2",
    "timeline_max_tick": 26,
-   "timeline_lines": 68
+   "timeline_lines": 54
   },
   {
    "form": "wep3m",
@@ -1532,10 +1532,10 @@
     "move",
     16
    ],
-   "name": "Kiss",
+   "name": null,
    "function": "idle_transfig/base_ab3",
    "timeline_max_tick": 1001,
-   "timeline_lines": 54
+   "timeline_lines": 37
   },
   {
    "form": "wep1m",
@@ -1551,10 +1551,10 @@
     "move",
     24
    ],
-   "name": "Bisection",
+   "name": null,
    "function": "idle_transfig/base_ab1",
    "timeline_max_tick": 24,
-   "timeline_lines": 33
+   "timeline_lines": 22
   },
   {
    "form": "wep2m",
@@ -1570,10 +1570,10 @@
     "move",
     24
    ],
-   "name": "Beyblade",
+   "name": null,
    "function": "idle_transfig/base_ab2",
    "timeline_max_tick": 26,
-   "timeline_lines": 68
+   "timeline_lines": 54
   },
   {
    "form": "wep1m",
@@ -1589,10 +1589,10 @@
     "move",
     31
    ],
-   "name": "Malice",
+   "name": null,
    "function": "idle_transfig/base_ab1",
    "timeline_max_tick": 24,
-   "timeline_lines": 33
+   "timeline_lines": 22
   },
   {
    "form": "wep2m",
@@ -1608,10 +1608,10 @@
     "move",
     51
    ],
-   "name": "Brutal Force",
+   "name": null,
    "function": "idle_transfig/base_ab2",
    "timeline_max_tick": 26,
-   "timeline_lines": 68
+   "timeline_lines": 54
   },
   {
    "form": "wep3m",
@@ -1627,10 +1627,10 @@
     "move",
     38
    ],
-   "name": "Cursed Crash",
+   "name": null,
    "function": "idle_transfig/base_ab3",
    "timeline_max_tick": 1001,
-   "timeline_lines": 54
+   "timeline_lines": 37
   },
   {
    "form": "form1",
@@ -1646,7 +1646,7 @@
     "move",
     21
    ],
-   "name": "Soul Transfiguration",
+   "name": null,
    "function": "idle_transfig/idle1",
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -1665,10 +1665,10 @@
     "move",
     61
    ],
-   "name": "Soul Transfiguration",
+   "name": null,
    "function": "idle_transfig/soul_ab3",
    "timeline_max_tick": 2000,
-   "timeline_lines": 85
+   "timeline_lines": 61
   },
   {
    "form": "form3",
@@ -1684,10 +1684,10 @@
     "move",
     31
    ],
-   "name": "Trident Rush",
+   "name": null,
    "function": "idle_transfig/body_ab1",
    "timeline_max_tick": 31,
-   "timeline_lines": 49
+   "timeline_lines": 38
   },
   {
    "form": "form4",
@@ -1703,10 +1703,10 @@
     "move",
     41
    ],
-   "name": "Soul Transfiguration",
+   "name": null,
    "function": "idle_transfig/body_ab2",
    "timeline_max_tick": 41,
-   "timeline_lines": 46
+   "timeline_lines": 36
   },
   {
    "form": "form5",
@@ -1722,10 +1722,10 @@
     "move",
     86
    ],
-   "name": "Soul Transfiguration",
+   "name": null,
    "function": "idle_transfig/body_ab3",
    "timeline_max_tick": 1001,
-   "timeline_lines": 121
+   "timeline_lines": 67
   },
   {
    "form": "form7",
@@ -1741,10 +1741,10 @@
     "move",
     101
    ],
-   "name": "Decoy Trick",
+   "name": null,
    "function": "idle_transfig/body_ab5",
    "timeline_max_tick": 101,
-   "timeline_lines": 72
+   "timeline_lines": 57
   },
   {
    "form": "form8",
@@ -1760,10 +1760,10 @@
     "move",
     31
    ],
-   "name": "Trident Rush",
+   "name": null,
    "function": "idle_transfig/human_ab1",
    "timeline_max_tick": 31,
-   "timeline_lines": 98
+   "timeline_lines": 72
   },
   {
    "form": "form9",
@@ -1779,10 +1779,10 @@
     "move",
     31
    ],
-   "name": "Soul Transfiguration",
+   "name": null,
    "function": "idle_transfig/human_ab2",
    "timeline_max_tick": 31,
-   "timeline_lines": 31
+   "timeline_lines": 20
   },
   {
    "form": "form10",
@@ -1798,10 +1798,10 @@
     "move",
     41
    ],
-   "name": "Body Repel",
+   "name": null,
    "function": "idle_transfig/human_ab3",
    "timeline_max_tick": 41,
-   "timeline_lines": 56
+   "timeline_lines": 37
   },
   {
    "form": "form11",
@@ -1817,10 +1817,10 @@
     "move",
     61
    ],
-   "name": "Body Repel",
+   "name": null,
    "function": "idle_transfig/human_ab4",
    "timeline_max_tick": 61,
-   "timeline_lines": 61
+   "timeline_lines": 42
   },
   {
    "form": "form12",
@@ -1830,7 +1830,7 @@
    "energy_req": 1000,
    "cooldown": null,
    "duration": null,
-   "name": "Instant Spirit Body of Distorted Killing",
+   "name": null,
    "function": "idle_transfig/idle12",
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -1849,10 +1849,10 @@
     "move",
     21
    ],
-   "name": "Impale",
+   "name": null,
    "function": "idle_transfig/base_ab1",
    "timeline_max_tick": 24,
-   "timeline_lines": 33
+   "timeline_lines": 22
   },
   {
    "form": "wep2m",
@@ -1868,10 +1868,10 @@
     "move",
     31
    ],
-   "name": "Ruthless Strikes",
+   "name": null,
    "function": "idle_transfig/base_ab2",
    "timeline_max_tick": 26,
-   "timeline_lines": 68
+   "timeline_lines": 54
   },
   {
    "form": "wep3m",
@@ -1887,10 +1887,10 @@
     "move",
     51
    ],
-   "name": "Takedown",
+   "name": null,
    "function": "idle_transfig/base_ab3",
    "timeline_max_tick": 1001,
-   "timeline_lines": 54
+   "timeline_lines": 37
   },
   {
    "form": "wep6m",
@@ -1906,10 +1906,10 @@
     "move",
     176
    ],
-   "name": "Truly a Curse",
+   "name": null,
    "function": "idle_transfig/instant_body/ab6",
    "timeline_max_tick": 10005,
-   "timeline_lines": 480
+   "timeline_lines": 347
   }
  ],
  "judgeman/judgeman_click": [
@@ -1927,10 +1927,10 @@
     "move",
     16
    ],
-   "name": "Objection",
+   "name": null,
    "function": "judgeman/judgeman1",
    "timeline_max_tick": 28,
-   "timeline_lines": 50
+   "timeline_lines": 39
   },
   {
    "form": "form2",
@@ -1946,10 +1946,10 @@
     "move",
     36
    ],
-   "name": "Confiscation",
+   "name": null,
    "function": "judgeman/judgeman2",
    "timeline_max_tick": 35,
-   "timeline_lines": 44
+   "timeline_lines": 38
   },
   {
    "form": "form3",
@@ -1965,10 +1965,10 @@
     "move",
     41
    ],
-   "name": "Judgement Zone",
+   "name": null,
    "function": "judgeman/judgeman3",
    "timeline_max_tick": 40,
-   "timeline_lines": 23
+   "timeline_lines": 16
   },
   {
    "form": "form4",
@@ -1984,10 +1984,10 @@
     "domainstart",
     102
    ],
-   "name": "Deadly Sentencing",
+   "name": null,
    "function": "judgeman/deadlysentencing_start",
    "timeline_max_tick": 1002,
-   "timeline_lines": 77
+   "timeline_lines": 54
   }
  ],
  "kashimo/lightning_click": [
@@ -2005,10 +2005,10 @@
     "move",
     21
    ],
-   "name": "Lightning Palm",
+   "name": null,
    "function": "kashimo/lightning1a",
    "timeline_max_tick": 20,
-   "timeline_lines": 64
+   "timeline_lines": 48
   },
   {
    "form": "wep2",
@@ -2024,10 +2024,10 @@
     "move",
     82
    ],
-   "name": "Bolt Barrage",
+   "name": null,
    "function": "kashimo/lightning1b",
    "timeline_max_tick": 80,
-   "timeline_lines": 122
+   "timeline_lines": 92
   },
   {
    "form": "wep3",
@@ -2043,10 +2043,10 @@
     "move",
     41
    ],
-   "name": "Speedblitz",
+   "name": null,
    "function": "kashimo/lightning1c",
    "timeline_max_tick": 40,
-   "timeline_lines": 97
+   "timeline_lines": 79
   },
   {
    "form": "form1",
@@ -2062,7 +2062,7 @@
     "move",
     21
    ],
-   "name": "This Lightning attack",
+   "name": null,
    "function": "kashimo/lightning1r",
    "timeline_max_tick": 20,
    "timeline_lines": 50
@@ -2081,10 +2081,10 @@
     "move",
     36
    ],
-   "name": "This Lightning attack",
+   "name": null,
    "function": "kashimo/lightning2r",
    "timeline_max_tick": 35,
-   "timeline_lines": 73
+   "timeline_lines": 55
   },
   {
    "form": "form1c",
@@ -2100,10 +2100,10 @@
     "move",
     81
    ],
-   "name": "This Lightning attack",
+   "name": null,
    "function": "kashimo/lightning3r",
    "timeline_max_tick": 80,
-   "timeline_lines": 91
+   "timeline_lines": 67
   },
   {
    "form": "form1d",
@@ -2119,10 +2119,10 @@
     "move",
     91
    ],
-   "name": "This Lightning attack",
+   "name": null,
    "function": "kashimo/lightning4r",
    "timeline_max_tick": 90,
-   "timeline_lines": 120
+   "timeline_lines": 93
   },
   {
    "form": "form2",
@@ -2138,10 +2138,10 @@
     "move",
     72
    ],
-   "name": "Lightning Cloak",
+   "name": null,
    "function": "kashimo/lightning2",
    "timeline_max_tick": 70,
-   "timeline_lines": 32
+   "timeline_lines": 27
   },
   {
    "form": "beastawakening",
@@ -2157,10 +2157,10 @@
     "move",
     131
    ],
-   "name": "Mythical Beast Amber",
+   "name": null,
    "function": "kashimo/beast_awaken",
    "timeline_max_tick": 1038,
-   "timeline_lines": 87
+   "timeline_lines": 68
   },
   {
    "form": "form4a",
@@ -2176,10 +2176,10 @@
     "move",
     41
    ],
-   "name": "Cyclone Blitz",
+   "name": null,
    "function": "kashimo/lightning_am1",
    "timeline_max_tick": 40,
-   "timeline_lines": 25
+   "timeline_lines": 22
   },
   {
    "form": "form4b",
@@ -2195,10 +2195,10 @@
     "move",
     81
    ],
-   "name": "Rising Thunder",
+   "name": null,
    "function": "kashimo/lightning_am2",
    "timeline_max_tick": 80,
-   "timeline_lines": 145
+   "timeline_lines": 117
   },
   {
    "form": "form4c",
@@ -2214,10 +2214,10 @@
     "move",
     106
    ],
-   "name": "Thunderclap",
+   "name": null,
    "function": "kashimo/lightning_am3",
    "timeline_max_tick": 105,
-   "timeline_lines": 92
+   "timeline_lines": 71
   },
   {
    "form": "form5a",
@@ -2233,10 +2233,10 @@
     "move",
     21
    ],
-   "name": "Energy Wave",
+   "name": null,
    "function": "kashimo/lightning_am4",
    "timeline_max_tick": 20,
-   "timeline_lines": 39
+   "timeline_lines": 24
   },
   {
    "form": "form5b",
@@ -2252,10 +2252,10 @@
     "move",
     121
    ],
-   "name": "Energy Wave",
+   "name": null,
    "function": "kashimo/lightning_am5",
    "timeline_max_tick": 120,
-   "timeline_lines": 121
+   "timeline_lines": 95
   },
   {
    "form": "form5c",
@@ -2271,10 +2271,10 @@
     "move",
     201
    ],
-   "name": "Electro-Magnetic Thunder Cannon",
+   "name": null,
    "function": "kashimo/lightning_am6",
    "timeline_max_tick": 200,
-   "timeline_lines": 233
+   "timeline_lines": 195
   },
   {
    "form": "form6",
@@ -2290,10 +2290,297 @@
     "domainstart",
     101
    ],
-   "name": "Domain Expansion",
+   "name": null,
    "function": "kashimo/lightning6",
    "timeline_max_tick": 1002,
-   "timeline_lines": 77
+   "timeline_lines": 52
+  }
+ ],
+ "light/light_click": [
+  {
+   "form": "wep1",
+   "item": "ds:light_fists",
+   "modifier": "plain",
+   "energy": 100,
+   "energy_req": 100,
+   "cooldown": [
+    "wep1",
+    200
+   ],
+   "duration": [
+    "move",
+    26
+   ],
+   "name": null,
+   "function": "light/divine_implosion",
+   "timeline_max_tick": 25,
+   "timeline_lines": 315
+  },
+  {
+   "form": "wep2",
+   "item": "ds:light_fists",
+   "modifier": "airborne",
+   "energy": 200,
+   "energy_req": 200,
+   "cooldown": [
+    "wep2",
+    400
+   ],
+   "duration": [
+    "move",
+    101
+   ],
+   "name": null,
+   "function": "light/blinding_light",
+   "timeline_max_tick": 101,
+   "timeline_lines": 129
+  },
+  {
+   "form": "wep3",
+   "item": "ds:light_fists",
+   "modifier": "sneak",
+   "energy": 300,
+   "energy_req": 300,
+   "cooldown": [
+    "wep3",
+    200
+   ],
+   "duration": [
+    "move",
+    71
+   ],
+   "name": null,
+   "function": "light/radiant_nyoibo",
+   "timeline_max_tick": 71,
+   "timeline_lines": 128
+  },
+  {
+   "form": "form1",
+   "item": "ds:light1",
+   "modifier": "plain",
+   "energy": 100,
+   "energy_req": 100,
+   "cooldown": [
+    "ability1",
+    40
+   ],
+   "duration": [
+    "move",
+    21
+   ],
+   "name": null,
+   "function": "light/light1",
+   "timeline_max_tick": 20,
+   "timeline_lines": 274
+  },
+  {
+   "form": "form2",
+   "item": "ds:light1",
+   "modifier": "airborne",
+   "energy": 200,
+   "energy_req": 200,
+   "cooldown": [
+    "ability2",
+    200
+   ],
+   "duration": [
+    "move",
+    26
+   ],
+   "name": null,
+   "function": "light/light2",
+   "timeline_max_tick": 25,
+   "timeline_lines": 335
+  },
+  {
+   "form": "form3",
+   "item": "ds:light1",
+   "modifier": "sneak",
+   "energy": 300,
+   "energy_req": 300,
+   "cooldown": [
+    "ability3",
+    300
+   ],
+   "duration": [
+    "move",
+    31
+   ],
+   "name": null,
+   "function": "light/light3",
+   "timeline_max_tick": 1007,
+   "timeline_lines": 110
+  },
+  {
+   "form": "form5",
+   "item": "ds:light1",
+   "modifier": "sneak + airborne",
+   "energy": 800,
+   "energy_req": 800,
+   "cooldown": [
+    "ability5",
+    800
+   ],
+   "duration": [
+    "move",
+    51
+   ],
+   "name": null,
+   "function": "light/light5",
+   "timeline_max_tick": 51,
+   "timeline_lines": 292
+  },
+  {
+   "form": "form6",
+   "item": "ds:light2",
+   "modifier": "plain",
+   "energy": 100,
+   "energy_req": 100,
+   "cooldown": [
+    "ability6",
+    80
+   ],
+   "duration": [
+    "move",
+    21
+   ],
+   "name": null,
+   "function": "light/light6",
+   "timeline_max_tick": 20,
+   "timeline_lines": 274
+  },
+  {
+   "form": "form7",
+   "item": "ds:light2",
+   "modifier": "sneak",
+   "energy": 200,
+   "energy_req": 200,
+   "cooldown": [
+    "ability6",
+    300
+   ],
+   "duration": [
+    "move",
+    21
+   ],
+   "name": null,
+   "function": "light/light7",
+   "timeline_max_tick": 20,
+   "timeline_lines": 272
+  },
+  {
+   "form": "form8",
+   "item": "ds:light2",
+   "modifier": "airborne",
+   "energy": 600,
+   "energy_req": 600,
+   "cooldown": [
+    "ability6",
+    600
+   ],
+   "duration": [
+    "move",
+    21
+   ],
+   "name": null,
+   "function": "light/light8",
+   "timeline_max_tick": 21,
+   "timeline_lines": 277
+  },
+  {
+   "form": "form9",
+   "item": "ds:light3",
+   "modifier": "plain",
+   "energy": 1000,
+   "energy_req": 1000,
+   "cooldown": [
+    "ability9",
+    2400
+   ],
+   "duration": [
+    "move",
+    111
+   ],
+   "name": null,
+   "function": "light/lightspeed1",
+   "timeline_max_tick": 1005,
+   "timeline_lines": 308
+  },
+  {
+   "form": "form10",
+   "item": "ds:light3",
+   "modifier": "sneak",
+   "energy": 2000,
+   "energy_req": 1000,
+   "cooldown": [
+    "ability10",
+    3400
+   ],
+   "duration": [
+    "move",
+    101
+   ],
+   "name": null,
+   "function": "light/lightspeed2",
+   "timeline_max_tick": 101,
+   "timeline_lines": 62
+  },
+  {
+   "form": "form11",
+   "item": "ds:light4",
+   "modifier": "plain",
+   "energy": 700,
+   "energy_req": 700,
+   "cooldown": [
+    "ability11",
+    2400
+   ],
+   "duration": [
+    "move",
+    61
+   ],
+   "name": null,
+   "function": "light/darkness1",
+   "timeline_max_tick": 61,
+   "timeline_lines": 291
+  },
+  {
+   "form": "form12",
+   "item": "ds:light4",
+   "modifier": "sneak",
+   "energy": 2000,
+   "energy_req": 2000,
+   "cooldown": [
+    "ability12",
+    2400
+   ],
+   "duration": [
+    "move",
+    201
+   ],
+   "name": null,
+   "function": "light/darkness2",
+   "timeline_max_tick": 201,
+   "timeline_lines": 151
+  },
+  {
+   "form": "domain_start",
+   "item": "ds:light5",
+   "modifier": "plain",
+   "energy": 1000,
+   "energy_req": 1000,
+   "cooldown": [
+    "domainCD",
+    12000
+   ],
+   "duration": [
+    "domainstart",
+    102
+   ],
+   "name": null,
+   "function": null,
+   "timeline_max_tick": null,
+   "timeline_lines": 0
   }
  ],
  "limitless/limitless_click": [
@@ -2333,7 +2620,7 @@
    "name": "Infinity",
    "function": "limitless/limitless1b",
    "timeline_max_tick": 80,
-   "timeline_lines": 50
+   "timeline_lines": 55
   },
   {
    "form": "form1c",
@@ -2384,7 +2671,7 @@
    "name": "Lapse Blue",
    "function": "limitless/limitless2c",
    "timeline_max_tick": 20,
-   "timeline_lines": 51
+   "timeline_lines": 54
   },
   {
    "form": "form2b",
@@ -2479,7 +2766,7 @@
    "name": "Reversal Red",
    "function": "limitless/limitless3c",
    "timeline_max_tick": 50,
-   "timeline_lines": 33
+   "timeline_lines": 48
   },
   {
    "form": "form3e",
@@ -2612,7 +2899,7 @@
    "name": "Hollow Purple",
    "function": "limitless/limitless5c",
    "timeline_max_tick": 320,
-   "timeline_lines": 149
+   "timeline_lines": 156
   },
   {
    "form": "form5d",
@@ -2631,7 +2918,7 @@
    "name": "Hollow Purple",
    "function": "limitless/limitless5d",
    "timeline_max_tick": 480,
-   "timeline_lines": 142
+   "timeline_lines": 143
   },
   {
    "form": "form6",
@@ -2688,7 +2975,7 @@
    "name": "Unlimited Void",
    "function": "limitless/limitless6b",
    "timeline_max_tick": 1002,
-   "timeline_lines": 115
+   "timeline_lines": 124
   },
   {
    "form": "jfk",
@@ -2744,10 +3031,10 @@
     "move",
     21
    ],
-   "name": "Shutter Doors",
+   "name": null,
    "function": "lovetrain/lovetrain1",
    "timeline_max_tick": 20,
-   "timeline_lines": 28
+   "timeline_lines": 19
   },
   {
    "form": "form1b",
@@ -2763,10 +3050,10 @@
     "move",
     21
    ],
-   "name": "Shutter Doors",
+   "name": null,
    "function": "lovetrain/lovetrain1b",
    "timeline_max_tick": 20,
-   "timeline_lines": 28
+   "timeline_lines": 20
   },
   {
    "form": "form1c",
@@ -2782,10 +3069,10 @@
     "move",
     21
    ],
-   "name": "Shutter Doors",
+   "name": null,
    "function": "lovetrain/lovetrain1c",
    "timeline_max_tick": 20,
-   "timeline_lines": 29
+   "timeline_lines": 21
   },
   {
    "form": "form2",
@@ -2801,10 +3088,10 @@
     "move",
     36
    ],
-   "name": "Pachinko Balls",
+   "name": null,
    "function": "lovetrain/lovetrain2",
    "timeline_max_tick": 35,
-   "timeline_lines": 111
+   "timeline_lines": 87
   },
   {
    "form": "form2b",
@@ -2820,10 +3107,10 @@
     "move",
     21
    ],
-   "name": "Pachinko Balls",
+   "name": null,
    "function": "lovetrain/lovetrain2b",
    "timeline_max_tick": 20,
-   "timeline_lines": 61
+   "timeline_lines": 48
   },
   {
    "form": "form2c",
@@ -2839,10 +3126,10 @@
     "move",
     36
    ],
-   "name": "Pachinko Balls",
+   "name": null,
    "function": "lovetrain/lovetrain2c",
    "timeline_max_tick": 35,
-   "timeline_lines": 84
+   "timeline_lines": 68
   },
   {
    "form": "form3",
@@ -2858,10 +3145,10 @@
     "move",
     21
    ],
-   "name": "Slot Slam",
+   "name": null,
    "function": "lovetrain/lovetrain3",
    "timeline_max_tick": 20,
-   "timeline_lines": 14
+   "timeline_lines": 10
   },
   {
    "form": "form3b",
@@ -2877,10 +3164,10 @@
     "move",
     31
    ],
-   "name": "Slot Slam",
+   "name": null,
    "function": "lovetrain/lovetrain3b",
    "timeline_max_tick": 28,
-   "timeline_lines": 33
+   "timeline_lines": 28
   },
   {
    "form": "form4",
@@ -2896,10 +3183,10 @@
     "move",
     37
    ],
-   "name": "Cargo Haul",
+   "name": null,
    "function": "lovetrain/lovetrain4",
    "timeline_max_tick": 35,
-   "timeline_lines": 65
+   "timeline_lines": 49
   },
   {
    "form": "form5",
@@ -2915,10 +3202,10 @@
     "domainstart",
     101
    ],
-   "name": "Idle Death Gamble",
+   "name": null,
    "function": "lovetrain/idledeathgamble",
    "timeline_max_tick": 1002,
-   "timeline_lines": 79
+   "timeline_lines": 56
   }
  ],
  "shikigami/shikigami_click": [
@@ -2936,10 +3223,10 @@
     "move",
     40
    ],
-   "name": "Rabbit Shikigami",
+   "name": null,
    "function": "shikigami/shikigami1_fight",
    "timeline_max_tick": 40,
-   "timeline_lines": 25
+   "timeline_lines": 18
   },
   {
    "form": "form1",
@@ -2955,9 +3242,28 @@
     "move",
     40
    ],
-   "name": "Rabbit Shikigami",
+   "name": null,
    "function": "shikigami/shikigami1_fight",
    "timeline_max_tick": 40,
+   "timeline_lines": 18
+  },
+  {
+   "form": "form2",
+   "item": "ds:shikigami2",
+   "modifier": "plain",
+   "energy": 80,
+   "energy_req": 80,
+   "cooldown": [
+    "ability2",
+    6000
+   ],
+   "duration": [
+    "move",
+    40
+   ],
+   "name": null,
+   "function": "shikigami/shikigami2_fight",
+   "timeline_max_tick": 39,
    "timeline_lines": 25
   },
   {
@@ -2974,29 +3280,10 @@
     "move",
     40
    ],
-   "name": "Toad Shikigami",
+   "name": null,
    "function": "shikigami/shikigami2_fight",
    "timeline_max_tick": 39,
-   "timeline_lines": 33
-  },
-  {
-   "form": "form2",
-   "item": "ds:shikigami2",
-   "modifier": "plain",
-   "energy": 80,
-   "energy_req": 80,
-   "cooldown": [
-    "ability2",
-    6000
-   ],
-   "duration": [
-    "move",
-    40
-   ],
-   "name": "Toad Shikigami",
-   "function": "shikigami/shikigami2_fight",
-   "timeline_max_tick": 39,
-   "timeline_lines": 33
+   "timeline_lines": 25
   },
   {
    "form": "form2b",
@@ -3012,10 +3299,10 @@
     "move",
     22
    ],
-   "name": "Toad Pull",
+   "name": null,
    "function": "shikigami/shikigami2b",
    "timeline_max_tick": 21,
-   "timeline_lines": 17
+   "timeline_lines": 13
   },
   {
    "form": "form3",
@@ -3031,10 +3318,10 @@
     "move",
     40
    ],
-   "name": "Divine Dogs Shikigami",
+   "name": null,
    "function": "shikigami/shikigami3_fight",
    "timeline_max_tick": 39,
-   "timeline_lines": 39
+   "timeline_lines": 30
   },
   {
    "form": "form3",
@@ -3050,10 +3337,10 @@
     "move",
     40
    ],
-   "name": "Divine Dogs Shikigami",
+   "name": null,
    "function": "shikigami/shikigami3_fight",
    "timeline_max_tick": 39,
-   "timeline_lines": 39
+   "timeline_lines": 30
   },
   {
    "form": "form4",
@@ -3069,10 +3356,10 @@
     "move",
     41
    ],
-   "name": "Nue Shikigami",
+   "name": null,
    "function": "shikigami/shikigami4_fight",
    "timeline_max_tick": 39,
-   "timeline_lines": 34
+   "timeline_lines": 24
   },
   {
    "form": "form4",
@@ -3088,10 +3375,10 @@
     "move",
     41
    ],
-   "name": "Nue Shikigami",
+   "name": null,
    "function": "shikigami/shikigami4_fight",
    "timeline_max_tick": 39,
-   "timeline_lines": 34
+   "timeline_lines": 24
   },
   {
    "form": "form4b",
@@ -3107,10 +3394,10 @@
     "move",
     21
    ],
-   "name": "Nue Shikigami",
+   "name": null,
    "function": "shikigami/shikigami4b",
    "timeline_max_tick": 20,
-   "timeline_lines": 21
+   "timeline_lines": 15
   },
   {
    "form": "form5",
@@ -3126,10 +3413,10 @@
     "move",
     41
    ],
-   "name": "Great Serpent Shikigami",
+   "name": null,
    "function": "shikigami/shikigami5_fight",
    "timeline_max_tick": 39,
-   "timeline_lines": 34
+   "timeline_lines": 24
   },
   {
    "form": "form5",
@@ -3145,10 +3432,10 @@
     "move",
     41
    ],
-   "name": "Great Serpent Shikigami",
+   "name": null,
    "function": "shikigami/shikigami5_fight",
    "timeline_max_tick": 39,
-   "timeline_lines": 34
+   "timeline_lines": 24
   },
   {
    "form": "form5b",
@@ -3164,10 +3451,10 @@
     "move",
     21
    ],
-   "name": "Great Serpent Shikigami",
+   "name": null,
    "function": "shikigami/shikigami5b",
    "timeline_max_tick": 20,
-   "timeline_lines": 16
+   "timeline_lines": 10
   },
   {
    "form": "form6",
@@ -3183,10 +3470,10 @@
     "move",
     40
    ],
-   "name": "Piercing Ox Shikigami",
+   "name": null,
    "function": "shikigami/shikigami6_fight",
    "timeline_max_tick": 39,
-   "timeline_lines": 34
+   "timeline_lines": 24
   },
   {
    "form": "form6",
@@ -3202,10 +3489,10 @@
     "move",
     40
    ],
-   "name": "Piercing Ox Shikigami",
+   "name": null,
    "function": "shikigami/shikigami6_fight",
    "timeline_max_tick": 39,
-   "timeline_lines": 34
+   "timeline_lines": 24
   },
   {
    "form": "form7",
@@ -3221,10 +3508,10 @@
     "move",
     40
    ],
-   "name": "Max Elephant Shikigami",
+   "name": null,
    "function": "shikigami/shikigami7_fight",
    "timeline_max_tick": 39,
-   "timeline_lines": 34
+   "timeline_lines": 25
   },
   {
    "form": "form7",
@@ -3240,10 +3527,10 @@
     "move",
     40
    ],
-   "name": "Max Elephant Shikigami",
+   "name": null,
    "function": "shikigami/shikigami7_fight",
    "timeline_max_tick": 39,
-   "timeline_lines": 34
+   "timeline_lines": 25
   },
   {
    "form": "form7b",
@@ -3259,10 +3546,10 @@
     "move",
     41
    ],
-   "name": "Max Elephant Shikigami",
+   "name": null,
    "function": "shikigami/shikigami7b",
    "timeline_max_tick": 39,
-   "timeline_lines": 30
+   "timeline_lines": 24
   },
   {
    "form": "form7c",
@@ -3278,10 +3565,10 @@
     "move",
     40
    ],
-   "name": "Max Elephant Shikigami",
+   "name": null,
    "function": "shikigami/shikigami7c",
    "timeline_max_tick": 39,
-   "timeline_lines": 99
+   "timeline_lines": 96
   },
   {
    "form": "form8",
@@ -3297,10 +3584,10 @@
     "move",
     40
    ],
-   "name": "Round Deer Shikigami",
+   "name": null,
    "function": "shikigami/shikigami8_fight",
    "timeline_max_tick": 39,
-   "timeline_lines": 35
+   "timeline_lines": 25
   },
   {
    "form": "form8",
@@ -3316,10 +3603,10 @@
     "move",
     40
    ],
-   "name": "Round Deer Shikigami",
+   "name": null,
    "function": "shikigami/shikigami8_fight",
    "timeline_max_tick": 39,
-   "timeline_lines": 35
+   "timeline_lines": 25
   },
   {
    "form": "form11",
@@ -3335,10 +3622,10 @@
     "move",
     41
    ],
-   "name": "Merged Beast: Agito",
+   "name": null,
    "function": "shikigami/shikigami11",
    "timeline_max_tick": 39,
-   "timeline_lines": 41
+   "timeline_lines": 35
   },
   {
    "form": "form10",
@@ -3356,8 +3643,8 @@
    ],
    "name": "Divine General Mahoraga",
    "function": "shikigami/shikigami10_fight",
-   "timeline_max_tick": 705,
-   "timeline_lines": 71
+   "timeline_max_tick": 10011,
+   "timeline_lines": 101
   },
   {
    "form": "form10",
@@ -3375,8 +3662,8 @@
    ],
    "name": "Divine General Mahoraga",
    "function": "shikigami/shikigami10_fight",
-   "timeline_max_tick": 705,
-   "timeline_lines": 71
+   "timeline_max_tick": 10011,
+   "timeline_lines": 101
   },
   {
    "form": "form10b",
@@ -3395,7 +3682,7 @@
    "name": "Divine General Mahoraga",
    "function": "shikigami/shikigami10b",
    "timeline_max_tick": 40,
-   "timeline_lines": 39
+   "timeline_lines": 27
   },
   {
    "form": "form12",
@@ -3404,17 +3691,17 @@
    "energy": 500,
    "energy_req": 500,
    "cooldown": [
-    "ability12",
+    "domainCD",
     10000
    ],
    "duration": [
     "domainstart",
     102
    ],
-   "name": "Chimera Shadow Garden",
+   "name": null,
    "function": "shikigami/shikigami12",
    "timeline_max_tick": 1002,
-   "timeline_lines": 82
+   "timeline_lines": 53
   },
   {
    "form": "form12b",
@@ -3423,17 +3710,17 @@
    "energy": 800,
    "energy_req": 800,
    "cooldown": [
-    "ability12",
+    "domainCD",
     14000
    ],
    "duration": [
     "domainstart",
     102
    ],
-   "name": "Chimera Shadow Garden",
+   "name": null,
    "function": "shikigami/shikigami12b",
    "timeline_max_tick": 1002,
-   "timeline_lines": 80
+   "timeline_lines": 53
   }
  ],
  "speech/speech_click": [
@@ -3451,7 +3738,7 @@
     "move",
     31
    ],
-   "name": "Dont Move",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3470,7 +3757,7 @@
     "move",
     31
    ],
-   "name": "Run Away",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3489,7 +3776,7 @@
     "move",
     31
    ],
-   "name": "Return",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3508,7 +3795,7 @@
     "move",
     51
    ],
-   "name": "Sleep",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3527,7 +3814,7 @@
     "move",
     26
    ],
-   "name": "Break",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3546,7 +3833,7 @@
     "move",
     51
    ],
-   "name": "Blast Away",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3565,7 +3852,7 @@
     "move",
     31
    ],
-   "name": "Get Crushed",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3584,7 +3871,7 @@
     "move",
     71
    ],
-   "name": "Plummet",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3603,7 +3890,7 @@
     "move",
     56
    ],
-   "name": "Sh*t Yourself",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3622,7 +3909,7 @@
     "domainstart",
     102
    ],
-   "name": "Resonant Chamber",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3653,7 +3940,7 @@
     "move",
     11
    ],
-   "name": "Dismantle",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3669,7 +3956,7 @@
     "move",
     36
    ],
-   "name": "Dissect",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3685,7 +3972,7 @@
     "move",
     36
    ],
-   "name": "Dissect",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3701,7 +3988,7 @@
     "move",
     11
    ],
-   "name": "Cleave",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3717,7 +4004,7 @@
     "move",
     16
    ],
-   "name": "Counter Cleave",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3733,7 +4020,7 @@
     "move",
     26
    ],
-   "name": "Cleave",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3749,7 +4036,7 @@
     "move",
     41
    ],
-   "name": "Spiderweb Cleave",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3768,7 +4055,7 @@
     "domainstart",
     121
    ],
-   "name": "Domain Expansion",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3787,7 +4074,7 @@
     "domainstart",
     121
    ],
-   "name": "Domain Expansion",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3803,7 +4090,7 @@
     "domainstart",
     121
    ],
-   "name": "Domain Expansion",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3819,7 +4106,7 @@
     "move",
     21
    ],
-   "name": "World Cutting Slash",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3835,7 +4122,7 @@
     "move",
     136
    ],
-   "name": "World Cutting Slash",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0
@@ -3851,7 +4138,7 @@
     "move",
     136
    ],
-   "name": "World Cutting Slash",
+   "name": null,
    "function": null,
    "timeline_max_tick": null,
    "timeline_lines": 0

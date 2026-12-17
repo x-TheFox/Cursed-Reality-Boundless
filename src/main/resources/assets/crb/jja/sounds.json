@@ -7,6 +7,10 @@
   "category": "hostile",
   "event": "crb:mob.200hollow"
  },
+ "mob.adapt": {
+  "category": "hostile",
+  "event": "crb:mob.adapt"
+ },
  "mob.alarm": {
   "category": "hostile",
   "event": "crb:mob.alarm"
@@ -38,6 +42,10 @@
  "mob.bass": {
   "category": "hostile",
   "event": "crb:mob.bass"
+ },
+ "mob.big_bang": {
+  "category": "hostile",
+  "event": "crb:mob.big_bang"
  },
  "mob.blackflash": {
   "category": "hostile",
@@ -111,6 +119,14 @@
   "category": "hostile",
   "event": "crb:mob.blood4"
  },
+ "mob.blood_clap": {
+  "category": "hostile",
+  "event": "crb:mob.blood_clap"
+ },
+ "mob.blood_use": {
+  "category": "hostile",
+  "event": "crb:mob.blood_use"
+ },
  "mob.bonk": {
   "category": "hostile",
   "event": "crb:mob.bonk"
@@ -162,6 +178,14 @@
  "mob.chant": {
   "category": "hostile",
   "event": "crb:mob.chant"
+ },
+ "mob.charge": {
+  "category": "hostile",
+  "event": "crb:mob.charge"
+ },
+ "mob.charge2": {
+  "category": "hostile",
+  "event": "crb:mob.charge2"
  },
  "mob.chimera1": {
   "category": "hostile",
@@ -215,6 +239,10 @@
   "category": "hostile",
   "event": "crb:mob.deadlysentencing"
  },
+ "mob.deadlysentencing1b": {
+  "category": "hostile",
+  "event": "crb:mob.deadlysentencing1b"
+ },
  "mob.deathgamble1": {
   "category": "hostile",
   "event": "crb:mob.deathgamble1"
@@ -247,6 +275,18 @@
   "category": "hostile",
   "event": "crb:mob.distort3"
  },
+ "mob.distort_boom": {
+  "category": "hostile",
+  "event": "crb:mob.distort_boom"
+ },
+ "mob.divine_light1": {
+  "category": "hostile",
+  "event": "crb:mob.divine_light1"
+ },
+ "mob.divine_light2": {
+  "category": "hostile",
+  "event": "crb:mob.divine_light2"
+ },
  "mob.drill": {
   "category": "hostile",
   "event": "crb:mob.drill"
@@ -258,6 +298,10 @@
  "mob.electric1": {
   "category": "hostile",
   "event": "crb:mob.electric1"
+ },
+ "mob.electric2": {
+  "category": "hostile",
+  "event": "crb:mob.electric2"
  },
  "mob.electric3": {
   "category": "hostile",
@@ -283,6 +327,10 @@
   "category": "hostile",
   "event": "crb:mob.enraged_yuji2"
  },
+ "mob.epic_slash": {
+  "category": "hostile",
+  "event": "crb:mob.epic_slash"
+ },
  "mob.eye": {
   "category": "hostile",
   "event": "crb:mob.eye"
@@ -290,6 +338,10 @@
  "mob.fart": {
   "category": "hostile",
   "event": "crb:mob.fart"
+ },
+ "mob.firework_boom": {
+  "category": "hostile",
+  "event": "crb:mob.firework_boom"
  },
  "mob.first_blackflash": {
   "category": "hostile",
@@ -335,9 +387,33 @@
   "category": "hostile",
   "event": "crb:mob.gambaregambare2"
  },
+ "mob.gate_close1": {
+  "category": "hostile",
+  "event": "crb:mob.gate_close1"
+ },
+ "mob.gate_close2": {
+  "category": "hostile",
+  "event": "crb:mob.gate_close2"
+ },
+ "mob.gate_close3": {
+  "category": "hostile",
+  "event": "crb:mob.gate_close3"
+ },
+ "mob.gate_open1": {
+  "category": "hostile",
+  "event": "crb:mob.gate_open1"
+ },
+ "mob.gate_open2": {
+  "category": "hostile",
+  "event": "crb:mob.gate_open2"
+ },
  "mob.gatling": {
   "category": "hostile",
   "event": "crb:mob.gatling"
+ },
+ "mob.gavel": {
+  "category": "hostile",
+  "event": "crb:mob.gavel"
  },
  "mob.get": {
   "category": "hostile",
@@ -346,6 +422,30 @@
  "mob.getready": {
   "category": "hostile",
   "event": "crb:mob.getready"
+ },
+ "mob.glass1": {
+  "category": "hostile",
+  "event": "crb:mob.glass1"
+ },
+ "mob.glass2": {
+  "category": "hostile",
+  "event": "crb:mob.glass2"
+ },
+ "mob.glass3": {
+  "category": "hostile",
+  "event": "crb:mob.glass3"
+ },
+ "mob.glass_crunch1": {
+  "category": "hostile",
+  "event": "crb:mob.glass_crunch1"
+ },
+ "mob.glass_crunch2": {
+  "category": "hostile",
+  "event": "crb:mob.glass_crunch2"
+ },
+ "mob.glass_crunch3": {
+  "category": "hostile",
+  "event": "crb:mob.glass_crunch3"
  },
  "mob.glitch": {
   "category": "hostile",
@@ -399,6 +499,18 @@
   "category": "hostile",
   "event": "crb:mob.gojo_red2"
  },
+ "mob.gojo_red3a": {
+  "category": "hostile",
+  "event": "crb:mob.gojo_red3a"
+ },
+ "mob.gojo_red3b": {
+  "category": "hostile",
+  "event": "crb:mob.gojo_red3b"
+ },
+ "mob.gore": {
+  "category": "hostile",
+  "event": "crb:mob.gore"
+ },
  "mob.heartbeat": {
   "category": "hostile",
   "event": "crb:mob.heartbeat"
@@ -434,6 +546,14 @@
  "mob.honoredone": {
   "category": "hostile",
   "event": "crb:mob.honoredone"
+ },
+ "mob.icebreaker1": {
+  "category": "hostile",
+  "event": "crb:mob.icebreaker1"
+ },
+ "mob.icebreaker2": {
+  "category": "hostile",
+  "event": "crb:mob.icebreaker2"
  },
  "mob.idiot": {
   "category": "hostile",
@@ -539,6 +659,46 @@
   "category": "hostile",
   "event": "crb:mob.kokusen3"
  },
+ "mob.kokusen4": {
+  "category": "hostile",
+  "event": "crb:mob.kokusen4"
+ },
+ "mob.light_charge": {
+  "category": "hostile",
+  "event": "crb:mob.light_charge"
+ },
+ "mob.light_charge1": {
+  "category": "hostile",
+  "event": "crb:mob.light_charge1"
+ },
+ "mob.light_charge2": {
+  "category": "hostile",
+  "event": "crb:mob.light_charge2"
+ },
+ "mob.light_charge3": {
+  "category": "hostile",
+  "event": "crb:mob.light_charge3"
+ },
+ "mob.light_charge4": {
+  "category": "hostile",
+  "event": "crb:mob.light_charge4"
+ },
+ "mob.lightspeed1": {
+  "category": "hostile",
+  "event": "crb:mob.lightspeed1"
+ },
+ "mob.lightspeed2": {
+  "category": "hostile",
+  "event": "crb:mob.lightspeed2"
+ },
+ "mob.machinegun_barrage1": {
+  "category": "hostile",
+  "event": "crb:mob.machinegun_barrage1"
+ },
+ "mob.machinegun_barrage2": {
+  "category": "hostile",
+  "event": "crb:mob.machinegun_barrage2"
+ },
  "mob.magic1": {
   "category": "hostile",
   "event": "crb:mob.magic1"
@@ -619,6 +779,14 @@
   "category": "hostile",
   "event": "crb:mob.malevolentshrine1"
  },
+ "mob.maxblue1": {
+  "category": "hostile",
+  "event": "crb:mob.maxblue1"
+ },
+ "mob.maxblue2": {
+  "category": "hostile",
+  "event": "crb:mob.maxblue2"
+ },
  "mob.megunacutscene1": {
   "category": "hostile",
   "event": "crb:mob.megunacutscene1"
@@ -639,6 +807,14 @@
   "category": "hostile",
   "event": "crb:mob.nue"
  },
+ "mob.nuked2": {
+  "category": "hostile",
+  "event": "crb:mob.nuked2"
+ },
+ "mob.nuked3": {
+  "category": "hostile",
+  "event": "crb:mob.nuked3"
+ },
  "mob.openspace": {
   "category": "hostile",
   "event": "crb:mob.openspace"
@@ -655,6 +831,14 @@
   "category": "hostile",
   "event": "crb:mob.phone2"
  },
+ "mob.piercing_blood1": {
+  "category": "hostile",
+  "event": "crb:mob.piercing_blood1"
+ },
+ "mob.piercing_blood2": {
+  "category": "hostile",
+  "event": "crb:mob.piercing_blood2"
+ },
  "mob.punch": {
   "category": "hostile",
   "event": "crb:mob.punch"
@@ -667,6 +851,10 @@
   "category": "hostile",
   "event": "crb:mob.punch2"
  },
+ "mob.random_slashes": {
+  "category": "hostile",
+  "event": "crb:mob.random_slashes"
+ },
  "mob.rapidcleave": {
   "category": "hostile",
   "event": "crb:mob.rapidcleave"
@@ -674,6 +862,10 @@
  "mob.rapiddismantle": {
   "category": "hostile",
   "event": "crb:mob.rapiddismantle"
+ },
+ "mob.rct_output": {
+  "category": "hostile",
+  "event": "crb:mob.rct_output"
  },
  "mob.red1": {
   "category": "hostile",
@@ -690,6 +882,10 @@
  "mob.ring": {
   "category": "hostile",
   "event": "crb:mob.ring"
+ },
+ "mob.rubble1": {
+  "category": "hostile",
+  "event": "crb:mob.rubble1"
  },
  "mob.scopehim": {
   "category": "hostile",
@@ -827,6 +1023,14 @@
   "category": "hostile",
   "event": "crb:mob.speech_stop"
  },
+ "mob.splat": {
+  "category": "hostile",
+  "event": "crb:mob.splat"
+ },
+ "mob.star_use": {
+  "category": "hostile",
+  "event": "crb:mob.star_use"
+ },
  "mob.stomp": {
   "category": "hostile",
   "event": "crb:mob.stomp"
@@ -891,6 +1095,10 @@
   "category": "hostile",
   "event": "crb:mob.tear"
  },
+ "mob.theresstillmore": {
+  "category": "hostile",
+  "event": "crb:mob.theresstillmore"
+ },
  "mob.tinnitus": {
   "category": "hostile",
   "event": "crb:mob.tinnitus"
@@ -934,6 +1142,10 @@
  "mob.wcssay": {
   "category": "hostile",
   "event": "crb:mob.wcssay"
+ },
+ "mob.whirl": {
+  "category": "hostile",
+  "event": "crb:mob.whirl"
  },
  "mob.whoop1": {
   "category": "hostile",
@@ -979,9 +1191,25 @@
   "category": "hostile",
   "event": "crb:mob.youvedoneitnow"
  },
+ "mob.yuji_dismantle": {
+  "category": "hostile",
+  "event": "crb:mob.yuji_dismantle"
+ },
  "mob.yuji_domain": {
   "category": "hostile",
   "event": "crb:mob.yuji_domain"
+ },
+ "mob.yuji_voice1": {
+  "category": "hostile",
+  "event": "crb:mob.yuji_voice1"
+ },
+ "mob.yuji_voice2": {
+  "category": "hostile",
+  "event": "crb:mob.yuji_voice2"
+ },
+ "mob.zomba": {
+  "category": "hostile",
+  "event": "crb:mob.zomba"
  },
  "music.200hollow2": {
   "category": "music",
@@ -990,6 +1218,14 @@
  "music.adapt": {
   "category": "music",
   "event": "crb:music.adapt"
+ },
+ "music.aizo": {
+  "category": "music",
+  "event": "crb:music.aizo"
+ },
+ "music.aizo_start": {
+  "category": "music",
+  "event": "crb:music.aizo_start"
  },
  "music.alarm": {
   "category": "music",
@@ -1031,9 +1267,25 @@
   "category": "music",
   "event": "crb:music.bass3"
  },
+ "music.bass5": {
+  "category": "music",
+  "event": "crb:music.bass5"
+ },
  "music.bassboost": {
   "category": "music",
   "event": "crb:music.bassboost"
+ },
+ "music.big_bang": {
+  "category": "music",
+  "event": "crb:music.big_bang"
+ },
+ "music.blackflash_sfx1": {
+  "category": "music",
+  "event": "crb:music.blackflash_sfx1"
+ },
+ "music.blackflash_sfx2": {
+  "category": "music",
+  "event": "crb:music.blackflash_sfx2"
  },
  "music.blade1": {
   "category": "music",
@@ -1123,6 +1375,10 @@
   "category": "music",
   "event": "crb:music.distort3"
  },
+ "music.distort_boom": {
+  "category": "music",
+  "event": "crb:music.distort_boom"
+ },
  "music.domainbreak": {
   "category": "music",
   "event": "crb:music.domainbreak"
@@ -1130,6 +1386,10 @@
  "music.domainclash1": {
   "category": "music",
   "event": "crb:music.domainclash1"
+ },
+ "music.domainclash2": {
+  "category": "music",
+  "event": "crb:music.domainclash2"
  },
  "music.domainclashing": {
   "category": "music",
@@ -1146,6 +1406,10 @@
  "music.enuma": {
   "category": "music",
   "event": "crb:music.enuma"
+ },
+ "music.epic_slash": {
+  "category": "music",
+  "event": "crb:music.epic_slash"
  },
  "music.eye": {
   "category": "music",
@@ -1199,6 +1463,14 @@
   "category": "music",
   "event": "crb:music.glitchtalk2"
  },
+ "music.gojo_red3a": {
+  "category": "music",
+  "event": "crb:music.gojo_red3a"
+ },
+ "music.gojo_red3b": {
+  "category": "music",
+  "event": "crb:music.gojo_red3b"
+ },
  "music.gojoblackflash": {
   "category": "music",
   "event": "crb:music.gojoblackflash"
@@ -1211,6 +1483,10 @@
   "category": "music",
   "event": "crb:music.hiddeninventorydialogue_end"
  },
+ "music.hidoina": {
+  "category": "music",
+  "event": "crb:music.hidoina"
+ },
  "music.hollow1": {
   "category": "music",
   "event": "crb:music.hollow1"
@@ -1222,6 +1498,10 @@
  "music.hollow3": {
   "category": "music",
   "event": "crb:music.hollow3"
+ },
+ "music.icebreaker2": {
+  "category": "music",
+  "event": "crb:music.icebreaker2"
  },
  "music.improvisedpurple1": {
   "category": "music",
@@ -1275,6 +1555,10 @@
   "category": "music",
   "event": "crb:music.jackpot2"
  },
+ "music.jacob_start": {
+  "category": "music",
+  "event": "crb:music.jacob_start"
+ },
  "music.jogodomain2": {
   "category": "music",
   "event": "crb:music.jogodomain2"
@@ -1291,6 +1575,10 @@
   "category": "music",
   "event": "crb:music.kokusen3"
  },
+ "music.kokusen4": {
+  "category": "music",
+  "event": "crb:music.kokusen4"
+ },
  "music.laser1": {
   "category": "music",
   "event": "crb:music.laser1"
@@ -1299,6 +1587,14 @@
   "category": "music",
   "event": "crb:music.legendary"
  },
+ "music.lightspeed1": {
+  "category": "music",
+  "event": "crb:music.lightspeed1"
+ },
+ "music.lightspeed2": {
+  "category": "music",
+  "event": "crb:music.lightspeed2"
+ },
  "music.limitlesspurple1": {
   "category": "music",
   "event": "crb:music.limitlesspurple1"
@@ -1306,6 +1602,14 @@
  "music.loudimpact": {
   "category": "music",
   "event": "crb:music.loudimpact"
+ },
+ "music.machinegun_barrage1": {
+  "category": "music",
+  "event": "crb:music.machinegun_barrage1"
+ },
+ "music.machinegun_barrage2": {
+  "category": "music",
+  "event": "crb:music.machinegun_barrage2"
  },
  "music.mahito_02_domain2": {
   "category": "music",
@@ -1318,6 +1622,10 @@
  "music.mahoraga": {
   "category": "music",
   "event": "crb:music.mahoraga"
+ },
+ "music.mahoraga_howls": {
+  "category": "music",
+  "event": "crb:music.mahoraga_howls"
  },
  "music.mahoragasummon": {
   "category": "music",
@@ -1370,6 +1678,14 @@
  "music.nuke": {
   "category": "music",
   "event": "crb:music.nuke"
+ },
+ "music.nuked2": {
+  "category": "music",
+  "event": "crb:music.nuked2"
+ },
+ "music.nuked3": {
+  "category": "music",
+  "event": "crb:music.nuked3"
  },
  "music.objection": {
   "category": "music",
@@ -1435,6 +1751,10 @@
   "category": "music",
   "event": "crb:music.red2"
  },
+ "music.red3": {
+  "category": "music",
+  "event": "crb:music.red3"
+ },
  "music.ring": {
   "category": "music",
   "event": "crb:music.ring"
@@ -1458,6 +1778,10 @@
  "music.skyfall": {
   "category": "music",
   "event": "crb:music.skyfall"
+ },
+ "music.snap": {
+  "category": "music",
+  "event": "crb:music.snap"
  },
  "music.soul": {
   "category": "music",
@@ -1519,6 +1843,10 @@
   "category": "music",
   "event": "crb:music.time3"
  },
+ "music.tinnitus": {
+  "category": "music",
+  "event": "crb:music.tinnitus"
+ },
  "music.todo_blackflash1": {
   "category": "music",
   "event": "crb:music.todo_blackflash1"
@@ -1543,6 +1871,10 @@
   "category": "music",
   "event": "crb:music.tukadonka"
  },
+ "music.turbulence": {
+  "category": "music",
+  "event": "crb:music.turbulence"
+ },
  "music.ultra1": {
   "category": "music",
   "event": "crb:music.ultra1"
@@ -1555,6 +1887,10 @@
   "category": "music",
   "event": "crb:music.wcs"
  },
+ "music.whirl": {
+  "category": "music",
+  "event": "crb:music.whirl"
+ },
  "music.world_slash1": {
   "category": "music",
   "event": "crb:music.world_slash1"
@@ -1563,9 +1899,17 @@
   "category": "music",
   "event": "crb:music.world_slash2"
  },
+ "music.yuji_dismantle": {
+  "category": "music",
+  "event": "crb:music.yuji_dismantle"
+ },
  "music.yutablackflash": {
   "category": "music",
   "event": "crb:music.yutablackflash"
+ },
+ "random.barrage": {
+  "category": "hostile",
+  "event": "crb:random.barrage"
  },
  "random.blocked": {
   "category": "hostile",
@@ -1574,6 +1918,18 @@
  "random.disfigure": {
   "category": "hostile",
   "event": "crb:random.disfigure"
+ },
+ "random.glass_break": {
+  "category": "hostile",
+  "event": "crb:random.glass_break"
+ },
+ "random.glass_crunch": {
+  "category": "hostile",
+  "event": "crb:random.glass_crunch"
+ },
+ "random.punches": {
+  "category": "hostile",
+  "event": "crb:random.punches"
  },
  "random.slice": {
   "category": "hostile",

@@ -1,0 +1,1 @@
+{"format_version":"1.8.0","animations":{"animation.mahoraga_limb.idle":{"loop":true,"animation_length":0.5,"override_previous_animation":true,"bones":{"leftArm":{"rotation":{"0.0":[0,0,0],"0.5":[720,0,0]}}}}}}

@@ -1,10 +1,12 @@
 # Client (resource-pack) entities
 
-Total: **257**
+Total: **280**
 
 | id | geometry | textures | animations | file |
 |---|---|---|---|---|
 | `ds:front_vfx` | geometry.front_vfx_locators | 1 | 0 | entity/!front_vfx.json |
+| `ds:afterimage` | geometry.afterimage | 0 | 19 | entity/afterimage.json |
+| `ds:anomaly` | geometry.anomaly | 1 | 2 | entity/anomaly.json |
 | `minecraft:armor_stand` | geometry.armor_stand | 1 | 16 | entity/armor_stand.entity.json |
 | `ds:attractor` | geometry.attractor | 1 | 3 | entity/attractor.json |
 | `ds:bean` | geometry.playermodel | 1 | 2 | entity/bean.json |
@@ -20,7 +22,7 @@ Total: **257**
 | `ds:geyser` | geometry.geyser | 1 | 19 | entity/disaster_flames/geyser.json |
 | `ds:iron_mountain` | geometry.iron_mountain | 1 | 19 | entity/disaster_flames/iron_mountain.json |
 | `ds:lava_wave` | geometry.tsunami | 1 | 19 | entity/disaster_flames/lava_wave.json |
-| `ds:meteor` | geometry.maximum_meteor | 1 | 19 | entity/disaster_flames/meteor.json |
+| `ds:meteor` | geometry.maximum_meteor, geometry.maximum_meteor_outline, geometry.maximum_meteor_outline2 | 9 | 19 | entity/disaster_flames/meteor.json |
 | `ds:molten_hands` | geometry.molten_hands | 1 | 19 | entity/disaster_flames/molten_hands.json |
 | `ds:domain_barrier_white` | geometry.domain_barrier | 1 | 0 | entity/domain_barrier - Copy.json |
 | `ds:domain_barrier` | geometry.domain_barrier | 1 | 0 | entity/domain_barrier.json |
@@ -30,6 +32,7 @@ Total: **257**
 | `ds:idle_clashing` | geometry.deathgamble | 1 | 1 | entity/domain_entities/idle_clashing.json |
 | `ds:incomplete_shrine_clashing` | geometry.heian_shrine | 1 | 1 | entity/domain_entities/incomplete_shrine_clashing.json |
 | `ds:infinite_void_clashing` | geometry.no_model | 1 | 1 | entity/domain_entities/infinite_void_clashing.json |
+| `ds:inverse_crossing_clashing` | geometry.inverse_crossing | 1 | 1 | entity/domain_entities/inverse_crossing_clashing.json |
 | `ds:iron_mountain_clashing` | geometry.iron_mountain_clashing | 1 | 1 | entity/domain_entities/iron_mountain_clashing.json |
 | `ds:malevolent_shrine_clashing` | geometry.malevolent_shrine | 1 | 1 | entity/domain_entities/malevolent_shrine_clashing.json |
 | `ds:perfection_clashing` | geometry.perfection_domain2 | 1 | 1 | entity/domain_entities/perfection_clashing.json |
@@ -84,6 +87,7 @@ Total: **257**
 | `ds:sharko` | geometry.sharko | 1 | 4 | entity/entities/curses/sharko.json |
 | `ds:snail_curse` | geometry.snail_curse | 1 | 16 | entity/entities/curses/snail_curse.json |
 | `ds:watcher` | geometry.watcher | 1 | 16 | entity/entities/curses/watcher.json |
+| `ds:dabura` | geometry.dabura, geometry.dabura_face, geometry.light_pole_item | 4 | 17 | entity/entities/dabura.json |
 | `ds:duke` | geometry.duke | 1 | 16 | entity/entities/duke.json |
 | `ds:benedictus` | geometry.mob_model, geometry.mob_model, geometry.luminosity_staff, geometry.luminosity_emblem | 4 | 16 | entity/entities/f.json |
 | `ds:frogdog` | geometry.mob_model | 1 | 16 | entity/entities/f2.json |
@@ -135,14 +139,16 @@ Total: **257**
 | `ds:toji_reawakened` | geometry.toji_reawakened, geometry.playful_cloud | 3 | 16 | entity/entities/toji_reawakened.json |
 | `ds:void_servant` | geometry.void_servant | 1 | 16 | entity/entities/void_servant.json |
 | `ds:xeroscoof` | geometry.mob_model, geometry.explode_staff | 2 | 14 | entity/entities/xeroscoof.json |
+| `ds:yuji_itadori_awakened` | geometry.yuji, geometry.yuji_face, geometry.calamity_claws, geometry.bloodline, geometry.slash_template, geometry.slaughter_demon2, geometry.x_snip | 12 | 22 | entity/entities/yuji_itadori_awakened_client.json |
+| `ds:modulo_yuji` | geometry.modulo_yuji | 1 | 16 | entity/entities/yuji_modulo.json |
 | `ds:itadori_noai` | geometry.yuji, geometry.yuji_face | 4 | 16 | entity/entities/yuji_noai.json |
-| `ds:yuji_itadori_awakened` | geometry.yuji, geometry.yuji_face, geometry.calamity_claws | 5 | 16 | entity/entities/yuji_preshibuya - Copy.json |
 | `ds:yuji_itadori` | geometry.yuji, geometry.yuji_face | 4 | 16 | entity/entities/yuji_preshibuya.json |
 | `ds:butterjaffa_sword` | geometry.butterjaffa_sword | 1 | 5 | entity/fafaf.json |
 | `ds:forest_scene` | geometry.forest_scene | 1 | 19 | entity/forest_scene.json |
 | `ds:gavel_throw` | geometry.gavel_throw | 1 | 1 | entity/gavel_throw.json |
 | `ds:glocks` | geometry.glocks | 1 | 19 | entity/glocks.json |
 | `ds:hiten_spear` | geometry.hiten_spear | 1 | 19 | entity/hiten_spear.json |
+| `gg:impact_spin` | geometry.impact_spin | 2 | 1 | entity/impact_spin.entity.json |
 | `ds:blitz_crystal_drop` | geometry.crystal_drop | 1 | 1 | entity/itemdrops/blitz_crystal.json |
 | `ds:cursed_crystal_drop` | geometry.crystal_drop | 1 | 1 | entity/itemdrops/cursed_crystal.json |
 | `ds:cursed_eye_drop` | geometry.cursed_eye_drop | 1 | 1 | entity/itemdrops/cursed_eye_drop.json |
@@ -159,6 +165,10 @@ Total: **257**
 | `ds:judgeman` | geometry.judgeman | 1 | 19 | entity/judgeman/judgeman.json |
 | `ds:knives` | geometry.knives1 | 1 | 3 | entity/knife - Copy.json |
 | `ds:knife` | geometry.knife | 1 | 3 | entity/knife.json |
+| `ds:galaxy_tube` | geometry.galaxy_tube | 1 | 1 | entity/light/galaxy_tube.json |
+| `ds:inverse_crossing` | geometry.inverse_crossing | 1 | 1 | entity/light/inverse_crossing.json |
+| `ds:light_beams` | geometry.lightbeams | 1 | 1 | entity/light/light_beams.json |
+| `ds:light_pole` | geometry.light_pole | 1 | 2 | entity/light/light_pole.json |
 | `ds:cargo2` | geometry.cargo1 | 1 | 0 | entity/lovetrain/cargo (1).json |
 | `ds:cargo4` | geometry.cargo1 | 1 | 0 | entity/lovetrain/cargo (2).json |
 | `ds:cargo3` | geometry.cargo1 | 1 | 0 | entity/lovetrain/cargo (3).json |
@@ -189,16 +199,26 @@ Total: **257**
 | `ds:transfigured_human_proj` | geometry.transfigured_human_proj | 9 | 1 | entity/mahito/transfigured_human_proj.json |
 | `ds:transfigured_human_worm` | geometry.transfigured_human_worm | 9 | 2 | entity/mahito/transfigured_human_worm.json |
 | `?` |  | 0 | 0 | entity/materials/background_colour.json |
+| `ds:blackout_box` | geometry.inversionbox_big | 1 | 0 | entity/materials/blackout_frame.json |
+| `ds:blue_tint` | geometry.impact_frame, geometry.impact_frame | 2 | 1 | entity/materials/blue_tint.json |
+| `ds:brighten_area` | geometry.inversionbox_big | 51 | 0 | entity/materials/brighten_area.json |
+| `ds:darken` | geometry.inversionbox_big | 1 | 0 | entity/materials/darken.json |
+| `ds:darken_area` | geometry.inversionbox_big | 51 | 0 | entity/materials/darken_area.json |
+| `?` |  | 0 | 0 | entity/materials/full_background - Copy.json |
 | `?` |  | 0 | 0 | entity/materials/full_background.json |
 | `gg:impact_frame_black` | geometry.impact_frame, geometry.impact_frame | 2 | 1 | entity/materials/impact_frame - Copy.json |
 | `gg:impact_frame` | geometry.impact_frame, geometry.impact_frame | 2 | 1 | entity/materials/impact_frame.json |
+| `ds:red_tint_shrine` | geometry.inversionbox2 | 1 | 0 | entity/materials/shrinetest.json |
 | `ds:black_background` | geometry.impact_frame | 1 | 1 | entity/materials/white_background - Copy.json |
 | `ds:white_background` | geometry.impact_frame | 1 | 1 | entity/materials/white_background.json |
 | `ds:mysterious_artifact` | geometry.mysterious_artifact, geometry.mysterious_artifact | 2 | 3 | entity/mysterious_artifact.json |
 | `ds:particle_locator` | geometry.particle_locator | 1 | 3 | entity/particle_locator.json |
+| `ds:cutscene_models` | geometry.cutscene_air, geometry.cutscene_impact, geometry.cutscene_impact2 | 3 | 0 | entity/particles/cutscene_models_entity.client.json |
+| `ds:light_blast_vfx` | geometry.granite_cero, geometry.locator_players, geometry.granite_cero | 1 | 1 | entity/particles/light_blast_vfx.client.json |
 | `ds:pebble_cutscene` | geometry.rock2 | 1 | 3 | entity/pebble - Copy.json |
 | `ds:pebble` | geometry.rock2 | 1 | 3 | entity/pebble.json |
-| `minecraft:player` | geometry.playermodel, geometry.instant_body, geometry.body_transfigure, geometry.mouth_handsigns, geometry.dual_souls, geometry.six_souls, geometry.body_clankers, geometry.body_drill, geometry.body_metal, geometry.murder | 59 | 84 | entity/player.entity.json |
+| `minecraft:player` | geometry.playermodel, geometry.instant_body, geometry.body_transfigure, geometry.mouth_handsigns, geometry.dual_souls, geometry.six_souls, geometry.body_clankers, geometry.body_drill, geometry.body_metal, geometry.murder | 63 | 89 | entity/player_entity.json |
+| `ds:projectile_nododge` | geometry.projectile | 1 | 19 | entity/projectile - Copy.json |
 | `ds:projectile` | geometry.projectile | 1 | 19 | entity/projectile.json |
 | `ds:conflict_essence_drop` | geometry.conflict_essence2 | 1 | 3 | entity/reality_shard - Copy.json |
 | `ds:reality_shard` | geometry.reality_shard2 | 1 | 3 | entity/reality_shard.json |
@@ -212,6 +232,8 @@ Total: **257**
 | `ds:white_wolf` | geometry.divine_wolf | 1 | 3 | entity/shikigami/black_wolf - Copy.json |
 | `ds:black_wolf` | geometry.divine_wolf | 1 | 3 | entity/shikigami/black_wolf.json |
 | `ds:exterminationsword_drop` | geometry.exterminationsword_drop | 1 | 1 | entity/shikigami/exterminationsword_drop.json |
+| `ds:mahoraga_domain_break` | geometry.mahoraga | 1 | 4 | entity/shikigami/mahoraga_domain_break.json |
+| `ds:mahoraga_limb` | geometry.mahoraga_limb | 1 | 2 | entity/shikigami/mahoraga_limb.json |
 | `ds:mahoraga_ritual2` | geometry.mahoraga | 1 | 0 | entity/shikigami/mahoraga_ritual1 - Copy.json |
 | `ds:mahoraga_ritual1` | geometry.mahoraga_ritual1 | 1 | 0 | entity/shikigami/mahoraga_ritual1.json |
 | `ds:maxelephant2` | geometry.maxelephant | 1 | 0 | entity/shikigami/maxelephant - Copy - Copy.json |
@@ -231,7 +253,7 @@ Total: **257**
 | `ds:serpentboss` | geometry.serpent | 1 | 3 | entity/shikigami/serpent.json |
 | `ds:shadowdeer` | geometry.rounddeer | 1 | 3 | entity/shikigami/shadowdeer.json |
 | `ds:shadowelephant` | geometry.maxelephant | 1 | 3 | entity/shikigami/shadowelephant.json |
-| `ds:shadowgarden` | geometry.chimera_spine | 1 | 19 | entity/shikigami/shadowgarden.json |
+| `ds:shadowgarden` | geometry.chimera_spine, geometry.domain_barrier_inside | 2 | 1 | entity/shikigami/shadowgarden.json |
 | `ds:shadownue` | geometry.nue | 1 | 19 | entity/shikigami/shadownue.json |
 | `ds:shadowox` | geometry.bull | 1 | 3 | entity/shikigami/shadowox.json |
 | `ds:shadowrabbit` | geometry.killer_bunny | 1 | 3 | entity/shikigami/shadowrabbit.json |
@@ -257,6 +279,7 @@ Total: **257**
 | `ds:sukuna_innate_domain` | geometry.sukuna_innate_domain | 1 | 19 | entity/sukuna/sukuna_innate_domain.json |
 | `ds:wcs` | geometry.projectile | 1 | 19 | entity/sukuna/wcs.json |
 | `ds:tempest` | geometry.projectile | 1 | 19 | entity/tempest.json |
+| `ds:unkillable` | geometry.projectile | 1 | 19 | entity/unkillable.json |
 | `ds:windhorn` | geometry.windhorn | 1 | 3 | entity/windhorn.json |
 | `ds:yuji_domain` | geometry.yuji_domain | 1 | 3 | entity/yuji_domain.json |
 | `ds:void_reactor` | geometry.void_reactor, geometry.void_reactor, geometry.void_reactor | 3 | 3 | entity/zombie1.json |

@@ -70,6 +70,48 @@
   "loop": true,
   "player": "crb:animation.absorption.ab8"
  },
+ "animation.afterimage.yuji_ab6_afterimage1": {
+  "file": "crb:animations/afterimagetemplate.animation.json",
+  "length": 5,
+  "loop": false,
+  "player": "crb:animation.afterimage.yuji_ab6_afterimage1"
+ },
+ "animation.afterimage.yuji_ab6_afterimage1b": {
+  "file": "crb:animations/afterimagetemplate.animation.json",
+  "length": 5,
+  "loop": false,
+  "player": "crb:animation.afterimage.yuji_ab6_afterimage1b"
+ },
+ "animation.afterimage.yuji_ab6_afterimage2": {
+  "file": "crb:animations/afterimagetemplate.animation.json",
+  "length": 5,
+  "loop": false,
+  "player": "crb:animation.afterimage.yuji_ab6_afterimage2"
+ },
+ "animation.afterimage.yuji_ab6_afterimage_barrage": {
+  "file": "crb:animations/afterimagetemplate.animation.json",
+  "length": 10,
+  "loop": false,
+  "player": "crb:animation.afterimage.yuji_ab6_afterimage_barrage"
+ },
+ "animation.afterimage.yuji_punch1": {
+  "file": "crb:animations/afterimagetemplate.animation.json",
+  "length": 5,
+  "loop": false,
+  "player": "crb:animation.afterimage.yuji_punch1"
+ },
+ "animation.afterimage.yuji_punch2": {
+  "file": "crb:animations/afterimagetemplate.animation.json",
+  "length": 5,
+  "loop": false,
+  "player": "crb:animation.afterimage.yuji_punch2"
+ },
+ "animation.afterimage.yuji_punch3": {
+  "file": "crb:animations/afterimagetemplate.animation.json",
+  "length": 5,
+  "loop": false,
+  "player": "crb:animation.afterimage.yuji_punch3"
+ },
  "animation.agito.kick": {
   "file": "crb:animations/agito.animation.json",
   "length": 1.52083,
@@ -123,6 +165,18 @@
   "length": 2,
   "loop": true,
   "player": "crb:animation.agito_spawn"
+ },
+ "animation.aizoaizo": {
+  "file": "crb:animations/aizoaizo.animation.json",
+  "length": 11.6667,
+  "loop": true,
+  "player": "crb:animation.aizoaizo"
+ },
+ "animation.aizoaizo2": {
+  "file": "crb:animations/aizoaizo.animation.json",
+  "length": 11.6667,
+  "loop": true,
+  "player": "crb:animation.aizoaizo2"
  },
  "animation.amber_beast": {
   "file": "crb:animations/kashimo.animation.json",
@@ -310,6 +364,12 @@
   "length": 7,
   "loop": true,
   "player": "crb:animation.bayer_intro"
+ },
+ "animation.beam_orbit": {
+  "file": "crb:animations/beam_orbit.animation.json",
+  "length": 30,
+  "loop": false,
+  "player": "crb:animation.beam_orbit"
  },
  "animation.benedictus_ab2": {
   "file": "crb:animations/questbosses.animation.json",
@@ -567,6 +627,11 @@
   "length": 5.16667,
   "loop": true
  },
+ "animation.big_pachinko2": {
+  "file": "crb:animations/lovetrain.animation.json",
+  "length": 5.1667,
+  "loop": true
+ },
  "animation.birch_tree": {
   "file": "crb:animations/mobility.animation.json",
   "length": 0.5,
@@ -789,6 +854,44 @@
   "loop": true,
   "player": "crb:animation.black_fists.ab6b2"
  },
+ "animation.blinding_light": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 1.75,
+  "loop": false,
+  "player": "crb:animation.blinding_light"
+ },
+ "animation.blinding_light2": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 0.75,
+  "loop": false,
+  "player": "crb:animation.blinding_light2"
+ },
+ "animation.blocking": {
+  "file": "crb:animations/mobility.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.blocking"
+ },
+ "animation.blood_getsuga": {
+  "file": "crb:animations/blood_projectiles.animation.json",
+  "length": 0.2917,
+  "loop": true
+ },
+ "animation.blood_orbs_idle1": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 15,
+  "loop": true
+ },
+ "animation.blood_orbs_idle2": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 15,
+  "loop": true
+ },
+ "animation.blood_orbs_idle3": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 15,
+  "loop": true
+ },
  "animation.blue_infuse": {
   "file": "crb:animations/limitless.animation.json",
   "length": 1.075,
@@ -933,7 +1036,7 @@
  },
  "animation.brutal_barrage": {
   "file": "crb:animations/lovetrain.animation.json",
-  "length": 4.02083,
+  "length": 4.0208,
   "loop": true,
   "player": "crb:animation.brutal_barrage"
  },
@@ -1066,6 +1169,11 @@
   "file": "crb:animations/black_fists.animation.json",
   "length": 1.2708,
   "loop": true
+ },
+ "animation.cannonanimate.new": {
+  "file": "crb:animations/afterimagetemplate.animation.json",
+  "length": 5,
+  "loop": false
  },
  "animation.cargo.idle": {
   "file": "crb:animations/cargo.animation.json",
@@ -1296,6 +1404,18 @@
   "loop": true,
   "player": "crb:animation.cleave_maximum4"
  },
+ "animation.click": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 3.75,
+  "loop": false,
+  "player": "crb:animation.click"
+ },
+ "animation.close_shave": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 2,
+  "loop": false,
+  "player": "crb:animation.close_shave"
+ },
  "animation.component2.idle": {
   "file": "crb:animations/component2.animation.json",
   "length": 2,
@@ -1319,11 +1439,53 @@
   "length": 0.5,
   "loop": true
  },
+ "animation.converge1": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 0.5,
+  "loop": false,
+  "player": "crb:animation.converge1"
+ },
+ "animation.converge2": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 0.5,
+  "loop": false,
+  "player": "crb:animation.converge2"
+ },
+ "animation.converge3": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 0.5,
+  "loop": false,
+  "player": "crb:animation.converge3"
+ },
+ "animation.converge4": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 0.5,
+  "loop": false,
+  "player": "crb:animation.converge4"
+ },
  "animation.crescendo.slash": {
   "file": "crb:animations/mobility.animation.json",
   "length": 0.5,
   "loop": true,
   "player": "crb:animation.crescendo.slash"
+ },
+ "animation.crimson_getsuga": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 1.5,
+  "loop": false,
+  "player": "crb:animation.crimson_getsuga"
+ },
+ "animation.crimson_kamehameha": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 3,
+  "loop": false,
+  "player": "crb:animation.crimson_kamehameha"
+ },
+ "animation.crimson_pursuit": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 4.5,
+  "loop": false,
+  "player": "crb:animation.crimson_pursuit"
  },
  "animation.crimson_sun": {
   "file": "crb:animations/disaster_flames.animation.json",
@@ -1580,6 +1742,214 @@
   "loop": true,
   "player": "crb:animation.cyclone_bomb"
  },
+ "animation.dabura.attack1": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.dabura.attack1"
+ },
+ "animation.dabura.attack2": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.dabura.attack2"
+ },
+ "animation.dabura.attack3": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.dabura.attack3"
+ },
+ "animation.dabura.attack4": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.dabura.attack4"
+ },
+ "animation.dabura.attack5": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 1.25,
+  "loop": false,
+  "player": "crb:animation.dabura.attack5"
+ },
+ "animation.dabura.barraging_down": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 1.1667,
+  "loop": true,
+  "player": "crb:animation.dabura.barraging_down"
+ },
+ "animation.dabura.darkness1": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 3.7917,
+  "loop": false,
+  "player": "crb:animation.dabura.darkness1"
+ },
+ "animation.dabura.darkness2": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 10,
+  "loop": false,
+  "player": "crb:animation.dabura.darkness2"
+ },
+ "animation.dabura.domain": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 5,
+  "loop": false,
+  "player": "crb:animation.dabura.domain"
+ },
+ "animation.dabura.domain_idle": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 5,
+  "loop": false,
+  "player": "crb:animation.dabura.domain_idle"
+ },
+ "animation.dabura.domain_idle2": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.dabura.domain_idle2"
+ },
+ "animation.dabura.domain_kill": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 2,
+  "loop": false,
+  "player": "crb:animation.dabura.domain_kill"
+ },
+ "animation.dabura.idle": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 5,
+  "loop": true
+ },
+ "animation.dabura.idle2": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 5,
+  "loop": true,
+  "player": "crb:animation.dabura.idle2"
+ },
+ "animation.dabura.light1": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 1.0833,
+  "loop": false,
+  "player": "crb:animation.dabura.light1"
+ },
+ "animation.dabura.light1b": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 1.0833,
+  "loop": false,
+  "player": "crb:animation.dabura.light1b"
+ },
+ "animation.dabura.light2": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 1.2083,
+  "loop": false,
+  "player": "crb:animation.dabura.light2"
+ },
+ "animation.dabura.light3": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 1.5208,
+  "loop": false,
+  "player": "crb:animation.dabura.light3"
+ },
+ "animation.dabura.light3b": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 3.4083,
+  "loop": false,
+  "player": "crb:animation.dabura.light3b"
+ },
+ "animation.dabura.light4": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 5,
+  "loop": false,
+  "player": "crb:animation.dabura.light4"
+ },
+ "animation.dabura.light5": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 2.5,
+  "loop": false,
+  "player": "crb:animation.dabura.light5"
+ },
+ "animation.dabura.light7": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 1.5,
+  "loop": false,
+  "player": "crb:animation.dabura.light7"
+ },
+ "animation.dabura.light_comb4": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 1,
+  "loop": true,
+  "player": "crb:animation.dabura.light_comb4"
+ },
+ "animation.dabura.light_comb4b": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 2.6667,
+  "loop": true,
+  "player": "crb:animation.dabura.light_comb4b"
+ },
+ "animation.dabura.lightspeed_charge": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 5.5,
+  "loop": false,
+  "player": "crb:animation.dabura.lightspeed_charge"
+ },
+ "animation.dabura.lightspeed_kick1": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 8.5208,
+  "loop": false,
+  "player": "crb:animation.dabura.lightspeed_kick1"
+ },
+ "animation.dabura.lightspeed_kick2": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 8.5208,
+  "loop": false,
+  "player": "crb:animation.dabura.lightspeed_kick2"
+ },
+ "animation.dabura.lightspeed_kick2b": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 4.0417,
+  "loop": false,
+  "player": "crb:animation.dabura.lightspeed_kick2b"
+ },
+ "animation.dabura.lightspeed_kick3": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 8.5208,
+  "loop": false
+ },
+ "animation.dabura.lightspeed_kickoff1": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 30.0208,
+  "loop": false,
+  "player": "crb:animation.dabura.lightspeed_kickoff1"
+ },
+ "animation.dabura.lightspeed_punch": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 5.5,
+  "loop": false,
+  "player": "crb:animation.dabura.lightspeed_punch"
+ },
+ "animation.dabura.lightspeed_repeating": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 3,
+  "loop": false,
+  "player": "crb:animation.dabura.lightspeed_repeating"
+ },
+ "animation.dabura.phase2a": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 11,
+  "loop": false,
+  "player": "crb:animation.dabura.phase2a"
+ },
+ "animation.dabura.phase2b": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 10,
+  "loop": false,
+  "player": "crb:animation.dabura.phase2b"
+ },
+ "animation.dabura.phase2c": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 10,
+  "loop": false,
+  "player": "crb:animation.dabura.phase2c"
+ },
  "animation.dash": {
   "file": "crb:animations/mobility.animation.json",
   "length": 0.3333,
@@ -1591,6 +1961,12 @@
   "length": 0.75,
   "loop": true,
   "player": "crb:animation.dash_back"
+ },
+ "animation.dash_back_nonchalant": {
+  "file": "crb:animations/mobility.animation.json",
+  "length": 0.75,
+  "loop": true,
+  "player": "crb:animation.dash_back_nonchalant"
  },
  "animation.dash_back_tall": {
   "file": "crb:animations/mobility.animation.json",
@@ -1647,7 +2023,7 @@
  },
  "animation.deathgamble.idle": {
   "file": "crb:animations/deathgamble.animation.json",
-  "length": 0.08333,
+  "length": 0.0833,
   "loop": true
  },
  "animation.deer_spawn": {
@@ -1914,6 +2290,31 @@
   "loop": true,
   "player": "crb:animation.devastator_shoot"
  },
+ "animation.diluted_1": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 2,
+  "loop": false
+ },
+ "animation.diluted_2": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 2,
+  "loop": false
+ },
+ "animation.diluted_3": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 2,
+  "loop": false
+ },
+ "animation.diluted_all": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 2,
+  "loop": false
+ },
+ "animation.diluted_all1": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 2,
+  "loop": false
+ },
  "animation.dismantle.dissect": {
   "file": "crb:animations/sukuna_moves.animation.json",
   "length": 0.25,
@@ -2107,7 +2508,7 @@
  },
  "animation.divergent_enable": {
   "file": "crb:animations/cursedenergy.animation.json",
-  "length": 2,
+  "length": 2.5,
   "loop": true,
   "player": "crb:animation.divergent_enable"
  },
@@ -2130,6 +2531,12 @@
   "file": "crb:animations/divergentfists.idle.animation.json",
   "length": 0.0417,
   "loop": true
+ },
+ "animation.divine_implosion": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 1.25,
+  "loop": false,
+  "player": "crb:animation.divine_implosion"
  },
  "animation.divinedog.attack1": {
   "file": "crb:animations/divine_wolf.animation.json",
@@ -2575,6 +2982,18 @@
   "loop": true,
   "player": "crb:animation.extermination_sword.idle"
  },
+ "animation.fade_trimmer": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.fade_trimmer"
+ },
+ "animation.fade_trimmer2": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 2.75,
+  "loop": false,
+  "player": "crb:animation.fade_trimmer2"
+ },
  "animation.fall": {
   "file": "crb:animations/mobility.animation.json",
   "length": 0.125,
@@ -2619,13 +3038,13 @@
  },
  "animation.finger_bearer.hit1": {
   "file": "crb:animations/finger_bearer.animation.json",
-  "length": 0.10417,
+  "length": 0.2083,
   "loop": true,
   "player": "crb:animation.finger_bearer.hit1"
  },
  "animation.finger_bearer.hit2": {
   "file": "crb:animations/finger_bearer.animation.json",
-  "length": 0.10417,
+  "length": 0.2083,
   "loop": true,
   "player": "crb:animation.finger_bearer.hit2"
  },
@@ -2893,6 +3312,12 @@
   "loop": true,
   "player": "crb:animation.flashstrike"
  },
+ "animation.flick": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 0.5,
+  "loop": false,
+  "player": "crb:animation.flick"
+ },
  "animation.flyhead": {
   "file": "crb:animations/flyhead1.animation.json",
   "length": 0.5,
@@ -3027,6 +3452,12 @@
   "loop": false,
   "player": "crb:animation.fury_barrage"
  },
+ "animation.galaxy_tube.new": {
+  "file": "crb:animations/galaxy_tube.animation.json",
+  "length": 3,
+  "loop": true,
+  "player": "crb:animation.galaxy_tube.new"
+ },
  "animation.gatling": {
   "file": "crb:animations/disaster_flames.animation.json",
   "length": 1.75,
@@ -3082,25 +3513,25 @@
  },
  "animation.gavel1.attack1": {
   "file": "crb:animations/judgeman.animation.json",
-  "length": 0.625,
+  "length": 1,
   "loop": true,
   "player": "crb:animation.gavel1.attack1"
  },
  "animation.gavel1.attack2": {
   "file": "crb:animations/judgeman.animation.json",
-  "length": 0.625,
+  "length": 1.0417,
   "loop": true,
   "player": "crb:animation.gavel1.attack2"
  },
  "animation.gavel1.attack3": {
   "file": "crb:animations/judgeman.animation.json",
-  "length": 0.6667,
+  "length": 1,
   "loop": true,
   "player": "crb:animation.gavel1.attack3"
  },
  "animation.gavel1.attack4": {
   "file": "crb:animations/judgeman.animation.json",
-  "length": 0.6667,
+  "length": 1,
   "loop": true,
   "player": "crb:animation.gavel1.attack4"
  },
@@ -3148,25 +3579,25 @@
  },
  "animation.gavel2.attack1": {
   "file": "crb:animations/judgeman.animation.json",
-  "length": 0.75,
+  "length": 1,
   "loop": true,
   "player": "crb:animation.gavel2.attack1"
  },
  "animation.gavel2.attack2": {
   "file": "crb:animations/judgeman.animation.json",
-  "length": 0.75,
+  "length": 1,
   "loop": true,
   "player": "crb:animation.gavel2.attack2"
  },
  "animation.gavel2.attack3": {
   "file": "crb:animations/judgeman.animation.json",
-  "length": 0.625,
+  "length": 1,
   "loop": true,
   "player": "crb:animation.gavel2.attack3"
  },
  "animation.gavel2.attack4": {
   "file": "crb:animations/judgeman.animation.json",
-  "length": 0.625,
+  "length": 1,
   "loop": true,
   "player": "crb:animation.gavel2.attack4"
  },
@@ -3208,25 +3639,25 @@
  },
  "animation.gavel3.attack1": {
   "file": "crb:animations/judgeman.animation.json",
-  "length": 1.375,
+  "length": 2,
   "loop": true,
   "player": "crb:animation.gavel3.attack1"
  },
  "animation.gavel3.attack2": {
   "file": "crb:animations/judgeman.animation.json",
-  "length": 1.375,
+  "length": 2,
   "loop": true,
   "player": "crb:animation.gavel3.attack2"
  },
  "animation.gavel3.attack3": {
   "file": "crb:animations/judgeman.animation.json",
-  "length": 1,
+  "length": 2,
   "loop": true,
   "player": "crb:animation.gavel3.attack3"
  },
  "animation.gavel3.attack4": {
   "file": "crb:animations/judgeman.animation.json",
-  "length": 2,
+  "length": 2.25,
   "loop": true,
   "player": "crb:animation.gavel3.attack4"
  },
@@ -3330,6 +3761,132 @@
   "length": 2.5,
   "loop": true,
   "player": "crb:animation.gojo_high"
+ },
+ "animation.gojo_ms1": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 0.5,
+  "loop": false,
+  "player": "crb:animation.gojo_ms1"
+ },
+ "animation.gojo_ms1_hit": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 3.7,
+  "loop": false,
+  "player": "crb:animation.gojo_ms1_hit"
+ },
+ "animation.gojo_ms1b": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 3.7,
+  "loop": false,
+  "player": "crb:animation.gojo_ms1b"
+ },
+ "animation.gojo_ms1b_finisher": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 3.7,
+  "loop": false,
+  "player": "crb:animation.gojo_ms1b_finisher"
+ },
+ "animation.gojo_ms1b_finisher2": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 3.76,
+  "loop": false,
+  "player": "crb:animation.gojo_ms1b_finisher2"
+ },
+ "animation.gojo_ms2": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 0.75,
+  "loop": false,
+  "player": "crb:animation.gojo_ms2"
+ },
+ "animation.gojo_ms2_hit": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 3.1,
+  "loop": false,
+  "player": "crb:animation.gojo_ms2_hit"
+ },
+ "animation.gojo_ms2b": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 3.5,
+  "loop": false,
+  "player": "crb:animation.gojo_ms2b"
+ },
+ "animation.gojo_ms3": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 1.25,
+  "loop": false,
+  "player": "crb:animation.gojo_ms3"
+ },
+ "animation.gojo_ms3_hit1": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 0.15,
+  "loop": true,
+  "player": "crb:animation.gojo_ms3_hit1"
+ },
+ "animation.gojo_ms3_hit2": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 2.5,
+  "loop": false,
+  "player": "crb:animation.gojo_ms3_hit2"
+ },
+ "animation.gojo_ms3_hit3": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 3,
+  "loop": false,
+  "player": "crb:animation.gojo_ms3_hit3"
+ },
+ "animation.gojo_ms3_throw1": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 2.75,
+  "loop": false,
+  "player": "crb:animation.gojo_ms3_throw1"
+ },
+ "animation.gojo_ms3_throw2": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 2.75,
+  "loop": false,
+  "player": "crb:animation.gojo_ms3_throw2"
+ },
+ "animation.gojo_ms3b1": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 2.8125,
+  "loop": false,
+  "player": "crb:animation.gojo_ms3b1"
+ },
+ "animation.gojo_ms3b2": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 2.25,
+  "loop": false,
+  "player": "crb:animation.gojo_ms3b2"
+ },
+ "animation.gojo_ms3b3": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 2.0208,
+  "loop": false,
+  "player": "crb:animation.gojo_ms3b3"
+ },
+ "animation.gojo_ms3b3_tp": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 0.5,
+  "loop": false,
+  "player": "crb:animation.gojo_ms3b3_tp"
+ },
+ "animation.gojo_ms4": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 0.75,
+  "loop": false,
+  "player": "crb:animation.gojo_ms4"
+ },
+ "animation.gojo_ms4_hit": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 6.275,
+  "loop": false,
+  "player": "crb:animation.gojo_ms4_hit"
+ },
+ "animation.gojo_ms4b": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 6.275,
+  "loop": false,
+  "player": "crb:animation.gojo_ms4b"
  },
  "animation.gojo_revival": {
   "file": "crb:animations/hidden_inventory_cutscenes.animation.json",
@@ -3459,13 +4016,13 @@
  },
  "animation.hakari_attack4": {
   "file": "crb:animations/lovetrain.animation.json",
-  "length": 0.75,
+  "length": 0.6667,
   "loop": true,
   "player": "crb:animation.hakari_attack4"
  },
  "animation.hakari_attack5": {
   "file": "crb:animations/lovetrain.animation.json",
-  "length": 1.29167,
+  "length": 1.2917,
   "loop": true,
   "player": "crb:animation.hakari_attack5"
  },
@@ -3993,6 +4550,11 @@
   "length": null,
   "loop": true
  },
+ "animation.impact_spin.spin": {
+  "file": "crb:animations/impact_spin.animation.json",
+  "length": 1,
+  "loop": true
+ },
  "animation.incomplete_shrine": {
   "file": "crb:animations/domain_expansions.animation.json",
   "length": 11.9167,
@@ -4267,10 +4829,27 @@
   "loop": false,
   "player": "crb:animation.instant_body_formation.idle"
  },
+ "animation.inverse_crossing": {
+  "file": "crb:animations/inverse_crossing.animation.json",
+  "length": 100,
+  "loop": true
+ },
+ "animation.inverse_crossing_clash": {
+  "file": "crb:animations/inverse_crossing.animation.json",
+  "length": 100,
+  "loop": true,
+  "player": "crb:animation.inverse_crossing_clash"
+ },
  "animation.invisible": {
   "file": "crb:animations/invisible.animation.json",
   "length": 0.25,
   "loop": true
+ },
+ "animation.invisible_true": {
+  "file": "crb:animations/mobility.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.invisible_true"
  },
  "animation.iron_mountain.ambience": {
   "file": "crb:animations/iron_mountain.animation.json",
@@ -4287,6 +4866,12 @@
   "length": 7,
   "loop": true,
   "player": "crb:animation.iron_mountain_clashing"
+ },
+ "animation.itadori_yuuuji": {
+  "file": "crb:animations/itadori_yuuuji.animation.json",
+  "length": 4,
+  "loop": true,
+  "player": "crb:animation.itadori_yuuuji"
  },
  "animation.iverted_spear.ab1": {
   "file": "crb:animations/inverted_spear.animation.json",
@@ -4341,6 +4926,12 @@
   "length": 1,
   "loop": true,
   "player": "crb:animation.iverted_spear.attack5"
+ },
+ "animation.iverted_spear.blocking": {
+  "file": "crb:animations/inverted_spear.animation.json",
+  "length": 0.5,
+  "loop": true,
+  "player": "crb:animation.iverted_spear.blocking"
  },
  "animation.iverted_spear.idle": {
   "file": "crb:animations/inverted_spear.animation.json",
@@ -4818,6 +5409,33 @@
   "loop": false,
   "player": "crb:animation.levitation"
  },
+ "animation.light_cutscene1": {
+  "file": "crb:animations/light_beam_clash_animations.animation.json",
+  "length": 12.6875,
+  "loop": false,
+  "player": "crb:animation.light_cutscene1"
+ },
+ "animation.light_nyoibo": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 3.5208,
+  "loop": false,
+  "player": "crb:animation.light_nyoibo"
+ },
+ "animation.light_pole.idle": {
+  "file": "crb:animations/lightbeams.geo.animation.json",
+  "length": 0.0833,
+  "loop": true
+ },
+ "animation.light_stacked": {
+  "file": "crb:animations/lightbeams.geo.animation.json",
+  "length": 20,
+  "loop": false
+ },
+ "animation.lightbeams.web": {
+  "file": "crb:animations/lightbeams.geo.animation.json",
+  "length": 20,
+  "loop": false
+ },
  "animation.lightning_bolt": {
   "file": "crb:animations/kashimo.animation.json",
   "length": 1,
@@ -4871,6 +5489,42 @@
   "length": 0.95,
   "loop": false,
   "player": "crb:animation.limitless_attack5"
+ },
+ "animation.limitless_m_attack1": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 1.25,
+  "loop": false,
+  "player": "crb:animation.limitless_m_attack1"
+ },
+ "animation.limitless_m_attack2": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 1.25,
+  "loop": false,
+  "player": "crb:animation.limitless_m_attack2"
+ },
+ "animation.limitless_m_attack3": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 1.25,
+  "loop": false,
+  "player": "crb:animation.limitless_m_attack3"
+ },
+ "animation.limitless_m_attack4": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 1.25,
+  "loop": false,
+  "player": "crb:animation.limitless_m_attack4"
+ },
+ "animation.limitless_m_attack5": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 1.25,
+  "loop": false,
+  "player": "crb:animation.limitless_m_attack5"
+ },
+ "animation.limitless_m_attack6": {
+  "file": "crb:animations/limitless.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.limitless_m_attack6"
  },
  "animation.limitless_purple": {
   "file": "crb:animations/limitless.animation.json",
@@ -5405,6 +6059,12 @@
   "loop": false,
   "player": "crb:animation.mahito.touch1"
  },
+ "animation.mahoraga.adapt_rapid": {
+  "file": "crb:animations/rabbits.animation.json",
+  "length": 3.0417,
+  "loop": true,
+  "player": "crb:animation.mahoraga.adapt_rapid"
+ },
  "animation.mahoraga.adaption": {
   "file": "crb:animations/rabbits.animation.json",
   "length": 4,
@@ -5459,17 +6119,41 @@
   "loop": true,
   "player": "crb:animation.mahoraga.cutscenev2"
  },
+ "animation.mahoraga.dabura_cutscene1": {
+  "file": "crb:animations/rabbits.animation.json",
+  "length": 6.9167,
+  "loop": true,
+  "player": "crb:animation.mahoraga.dabura_cutscene1"
+ },
+ "animation.mahoraga.dabura_cutscene2": {
+  "file": "crb:animations/rabbits.animation.json",
+  "length": 22.0208,
+  "loop": true,
+  "player": "crb:animation.mahoraga.dabura_cutscene2"
+ },
  "animation.mahoraga.death": {
   "file": "crb:animations/rabbits.animation.json",
-  "length": 2.85417,
+  "length": 2.8542,
   "loop": true,
   "player": "crb:animation.mahoraga.death"
+ },
+ "animation.mahoraga.domain_break": {
+  "file": "crb:animations/rabbits.animation.json",
+  "length": 6,
+  "loop": true,
+  "player": "crb:animation.mahoraga.domain_break"
  },
  "animation.mahoraga.double_slash": {
   "file": "crb:animations/rabbits.animation.json",
   "length": 1.8125,
   "loop": true,
   "player": "crb:animation.mahoraga.double_slash"
+ },
+ "animation.mahoraga.fall_spawned": {
+  "file": "crb:animations/rabbits.animation.json",
+  "length": 5,
+  "loop": true,
+  "player": "crb:animation.mahoraga.fall_spawned"
  },
  "animation.mahoraga.grab_drag": {
   "file": "crb:animations/rabbits.animation.json",
@@ -5507,6 +6191,24 @@
   "loop": true,
   "player": "crb:animation.mahoraga.kick_slam2"
  },
+ "animation.mahoraga.large_regen1": {
+  "file": "crb:animations/rabbits.animation.json",
+  "length": 2.48,
+  "loop": true,
+  "player": "crb:animation.mahoraga.large_regen1"
+ },
+ "animation.mahoraga.medium_regen1": {
+  "file": "crb:animations/rabbits.animation.json",
+  "length": 1.24,
+  "loop": true,
+  "player": "crb:animation.mahoraga.medium_regen1"
+ },
+ "animation.mahoraga.medium_regen2": {
+  "file": "crb:animations/rabbits.animation.json",
+  "length": 1.4,
+  "loop": true,
+  "player": "crb:animation.mahoraga.medium_regen2"
+ },
  "animation.mahoraga.move": {
   "file": "crb:animations/rabbits.animation.json",
   "length": 1.6042,
@@ -5525,6 +6227,12 @@
   "loop": true,
   "player": "crb:animation.mahoraga.outtamywaymf"
  },
+ "animation.mahoraga.parry": {
+  "file": "crb:animations/rabbits.animation.json",
+  "length": 0.2708,
+  "loop": true,
+  "player": "crb:animation.mahoraga.parry"
+ },
  "animation.mahoraga.punch1": {
   "file": "crb:animations/rabbits.animation.json",
   "length": 1.5,
@@ -5533,7 +6241,7 @@
  },
  "animation.mahoraga.punch_barrage": {
   "file": "crb:animations/rabbits.animation.json",
-  "length": 7.04167,
+  "length": 7.0417,
   "loop": true,
   "player": "crb:animation.mahoraga.punch_barrage"
  },
@@ -5560,6 +6268,12 @@
   "length": 1.9792,
   "loop": true,
   "player": "crb:animation.mahoraga.punch_barrage_windup"
+ },
+ "animation.mahoraga.punch_barrage_windup_fakeout": {
+  "file": "crb:animations/rabbits.animation.json",
+  "length": 0.75,
+  "loop": true,
+  "player": "crb:animation.mahoraga.punch_barrage_windup_fakeout"
  },
  "animation.mahoraga.quick_barrage": {
   "file": "crb:animations/rabbits.animation.json",
@@ -5621,9 +6335,27 @@
   "loop": true,
   "player": "crb:animation.mahoraga.small_adaption"
  },
+ "animation.mahoraga.small_regen1": {
+  "file": "crb:animations/rabbits.animation.json",
+  "length": 0.74,
+  "loop": true,
+  "player": "crb:animation.mahoraga.small_regen1"
+ },
+ "animation.mahoraga.small_regen2": {
+  "file": "crb:animations/rabbits.animation.json",
+  "length": 0.74,
+  "loop": true,
+  "player": "crb:animation.mahoraga.small_regen2"
+ },
+ "animation.mahoraga.small_regen3": {
+  "file": "crb:animations/rabbits.animation.json",
+  "length": 0.6,
+  "loop": true,
+  "player": "crb:animation.mahoraga.small_regen3"
+ },
  "animation.mahoraga.sprint": {
   "file": "crb:animations/rabbits.animation.json",
-  "length": 0.60417,
+  "length": 0.6042,
   "loop": true,
   "player": "crb:animation.mahoraga.sprint"
  },
@@ -5635,7 +6367,7 @@
  },
  "animation.mahoraga.static": {
   "file": "crb:animations/rabbits.animation.json",
-  "length": 1.52083,
+  "length": 1.5208,
   "loop": true,
   "player": "crb:animation.mahoraga.static"
  },
@@ -5657,9 +6389,15 @@
   "loop": true,
   "player": "crb:animation.mahoraga.tp_headslam"
  },
+ "animation.mahoraga.trapped": {
+  "file": "crb:animations/rabbits.animation.json",
+  "length": 3.5,
+  "loop": true,
+  "player": "crb:animation.mahoraga.trapped"
+ },
  "animation.mahoraga.walking": {
   "file": "crb:animations/rabbits.animation.json",
-  "length": 10.27083,
+  "length": 10.2708,
   "loop": true,
   "player": "crb:animation.mahoraga.walking"
  },
@@ -5669,9 +6407,20 @@
   "loop": true,
   "player": "crb:animation.mahoraga.water_burst"
  },
+ "animation.mahoraga_limb.idle": {
+  "file": "crb:animations/mahoraga_limb.animation.json",
+  "length": 0.5,
+  "loop": true,
+  "player": "crb:animation.mahoraga_limb.idle"
+ },
  "animation.mahoraga_ritual1": {
   "file": "crb:animations/mahoraga_ritual1.animation.json",
   "length": 11.29167,
+  "loop": true
+ },
+ "animation.mahoraga_ritual2": {
+  "file": "crb:animations/mahoraga_ritual1.animation.json",
+  "length": 11.2917,
   "loop": true
  },
  "animation.mahoraga_summon": {
@@ -5685,6 +6434,18 @@
   "length": 1.75,
   "loop": true,
   "player": "crb:animation.mahoraga_summon2"
+ },
+ "animation.mahoraga_summon_air_falling": {
+  "file": "crb:animations/10shadows.animation.json",
+  "length": 1,
+  "loop": true,
+  "player": "crb:animation.mahoraga_summon_air_falling"
+ },
+ "animation.mahoraga_summon_air_falling2": {
+  "file": "crb:animations/10shadows.animation.json",
+  "length": 15,
+  "loop": true,
+  "player": "crb:animation.mahoraga_summon_air_falling2"
  },
  "animation.mahoraga_wheel.idle": {
   "file": "crb:animations/wheel_drop.animation.json",
@@ -5803,6 +6564,240 @@
   "file": "crb:animations/meteor.animation.json",
   "length": 0.2083,
   "loop": true
+ },
+ "animation.modulo_fist.attack1": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.modulo_fist.attack1"
+ },
+ "animation.modulo_fist.attack2": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.modulo_fist.attack2"
+ },
+ "animation.modulo_fist.attack3": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 0.75,
+  "loop": false,
+  "player": "crb:animation.modulo_fist.attack3"
+ },
+ "animation.modulo_fist.attack4": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.modulo_fist.attack4"
+ },
+ "animation.modulo_fist.attack5": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.modulo_fist.attack5"
+ },
+ "animation.modulo_fist.attack6": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.modulo_fist.attack6"
+ },
+ "animation.modulo_yuji.fist_ab3": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab3"
+ },
+ "animation.modulo_yuji.fist_ab3b": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 4.0781,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab3b"
+ },
+ "animation.modulo_yuji.fist_ab3b2": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 4,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab3b2"
+ },
+ "animation.modulo_yuji.fist_ab3b_finisher": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 2,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab3b_finisher"
+ },
+ "animation.modulo_yuji.fist_ab3b_finisher2": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 5,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab3b_finisher2"
+ },
+ "animation.modulo_yuji.fist_ab4": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 1.1563,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab4"
+ },
+ "animation.modulo_yuji.fist_ab4b": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 3,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab4b"
+ },
+ "animation.modulo_yuji.fist_ab4b2": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 2.75,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab4b2"
+ },
+ "animation.modulo_yuji.fist_ab5": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab5"
+ },
+ "animation.modulo_yuji.fist_ab5b": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab5b"
+ },
+ "animation.modulo_yuji.fist_ab6": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 3.1406,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6"
+ },
+ "animation.modulo_yuji.fist_ab6_air_takedown": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 5,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6_air_takedown"
+ },
+ "animation.modulo_yuji.fist_ab6_barrage": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 10,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6_barrage"
+ },
+ "animation.modulo_yuji.fist_ab6_barraged1": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 10,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6_barraged1"
+ },
+ "animation.modulo_yuji.fist_ab6_barraged2": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 10,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6_barraged2"
+ },
+ "animation.modulo_yuji.fist_ab6_barraged3": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 10,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6_barraged3"
+ },
+ "animation.modulo_yuji.fist_ab6_barraged4": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 10,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6_barraged4"
+ },
+ "animation.modulo_yuji.fist_ab6_final1": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 10,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6_final1"
+ },
+ "animation.modulo_yuji.fist_ab6_final2": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 10,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6_final2"
+ },
+ "animation.modulo_yuji.fist_ab6_final3": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6_final3"
+ },
+ "animation.modulo_yuji.fist_ab6b": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 5,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6b"
+ },
+ "animation.modulo_yuji.fist_ab6c": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 5,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6c"
+ },
+ "animation.modulo_yuji.fist_ab6c2": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 5,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6c2"
+ },
+ "animation.modulo_yuji.fist_ab6d": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 7.3906,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6d"
+ },
+ "animation.modulo_yuji.fist_ab6d2": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 7.3281,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6d2"
+ },
+ "animation.modulo_yuji.fist_ab6d3": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 5,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6d3"
+ },
+ "animation.modulo_yuji.fist_ab6e": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 9.9844,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6e"
+ },
+ "animation.modulo_yuji.fist_ab6e2": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 9.9844,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6e2"
+ },
+ "animation.modulo_yuji.fist_ab6f": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 5,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6f"
+ },
+ "animation.modulo_yuji.fist_ab6f2": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 6.6406,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6f2"
+ },
+ "animation.modulo_yuji.fist_ab6g": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 10,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6g"
+ },
+ "animation.modulo_yuji.fist_ab6h": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 10,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6h"
+ },
+ "animation.modulo_yuji.fist_ab6h2": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 10,
+  "loop": false,
+  "player": "crb:animation.modulo_yuji.fist_ab6h2"
  },
  "animation.molten_crush": {
   "file": "crb:animations/disaster_flames.animation.json",
@@ -5985,6 +6980,18 @@
   "length": 0.0417,
   "loop": true
  },
+ "animation.parry_punch": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 2.75,
+  "loop": false,
+  "player": "crb:animation.parry_punch"
+ },
+ "animation.parry_punched": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 2.75,
+  "loop": false,
+  "player": "crb:animation.parry_punched"
+ },
  "animation.perfection_clashing": {
   "file": "crb:animations/clashing_animations.animation.json",
   "length": 10,
@@ -6050,6 +7057,18 @@
   "length": 0.25,
   "loop": true,
   "player": "crb:animation.phone.hold"
+ },
+ "animation.piercing_blood": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 3.5,
+  "loop": false,
+  "player": "crb:animation.piercing_blood"
+ },
+ "animation.piercing_blood_end": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 0.25,
+  "loop": false,
+  "player": "crb:animation.piercing_blood_end"
  },
  "animation.piercing_water": {
   "file": "crb:animations/10shadows.animation.json",
@@ -6601,6 +7620,18 @@
   "loop": true,
   "player": "crb:animation.rapid_dismantle"
  },
+ "animation.rasencleave": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 1.9896,
+  "loop": false,
+  "player": "crb:animation.rasencleave"
+ },
+ "animation.rasencleave2": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 1.5,
+  "loop": false,
+  "player": "crb:animation.rasencleave2"
+ },
  "animation.rct_obtain": {
   "file": "crb:animations/cursedenergy.animation.json",
   "length": 10,
@@ -6613,6 +7644,12 @@
   "loop": true,
   "player": "crb:animation.rct_self"
  },
+ "animation.rct_self_leg": {
+  "file": "crb:animations/cursedenergy.animation.json",
+  "length": 2,
+  "loop": true,
+  "player": "crb:animation.rct_self_leg"
+ },
  "animation.reality_shard.idle": {
   "file": "crb:animations/reality_shard.animation.json",
   "length": 2,
@@ -6622,6 +7659,12 @@
   "file": "crb:animations/reality_shard.animation.json",
   "length": 3,
   "loop": true
+ },
+ "animation.recover": {
+  "file": "crb:animations/mobility.animation.json",
+  "length": 2.4792,
+  "loop": false,
+  "player": "crb:animation.recover"
  },
  "animation.rendline": {
   "file": "crb:animations/rendline.animation.json",
@@ -6805,6 +7848,12 @@
   "length": 29.7917,
   "loop": false
  },
+ "animation.roll": {
+  "file": "crb:animations/mobility.animation.json",
+  "length": 0.5,
+  "loop": false,
+  "player": "crb:animation.roll"
+ },
  "animation.rotate": {
   "file": "crb:animations/rotate.animation.json",
   "length": null,
@@ -6863,6 +7912,11 @@
   "length": 1.25,
   "loop": true,
   "player": "crb:animation.scythe.stun"
+ },
+ "animation.seeking_dark": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 0.0208,
+  "loop": false
  },
  "animation.serpent.bite": {
   "file": "crb:animations/serpent.animation.json",
@@ -6985,6 +8039,11 @@
  "animation.shadow_katana.idle": {
   "file": "crb:animations/shadow_katana.animation.json",
   "length": 0.6,
+  "loop": true
+ },
+ "animation.shadowgarden.idle": {
+  "file": "crb:animations/10shadows.animation.json",
+  "length": 10,
   "loop": true
  },
  "animation.shaking": {
@@ -7148,6 +8207,12 @@
   "length": 5,
   "loop": true,
   "player": "crb:animation.shootup"
+ },
+ "animation.shoulder_clash": {
+  "file": "crb:animations/mobility.animation.json",
+  "length": 1.3,
+  "loop": false,
+  "player": "crb:animation.shoulder_clash"
  },
  "animation.shutter_doors.appear1": {
   "file": "crb:animations/shutter_doors.animation.json",
@@ -7432,7 +8497,7 @@
  },
  "animation.soul_sword.ab4": {
   "file": "crb:animations/soul_sword.animation.json",
-  "length": 2.66667,
+  "length": 2.6667,
   "loop": true,
   "player": "crb:animation.soul_sword.ab4"
  },
@@ -7655,6 +8720,48 @@
   "loop": false,
   "player": "crb:animation.stunned3"
  },
+ "animation.stunned_b": {
+  "file": "crb:animations/mobility.animation.json",
+  "length": 0.4583,
+  "loop": true,
+  "player": "crb:animation.stunned_b"
+ },
+ "animation.stunned_big1": {
+  "file": "crb:animations/mobility.animation.json",
+  "length": 2,
+  "loop": true,
+  "player": "crb:animation.stunned_big1"
+ },
+ "animation.stunned_big2": {
+  "file": "crb:animations/mobility.animation.json",
+  "length": 2,
+  "loop": true,
+  "player": "crb:animation.stunned_big2"
+ },
+ "animation.stunned_big3": {
+  "file": "crb:animations/mobility.animation.json",
+  "length": 2,
+  "loop": true,
+  "player": "crb:animation.stunned_big3"
+ },
+ "animation.stunned_big4": {
+  "file": "crb:animations/mobility.animation.json",
+  "length": 1.0833,
+  "loop": true,
+  "player": "crb:animation.stunned_big4"
+ },
+ "animation.stunned_c": {
+  "file": "crb:animations/mobility.animation.json",
+  "length": 0.4583,
+  "loop": true,
+  "player": "crb:animation.stunned_c"
+ },
+ "animation.stunned_d": {
+  "file": "crb:animations/mobility.animation.json",
+  "length": 0.4583,
+  "loop": true,
+  "player": "crb:animation.stunned_d"
+ },
  "animation.sukuna.attack1": {
   "file": "crb:animations/sukuna_moves.animation.json",
   "length": 0.9583,
@@ -7750,6 +8857,34 @@
   "loop": true,
   "player": "crb:animation.sun_bomb"
  },
+ "animation.supernova_counter": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 2,
+  "loop": false
+ },
+ "animation.supernova_throw1": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 0.5,
+  "loop": false,
+  "player": "crb:animation.supernova_throw1"
+ },
+ "animation.supernova_throw2": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 0.5,
+  "loop": false,
+  "player": "crb:animation.supernova_throw2"
+ },
+ "animation.supernova_throw3": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 0.5,
+  "loop": false,
+  "player": "crb:animation.supernova_throw3"
+ },
+ "animation.supernova_vfx": {
+  "file": "crb:animations/blood_orbs.animation.json",
+  "length": 0.0417,
+  "loop": true
+ },
  "animation.swift_kick": {
   "file": "crb:animations/heavenlyrestriction.animation.json",
   "length": 2,
@@ -7779,6 +8914,12 @@
   "length": 0.5,
   "loop": true,
   "player": "crb:animation.takedown_charge"
+ },
+ "animation.tank_200": {
+  "file": "crb:animations/mobility.animation.json",
+  "length": 0.5,
+  "loop": false,
+  "player": "crb:animation.tank_200"
  },
  "animation.tempest_clashing": {
   "file": "crb:animations/clashing_animations.animation.json",
@@ -8253,6 +9394,12 @@
   "loop": true,
   "player": "crb:animation.volcanic_burst"
  },
+ "animation.volcanic_flick": {
+  "file": "crb:animations/disaster_flames_twin_geysers.animation.json",
+  "length": 0.8,
+  "loop": true,
+  "player": "crb:animation.volcanic_flick"
+ },
  "animation.volcanic_launch": {
   "file": "crb:animations/disaster_flames.animation.json",
   "length": 1,
@@ -8302,6 +9449,42 @@
   "file": "crb:animations/weapon.drop.animation.json",
   "length": 2,
   "loop": true
+ },
+ "animation.weave_dodge1": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 0.75,
+  "loop": false,
+  "player": "crb:animation.weave_dodge1"
+ },
+ "animation.weave_dodge2": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 0.75,
+  "loop": false,
+  "player": "crb:animation.weave_dodge2"
+ },
+ "animation.weave_dodge3": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 0.75,
+  "loop": false,
+  "player": "crb:animation.weave_dodge3"
+ },
+ "animation.weave_dodge4": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 0.75,
+  "loop": false,
+  "player": "crb:animation.weave_dodge4"
+ },
+ "animation.weave_dodge5": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 0.75,
+  "loop": false,
+  "player": "crb:animation.weave_dodge5"
+ },
+ "animation.weave_dodge6": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 0.75,
+  "loop": false,
+  "player": "crb:animation.weave_dodge6"
  },
  "animation.windhorn": {
   "file": "crb:animations/primesoul.animation.json",
@@ -8426,6 +9609,11 @@
   "length": 1.0833,
   "loop": true,
   "player": "crb:animation.xeroscoof.idle"
+ },
+ "animation.yin_yang_start": {
+  "file": "crb:animations/dabura.animation.json",
+  "length": 2.25,
+  "loop": false
  },
  "animation.yuji.attack1": {
   "file": "crb:animations/yuji.animation.json",
@@ -8565,6 +9753,18 @@
   "loop": true,
   "player": "crb:animation.yuji_awaken_cutscene_punch2"
  },
+ "animation.yuji_dismantle": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 6,
+  "loop": false,
+  "player": "crb:animation.yuji_dismantle"
+ },
+ "animation.yuji_divide": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 1,
+  "loop": false,
+  "player": "crb:animation.yuji_divide"
+ },
  "animation.yuji_domain": {
   "file": "crb:animations/black_fists.animation.json",
   "length": 9,
@@ -8597,5 +9797,26 @@
   "length": 2,
   "loop": true,
   "player": "crb:animation.yuji_domain_hold"
+ },
+ "animation.yuji_fuga": {
+  "file": "crb:animations/modulo_yuji.animation.json",
+  "length": 7.5,
+  "loop": false,
+  "player": "crb:animation.yuji_fuga"
+ },
+ "animation.yuji_warmup_cutscene_impact": {
+  "file": "crb:animations/cutscene_impact.animation.json",
+  "length": 4,
+  "loop": false
+ },
+ "animation.yuji_warmup_cutscene_impact2": {
+  "file": "crb:animations/cutscene_impact.animation.json",
+  "length": 10.0313,
+  "loop": false
+ },
+ "animation.yuji_warmup_cutscene_impact3": {
+  "file": "crb:animations/cutscene_impact.animation.json",
+  "length": 10.0313,
+  "loop": false
  }
 }

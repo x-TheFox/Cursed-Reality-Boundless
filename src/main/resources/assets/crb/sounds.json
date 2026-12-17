@@ -14,6 +14,14 @@
    }
   ]
  },
+ "mob.adapt": {
+  "sounds": [
+   {
+    "name": "crb:music/adapt",
+    "volume": 3.0
+   }
+  ]
+ },
  "mob.alarm": {
   "sounds": [
    {
@@ -74,6 +82,14 @@
   "sounds": [
    {
     "name": "crb:main/bass",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.big_bang": {
+  "sounds": [
+   {
+    "name": "crb:main/big_bang",
     "volume": 3.0
    }
   ]
@@ -222,6 +238,22 @@
    }
   ]
  },
+ "mob.blood_clap": {
+  "sounds": [
+   {
+    "name": "crb:main/blood_clap",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.blood_use": {
+  "sounds": [
+   {
+    "name": "crb:main/blood_use",
+    "volume": 3.0
+   }
+  ]
+ },
  "mob.bonk": {
   "sounds": [
    {
@@ -326,6 +358,22 @@
   "sounds": [
    {
     "name": "crb:main/chant",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.charge": {
+  "sounds": [
+   {
+    "name": "crb:main/charge",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.charge2": {
+  "sounds": [
+   {
+    "name": "crb:main/charge2",
     "volume": 3.0
    }
   ]
@@ -458,6 +506,14 @@
    }
   ]
  },
+ "mob.deadlysentencing1b": {
+  "sounds": [
+   {
+    "name": "crb:main/deadlysentencing1b",
+    "volume": 3.0
+   }
+  ]
+ },
  "mob.deathgamble1": {
   "sounds": [
    {
@@ -522,6 +578,30 @@
    }
   ]
  },
+ "mob.distort_boom": {
+  "sounds": [
+   {
+    "name": "crb:main/distort_boom",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.divine_light1": {
+  "sounds": [
+   {
+    "name": "crb:main/divine_light1",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.divine_light2": {
+  "sounds": [
+   {
+    "name": "crb:main/divine_light2",
+    "volume": 3.0
+   }
+  ]
+ },
  "mob.drill": {
   "sounds": [
    {
@@ -539,6 +619,14 @@
   ]
  },
  "mob.electric1": {
+  "sounds": [
+   {
+    "name": "crb:main/electricity1",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.electric2": {
   "sounds": [
    {
     "name": "crb:main/electricity2",
@@ -606,6 +694,14 @@
    }
   ]
  },
+ "mob.epic_slash": {
+  "sounds": [
+   {
+    "name": "crb:music/epic_slash",
+    "volume": 3.0
+   }
+  ]
+ },
  "mob.eye": {
   "sounds": [
    {
@@ -618,6 +714,14 @@
   "sounds": [
    {
     "name": "crb:main/fart",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.firework_boom": {
+  "sounds": [
+   {
+    "name": "crb:main/firework_boom",
     "volume": 3.0
    }
   ]
@@ -710,10 +814,58 @@
    }
   ]
  },
+ "mob.gate_close1": {
+  "sounds": [
+   {
+    "name": "crb:main/gate_close1",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.gate_close2": {
+  "sounds": [
+   {
+    "name": "crb:main/gate_close2",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.gate_close3": {
+  "sounds": [
+   {
+    "name": "crb:main/gate_close3",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.gate_open1": {
+  "sounds": [
+   {
+    "name": "crb:main/gate_open1",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.gate_open2": {
+  "sounds": [
+   {
+    "name": "crb:main/gate_open2",
+    "volume": 3.0
+   }
+  ]
+ },
  "mob.gatling": {
   "sounds": [
    {
     "name": "crb:main/gatling",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.gavel": {
+  "sounds": [
+   {
+    "name": "crb:music/gavel",
     "volume": 3.0
    }
   ]
@@ -730,6 +882,54 @@
   "sounds": [
    {
     "name": "crb:main/getready",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.glass1": {
+  "sounds": [
+   {
+    "name": "crb:main/glass1",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.glass2": {
+  "sounds": [
+   {
+    "name": "crb:main/glass2",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.glass3": {
+  "sounds": [
+   {
+    "name": "crb:main/glass3",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.glass_crunch1": {
+  "sounds": [
+   {
+    "name": "crb:main/glass_crunch1",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.glass_crunch2": {
+  "sounds": [
+   {
+    "name": "crb:main/glass_crunch2",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.glass_crunch3": {
+  "sounds": [
+   {
+    "name": "crb:main/glass_crunch3",
     "volume": 3.0
    }
   ]
@@ -842,6 +1042,30 @@
   "sounds": [
    {
     "name": "crb:main/gojo_red2",
+    "volume": 5.0
+   }
+  ]
+ },
+ "mob.gojo_red3a": {
+  "sounds": [
+   {
+    "name": "crb:main/gojo_red3a",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.gojo_red3b": {
+  "sounds": [
+   {
+    "name": "crb:main/gojo_red3b",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.gore": {
+  "sounds": [
+   {
+    "name": "crb:main/gore",
     "volume": 3.0
    }
   ]
@@ -914,6 +1138,22 @@
   "sounds": [
    {
     "name": "crb:main/honoredone",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.icebreaker1": {
+  "sounds": [
+   {
+    "name": "crb:main/icebreaker1",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.icebreaker2": {
+  "sounds": [
+   {
+    "name": "crb:main/icebreaker2",
     "volume": 3.0
    }
   ]
@@ -1126,6 +1366,86 @@
    }
   ]
  },
+ "mob.kokusen4": {
+  "sounds": [
+   {
+    "name": "crb:main/kokusen4",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.light_charge": {
+  "sounds": [
+   {
+    "name": "crb:main/light_charge",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.light_charge1": {
+  "sounds": [
+   {
+    "name": "crb:main/light_charge1",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.light_charge2": {
+  "sounds": [
+   {
+    "name": "crb:main/light_charge2",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.light_charge3": {
+  "sounds": [
+   {
+    "name": "crb:main/light_charge3",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.light_charge4": {
+  "sounds": [
+   {
+    "name": "crb:main/light_charge4",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.lightspeed1": {
+  "sounds": [
+   {
+    "name": "crb:main/lightspeed1",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.lightspeed2": {
+  "sounds": [
+   {
+    "name": "crb:main/lightspeed2",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.machinegun_barrage1": {
+  "sounds": [
+   {
+    "name": "crb:main/machinegun_barrage1",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.machinegun_barrage2": {
+  "sounds": [
+   {
+    "name": "crb:main/machinegun_barrage2",
+    "volume": 3.0
+   }
+  ]
+ },
  "mob.magic1": {
   "sounds": [
    {
@@ -1286,6 +1606,22 @@
    }
   ]
  },
+ "mob.maxblue1": {
+  "sounds": [
+   {
+    "name": "crb:main/maxblue1",
+    "volume": 6.0
+   }
+  ]
+ },
+ "mob.maxblue2": {
+  "sounds": [
+   {
+    "name": "crb:main/maxblue2",
+    "volume": 6.0
+   }
+  ]
+ },
  "mob.megunacutscene1": {
   "sounds": [
    {
@@ -1322,6 +1658,22 @@
   "sounds": [
    {
     "name": "crb:main/nue",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.nuked2": {
+  "sounds": [
+   {
+    "name": "crb:music/nuked2",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.nuked3": {
+  "sounds": [
+   {
+    "name": "crb:music/nuked3",
     "volume": 3.0
    }
   ]
@@ -1366,6 +1718,22 @@
    }
   ]
  },
+ "mob.piercing_blood1": {
+  "sounds": [
+   {
+    "name": "crb:main/piercing_blood1",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.piercing_blood2": {
+  "sounds": [
+   {
+    "name": "crb:main/piercing_blood2",
+    "volume": 3.0
+   }
+  ]
+ },
  "mob.punch": {
   "sounds": [
    {
@@ -1394,6 +1762,34 @@
    }
   ]
  },
+ "mob.random_slashes": {
+  "sounds": [
+   {
+    "name": "crb:main/sword_swing1",
+    "volume": 3.0
+   },
+   {
+    "name": "crb:main/slice",
+    "volume": 3.0
+   },
+   {
+    "name": "crb:main/slice1",
+    "volume": 3.0
+   },
+   {
+    "name": "crb:main/slice2",
+    "volume": 3.0
+   },
+   {
+    "name": "crb:main/slash",
+    "volume": 3.0
+   },
+   {
+    "name": "crb:main/slash1",
+    "volume": 3.0
+   }
+  ]
+ },
  "mob.rapidcleave": {
   "sounds": [
    {
@@ -1406,6 +1802,14 @@
   "sounds": [
    {
     "name": "crb:main/rapiddismantle",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.rct_output": {
+  "sounds": [
+   {
+    "name": "crb:main/rct_output",
     "volume": 3.0
    }
   ]
@@ -1438,6 +1842,14 @@
   "sounds": [
    {
     "name": "crb:main/ring",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.rubble1": {
+  "sounds": [
+   {
+    "name": "crb:main/rubble1",
     "volume": 3.0
    }
   ]
@@ -1742,6 +2154,22 @@
    }
   ]
  },
+ "mob.splat": {
+  "sounds": [
+   {
+    "name": "crb:main/splat",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.star_use": {
+  "sounds": [
+   {
+    "name": "crb:main/star_use",
+    "volume": 3.0
+   }
+  ]
+ },
  "mob.stomp": {
   "sounds": [
    {
@@ -1902,6 +2330,14 @@
    }
   ]
  },
+ "mob.theresstillmore": {
+  "sounds": [
+   {
+    "name": "crb:main/theresstillmore",
+    "volume": 3.0
+   }
+  ]
+ },
  "mob.tinnitus": {
   "sounds": [
    {
@@ -1986,6 +2422,14 @@
   "sounds": [
    {
     "name": "crb:main/wcssay",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.whirl": {
+  "sounds": [
+   {
+    "name": "crb:main/whirl",
     "volume": 3.0
    }
   ]
@@ -2086,10 +2530,42 @@
    }
   ]
  },
+ "mob.yuji_dismantle": {
+  "sounds": [
+   {
+    "name": "crb:music/yuji_dismantle",
+    "volume": 3.0
+   }
+  ]
+ },
  "mob.yuji_domain": {
   "sounds": [
    {
     "name": "crb:music/yuji_domain",
+    "volume": 3.0
+   }
+  ]
+ },
+ "mob.yuji_voice1": {
+  "sounds": [
+   {
+    "name": "crb:main/yuji_voice1",
+    "volume": 5.0
+   }
+  ]
+ },
+ "mob.yuji_voice2": {
+  "sounds": [
+   {
+    "name": "crb:main/yuji_voice2",
+    "volume": 5.0
+   }
+  ]
+ },
+ "mob.zomba": {
+  "sounds": [
+   {
+    "name": "crb:main/zomba",
     "volume": 3.0
    }
   ]
@@ -2106,6 +2582,22 @@
   "sounds": [
    {
     "name": "crb:music/adapt",
+    "stream": true
+   }
+  ]
+ },
+ "music.aizo": {
+  "sounds": [
+   {
+    "name": "crb:music/aizo",
+    "stream": true
+   }
+  ]
+ },
+ "music.aizo_start": {
+  "sounds": [
+   {
+    "name": "crb:music/aizo_start",
     "stream": true
    }
   ]
@@ -2190,10 +2682,42 @@
    }
   ]
  },
+ "music.bass5": {
+  "sounds": [
+   {
+    "name": "crb:music/bass5",
+    "stream": true
+   }
+  ]
+ },
  "music.bassboost": {
   "sounds": [
    {
     "name": "crb:music/bassboost",
+    "stream": true
+   }
+  ]
+ },
+ "music.big_bang": {
+  "sounds": [
+   {
+    "name": "crb:main/big_bang",
+    "stream": true
+   }
+  ]
+ },
+ "music.blackflash_sfx1": {
+  "sounds": [
+   {
+    "name": "crb:main/blackflash",
+    "stream": true
+   }
+  ]
+ },
+ "music.blackflash_sfx2": {
+  "sounds": [
+   {
+    "name": "crb:main/blackflash2",
     "stream": true
    }
   ]
@@ -2374,6 +2898,14 @@
    }
   ]
  },
+ "music.distort_boom": {
+  "sounds": [
+   {
+    "name": "crb:main/distort_boom",
+    "stream": true
+   }
+  ]
+ },
  "music.domainbreak": {
   "sounds": [
    {
@@ -2386,6 +2918,14 @@
   "sounds": [
    {
     "name": "crb:music/domainclash1",
+    "stream": true
+   }
+  ]
+ },
+ "music.domainclash2": {
+  "sounds": [
+   {
+    "name": "crb:music/domainclash2",
     "stream": true
    }
   ]
@@ -2418,6 +2958,14 @@
   "sounds": [
    {
     "name": "crb:music/enuma",
+    "stream": true
+   }
+  ]
+ },
+ "music.epic_slash": {
+  "sounds": [
+   {
+    "name": "crb:music/epic_slash",
     "stream": true
    }
   ]
@@ -2526,6 +3074,22 @@
    }
   ]
  },
+ "music.gojo_red3a": {
+  "sounds": [
+   {
+    "name": "crb:main/gojo_red3a",
+    "stream": true
+   }
+  ]
+ },
+ "music.gojo_red3b": {
+  "sounds": [
+   {
+    "name": "crb:main/gojo_red3b",
+    "stream": true
+   }
+  ]
+ },
  "music.gojoblackflash": {
   "sounds": [
    {
@@ -2550,6 +3114,14 @@
    }
   ]
  },
+ "music.hidoina": {
+  "sounds": [
+   {
+    "name": "crb:music/hidoina",
+    "stream": true
+   }
+  ]
+ },
  "music.hollow1": {
   "sounds": [
    {
@@ -2570,6 +3142,14 @@
   "sounds": [
    {
     "name": "crb:music/hollow3",
+    "stream": true
+   }
+  ]
+ },
+ "music.icebreaker2": {
+  "sounds": [
+   {
+    "name": "crb:main/icebreaker2",
     "stream": true
    }
   ]
@@ -2678,6 +3258,14 @@
    }
   ]
  },
+ "music.jacob_start": {
+  "sounds": [
+   {
+    "name": "crb:main/star_use",
+    "stream": true
+   }
+  ]
+ },
  "music.jogodomain2": {
   "sounds": [
    {
@@ -2710,6 +3298,14 @@
    }
   ]
  },
+ "music.kokusen4": {
+  "sounds": [
+   {
+    "name": "crb:main/kokusen4",
+    "stream": true
+   }
+  ]
+ },
  "music.laser1": {
   "sounds": [
    {
@@ -2726,6 +3322,22 @@
    }
   ]
  },
+ "music.lightspeed1": {
+  "sounds": [
+   {
+    "name": "crb:main/lightspeed1",
+    "stream": true
+   }
+  ]
+ },
+ "music.lightspeed2": {
+  "sounds": [
+   {
+    "name": "crb:main/lightspeed2",
+    "stream": true
+   }
+  ]
+ },
  "music.limitlesspurple1": {
   "sounds": [
    {
@@ -2738,6 +3350,22 @@
   "sounds": [
    {
     "name": "crb:main/shock1",
+    "stream": true
+   }
+  ]
+ },
+ "music.machinegun_barrage1": {
+  "sounds": [
+   {
+    "name": "crb:main/machinegun_barrage1",
+    "stream": true
+   }
+  ]
+ },
+ "music.machinegun_barrage2": {
+  "sounds": [
+   {
+    "name": "crb:main/machinegun_barrage2",
     "stream": true
    }
   ]
@@ -2762,6 +3390,14 @@
   "sounds": [
    {
     "name": "crb:music/mahoraga",
+    "stream": true
+   }
+  ]
+ },
+ "music.mahoraga_howls": {
+  "sounds": [
+   {
+    "name": "crb:music/mahoraga_howls",
     "stream": true
    }
   ]
@@ -2866,6 +3502,22 @@
   "sounds": [
    {
     "name": "crb:music/nuke",
+    "stream": true
+   }
+  ]
+ },
+ "music.nuked2": {
+  "sounds": [
+   {
+    "name": "crb:music/nuked2",
+    "stream": true
+   }
+  ]
+ },
+ "music.nuked3": {
+  "sounds": [
+   {
+    "name": "crb:music/nuked3",
     "stream": true
    }
   ]
@@ -2998,6 +3650,14 @@
    }
   ]
  },
+ "music.red3": {
+  "sounds": [
+   {
+    "name": "crb:main/red3",
+    "stream": true
+   }
+  ]
+ },
  "music.ring": {
   "sounds": [
    {
@@ -3042,6 +3702,14 @@
   "sounds": [
    {
     "name": "crb:music/skyfall",
+    "stream": true
+   }
+  ]
+ },
+ "music.snap": {
+  "sounds": [
+   {
+    "name": "crb:music/snap",
     "stream": true
    }
   ]
@@ -3166,6 +3834,14 @@
    }
   ]
  },
+ "music.tinnitus": {
+  "sounds": [
+   {
+    "name": "crb:main/tinnitus",
+    "stream": true
+   }
+  ]
+ },
  "music.todo_blackflash1": {
   "sounds": [
    {
@@ -3214,6 +3890,14 @@
    }
   ]
  },
+ "music.turbulence": {
+  "sounds": [
+   {
+    "name": "crb:main/turbulence",
+    "stream": true
+   }
+  ]
+ },
  "music.ultra1": {
   "sounds": [
    {
@@ -3238,6 +3922,14 @@
    }
   ]
  },
+ "music.whirl": {
+  "sounds": [
+   {
+    "name": "crb:main/whirl",
+    "stream": true
+   }
+  ]
+ },
  "music.world_slash1": {
   "sounds": [
    {
@@ -3254,11 +3946,43 @@
    }
   ]
  },
+ "music.yuji_dismantle": {
+  "sounds": [
+   {
+    "name": "crb:music/yuji_dismantle",
+    "stream": true
+   }
+  ]
+ },
  "music.yutablackflash": {
   "sounds": [
    {
     "name": "crb:music/yutablackflash",
     "stream": true
+   }
+  ]
+ },
+ "random.barrage": {
+  "sounds": [
+   {
+    "name": "crb:main/barrage1",
+    "volume": 3.0
+   },
+   {
+    "name": "crb:main/barrage2",
+    "volume": 3.0
+   },
+   {
+    "name": "crb:main/barrage3",
+    "volume": 3.0
+   },
+   {
+    "name": "crb:main/punch1",
+    "volume": 3.0
+   },
+   {
+    "name": "crb:main/punch2",
+    "volume": 3.0
    }
   ]
  },
@@ -3294,6 +4018,62 @@
    },
    {
     "name": "crb:main/disfigure3",
+    "volume": 3.0
+   }
+  ]
+ },
+ "random.glass_break": {
+  "sounds": [
+   {
+    "name": "crb:main/glass1",
+    "volume": 3.0
+   },
+   {
+    "name": "crb:main/glass2",
+    "volume": 3.0
+   },
+   {
+    "name": "crb:main/glass3",
+    "volume": 3.0
+   }
+  ]
+ },
+ "random.glass_crunch": {
+  "sounds": [
+   {
+    "name": "crb:main/glass_crunch1",
+    "volume": 3.0
+   },
+   {
+    "name": "crb:main/glass_crunch2",
+    "volume": 3.0
+   },
+   {
+    "name": "crb:main/glass_crunch3",
+    "volume": 3.0
+   }
+  ]
+ },
+ "random.punches": {
+  "sounds": [
+   {
+    "name": "crb:main/punch1",
+    "volume": 3.0
+   },
+   {
+    "name": "crb:main/punch2",
+    "volume": 3.0
+   },
+   {
+    "name": "crb:main/strong_punch1",
+    "volume": 3.0
+   },
+   {
+    "name": "crb:main/strong_punch2",
+    "volume": 3.0
+   },
+   {
+    "name": "crb:main/strong_punch3",
     "volume": 3.0
    }
   ]

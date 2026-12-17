@@ -1,6 +1,6 @@
 # Behaviour animation controllers
 
-Total: **41**
+Total: **7**
 
 | id | states | file |
 |---|---|---|
@@ -9,46 +9,12 @@ Total: **41**
 | `controller.animation.jump` | 2 | animation_controllers/detect.json |
 | `controller.animation.sneak` | 2 | animation_controllers/detect.json |
 | `controller.animation.sprint` | 2 | animation_controllers/detect.json |
-| `controller.animation.moving` | 2 | animation_controllers/detect.json |
-| `controller.animation.swim` | 2 | animation_controllers/detect.json |
-| `controller.animation.idle` | 2 | animation_controllers/detect.json |
-| `controller.animation.climb` | 2 | animation_controllers/detect.json |
-| `controller.animation.charged` | 2 | animation_controllers/detect.json |
-| `controller.animation.helmet` | 8 | animation_controllers/detect.json |
-| `controller.animation.chest` | 8 | animation_controllers/detect.json |
-| `controller.animation.leggings` | 8 | animation_controllers/detect.json |
-| `controller.animation.boots` | 8 | animation_controllers/detect.json |
-| `controller.animation.breath` | 2 | animation_controllers/detect.json |
-| `controller.animation.cast` | 2 | animation_controllers/detect.json |
-| `controller.animation.charge` | 2 | animation_controllers/detect.json |
-| `controller.animation.dance` | 2 | animation_controllers/detect.json |
-| `controller.animation.emote` | 2 | animation_controllers/detect.json |
-| `controller.animation.fimmune` | 2 | animation_controllers/detect.json |
-| `controller.animation.first` | 2 | animation_controllers/detect.json |
-| `controller.animation.ghost` | 2 | animation_controllers/detect.json |
-| `controller.animation.glide` | 2 | animation_controllers/detect.json |
-| `controller.animation.graze` | 2 | animation_controllers/detect.json |
-| `controller.animation.ignited` | 2 | animation_controllers/detect.json |
-| `controller.animation.water` | 2 | animation_controllers/detect.json |
-| `controller.animation.rain` | 2 | animation_controllers/detect.json |
-| `controller.animation.invisible` | 2 | animation_controllers/detect.json |
-| `controller.animation.equip` | 2 | animation_controllers/detect.json |
-| `controller.animation.sequip` | 2 | animation_controllers/detect.json |
-| `controller.animation.levitate` | 2 | animation_controllers/detect.json |
-| `controller.animation.linger` | 2 | animation_controllers/detect.json |
-| `controller.animation.fire` | 2 | animation_controllers/detect.json |
-| `controller.animation.ground` | 2 | animation_controllers/detect.json |
-| `controller.animation.ride` | 2 | animation_controllers/detect.json |
-| `controller.animation.rby` | 362 | animation_controllers/detect.json |
-| `controller.animation.rhx` | 182 | animation_controllers/detect.json |
-| `controller.animation.rhy` | 362 | animation_controllers/detect.json |
-| `controller.animation.health` | 10002 | animation_controllers/detect.json |
-| `controller.animation.level` | 24793 | animation_controllers/detect.json |
+| `controller.animation.health` | 10020 | animation_controllers/detect.json |
 | `controller.animation.boss_phase_activate` | 2 | animation_controllers/phase.json |
 
 # Resource animation controllers
 
-Total: **40**
+Total: **43**
 
 | id | states | file |
 |---|---|---|
@@ -60,6 +26,9 @@ Total: **40**
 | `controller.animation.bluelemon_idle` | 4 | animation_controllers/bluelemon.animations_controllers.json |
 | `controller.animation.brute.movement` | 3 | animation_controllers/brute.animations_controllers.json |
 | `controller.animation.centipede_curse.movement` | 3 | animation_controllers/centipede_curse.animations_controllers.json |
+| `controller.animation.blood_orbs1` | 1 | animation_controllers/controller.animation.blood_orbs1.json |
+| `controller.animation.blood_orbs2` | 1 | animation_controllers/controller.animation.blood_orbs2.json |
+| `controller.animation.blood_orbs3` | 1 | animation_controllers/controller.animation.blood_orbs3.json |
 | `controller.animation.divergentfists` | 2 | animation_controllers/divergent.animations_controllers.json |
 | `controller.animation.divinedog.move` | 1 | animation_controllers/divinedog.animations_controllers.json |
 | `controller.animation.divinedog.attack` | 3 | animation_controllers/divinedog.animations_controllers.json |

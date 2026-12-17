@@ -56,6 +56,9 @@ public final class ClientMoves {
         /** Client tick the move started at (late joiners: back-dated by what they missed). */
         public final long localStart;
         public final int startOffset;
+        public final long seed;
+        private final long deadline;
+        private boolean participant;
         public final RandomSource random;
         public final Set<String> tags;
         public final Map<String, Integer> scores;
@@ -76,7 +79,10 @@ public final class ClientMoves {
             this.script = script;
             this.startOffset = Math.max(0, p.start() - p.counter());
             this.localStart = now - startOffset;
-            this.random = RandomSource.create(p.seed());
+            this.seed = p.seed();
+            // Includes source holds and branches that can jump to a larger countdown.
+            this.deadline = now + (long) Math.max(p.start(), p.counter()) + 2400L;
+            this.random = RandomSource.create(seed);
             this.tags = new HashSet<>(p.tags());
             this.scores = new HashMap<>(p.scores());
             this.counter = p.counter();
@@ -89,6 +95,8 @@ public final class ClientMoves {
             this.script = script;
             this.startOffset = 0;
             this.localStart = now;
+            this.seed = entityId;
+            this.deadline = Long.MAX_VALUE;
             this.random = RandomSource.create(entityId);
             this.tags = new HashSet<>();
             this.scores = new HashMap<>();
@@ -113,6 +121,8 @@ public final class ClientMoves {
             LocalPlayer me = Minecraft.getInstance().player;
             return me != null && me.getId() == entityId;
         }
+
+        public boolean mayDirectCamera() { return isLocalCaster() || participant; }
 
         /** Whether the local player is in a cue's audience ("self", "radius:N", "all"). */
         public boolean localInAudience(MoveScript.Cue cue, Set<String> localTags) {
@@ -169,9 +179,19 @@ public final class ClientMoves {
         if (p.counter() < p.start()) catchUpAnimation(playing);
     }
 
+    public static void scene(MovePayloads.Scene p) {
+        Playing m = ACTIVE.get(p.entityId());
+        if (m == null || m.seed != p.seed() || m.entity() == null || !m.entity().getUUID().equals(p.caster())) return;
+        if (m.participant && !p.join()) {
+            io.github.xthefox.crb.client.cinematic.CinematicDirector.releaseIfOwnedBy(m.entityId);
+            io.github.xthefox.crb.client.cinematic.CinematicCues.release(m);
+        }
+        m.participant = p.join();
+    }
+
     public static void end(MovePayloads.End p) {
         Playing m = ACTIVE.get(p.entityId());
-        if (m == null || !m.moveId.equals(p.moveId())) return;
+        if (m == null || m.seed != p.seed() || !m.moveId.equals(p.moveId())) return;
         if (p.reason() == MoveLogic.EndReason.FINISHED && m.counter >= 1) {
             m.serverFinished = true; // finish the last few ticks of presentation, then end
             return;
@@ -182,7 +202,7 @@ public final class ClientMoves {
 
     public static void state(MovePayloads.State p) {
         Playing m = ACTIVE.get(p.entityId());
-        if (m == null) return;
+        if (m == null || m.seed != p.seed()) return;
         m.tags.clear();
         m.tags.addAll(p.tags());
         m.scores.clear();
@@ -230,6 +250,7 @@ public final class ClientMoves {
     }
 
     public static void clear() {
+        ACTIVE.values().forEach(m -> END_LISTENERS.forEach(l -> l.onEnd(m, MoveLogic.EndReason.CANCELLED)));
         ACTIVE.clear();
     }
 
@@ -239,6 +260,11 @@ public final class ClientMoves {
         Iterator<Playing> it = ACTIVE.values().iterator();
         while (it.hasNext()) {
             Playing m = it.next();
+            if (ticks > m.deadline || (m.entity() == null && ticks - m.localStart > WAIT_FOR_SERVER)) {
+                it.remove();
+                END_LISTENERS.forEach(l -> l.onEnd(m, MoveLogic.EndReason.CANCELLED));
+                continue;
+            }
             if (m.counter < 1) {
                 // the end, unless the server is about to jump (a hold waiting for a press) or end it
                 if (m.serverFinished || ++m.idle > WAIT_FOR_SERVER) {

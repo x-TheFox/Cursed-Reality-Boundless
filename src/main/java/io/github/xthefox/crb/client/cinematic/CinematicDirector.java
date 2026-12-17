@@ -16,7 +16,7 @@ import net.minecraft.world.phys.Vec3;
  * (JJA ships {@code fix_black_screen} for exactly that).
  */
 public final class CinematicDirector {
-    private static CameraPose from, to, last;
+    private static CameraPose from, to;
     private static double startTime, durationTicks;
     private static Ease ease = Ease.LINEAR;
     private static boolean active;
@@ -32,10 +32,12 @@ public final class CinematicDirector {
 
     /** Starts a shot to {@code target}; {@code seconds <= 0} snaps. */
     public static void shot(CameraPose target, double seconds, Ease e, int owner) {
-        CameraPose start = active && last != null ? last : vanillaPose();
+        if (!io.github.xthefox.crb.core.CRBConfig.CLIENT.cinematicCamera.get()) return;
+        // Chained shots meet at a logical tick, independent of rendered frame count.
+        CameraPose start = active ? at(ClientMoves.ticks()) : vanillaPose();
         from = start;
         to = target;
-        startTime = now();
+        startTime = ClientMoves.ticks();
         durationTicks = Math.max(0, seconds * 20);
         ease = e;
         active = true;
@@ -44,17 +46,16 @@ public final class CinematicDirector {
 
     /** Bedrock {@code third_person} / {@code third_person_front} / {@code follow_orbit} presets. */
     public static void preset(CameraType type, int owner) {
+        if (!io.github.xthefox.crb.core.CRBConfig.CLIENT.cinematicCamera.get()) return;
         Minecraft mc = Minecraft.getInstance();
         if (savedType == null) savedType = mc.options.getCameraType();
         mc.options.setCameraType(type);
         active = false;
-        last = null;
         ownerEntity = owner;
     }
 
     public static void clear() {
         active = false;
-        last = null;
         ownerEntity = Integer.MIN_VALUE;
         if (savedType != null) {
             Minecraft.getInstance().options.setCameraType(savedType);
@@ -74,9 +75,12 @@ public final class CinematicDirector {
     /** The pose for this frame, or null when the vanilla camera should be used. */
     public static CameraPose pose() {
         if (!active) return null;
-        double t = durationTicks <= 0 ? 1 : (now() - startTime) / durationTicks;
-        last = CameraPose.lerp(from, to, ease.apply(t));
-        return last;
+        return at(now());
+    }
+
+    private static CameraPose at(double tick) {
+        double t = durationTicks <= 0 ? 1 : (tick - startTime) / durationTicks;
+        return CameraPose.lerp(from, to, ease.apply(t));
     }
 
     private static CameraPose vanillaPose() {

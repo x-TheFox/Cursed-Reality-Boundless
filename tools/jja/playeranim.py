@@ -20,7 +20,10 @@ Bedrock's x and y rotations negated), which is how GeckoLib and PAL read Bedrock
 """
 from __future__ import annotations
 
+import ast
+import operator
 import math
+from functools import lru_cache
 import re
 
 FPS = 20
@@ -45,6 +48,36 @@ ITEM_BONES = {"rightItem": "right_item", "rightitem": "right_item", "leftItem": 
 
 _MOLANG_ZERO = re.compile(r"\b(?:query|q|variable|v|temp|t|context|c)\.\w+")
 _TIME = re.compile(r"\b(?:query|q)\.(?:anim_time|life_time)\b")
+
+
+_OPS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul,
+        ast.Div: operator.truediv, ast.Mod: math.fmod, ast.UAdd: operator.pos, ast.USub: operator.neg}
+
+
+@lru_cache(maxsize=1024)
+def _parse_math(expression):
+    if len(expression) > 2048:
+        raise ValueError("Molang expression too long")
+    return ast.parse(expression, mode="eval").body
+
+
+def _math(node, env, depth=0):
+    """The offline baker needs numbers, arithmetic and named math functions only."""
+    if depth > 64:
+        raise ValueError("Molang nesting too deep")
+    def child(n):
+        return _math(n, env, depth + 1)
+    if isinstance(node, ast.Constant) and type(node.value) in (float, int):
+        return float(node.value)
+    if isinstance(node, ast.Name) and node.id == "m_pi":
+        return math.pi
+    if isinstance(node, ast.UnaryOp):
+        return _OPS[type(node.op)](child(node.operand))
+    if isinstance(node, ast.BinOp):
+        return _OPS[type(node.op)](child(node.left), child(node.right))
+    if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and not node.keywords:
+        return env[node.func.id](*(child(v) for v in node.args))
+    raise ValueError("unsupported offline Molang operator")
 
 
 def _molang(expr: str, time: float) -> float:
@@ -72,7 +105,8 @@ def _molang(expr: str, time: float) -> float:
     if "?" in s or ";" in s or "=" in s.replace("==", "").replace("<=", "").replace(">=", "").replace("!=", ""):
         return 0.0
     try:
-        return float(eval(s, {"__builtins__": {}}, env))  # noqa: S307 - our own asset text, no builtins
+        result = float(_math(_parse_math(s), env))
+        return result if math.isfinite(result) else 0.0
     except Exception:  # noqa: BLE001
         return 0.0
 

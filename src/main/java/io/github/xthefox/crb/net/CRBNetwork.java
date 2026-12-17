@@ -12,7 +12,7 @@ import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 
 /** Payload registration and send helpers. Protocol design: research doc 05. */
 public final class CRBNetwork {
-    public static final String PROTOCOL = "1";
+    public static final String PROTOCOL = "2";
 
     private CRBNetwork() {}
 
@@ -20,6 +20,7 @@ public final class CRBNetwork {
         PayloadRegistrar r = event.registrar(PROTOCOL);
         r.playToClient(SorcererSyncPayload.TYPE, SorcererSyncPayload.STREAM_CODEC, ClientPayloads::onSorcererSync);
         r.playToClient(CombatSyncPayload.TYPE, CombatSyncPayload.STREAM_CODEC, ClientPayloads::onCombatSync);
+        r.playToClient(MovePayloads.Scene.TYPE, MovePayloads.Scene.STREAM_CODEC, ClientPayloads::onScene);
         r.playToClient(MovePayloads.Start.TYPE, MovePayloads.Start.STREAM_CODEC, ClientPayloads::onMoveStart);
         r.playToClient(MovePayloads.End.TYPE, MovePayloads.End.STREAM_CODEC, ClientPayloads::onMoveEnd);
         r.playToClient(MovePayloads.State.TYPE, MovePayloads.State.STREAM_CODEC, ClientPayloads::onMoveState);
@@ -53,9 +54,9 @@ public final class CRBNetwork {
      */
     public static void sendTrackingAndSelf(net.minecraft.world.entity.Entity e, CustomPacketPayload p) {
         if (!(e.level() instanceof net.minecraft.server.level.ServerLevel sl)) return;
-        double range = Math.max(e.getType().clientTrackingRange(), 1) * 16.0;
-        for (ServerPlayer viewer : sl.players()) {
-            if (viewer != e && viewer.distanceToSqr(e) <= range * range && canReceive(viewer, p.type())) {
+        // NeoForge 21.1.219 exposes ChunkMap's actual seenBy set (also respects tracking changes).
+        for (ServerPlayer viewer : sl.getChunkSource().chunkMap.getPlayersWatching(e)) {
+            if (viewer != e && canReceive(viewer, p.type())) {
                 PacketDistributor.sendToPlayer(viewer, p);
             }
         }

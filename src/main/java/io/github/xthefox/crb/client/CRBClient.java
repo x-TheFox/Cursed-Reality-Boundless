@@ -80,6 +80,7 @@ public final class CRBClient {
             if (player != null && !Minecraft.getInstance().isPaused()) player.getData(io.github.xthefox.crb.data.CRBAttachments.SORCERER).tickCooldowns();
         });
         NeoForge.EVENT_BUS.addListener((ClientTickEvent.Post e) -> {
+            if (!io.github.xthefox.crb.core.CRBConfig.CLIENT.cinematicCamera.get()) CinematicDirector.clear();
             if (Minecraft.getInstance().level != null && !Minecraft.getInstance().isPaused()) {
                 ClientMoves.tick();
                 io.github.xthefox.crb.client.move.AnimationEffects.INSTANCE.tick();
@@ -87,14 +88,22 @@ public final class CRBClient {
                 io.github.xthefox.crb.client.fx.ClientProjectiles.cleanup();
             }
         });
+        NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.level.LevelEvent.Unload e) -> {
+            if (e.getLevel().isClientSide()) clearPlayback();
+        });
+        NeoForge.EVENT_BUS.addListener((ClientPlayerNetworkEvent.Clone e) -> clearPlayback());
         NeoForge.EVENT_BUS.addListener((ClientPlayerNetworkEvent.LoggingOut e) -> {
+            clearPlayback();
+            io.github.xthefox.crb.client.input.CombatMode.reset();
+        });
+    }
+
+    private static void clearPlayback() {
             ClientMoves.clear();
             io.github.xthefox.crb.client.move.AnimationEffects.INSTANCE.clear();
-            io.github.xthefox.crb.client.input.CombatMode.reset();
             io.github.xthefox.crb.client.fx.BedrockFX.INSTANCE.clear();
             CinematicDirector.clear();
             ScreenEffects.reset();
-        });
     }
 
     @SubscribeEvent

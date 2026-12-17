@@ -6,7 +6,6 @@ import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
-import net.minecraft.util.RandomSource;
 
 import java.util.ArrayList;
 import java.util.Iterator;
@@ -24,7 +23,6 @@ public final class ScreenEffects {
     private static final List<Shake> SHAKES = new ArrayList<>();
     /** Degrees of view jitter per unit of Bedrock intensity. JJA uses 0.025 (light taps) to 4 (ultimates). */
     private static final double ROTATIONAL_DEG = 1.6, POSITIONAL_DEG = 0.9;
-    private static final RandomSource RNG = RandomSource.create();
 
     // ---- fade (Bedrock camera fade time <in> <hold> <out> color <r> <g> <b>)
     private static double fadeStart = -1, fadeIn, fadeHold, fadeOut;
@@ -46,10 +44,11 @@ public final class ScreenEffects {
 
     // ------------------------------------------------------------------ API used by cue handlers
 
-    public static void shake(double intensity, double seconds, boolean rotational) {
+    public static void shake(double intensity, double seconds, boolean rotational, double phase) {
         double scale = CRBConfig.CLIENT.shakeScale.get();
         if (scale <= 0 || intensity <= 0 || seconds <= 0) return;
-        SHAKES.add(new Shake(intensity * scale, CinematicDirector.now(), seconds * 20, rotational, RNG.nextDouble() * 1000));
+        if (SHAKES.size() >= 32) SHAKES.removeFirst();
+        SHAKES.add(new Shake(intensity * scale, CinematicDirector.now(), seconds * 20, rotational, phase * 1000));
     }
 
     public static void fade(double in, double hold, double out, int r, int g, int b) {
@@ -72,7 +71,9 @@ public final class ScreenEffects {
     public static void impact(String glyph) {
         if (!CRBConfig.CLIENT.impactFrames.get()) return;
         String g = glyph.toLowerCase(Locale.ROOT);
+        if (!g.matches("[0-9a-f]{4}")) return;
         ResourceLocation tex = CRB.id("textures/glyph/" + g.substring(0, 2) + "/" + g.substring(2) + ".png");
+        if (net.minecraft.client.Minecraft.getInstance().getResourceManager().getResource(tex).isEmpty()) return;
         boolean fresh = impact == null || !g.equals(impactGlyph);
         impact = tex;
         impactGlyph = g;
@@ -155,12 +156,14 @@ public final class ScreenEffects {
         int w = g.guiWidth(), h = g.guiHeight();
         float maxOpacity = CRBConfig.CLIENT.flashOpacity.get().floatValue();
 
-        if (impact != null) {
+        if (impact != null && CRBConfig.CLIENT.impactFrames.get() && maxOpacity > 0) {
             if (now - impactStart > IMPACT_MAX_TICKS) {
                 impact = null;
             } else {
                 int size = Math.max(w, h);
+                g.setColor(1, 1, 1, maxOpacity);
                 g.blit(impact, (w - size) / 2, (h - size) / 2, size, size, 0, 0, 1, 1, 1, 1);
+                g.setColor(1, 1, 1, 1);
             }
         }
 

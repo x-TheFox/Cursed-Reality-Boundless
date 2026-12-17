@@ -1,0 +1,20 @@
+combat off
+view first
+wait 60
+shot side0
+wait 60
+shot side1
+wait 38
+shot side2
+wait 30
+shot side3
+wait 30
+shot side4
+wait 32
+shot side5
+wait 32
+shot side6
+wait 60
+shot side7
+wait 20
+quit

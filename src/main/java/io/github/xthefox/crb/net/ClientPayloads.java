@@ -42,6 +42,10 @@ final class ClientPayloads {
         io.github.xthefox.crb.client.move.ClientMoves.state(p);
     }
 
+    static void onScene(MovePayloads.Scene p, IPayloadContext ctx) {
+        io.github.xthefox.crb.client.move.ClientMoves.scene(p);
+    }
+
     static void onCue(MovePayloads.Cue p, IPayloadContext ctx) {
         io.github.xthefox.crb.client.move.ClientMoves.playOneShot(p.entityId(), p.cue());
     }

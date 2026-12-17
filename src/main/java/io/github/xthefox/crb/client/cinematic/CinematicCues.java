@@ -17,6 +17,7 @@ import java.util.Set;
 
 /** Cue handlers for {@code camera_*}, {@code shake}, {@code impact*} and visual {@code effect} cues. */
 public final class CinematicCues {
+    private static ClientMoves.Playing owner;
     private CinematicCues() {}
 
     public static void register() {
@@ -24,7 +25,7 @@ public final class CinematicCues {
         ClientMoves.registerHandler("camera_clear", (m, c, t) -> { if (audience(m, c)) CinematicDirector.clear(); });
         ClientMoves.registerHandler("camera_fade", CinematicCues::fade);
         ClientMoves.registerHandler("shake", (m, c, t) -> {
-            if (audience(m, c)) ScreenEffects.shake(c.num("intensity", 0.5f), c.num("seconds", 1f), "rotational".equals(c.str("mode", "")));
+            if (audience(m, c)) ScreenEffects.shake(c.num("intensity", 0.5f), c.num("seconds", 1f), "rotational".equals(c.str("mode", "")), m.random.nextDouble());
         });
         ClientMoves.registerHandler("impact", (m, c, t) -> { if (audience(m, c)) ScreenEffects.impact(c.str("glyph", "E300")); });
         ClientMoves.registerHandler("impact_clear", (m, c, t) -> { if (audience(m, c)) ScreenEffects.clearImpact(); });
@@ -41,7 +42,9 @@ public final class CinematicCues {
     }
 
     private static boolean audience(ClientMoves.Playing m, MoveScript.Cue c) {
-        return m.localInAudience(c, localTags());
+        if (!m.mayDirectCamera() || !m.localInAudience(c, localTags())) return false;
+        if (!m.moveId.getPath().equals("one_shot")) owner = m;
+        return true;
     }
 
     private static void fade(ClientMoves.Playing m, MoveScript.Cue c, int elapsed) {
@@ -57,7 +60,7 @@ public final class CinematicCues {
     }
 
     private static void cameraSet(ClientMoves.Playing m, MoveScript.Cue c, int elapsed) {
-        if (!audience(m, c)) return;
+        if (!io.github.xthefox.crb.core.CRBConfig.CLIENT.cinematicCamera.get() || !audience(m, c)) return;
         LivingEntity caster = ClientMoves.caster(m);
         if (caster == null) return;
         String preset = c.str("preset", "free");
@@ -114,7 +117,13 @@ public final class CinematicCues {
 
     private static void onEnd(ClientMoves.Playing m, MoveLogic.EndReason reason) {
         CinematicDirector.releaseIfOwnedBy(m.entityId);
-        if (reason != MoveLogic.EndReason.FINISHED) {
+        if (reason != MoveLogic.EndReason.FINISHED) release(m);
+        else if (owner == m) owner = null;
+    }
+
+    public static void release(ClientMoves.Playing m) {
+        if (owner == m) {
+            owner = null;
             ScreenEffects.endFade();
             ScreenEffects.clearImpact();
         }

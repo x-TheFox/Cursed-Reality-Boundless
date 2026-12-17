@@ -17,47 +17,47 @@
  "blend_materials:additive": {
   "file": "crb:bedrock_particles/blend_materials/additive.json",
   "material": "particles_blend_additive",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
  },
  "blend_materials:additive_blend": {
   "file": "crb:bedrock_particles/blend_materials/additive_blend.json",
   "material": "particles_blend_additive_blend",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
  },
  "blend_materials:double_multiply": {
   "file": "crb:bedrock_particles/blend_materials/double_multiply.json",
   "material": "particles_blend_double_multiply",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
  },
  "blend_materials:exclusion": {
   "file": "crb:bedrock_particles/blend_materials/exclusion.json",
   "material": "particles_blend_exclusion",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
  },
  "blend_materials:multiply": {
   "file": "crb:bedrock_particles/blend_materials/multiply.json",
   "material": "particles_blend_multiply",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
  },
  "blend_materials:normal": {
   "file": "crb:bedrock_particles/blend_materials/normal.json",
   "material": "particles_blend_normal",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
  },
  "blend_materials:opaque": {
   "file": "crb:bedrock_particles/blend_materials/opaque.json",
   "material": "particles_blend_opaque",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
  },
  "blend_materials:premultiplied_alpha": {
   "file": "crb:bedrock_particles/blend_materials/premultiplied_alpha.json",
   "material": "particles_blend_premultiplied_alpha",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
  },
  "cu:evade": {
   "file": "crb:bedrock_particles/cu/evade.json",
   "material": "particles_blend",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
  },
  "ds:200_blue_splash1": {
   "file": "crb:bedrock_particles/ds/200_blue_splash1.json",
@@ -102,27 +102,22 @@
  "ds:200hollow_purple1": {
   "file": "crb:bedrock_particles/ds/200hollow_purple1.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:200hollow_purple2": {
   "file": "crb:bedrock_particles/ds/200hollow_purple2.json",
-  "material": "particles_blend",
+  "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/fire_01.png"
  },
  "ds:200hollow_purple3": {
   "file": "crb:bedrock_particles/ds/200hollow_purple3.json",
-  "material": "particles_blend",
+  "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/spark_02.png"
  },
  "ds:200hollow_purple4": {
   "file": "crb:bedrock_particles/ds/200hollow_purple4.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/spark_03.png"
- },
- "ds:200hollow_purple5": {
-  "file": "crb:bedrock_particles/ds/200hollow_purple5.json",
-  "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/aura.png"
  },
  "ds:200hollow_purple6": {
   "file": "crb:bedrock_particles/ds/200hollow_purple6.json",
@@ -132,7 +127,12 @@
  "ds:200hollow_purple7": {
   "file": "crb:bedrock_particles/ds/200hollow_purple7.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/spark_05.png"
+  "texture": "crb:textures/bedrock_particle/lightning_sparks.png"
+ },
+ "ds:200hollow_purple8": {
+  "file": "crb:bedrock_particles/ds/200hollow_purple8.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/whirlwind4.png"
  },
  "ds:200hollow_shoot1": {
   "file": "crb:bedrock_particles/ds/200hollow_shoot1.json",
@@ -247,7 +247,7 @@
  "ds:2sec_eye3": {
   "file": "crb:bedrock_particles/ds/2sec_eye3.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:2secvoid_out": {
   "file": "crb:bedrock_particles/ds/2secvoid_out.json",
@@ -454,6 +454,11 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/trace_01.png"
  },
+ "ds:additive_area": {
+  "file": "crb:bedrock_particles/ds/additive_area.json",
+  "material": "particles_add",
+  "texture": "crb:textures/entity/white.png"
+ },
  "ds:adolla1": {
   "file": "crb:bedrock_particles/ds/adolla1.json",
   "material": "particles_add",
@@ -463,6 +468,31 @@
   "file": "crb:bedrock_particles/ds/adolla2.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/lines.png"
+ },
+ "ds:afterimage_black1": {
+  "file": "crb:bedrock_particles/ds/afterimage_black1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/white.png"
+ },
+ "ds:afterimage_black2": {
+  "file": "crb:bedrock_particles/ds/afterimage_black2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/white.png"
+ },
+ "ds:afterimage_black3": {
+  "file": "crb:bedrock_particles/ds/afterimage_black3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/white.png"
+ },
+ "ds:afterimage_black4": {
+  "file": "crb:bedrock_particles/ds/afterimage_black4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/white.png"
+ },
+ "ds:afterimage_black5": {
+  "file": "crb:bedrock_particles/ds/afterimage_black5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/white.png"
  },
  "ds:agito_aura": {
   "file": "crb:bedrock_particles/ds/agito_aura.json",
@@ -474,8 +504,18 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/sparks2.png"
  },
+ "ds:agito_dash1_xl": {
+  "file": "crb:bedrock_particles/ds/agito_dash1_xl.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/sparks2.png"
+ },
  "ds:agito_dash2": {
   "file": "crb:bedrock_particles/ds/agito_dash2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_p1.png"
+ },
+ "ds:agito_dash2_xl": {
+  "file": "crb:bedrock_particles/ds/agito_dash2_xl.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/circle_p1.png"
  },
@@ -499,10 +539,35 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/twirl_02.png"
  },
+ "ds:air_circle_thick1": {
+  "file": "crb:bedrock_particles/ds/air_circle_thick1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/after_wind.png"
+ },
+ "ds:air_clash_wave1": {
+  "file": "crb:bedrock_particles/ds/air_clash_wave1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood.png"
+ },
+ "ds:air_clash_wave2": {
+  "file": "crb:bedrock_particles/ds/air_clash_wave2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood.png"
+ },
  "ds:air_effect1": {
   "file": "crb:bedrock_particles/ds/air_effect1.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/slash_02.png"
+ },
+ "ds:air_forward": {
+  "file": "crb:bedrock_particles/ds/air_forward.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/air2.png"
+ },
+ "ds:air_forward_big": {
+  "file": "crb:bedrock_particles/ds/air_forward_big.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/air2.png"
  },
  "ds:air_gust1": {
   "file": "crb:bedrock_particles/ds/air_gust1.json",
@@ -514,10 +579,20 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/airgust.png"
  },
+ "ds:air_gust3": {
+  "file": "crb:bedrock_particles/ds/air_gust3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/wind_slash.png"
+ },
  "ds:air_gust_big": {
   "file": "crb:bedrock_particles/ds/air_gust_big.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:air_impact": {
+  "file": "crb:bedrock_particles/ds/air_impact.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/swift.png"
  },
  "ds:air_passage1": {
   "file": "crb:bedrock_particles/ds/air_passage1.json",
@@ -1049,6 +1124,16 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/trace_01.png"
  },
+ "ds:barrage_random1": {
+  "file": "crb:bedrock_particles/ds/barrage_random1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:barrage_random2": {
+  "file": "crb:bedrock_particles/ds/barrage_random2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/streaks.png"
+ },
  "ds:barrier_cracking1": {
   "file": "crb:bedrock_particles/ds/barrier_cracking1.json",
   "material": "particles_add",
@@ -1113,6 +1198,16 @@
   "file": "crb:bedrock_particles/ds/bazooka.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:beam_test": {
+  "file": "crb:bedrock_particles/ds/beam_test.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/shaded_aureole.png"
+ },
+ "ds:beam_test2": {
+  "file": "crb:bedrock_particles/ds/beam_test2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/shaded_aureole.png"
  },
  "ds:beast_storm1": {
   "file": "crb:bedrock_particles/ds/beast_storm1.json",
@@ -1269,10 +1364,20 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/blackflash1.png"
  },
+ "ds:black_flash1_fast": {
+  "file": "crb:bedrock_particles/ds/black_flash1_fast.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blackflash.png"
+ },
  "ds:black_flash2": {
   "file": "crb:bedrock_particles/ds/black_flash2.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/blackflash1.png"
+  "texture": "crb:textures/bedrock_particle/dark_lightning.png"
+ },
+ "ds:black_flash2_fast": {
+  "file": "crb:bedrock_particles/ds/black_flash2_fast.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/dark_lightning.png"
  },
  "ds:black_flash3": {
   "file": "crb:bedrock_particles/ds/black_flash3.json",
@@ -1319,10 +1424,20 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/lightning_corner.png"
  },
+ "ds:black_flash_forwards_big1": {
+  "file": "crb:bedrock_particles/ds/black_flash_forwards_big1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blacksparks.png"
+ },
+ "ds:black_flash_large_fast1": {
+  "file": "crb:bedrock_particles/ds/black_flash_large_fast1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/dark_lightning2.png"
+ },
  "ds:black_flash_small1": {
   "file": "crb:bedrock_particles/ds/black_flash_small1.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/blackflash1.png"
+  "texture": "crb:textures/bedrock_particle/dark_lightning.png"
  },
  "ds:black_slash1": {
   "file": "crb:bedrock_particles/ds/black_slash1.json",
@@ -1379,6 +1494,36 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/airgust.png"
  },
+ "ds:blackflash_crater1": {
+  "file": "crb:bedrock_particles/ds/blackflash_crater1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/fissure4.png"
+ },
+ "ds:blackflash_crater2": {
+  "file": "crb:bedrock_particles/ds/blackflash_crater2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/fissure3.png"
+ },
+ "ds:blackflash_fast_large": {
+  "file": "crb:bedrock_particles/ds/blackflash_fast_large.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blackflash.png"
+ },
+ "ds:blackflash_fast_large2": {
+  "file": "crb:bedrock_particles/ds/blackflash_fast_large2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/diamondglow.png"
+ },
+ "ds:blackflash_floor": {
+  "file": "crb:bedrock_particles/ds/blackflash_floor.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_p_outline2.png"
+ },
+ "ds:blackflash_floor2": {
+  "file": "crb:bedrock_particles/ds/blackflash_floor2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_p_outline2.png"
+ },
  "ds:blackflash_forwards1": {
   "file": "crb:bedrock_particles/ds/blackflash_forwards1.json",
   "material": "particles_blend",
@@ -1391,6 +1536,26 @@
  },
  "ds:blackflash_forwards3": {
   "file": "crb:bedrock_particles/ds/blackflash_forwards3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_p_outline2.png"
+ },
+ "ds:blackflash_lightning": {
+  "file": "crb:bedrock_particles/ds/blackflash_lightning.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/better_lightning2.png"
+ },
+ "ds:blackflash_lightning_fast": {
+  "file": "crb:bedrock_particles/ds/blackflash_lightning_fast.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/better_lightning2.png"
+ },
+ "ds:blackflash_lightning_fast_large": {
+  "file": "crb:bedrock_particles/ds/blackflash_lightning_fast_large.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/better_lightning2.png"
+ },
+ "ds:blackflash_wall": {
+  "file": "crb:bedrock_particles/ds/blackflash_wall.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/circle_p_outline2.png"
  },
@@ -1437,12 +1602,12 @@
  "ds:bleeding": {
   "file": "crb:bedrock_particles/ds/bleeding.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:bleeding2": {
   "file": "crb:bedrock_particles/ds/bleeding2.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:blitz_crystal1": {
   "file": "crb:bedrock_particles/ds/blitz_crystal1.json",
@@ -1462,22 +1627,132 @@
  "ds:blood": {
   "file": "crb:bedrock_particles/ds/blood.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:blood4": {
   "file": "crb:bedrock_particles/ds/blood4.json",
   "material": "particles_blend",
-  "texture": null
+  "texture": "crb:textures/bedrock_particle/blood.png"
  },
  "ds:blood_2": {
   "file": "crb:bedrock_particles/ds/blood_2.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:blood_3": {
   "file": "crb:bedrock_particles/ds/blood_3.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/sparks.png"
+ },
+ "ds:blood_converge1": {
+  "file": "crb:bedrock_particles/ds/blood_converge1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:blood_converge2": {
+  "file": "crb:bedrock_particles/ds/blood_converge2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/small_aureole.png"
+ },
+ "ds:blood_converge3": {
+  "file": "crb:bedrock_particles/ds/blood_converge3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:blood_convergence": {
+  "file": "crb:bedrock_particles/ds/blood_convergence.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:blood_convergence_burst1": {
+  "file": "crb:bedrock_particles/ds/blood_convergence_burst1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_burst2.png"
+ },
+ "ds:blood_convergence_burst10": {
+  "file": "crb:bedrock_particles/ds/blood_convergence_burst10.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/dirt_01.png"
+ },
+ "ds:blood_convergence_burst11": {
+  "file": "crb:bedrock_particles/ds/blood_convergence_burst11.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/flame_01.png"
+ },
+ "ds:blood_convergence_burst2": {
+  "file": "crb:bedrock_particles/ds/blood_convergence_burst2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/small_aureole.png"
+ },
+ "ds:blood_convergence_burst3": {
+  "file": "crb:bedrock_particles/ds/blood_convergence_burst3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/beam_out.png"
+ },
+ "ds:blood_convergence_burst4": {
+  "file": "crb:bedrock_particles/ds/blood_convergence_burst4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_01.png"
+ },
+ "ds:blood_convergence_burst5": {
+  "file": "crb:bedrock_particles/ds/blood_convergence_burst5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/wind_slash.png"
+ },
+ "ds:blood_convergence_burst6": {
+  "file": "crb:bedrock_particles/ds/blood_convergence_burst6.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:blood_convergence_burst7": {
+  "file": "crb:bedrock_particles/ds/blood_convergence_burst7.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/small_aureole.png"
+ },
+ "ds:blood_convergence_burst8": {
+  "file": "crb:bedrock_particles/ds/blood_convergence_burst8.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/smoke_04.png"
+ },
+ "ds:blood_convergence_burst9": {
+  "file": "crb:bedrock_particles/ds/blood_convergence_burst9.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/fire_01.png"
+ },
+ "ds:blood_convergence_line": {
+  "file": "crb:bedrock_particles/ds/blood_convergence_line.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:blood_convergence_steam": {
+  "file": "crb:bedrock_particles/ds/blood_convergence_steam.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/after_wind.png"
+ },
+ "ds:blood_diluted": {
+  "file": "crb:bedrock_particles/ds/blood_diluted.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/base_circle2.png"
+ },
+ "ds:blood_diluted1": {
+  "file": "crb:bedrock_particles/ds/blood_diluted1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_splash1.png"
+ },
+ "ds:blood_diluted2": {
+  "file": "crb:bedrock_particles/ds/blood_diluted2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_burst2.png"
+ },
+ "ds:blood_diluted3": {
+  "file": "crb:bedrock_particles/ds/blood_diluted3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_splash2.png"
+ },
+ "ds:blood_diluted4": {
+  "file": "crb:bedrock_particles/ds/blood_diluted4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:blood_drops": {
   "file": "crb:bedrock_particles/ds/blood_drops.json",
@@ -1497,7 +1772,7 @@
  "ds:blood_explode": {
   "file": "crb:bedrock_particles/ds/blood_explode.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:blood_explode_rain": {
   "file": "crb:bedrock_particles/ds/blood_explode_rain.json",
@@ -1507,7 +1782,77 @@
  "ds:blood_explosion": {
   "file": "crb:bedrock_particles/ds/blood_explosion.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:blood_explosion1": {
+  "file": "crb:bedrock_particles/ds/blood_explosion1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:blood_explosion2": {
+  "file": "crb:bedrock_particles/ds/blood_explosion2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_splash2.png"
+ },
+ "ds:blood_getsuga1": {
+  "file": "crb:bedrock_particles/ds/blood_getsuga1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/glowing_slash2.png"
+ },
+ "ds:blood_getsuga2": {
+  "file": "crb:bedrock_particles/ds/blood_getsuga2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_p6.png"
+ },
+ "ds:blood_getsuga3": {
+  "file": "crb:bedrock_particles/ds/blood_getsuga3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/trace_01.png"
+ },
+ "ds:blood_getsuga4": {
+  "file": "crb:bedrock_particles/ds/blood_getsuga4.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/blood_splash1.png"
+ },
+ "ds:blood_getsuga5": {
+  "file": "crb:bedrock_particles/ds/blood_getsuga5.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/blood_splash2.png"
+ },
+ "ds:blood_hit": {
+  "file": "crb:bedrock_particles/ds/blood_hit.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:blood_hit1": {
+  "file": "crb:bedrock_particles/ds/blood_hit1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_splash1.png"
+ },
+ "ds:blood_hit2": {
+  "file": "crb:bedrock_particles/ds/blood_hit2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_splash2.png"
+ },
+ "ds:blood_hit3": {
+  "file": "crb:bedrock_particles/ds/blood_hit3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/trace_01.png"
+ },
+ "ds:blood_hit4": {
+  "file": "crb:bedrock_particles/ds/blood_hit4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_burst2.png"
+ },
+ "ds:blood_hit5": {
+  "file": "crb:bedrock_particles/ds/blood_hit5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_burst1.png"
+ },
+ "ds:blood_hit_floor1": {
+  "file": "crb:bedrock_particles/ds/blood_hit_floor1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:blood_mist": {
   "file": "crb:bedrock_particles/ds/blood_mist.json",
@@ -1518,6 +1863,61 @@
   "file": "crb:bedrock_particles/ds/blood_mist2.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:blood_mist3": {
+  "file": "crb:bedrock_particles/ds/blood_mist3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/smoke_06.png"
+ },
+ "ds:blood_orb1": {
+  "file": "crb:bedrock_particles/ds/blood_orb1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/pearl.png"
+ },
+ "ds:blood_orb1_quick": {
+  "file": "crb:bedrock_particles/ds/blood_orb1_quick.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/pearl.png"
+ },
+ "ds:blood_orb1_quick2": {
+  "file": "crb:bedrock_particles/ds/blood_orb1_quick2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_burst1.png"
+ },
+ "ds:blood_orb1_quick3": {
+  "file": "crb:bedrock_particles/ds/blood_orb1_quick3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/pearl.png"
+ },
+ "ds:blood_orb2": {
+  "file": "crb:bedrock_particles/ds/blood_orb2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:blood_orb_big1": {
+  "file": "crb:bedrock_particles/ds/blood_orb_big1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:blood_orb_big2": {
+  "file": "crb:bedrock_particles/ds/blood_orb_big2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:blood_orb_big3": {
+  "file": "crb:bedrock_particles/ds/blood_orb_big3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circlepattern.png"
+ },
+ "ds:blood_orb_big4": {
+  "file": "crb:bedrock_particles/ds/blood_orb_big4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/trace_06.png"
+ },
+ "ds:blood_regen1": {
+  "file": "crb:bedrock_particles/ds/blood_regen1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_splash2.png"
  },
  "ds:blood_slashed1": {
   "file": "crb:bedrock_particles/ds/blood_slashed1.json",
@@ -1534,6 +1934,16 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/blood.png"
  },
+ "ds:blood_small": {
+  "file": "crb:bedrock_particles/ds/blood_small.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_splash1.png"
+ },
+ "ds:blood_spit": {
+  "file": "crb:bedrock_particles/ds/blood_spit.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/air2.png"
+ },
  "ds:blood_splat": {
   "file": "crb:bedrock_particles/ds/blood_splat.json",
   "material": "particles_blend",
@@ -1549,10 +1959,35 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/blood.png"
  },
+ "ds:blood_spray": {
+  "file": "crb:bedrock_particles/ds/blood_spray.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_splash1.png"
+ },
+ "ds:blood_spray2": {
+  "file": "crb:bedrock_particles/ds/blood_spray2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_splash1.png"
+ },
+ "ds:blood_trail": {
+  "file": "crb:bedrock_particles/ds/blood_trail.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_burst2.png"
+ },
+ "ds:blood_trail_head": {
+  "file": "crb:bedrock_particles/ds/blood_trail_head.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
  "ds:bloodbath": {
   "file": "crb:bedrock_particles/ds/bloodbath.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:bloom_test": {
+  "file": "crb:bedrock_particles/ds/bloom_test.json",
+  "material": "particles_blend_additive_blend",
+  "texture": "crb:textures/bedrock_particle/flare_01.png"
  },
  "ds:blow0": {
   "file": "crb:bedrock_particles/ds/blow0.json",
@@ -1572,7 +2007,17 @@
  "ds:blow3": {
   "file": "crb:bedrock_particles/ds/blow3.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/whirlwind.png"
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:blow5": {
+  "file": "crb:bedrock_particles/ds/blow5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:blow6": {
+  "file": "crb:bedrock_particles/ds/blow6.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
  },
  "ds:blue_chant1": {
   "file": "crb:bedrock_particles/ds/blue_chant1.json",
@@ -1598,6 +2043,11 @@
   "file": "crb:bedrock_particles/ds/blue_gas1.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/smoke_06.png"
+ },
+ "ds:blue_impact1_small": {
+  "file": "crb:bedrock_particles/ds/blue_impact1_small.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
  },
  "ds:blue_jfk1": {
   "file": "crb:bedrock_particles/ds/blue_jfk1.json",
@@ -1688,6 +2138,41 @@
   "file": "crb:bedrock_particles/ds/blue_twilight3.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/airburst.png"
+ },
+ "ds:blue_up": {
+  "file": "crb:bedrock_particles/ds/blue_up.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:blue_up1": {
+  "file": "crb:bedrock_particles/ds/blue_up1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:blue_up2": {
+  "file": "crb:bedrock_particles/ds/blue_up2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_01.png"
+ },
+ "ds:blue_up3": {
+  "file": "crb:bedrock_particles/ds/blue_up3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:blue_up4": {
+  "file": "crb:bedrock_particles/ds/blue_up4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/rock.png"
+ },
+ "ds:blue_up5": {
+  "file": "crb:bedrock_particles/ds/blue_up5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/trace_07.png"
+ },
+ "ds:blue_up6": {
+  "file": "crb:bedrock_particles/ds/blue_up6.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/small_aureole.png"
  },
  "ds:blue_wisdom1": {
   "file": "crb:bedrock_particles/ds/blue_wisdom1.json",
@@ -1834,6 +2319,11 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/base_circle.png"
  },
+ "ds:box_crying": {
+  "file": "crb:bedrock_particles/ds/box_crying.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
  "ds:break": {
   "file": "crb:bedrock_particles/ds/break.json",
   "material": "particles_add",
@@ -1867,12 +2357,12 @@
  "ds:brutal_barrage5": {
   "file": "crb:bedrock_particles/ds/brutal_barrage5.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/airburst.png"
+  "texture": "crb:textures/bedrock_particle/impact1.png"
  },
  "ds:brutal_barragecharge1": {
   "file": "crb:bedrock_particles/ds/brutal_barragecharge1.json",
   "material": "particles_add",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
  },
  "ds:brutal_charge1": {
   "file": "crb:bedrock_particles/ds/brutal_charge1.json",
@@ -1883,6 +2373,16 @@
   "file": "crb:bedrock_particles/ds/brutal_charge2.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/sparks2.png"
+ },
+ "ds:burn_mark": {
+  "file": "crb:bedrock_particles/ds/burn_mark.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/fissure2.png"
+ },
+ "ds:burn_mark_big": {
+  "file": "crb:bedrock_particles/ds/burn_mark_big.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/fissure2.png"
  },
  "ds:burst": {
   "file": "crb:bedrock_particles/ds/burst.json",
@@ -1896,6 +2396,11 @@
  },
  "ds:burst_impact1": {
   "file": "crb:bedrock_particles/ds/burst_impact1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:burst_impact1_xl": {
+  "file": "crb:bedrock_particles/ds/burst_impact1_xl.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/airgust.png"
  },
@@ -1913,6 +2418,11 @@
   "file": "crb:bedrock_particles/ds/burst_impact4.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:burst_impact_xl": {
+  "file": "crb:bedrock_particles/ds/burst_impact_xl.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
  },
  "ds:burst_sparks1": {
   "file": "crb:bedrock_particles/ds/burst_sparks1.json",
@@ -2189,6 +2699,31 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/star_09.png"
  },
+ "ds:ce_clash1": {
+  "file": "crb:bedrock_particles/ds/ce_clash1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/energy.png"
+ },
+ "ds:ce_clash1_green": {
+  "file": "crb:bedrock_particles/ds/ce_clash1_green.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/energy.png"
+ },
+ "ds:ce_clash1_pink": {
+  "file": "crb:bedrock_particles/ds/ce_clash1_pink.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/energy.png"
+ },
+ "ds:ce_clash1_purple": {
+  "file": "crb:bedrock_particles/ds/ce_clash1_purple.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/energy.png"
+ },
+ "ds:ce_clash1_red": {
+  "file": "crb:bedrock_particles/ds/ce_clash1_red.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/energy.png"
+ },
  "ds:ce_impact_vfx1": {
   "file": "crb:bedrock_particles/ds/ce_impact_vfx1.json",
   "material": "particles_add",
@@ -2264,6 +2799,11 @@
   "material": "particles_alpha",
   "texture": "crb:textures/bedrock_particle/circle.png"
  },
+ "ds:chimera_blackv1b": {
+  "file": "crb:bedrock_particles/ds/chimera_blackv1b.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/circle.png"
+ },
  "ds:chimera_blackv2": {
   "file": "crb:bedrock_particles/ds/chimera_blackv2.json",
   "material": "particles_alpha",
@@ -2306,18 +2846,23 @@
  },
  "ds:chimera_spine_aura1": {
   "file": "crb:bedrock_particles/ds/chimera_spine_aura1.json",
-  "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/circle_in1.png"
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/strings.png"
  },
  "ds:chimera_spine_aura2": {
   "file": "crb:bedrock_particles/ds/chimera_spine_aura2.json",
-  "material": "particles_blend",
+  "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/energy.png"
  },
  "ds:chimera_spine_aura3": {
   "file": "crb:bedrock_particles/ds/chimera_spine_aura3.json",
-  "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/flame_01.png"
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/gura2.png"
+ },
+ "ds:chimera_spine_aura4": {
+  "file": "crb:bedrock_particles/ds/chimera_spine_aura4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flame_02.png"
  },
  "ds:chimera_start1": {
   "file": "crb:bedrock_particles/ds/chimera_start1.json",
@@ -2333,26 +2878,6 @@
   "file": "crb:bedrock_particles/ds/chimera_void_start1.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/twirl.png"
- },
- "ds:circle_p_outline2": {
-  "file": "crb:bedrock_particles/ds/circle_p_outline2.json",
-  "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/circle_p_outline2.png"
- },
- "ds:circle_p_outline22": {
-  "file": "crb:bedrock_particles/ds/circle_p_outline22.json",
-  "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/circle_p_outline2.png"
- },
- "ds:circle_p_outline2_alot": {
-  "file": "crb:bedrock_particles/ds/circle_p_outline2_alot.json",
-  "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/circle_p_outline2.png"
- },
- "ds:circle_p_outline2_big": {
-  "file": "crb:bedrock_particles/ds/circle_p_outline2_big.json",
-  "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/circle_p_outline2.png"
  },
  "ds:clap": {
   "file": "crb:bedrock_particles/ds/clap.json",
@@ -2404,6 +2929,11 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/basic_slash.png"
  },
+ "ds:clean_cut": {
+  "file": "crb:bedrock_particles/ds/clean_cut.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
  "ds:cleave1": {
   "file": "crb:bedrock_particles/ds/cleave1.json",
   "material": "particles_blend",
@@ -2433,6 +2963,36 @@
   "file": "crb:bedrock_particles/ds/cleave_attack1c.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/cleave.png"
+ },
+ "ds:cleave_aureole": {
+  "file": "crb:bedrock_particles/ds/cleave_aureole.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_p_outline2.png"
+ },
+ "ds:cleave_aureole2": {
+  "file": "crb:bedrock_particles/ds/cleave_aureole2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_p_outline2.png"
+ },
+ "ds:cleave_aureole_alot": {
+  "file": "crb:bedrock_particles/ds/cleave_aureole_alot.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_p_outline2.png"
+ },
+ "ds:cleave_aureole_big": {
+  "file": "crb:bedrock_particles/ds/cleave_aureole_big.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_p_outline2.png"
+ },
+ "ds:cleave_aureole_small": {
+  "file": "crb:bedrock_particles/ds/cleave_aureole_small.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_p_outline2.png"
+ },
+ "ds:cleave_dialogue": {
+  "file": "crb:bedrock_particles/ds/cleave_dialogue.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cleave_dialogue.png"
  },
  "ds:cleaved_finisher": {
   "file": "crb:bedrock_particles/ds/cleaved_finisher.json",
@@ -2664,8 +3224,18 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/fixed_crack.png"
  },
+ "ds:crater2_xl": {
+  "file": "crb:bedrock_particles/ds/crater2_xl.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/fixed_crack.png"
+ },
  "ds:crater3": {
   "file": "crb:bedrock_particles/ds/crater3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/fixed_crack.png"
+ },
+ "ds:crater3_xl": {
+  "file": "crb:bedrock_particles/ds/crater3_xl.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/fixed_crack.png"
  },
@@ -2674,10 +3244,20 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/fixed_crack.png"
  },
+ "ds:crater4_xl": {
+  "file": "crb:bedrock_particles/ds/crater4_xl.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/fixed_crack.png"
+ },
  "ds:craterv2": {
   "file": "crb:bedrock_particles/ds/craterv2.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/fixed_crack.png"
+ },
+ "ds:craterv3": {
+  "file": "crb:bedrock_particles/ds/craterv3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/fissure3.png"
  },
  "ds:crescendo": {
   "file": "crb:bedrock_particles/ds/crescendo.json",
@@ -2694,6 +3274,51 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/smoke_02.png"
  },
+ "ds:crimson_kamehameha1": {
+  "file": "crb:bedrock_particles/ds/crimson_kamehameha1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/swift.png"
+ },
+ "ds:crimson_kamehameha2": {
+  "file": "crb:bedrock_particles/ds/crimson_kamehameha2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:crimson_kamehameha3": {
+  "file": "crb:bedrock_particles/ds/crimson_kamehameha3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/trace_01.png"
+ },
+ "ds:crimson_kamehameha4": {
+  "file": "crb:bedrock_particles/ds/crimson_kamehameha4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/swift.png"
+ },
+ "ds:crimson_kamehameha5": {
+  "file": "crb:bedrock_particles/ds/crimson_kamehameha5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/whirlwind4.png"
+ },
+ "ds:crimson_kamehameha6": {
+  "file": "crb:bedrock_particles/ds/crimson_kamehameha6.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:crimson_kamehameha7": {
+  "file": "crb:bedrock_particles/ds/crimson_kamehameha7.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_splash1.png"
+ },
+ "ds:crimson_kamehameha8": {
+  "file": "crb:bedrock_particles/ds/crimson_kamehameha8.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:crimson_kamehameha9": {
+  "file": "crb:bedrock_particles/ds/crimson_kamehameha9.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
  "ds:crimson_sun1": {
   "file": "crb:bedrock_particles/ds/crimson_sun1.json",
   "material": "particles_blend",
@@ -2707,7 +3332,7 @@
  "ds:crimson_sun11": {
   "file": "crb:bedrock_particles/ds/crimson_sun11.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:crimson_sun2": {
   "file": "crb:bedrock_particles/ds/crimson_sun2.json",
@@ -2782,12 +3407,12 @@
  "ds:curse_death_big": {
   "file": "crb:bedrock_particles/ds/curse_death_big.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:curse_death_small": {
   "file": "crb:bedrock_particles/ds/curse_death_small.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:curse_warded1": {
   "file": "crb:bedrock_particles/ds/curse_warded1.json",
@@ -2819,6 +3444,11 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/base_circle2.png"
  },
+ "ds:curse_warning_spot": {
+  "file": "crb:bedrock_particles/ds/curse_warning_spot.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle.png"
+ },
  "ds:cursed_crystal1": {
   "file": "crb:bedrock_particles/ds/cursed_crystal1.json",
   "material": "particles_add",
@@ -2833,6 +3463,26 @@
   "file": "crb:bedrock_particles/ds/cursed_energy1.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/energy.png"
+ },
+ "ds:cursed_energy_aura_wave1b": {
+  "file": "crb:bedrock_particles/ds/cursed_energy_aura_wave1b.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cursed_energyv1.png"
+ },
+ "ds:cursed_energy_aura_wave1g": {
+  "file": "crb:bedrock_particles/ds/cursed_energy_aura_wave1g.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cursed_energyv1.png"
+ },
+ "ds:cursed_energy_aura_wave1p": {
+  "file": "crb:bedrock_particles/ds/cursed_energy_aura_wave1p.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cursed_energyv1.png"
+ },
+ "ds:cursed_energy_aura_wave1r": {
+  "file": "crb:bedrock_particles/ds/cursed_energy_aura_wave1r.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cursed_energyv1.png"
  },
  "ds:cursed_energy_hand1": {
   "file": "crb:bedrock_particles/ds/cursed_energy_hand1.json",
@@ -2939,6 +3589,11 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/energy.png"
  },
+ "ds:curses_energy1_tiny": {
+  "file": "crb:bedrock_particles/ds/curses_energy1_tiny.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/energy.png"
+ },
  "ds:curses_energy_hand1": {
   "file": "crb:bedrock_particles/ds/curses_energy_hand1.json",
   "material": "particles_blend",
@@ -3011,6 +3666,11 @@
  },
  "ds:cutscene_black_big2": {
   "file": "crb:bedrock_particles/ds/cutscene_black_big2.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:cutscene_black_mosaic": {
+  "file": "crb:bedrock_particles/ds/cutscene_black_mosaic.json",
   "material": "particles_alpha",
   "texture": "crb:textures/bedrock_particle/aureole.png"
  },
@@ -3099,6 +3759,71 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/lines.png"
  },
+ "ds:dabura_up": {
+  "file": "crb:bedrock_particles/ds/dabura_up.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_01.png"
+ },
+ "ds:dabura_up1": {
+  "file": "crb:bedrock_particles/ds/dabura_up1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:dabura_up10": {
+  "file": "crb:bedrock_particles/ds/dabura_up10.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/glow_energy1.png"
+ },
+ "ds:dabura_up11": {
+  "file": "crb:bedrock_particles/ds/dabura_up11.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/cursed_energyv1.png"
+ },
+ "ds:dabura_up12": {
+  "file": "crb:bedrock_particles/ds/dabura_up12.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flare_02.png"
+ },
+ "ds:dabura_up2": {
+  "file": "crb:bedrock_particles/ds/dabura_up2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:dabura_up3": {
+  "file": "crb:bedrock_particles/ds/dabura_up3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:dabura_up4": {
+  "file": "crb:bedrock_particles/ds/dabura_up4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/wind_slash.png"
+ },
+ "ds:dabura_up5": {
+  "file": "crb:bedrock_particles/ds/dabura_up5.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/starry.png"
+ },
+ "ds:dabura_up6": {
+  "file": "crb:bedrock_particles/ds/dabura_up6.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/mystic.png"
+ },
+ "ds:dabura_up7": {
+  "file": "crb:bedrock_particles/ds/dabura_up7.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:dabura_up8": {
+  "file": "crb:bedrock_particles/ds/dabura_up8.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/star_08.png"
+ },
+ "ds:dabura_up9": {
+  "file": "crb:bedrock_particles/ds/dabura_up9.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/star_08.png"
+ },
  "ds:damaged_box": {
   "file": "crb:bedrock_particles/ds/damaged_box.json",
   "material": "particles_blend",
@@ -3109,6 +3834,91 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/square_particle.png"
  },
+ "ds:dark_shatter": {
+  "file": "crb:bedrock_particles/ds/dark_shatter.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/3d_triangle.png"
+ },
+ "ds:dark_vortex": {
+  "file": "crb:bedrock_particles/ds/dark_vortex.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/whirlwind3.png"
+ },
+ "ds:darkness_charge1": {
+  "file": "crb:bedrock_particles/ds/darkness_charge1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:darkness_charge2": {
+  "file": "crb:bedrock_particles/ds/darkness_charge2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/wind_slash.png"
+ },
+ "ds:darkness_charge3": {
+  "file": "crb:bedrock_particles/ds/darkness_charge3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/light_glare_wave.png"
+ },
+ "ds:darkness_charge4": {
+  "file": "crb:bedrock_particles/ds/darkness_charge4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/lines.png"
+ },
+ "ds:darkness_charge5": {
+  "file": "crb:bedrock_particles/ds/darkness_charge5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/impact1.png"
+ },
+ "ds:darkness_charge6": {
+  "file": "crb:bedrock_particles/ds/darkness_charge6.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/strings2.png"
+ },
+ "ds:darkness_charge7": {
+  "file": "crb:bedrock_particles/ds/darkness_charge7.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/strings.png"
+ },
+ "ds:darkness_charge_in": {
+  "file": "crb:bedrock_particles/ds/darkness_charge_in.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:darkness_debris_pull1": {
+  "file": "crb:bedrock_particles/ds/darkness_debris_pull1.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/rock.png"
+ },
+ "ds:darkness_debris_pull2": {
+  "file": "crb:bedrock_particles/ds/darkness_debris_pull2.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/rock2.png"
+ },
+ "ds:darkness_debris_pull3": {
+  "file": "crb:bedrock_particles/ds/darkness_debris_pull3.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/cube.png"
+ },
+ "ds:darkness_residue": {
+  "file": "crb:bedrock_particles/ds/darkness_residue.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_05.png"
+ },
+ "ds:darkness_shatter": {
+  "file": "crb:bedrock_particles/ds/darkness_shatter.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/3d_triangle.png"
+ },
+ "ds:darkness_vortex1": {
+  "file": "crb:bedrock_particles/ds/darkness_vortex1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/swift.png"
+ },
+ "ds:darkness_vortex2": {
+  "file": "crb:bedrock_particles/ds/darkness_vortex2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/mystic.png"
+ },
  "ds:dash_blitz1": {
   "file": "crb:bedrock_particles/ds/dash_blitz1.json",
   "material": "particles_blend",
@@ -3118,6 +3928,26 @@
   "file": "crb:bedrock_particles/ds/dash_blitz2.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/swift.png"
+ },
+ "ds:dash_boost1": {
+  "file": "crb:bedrock_particles/ds/dash_boost1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:dash_boost2": {
+  "file": "crb:bedrock_particles/ds/dash_boost2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:dash_boost3": {
+  "file": "crb:bedrock_particles/ds/dash_boost3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/base_circle2.png"
+ },
+ "ds:dash_boost4": {
+  "file": "crb:bedrock_particles/ds/dash_boost4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
  },
  "ds:deadly_claw1": {
   "file": "crb:bedrock_particles/ds/deadly_claw1.json",
@@ -3272,7 +4102,7 @@
  "ds:delusional4": {
   "file": "crb:bedrock_particles/ds/delusional4.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/radiance_aureole.png"
+  "texture": "crb:textures/bedrock_particle/circle_01.png"
  },
  "ds:delusional_blood": {
   "file": "crb:bedrock_particles/ds/delusional_blood.json",
@@ -3302,7 +4132,7 @@
  "ds:delusional_climax5": {
   "file": "crb:bedrock_particles/ds/delusional_climax5.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/radiance_aureole.png"
+  "texture": "crb:textures/bedrock_particle/circle_01.png"
  },
  "ds:delusional_climax6": {
   "file": "crb:bedrock_particles/ds/delusional_climax6.json",
@@ -3414,10 +4244,35 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/smoke_08.png"
  },
+ "ds:desolation_hit1": {
+  "file": "crb:bedrock_particles/ds/desolation_hit1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:desolation_hit2": {
+  "file": "crb:bedrock_particles/ds/desolation_hit2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flare_02.png"
+ },
+ "ds:desolation_slash1": {
+  "file": "crb:bedrock_particles/ds/desolation_slash1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/shockwave_new.png"
+ },
+ "ds:desolation_slash2": {
+  "file": "crb:bedrock_particles/ds/desolation_slash2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/shockwave_new.png"
+ },
+ "ds:desolation_start1": {
+  "file": "crb:bedrock_particles/ds/desolation_start1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
  "ds:destabilizing_aura1": {
   "file": "crb:bedrock_particles/ds/destabilizing_aura1.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/4cleave.png"
+  "texture": "crb:textures/bedrock_particle/rainbowstar.png"
  },
  "ds:destabilizing_aura2": {
   "file": "crb:bedrock_particles/ds/destabilizing_aura2.json",
@@ -3443,6 +4298,66 @@
   "file": "crb:bedrock_particles/ds/destabilizing_aura_shards1.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/3d_triangle.png"
+ },
+ "ds:devastation_ray": {
+  "file": "crb:bedrock_particles/ds/devastation_ray.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle.png"
+ },
+ "ds:devastation_ray1": {
+  "file": "crb:bedrock_particles/ds/devastation_ray1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:devastation_ray2": {
+  "file": "crb:bedrock_particles/ds/devastation_ray2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:devastation_ray3": {
+  "file": "crb:bedrock_particles/ds/devastation_ray3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flare_02.png"
+ },
+ "ds:devastation_ray_start1": {
+  "file": "crb:bedrock_particles/ds/devastation_ray_start1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:devastation_ray_start2": {
+  "file": "crb:bedrock_particles/ds/devastation_ray_start2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:devastation_ray_start3": {
+  "file": "crb:bedrock_particles/ds/devastation_ray_start3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:devastation_ray_start4": {
+  "file": "crb:bedrock_particles/ds/devastation_ray_start4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_09.png"
+ },
+ "ds:devastation_ray_start5": {
+  "file": "crb:bedrock_particles/ds/devastation_ray_start5.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:devastation_ray_start6": {
+  "file": "crb:bedrock_particles/ds/devastation_ray_start6.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/light_glare_wave.png"
+ },
+ "ds:devastation_ray_start7": {
+  "file": "crb:bedrock_particles/ds/devastation_ray_start7.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/light_glare.png"
+ },
+ "ds:devastation_ray_start8": {
+  "file": "crb:bedrock_particles/ds/devastation_ray_start8.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/swift.png"
  },
  "ds:devastator_charge": {
   "file": "crb:bedrock_particles/ds/devastator_charge.json",
@@ -3474,8 +4389,18 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/airgust.png"
  },
+ "ds:dirt0_xl": {
+  "file": "crb:bedrock_particles/ds/dirt0_xl.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
  "ds:dirt2": {
   "file": "crb:bedrock_particles/ds/dirt2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/base_circle.png"
+ },
+ "ds:dirt2_xl": {
+  "file": "crb:bedrock_particles/ds/dirt2_xl.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/base_circle.png"
  },
@@ -3486,6 +4411,11 @@
  },
  "ds:dirt4": {
   "file": "crb:bedrock_particles/ds/dirt4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/base_circle.png"
+ },
+ "ds:dirt4_xl": {
+  "file": "crb:bedrock_particles/ds/dirt4_xl.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/base_circle.png"
  },
@@ -3636,8 +4566,13 @@
  },
  "ds:dismantle_hit": {
   "file": "crb:bedrock_particles/ds/dismantle_hit.json",
-  "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/cleave1.png"
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/impact1.png"
+ },
+ "ds:dismantle_hit2": {
+  "file": "crb:bedrock_particles/ds/dismantle_hit2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
  },
  "ds:dismantle_med": {
   "file": "crb:bedrock_particles/ds/dismantle_med.json",
@@ -3766,6 +4701,11 @@
  },
  "ds:divergent_green1": {
   "file": "crb:bedrock_particles/ds/divergent_green1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/cursed_energyv1.png"
+ },
+ "ds:divergent_green1b": {
+  "file": "crb:bedrock_particles/ds/divergent_green1b.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/cursed_energyv1.png"
  },
@@ -4002,12 +4942,12 @@
  "ds:domain_smash3": {
   "file": "crb:bedrock_particles/ds/domain_smash3.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/aureole.png"
+  "texture": "crb:textures/bedrock_particle/glass2.png"
  },
  "ds:domain_smash3_b": {
   "file": "crb:bedrock_particles/ds/domain_smash3_b.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/aureole.png"
+  "texture": "crb:textures/bedrock_particle/glass2.png"
  },
  "ds:domain_soundwave": {
   "file": "crb:bedrock_particles/ds/domain_soundwave.json",
@@ -4234,6 +5174,31 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/circle_p1.png"
  },
+ "ds:eclipse1": {
+  "file": "crb:bedrock_particles/ds/eclipse1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:eclipse2": {
+  "file": "crb:bedrock_particles/ds/eclipse2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/fixed_crack.png"
+ },
+ "ds:eclipse3": {
+  "file": "crb:bedrock_particles/ds/eclipse3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/better_lightning.png"
+ },
+ "ds:eclipse4": {
+  "file": "crb:bedrock_particles/ds/eclipse4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/mystic.png"
+ },
+ "ds:eclipse5": {
+  "file": "crb:bedrock_particles/ds/eclipse5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/fissure4.png"
+ },
  "ds:egg_aura1": {
   "file": "crb:bedrock_particles/ds/egg_aura1.json",
   "material": "particles_blend",
@@ -4377,7 +5342,7 @@
  "ds:electro_clash1": {
   "file": "crb:bedrock_particles/ds/electro_clash1.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/fire_0.png"
+  "texture": "crb:textures/bedrock_particle/fire_01.png"
  },
  "ds:electro_clash2": {
   "file": "crb:bedrock_particles/ds/electro_clash2.json",
@@ -4452,7 +5417,7 @@
  "ds:end_portal_test1": {
   "file": "crb:bedrock_particles/ds/end_portal_test1.json",
   "material": "particles_add",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
  },
  "ds:energy_charge1": {
   "file": "crb:bedrock_particles/ds/energy_charge1.json",
@@ -4507,12 +5472,12 @@
  "ds:energy_refill2": {
   "file": "crb:bedrock_particles/ds/energy_refill2.json",
   "material": "particles_blend",
-  "texture": null
+  "texture": "crb:textures/bedrock_particle/energy.png"
  },
  "ds:energy_refill2_red": {
   "file": "crb:bedrock_particles/ds/energy_refill2_red.json",
   "material": "particles_blend",
-  "texture": null
+  "texture": "crb:textures/bedrock_particle/energy.png"
  },
  "ds:energy_refill3": {
   "file": "crb:bedrock_particles/ds/energy_refill3.json",
@@ -4934,6 +5899,16 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/arrow.png"
  },
+ "ds:fall_slowdown1": {
+  "file": "crb:bedrock_particles/ds/fall_slowdown1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:fall_slowdown2": {
+  "file": "crb:bedrock_particles/ds/fall_slowdown2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
  "ds:falldown": {
   "file": "crb:bedrock_particles/ds/falldown.json",
   "material": "particles_blend",
@@ -5102,7 +6077,7 @@
  "ds:finalflash7": {
   "file": "crb:bedrock_particles/ds/finalflash7.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/4cleave.png"
+  "texture": "crb:textures/bedrock_particle/rainbowstar.png"
  },
  "ds:finalflash8": {
   "file": "crb:bedrock_particles/ds/finalflash8.json",
@@ -5257,7 +6232,7 @@
  "ds:finger_energy3": {
   "file": "crb:bedrock_particles/ds/finger_energy3.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/cursed_energyv1.png"
+  "texture": "crb:textures/bedrock_particle/energy.png"
  },
  "ds:finger_mugetsu1": {
   "file": "crb:bedrock_particles/ds/finger_mugetsu1.json",
@@ -5457,7 +6432,7 @@
  "ds:fire_impact2": {
   "file": "crb:bedrock_particles/ds/fire_impact2.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:fire_impact3": {
   "file": "crb:bedrock_particles/ds/fire_impact3.json",
@@ -5512,7 +6487,7 @@
  "ds:fireball_l_ex6": {
   "file": "crb:bedrock_particles/ds/fireball_l_ex6.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:fireball_l_ex7": {
   "file": "crb:bedrock_particles/ds/fireball_l_ex7.json",
@@ -5572,7 +6547,7 @@
  "ds:fireball_m_ex6": {
   "file": "crb:bedrock_particles/ds/fireball_m_ex6.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:fireball_m_ex7": {
   "file": "crb:bedrock_particles/ds/fireball_m_ex7.json",
@@ -5632,7 +6607,7 @@
  "ds:fireball_s_ex6": {
   "file": "crb:bedrock_particles/ds/fireball_s_ex6.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:fireball_s_ex7": {
   "file": "crb:bedrock_particles/ds/fireball_s_ex7.json",
@@ -5727,12 +6702,12 @@
  "ds:flame_repulse2": {
   "file": "crb:bedrock_particles/ds/flame_repulse2.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:flame_repulse3": {
   "file": "crb:bedrock_particles/ds/flame_repulse3.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:flame_repulse4": {
   "file": "crb:bedrock_particles/ds/flame_repulse4.json",
@@ -5752,7 +6727,7 @@
  "ds:flame_repulse_ex1": {
   "file": "crb:bedrock_particles/ds/flame_repulse_ex1.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:flame_repulse_ex2": {
   "file": "crb:bedrock_particles/ds/flame_repulse_ex2.json",
@@ -5927,7 +6902,12 @@
  "ds:flashstep1": {
   "file": "crb:bedrock_particles/ds/flashstep1.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/spark_02.png"
+  "texture": "crb:textures/bedrock_particle/streaks.png"
+ },
+ "ds:flashstep1b": {
+  "file": "crb:bedrock_particles/ds/flashstep1b.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/smoke_04.png"
  },
  "ds:flashstep2": {
   "file": "crb:bedrock_particles/ds/flashstep2.json",
@@ -6059,6 +7039,46 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/burst.png"
  },
+ "ds:flying_down_fast1": {
+  "file": "crb:bedrock_particles/ds/flying_down_fast1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/swift.png"
+ },
+ "ds:flying_down_fast2": {
+  "file": "crb:bedrock_particles/ds/flying_down_fast2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/swift.png"
+ },
+ "ds:flying_down_fast3": {
+  "file": "crb:bedrock_particles/ds/flying_down_fast3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_10.png"
+ },
+ "ds:flying_down_fast4": {
+  "file": "crb:bedrock_particles/ds/flying_down_fast4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/wind_slash2.png"
+ },
+ "ds:flying_down_fast5": {
+  "file": "crb:bedrock_particles/ds/flying_down_fast5.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/wind_slash.png"
+ },
+ "ds:flying_down_fast6": {
+  "file": "crb:bedrock_particles/ds/flying_down_fast6.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:flying_fast1": {
+  "file": "crb:bedrock_particles/ds/flying_fast1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/wind_slash.png"
+ },
+ "ds:flying_fast2": {
+  "file": "crb:bedrock_particles/ds/flying_fast2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flashmark.png"
+ },
  "ds:focus_charge1": {
   "file": "crb:bedrock_particles/ds/focus_charge1.json",
   "material": "particles_add",
@@ -6073,6 +7093,21 @@
   "file": "crb:bedrock_particles/ds/focus_glare2.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/flare_01.png"
+ },
+ "ds:focused_shockwave": {
+  "file": "crb:bedrock_particles/ds/focused_shockwave.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:focused_shockwave2": {
+  "file": "crb:bedrock_particles/ds/focused_shockwave2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:focused_shockwave3": {
+  "file": "crb:bedrock_particles/ds/focused_shockwave3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
  },
  "ds:forced_roles1": {
   "file": "crb:bedrock_particles/ds/forced_roles1.json",
@@ -6148,6 +7183,36 @@
   "file": "crb:bedrock_particles/ds/forcefield_hit4.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/trace_01.png"
+ },
+ "ds:forwards_impact1": {
+  "file": "crb:bedrock_particles/ds/forwards_impact1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:forwards_impact2": {
+  "file": "crb:bedrock_particles/ds/forwards_impact2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_p5.png"
+ },
+ "ds:forwards_impact3": {
+  "file": "crb:bedrock_particles/ds/forwards_impact3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_p5.png"
+ },
+ "ds:forwards_impact4": {
+  "file": "crb:bedrock_particles/ds/forwards_impact4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:forwards_red_wind1": {
+  "file": "crb:bedrock_particles/ds/forwards_red_wind1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/wind_slash.png"
+ },
+ "ds:forwards_red_wind2": {
+  "file": "crb:bedrock_particles/ds/forwards_red_wind2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
  },
  "ds:freeze_frame_curse_impact1": {
   "file": "crb:bedrock_particles/ds/freeze_frame_curse_impact1.json",
@@ -6744,6 +7809,11 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/square_glow.png"
  },
+ "ds:fuga_shockwave_end2": {
+  "file": "crb:bedrock_particles/ds/fuga_shockwave_end2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_in.png"
+ },
  "ds:fuga_shockwaves_1": {
   "file": "crb:bedrock_particles/ds/fuga_shockwaves_1.json",
   "material": "particles_add",
@@ -6787,7 +7857,7 @@
  "ds:fuga_shrine_end3": {
   "file": "crb:bedrock_particles/ds/fuga_shrine_end3.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/star_07.png"
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
  },
  "ds:fuga_shrine_explode1": {
   "file": "crb:bedrock_particles/ds/fuga_shrine_explode1.json",
@@ -6832,7 +7902,7 @@
  "ds:fuga_spear": {
   "file": "crb:bedrock_particles/ds/fuga_spear.json",
   "material": "particles_add",
-  "texture": null
+  "texture": "crb:textures/bedrock_particle/fuga.png"
  },
  "ds:fuga_spear_fall1": {
   "file": "crb:bedrock_particles/ds/fuga_spear_fall1.json",
@@ -6904,6 +7974,11 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/aureole.png"
  },
+ "ds:galaxy_background1": {
+  "file": "crb:bedrock_particles/ds/galaxy_background1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/smoke_04.png"
+ },
  "ds:gamble_start1": {
   "file": "crb:bedrock_particles/ds/gamble_start1.json",
   "material": "particles_blend",
@@ -6917,6 +7992,11 @@
  "ds:gamble_start3": {
   "file": "crb:bedrock_particles/ds/gamble_start3.json",
   "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:gamble_start4": {
+  "file": "crb:bedrock_particles/ds/gamble_start4.json",
+  "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:gas_explosion1": {
@@ -6973,6 +8053,71 @@
   "file": "crb:bedrock_particles/ds/get_domain.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/get.png"
+ },
+ "ds:getsuga_blood_floor1": {
+  "file": "crb:bedrock_particles/ds/getsuga_blood_floor1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/mystic.png"
+ },
+ "ds:getsuga_blood_impact": {
+  "file": "crb:bedrock_particles/ds/getsuga_blood_impact.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/fissure4.png"
+ },
+ "ds:getsuga_blood_impact1": {
+  "file": "crb:bedrock_particles/ds/getsuga_blood_impact1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_splash1.png"
+ },
+ "ds:getsuga_blood_impact11": {
+  "file": "crb:bedrock_particles/ds/getsuga_blood_impact11.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/starry.png"
+ },
+ "ds:getsuga_blood_impact12": {
+  "file": "crb:bedrock_particles/ds/getsuga_blood_impact12.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/pearl.png"
+ },
+ "ds:getsuga_blood_impact2": {
+  "file": "crb:bedrock_particles/ds/getsuga_blood_impact2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_burst2.png"
+ },
+ "ds:getsuga_blood_impact3": {
+  "file": "crb:bedrock_particles/ds/getsuga_blood_impact3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_burst2.png"
+ },
+ "ds:getsuga_blood_impact4": {
+  "file": "crb:bedrock_particles/ds/getsuga_blood_impact4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/dirt_01.png"
+ },
+ "ds:getsuga_blood_impact5": {
+  "file": "crb:bedrock_particles/ds/getsuga_blood_impact5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/shockwave_new2.png"
+ },
+ "ds:getsuga_blood_impact6": {
+  "file": "crb:bedrock_particles/ds/getsuga_blood_impact6.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:getsuga_blood_impact7": {
+  "file": "crb:bedrock_particles/ds/getsuga_blood_impact7.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_burst1.png"
+ },
+ "ds:getsuga_blood_impact8": {
+  "file": "crb:bedrock_particles/ds/getsuga_blood_impact8.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:getsuga_blood_impact9": {
+  "file": "crb:bedrock_particles/ds/getsuga_blood_impact9.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
  },
  "ds:geyser1": {
   "file": "crb:bedrock_particles/ds/geyser1.json",
@@ -7073,6 +8218,11 @@
   "file": "crb:bedrock_particles/ds/glow_limb3.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/square_particle.png"
+ },
+ "ds:glowing_poles": {
+  "file": "crb:bedrock_particles/ds/glowing_poles.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/mystic.png"
  },
  "ds:gojo_left_dash1": {
   "file": "crb:bedrock_particles/ds/gojo_left_dash1.json",
@@ -7229,6 +8379,16 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/swift.png"
  },
+ "ds:ground_melt": {
+  "file": "crb:bedrock_particles/ds/ground_melt.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:ground_melt2": {
+  "file": "crb:bedrock_particles/ds/ground_melt2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/molten_circle.png"
+ },
  "ds:ground_pound1": {
   "file": "crb:bedrock_particles/ds/ground_pound1.json",
   "material": "particles_blend",
@@ -7259,6 +8419,16 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/airgust.png"
  },
+ "ds:ground_shockwave": {
+  "file": "crb:bedrock_particles/ds/ground_shockwave.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/shockwaves.png"
+ },
+ "ds:ground_shockwave2": {
+  "file": "crb:bedrock_particles/ds/ground_shockwave2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/shockwaves.png"
+ },
  "ds:ground_slam0": {
   "file": "crb:bedrock_particles/ds/ground_slam0.json",
   "material": "particles_blend",
@@ -7269,8 +8439,18 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/smoke_08.png"
  },
+ "ds:ground_slam1_xl": {
+  "file": "crb:bedrock_particles/ds/ground_slam1_xl.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/smoke_08.png"
+ },
  "ds:ground_slam2": {
   "file": "crb:bedrock_particles/ds/ground_slam2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/smoke_04.png"
+ },
+ "ds:ground_slam2_xl": {
+  "file": "crb:bedrock_particles/ds/ground_slam2_xl.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/smoke_04.png"
  },
@@ -7279,8 +8459,18 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/smoke_08.png"
  },
+ "ds:ground_slam3_xl": {
+  "file": "crb:bedrock_particles/ds/ground_slam3_xl.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/smoke_08.png"
+ },
  "ds:ground_slam4": {
   "file": "crb:bedrock_particles/ds/ground_slam4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/smoke_08.png"
+ },
+ "ds:ground_slam4_xl": {
+  "file": "crb:bedrock_particles/ds/ground_slam4_xl.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/smoke_08.png"
  },
@@ -7364,10 +8554,50 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/cursed_energyv1.png"
  },
+ "ds:hakari_aura3b": {
+  "file": "crb:bedrock_particles/ds/hakari_aura3b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/cursed_energyv1.png"
+ },
+ "ds:hakari_aura4": {
+  "file": "crb:bedrock_particles/ds/hakari_aura4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/air1.png"
+ },
+ "ds:hakari_aura5": {
+  "file": "crb:bedrock_particles/ds/hakari_aura5.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:hakari_dance": {
+  "file": "crb:bedrock_particles/ds/hakari_dance.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/fissure1.png"
+ },
  "ds:hakari_dance1": {
   "file": "crb:bedrock_particles/ds/hakari_dance1.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/cursed_energyv1.png"
+ },
+ "ds:hakari_dance10": {
+  "file": "crb:bedrock_particles/ds/hakari_dance10.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/air1.png"
+ },
+ "ds:hakari_dance11": {
+  "file": "crb:bedrock_particles/ds/hakari_dance11.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:hakari_dance12": {
+  "file": "crb:bedrock_particles/ds/hakari_dance12.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_09.png"
+ },
+ "ds:hakari_dance13": {
+  "file": "crb:bedrock_particles/ds/hakari_dance13.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/wind_slash.png"
  },
  "ds:hakari_dance2": {
   "file": "crb:bedrock_particles/ds/hakari_dance2.json",
@@ -7392,7 +8622,7 @@
  "ds:hakari_dance6": {
   "file": "crb:bedrock_particles/ds/hakari_dance6.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/swing_effect.png"
+  "texture": "crb:textures/bedrock_particle/mystic.png"
  },
  "ds:hakari_dance7": {
   "file": "crb:bedrock_particles/ds/hakari_dance7.json",
@@ -7403,6 +8633,11 @@
   "file": "crb:bedrock_particles/ds/hakari_dance8.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/smoke_04.png"
+ },
+ "ds:hakari_dance9": {
+  "file": "crb:bedrock_particles/ds/hakari_dance9.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/blood.png"
  },
  "ds:hakari_dance_start1": {
   "file": "crb:bedrock_particles/ds/hakari_dance_start1.json",
@@ -7569,6 +8804,11 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/arrow.png"
  },
+ "ds:heavy_impact1_xl": {
+  "file": "crb:bedrock_particles/ds/heavy_impact1_xl.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
  "ds:heavy_impact1b": {
   "file": "crb:bedrock_particles/ds/heavy_impact1b.json",
   "material": "particles_add",
@@ -7577,7 +8817,12 @@
  "ds:heavy_impact2": {
   "file": "crb:bedrock_particles/ds/heavy_impact2.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:heavy_impact2_xl": {
+  "file": "crb:bedrock_particles/ds/heavy_impact2_xl.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:heavy_impact2b": {
   "file": "crb:bedrock_particles/ds/heavy_impact2b.json",
@@ -7586,6 +8831,11 @@
  },
  "ds:heavy_impact3": {
   "file": "crb:bedrock_particles/ds/heavy_impact3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/airburst.png"
+ },
+ "ds:heavy_impact3_xl": {
+  "file": "crb:bedrock_particles/ds/heavy_impact3_xl.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/airburst.png"
  },
@@ -7599,10 +8849,30 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/sparks.png"
  },
+ "ds:heavy_impact4_xl": {
+  "file": "crb:bedrock_particles/ds/heavy_impact4_xl.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/sparks.png"
+ },
  "ds:heavy_impact5": {
   "file": "crb:bedrock_particles/ds/heavy_impact5.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/sparks.png"
+ },
+ "ds:heavy_shockwave": {
+  "file": "crb:bedrock_particles/ds/heavy_shockwave.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/square_glow.png"
+ },
+ "ds:heavy_shockwave2": {
+  "file": "crb:bedrock_particles/ds/heavy_shockwave2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/square_glow.png"
+ },
+ "ds:heavy_shockwave3": {
+  "file": "crb:bedrock_particles/ds/heavy_shockwave3.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/rock.png"
  },
  "ds:heian_awaken1": {
   "file": "crb:bedrock_particles/ds/heian_awaken1.json",
@@ -7989,6 +9259,11 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/aureole.png"
  },
+ "ds:hollow_purple10": {
+  "file": "crb:bedrock_particles/ds/hollow_purple10.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/better_lightning.png"
+ },
  "ds:hollow_purple2": {
   "file": "crb:bedrock_particles/ds/hollow_purple2.json",
   "material": "particles_blend",
@@ -8119,6 +9394,46 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/mystic.png"
  },
+ "ds:idle_clash3": {
+  "file": "crb:bedrock_particles/ds/idle_clash3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/mystic.png"
+ },
+ "ds:idle_gamble_new": {
+  "file": "crb:bedrock_particles/ds/idle_gamble_new.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/light_glare_wave.png"
+ },
+ "ds:idle_gamble_new1": {
+  "file": "crb:bedrock_particles/ds/idle_gamble_new1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/blood.png"
+ },
+ "ds:idle_gamble_new2": {
+  "file": "crb:bedrock_particles/ds/idle_gamble_new2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_09.png"
+ },
+ "ds:idle_gamble_new3": {
+  "file": "crb:bedrock_particles/ds/idle_gamble_new3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:idle_gamble_new4": {
+  "file": "crb:bedrock_particles/ds/idle_gamble_new4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/star_08.png"
+ },
+ "ds:idle_gamble_new5": {
+  "file": "crb:bedrock_particles/ds/idle_gamble_new5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/mystic.png"
+ },
+ "ds:idle_gamble_new6": {
+  "file": "crb:bedrock_particles/ds/idle_gamble_new6.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/starry.png"
+ },
  "ds:imaginary_blue": {
   "file": "crb:bedrock_particles/ds/imaginary_blue.json",
   "material": "particles_add",
@@ -8192,7 +9507,7 @@
  "ds:imaginary_purple1": {
   "file": "crb:bedrock_particles/ds/imaginary_purple1.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:imaginary_purple2": {
   "file": "crb:bedrock_particles/ds/imaginary_purple2.json",
@@ -8263,6 +9578,21 @@
   "file": "crb:bedrock_particles/ds/impact2.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:impact2_xl": {
+  "file": "crb:bedrock_particles/ds/impact2_xl.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:impact_stars": {
+  "file": "crb:bedrock_particles/ds/impact_stars.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/rainbowstar2.png"
+ },
+ "ds:impact_stars2": {
+  "file": "crb:bedrock_particles/ds/impact_stars2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
  },
  "ds:impact_vfx1": {
   "file": "crb:bedrock_particles/ds/impact_vfx1.json",
@@ -8417,12 +9747,12 @@
  "ds:incomplete_shrine_slashes1": {
   "file": "crb:bedrock_particles/ds/incomplete_shrine_slashes1.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/4cleave.png"
+  "texture": "crb:textures/bedrock_particle/rainbowstar.png"
  },
  "ds:incomplete_shrine_slashes2": {
   "file": "crb:bedrock_particles/ds/incomplete_shrine_slashes2.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/4cleave.png"
+  "texture": "crb:textures/bedrock_particle/rainbowstar.png"
  },
  "ds:incomplete_shrine_slashes3": {
   "file": "crb:bedrock_particles/ds/incomplete_shrine_slashes3.json",
@@ -8612,7 +9942,7 @@
  "ds:infinity_shatter": {
   "file": "crb:bedrock_particles/ds/infinity_shatter.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/cursed_energyv4.png"
+  "texture": "crb:textures/bedrock_particle/3d_triangle.png"
  },
  "ds:infinity_shatter2": {
   "file": "crb:bedrock_particles/ds/infinity_shatter2.json",
@@ -8659,6 +9989,21 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/thin_star.png"
  },
+ "ds:intense_knockback1": {
+  "file": "crb:bedrock_particles/ds/intense_knockback1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:intense_knockback2": {
+  "file": "crb:bedrock_particles/ds/intense_knockback2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/swift2.png"
+ },
+ "ds:intense_knockback3": {
+  "file": "crb:bedrock_particles/ds/intense_knockback3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
  "ds:intensity1": {
   "file": "crb:bedrock_particles/ds/intensity1.json",
   "material": "particles_blend",
@@ -8688,6 +10033,191 @@
   "file": "crb:bedrock_particles/ds/intersection4.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/circle_p5.png"
+ },
+ "ds:inverse_crossing1": {
+  "file": "crb:bedrock_particles/ds/inverse_crossing1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flare_01.png"
+ },
+ "ds:inverse_crossing2": {
+  "file": "crb:bedrock_particles/ds/inverse_crossing2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flare_02.png"
+ },
+ "ds:inverse_crossing3": {
+  "file": "crb:bedrock_particles/ds/inverse_crossing3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/mystic.png"
+ },
+ "ds:inverse_crossing4": {
+  "file": "crb:bedrock_particles/ds/inverse_crossing4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/beam_out.png"
+ },
+ "ds:inverse_crossing5": {
+  "file": "crb:bedrock_particles/ds/inverse_crossing5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/beam_out.png"
+ },
+ "ds:inverse_crossing6": {
+  "file": "crb:bedrock_particles/ds/inverse_crossing6.json",
+  "material": "particles_blend_exclusion",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:inverse_crossing7": {
+  "file": "crb:bedrock_particles/ds/inverse_crossing7.json",
+  "material": "particles_blend_exclusion",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:inverse_crossing8": {
+  "file": "crb:bedrock_particles/ds/inverse_crossing8.json",
+  "material": "particles_blend_exclusion",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:inverse_crossing_clash1": {
+  "file": "crb:bedrock_particles/ds/inverse_crossing_clash1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/mystic.png"
+ },
+ "ds:inverse_crossing_clash2": {
+  "file": "crb:bedrock_particles/ds/inverse_crossing_clash2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/starry.png"
+ },
+ "ds:inverse_crossing_start": {
+  "file": "crb:bedrock_particles/ds/inverse_crossing_start.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/beam_out.png"
+ },
+ "ds:inverse_expanse": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/twirl_wide.png"
+ },
+ "ds:inverse_expanse1": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/twirl_wide.png"
+ },
+ "ds:inverse_expanse1_big": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse1_big.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/twirl_wide.png"
+ },
+ "ds:inverse_expanse2": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/twirl_wide.png"
+ },
+ "ds:inverse_expanse2_big": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse2_big.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/twirl_wide.png"
+ },
+ "ds:inverse_expanse3": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/mystic.png"
+ },
+ "ds:inverse_expanse3_big": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse3_big.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/mystic.png"
+ },
+ "ds:inverse_expanse4": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle3.png"
+ },
+ "ds:inverse_expanse4_big": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse4_big.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle3.png"
+ },
+ "ds:inverse_expanse6": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse6.json",
+  "material": "particles_blend_exclusion",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:inverse_expanse6_big": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse6_big.json",
+  "material": "particles_blend_exclusion",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:inverse_expanse7": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse7.json",
+  "material": "particles_blend_exclusion",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:inverse_expanse7_big": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse7_big.json",
+  "material": "particles_blend_exclusion",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:inverse_expanse8": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse8.json",
+  "material": "particles_blend_exclusion",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:inverse_expanse8_big": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse8_big.json",
+  "material": "particles_blend_exclusion",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:inverse_expanse_big": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse_big.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/twirl_wide.png"
+ },
+ "ds:inverse_expanse_intense1": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse_intense1.json",
+  "material": "particles_blend_exclusion",
+  "texture": "crb:textures/bedrock_particle/lines.png"
+ },
+ "ds:inverse_expanse_intense1_big": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse_intense1_big.json",
+  "material": "particles_blend_exclusion",
+  "texture": "crb:textures/bedrock_particle/lines.png"
+ },
+ "ds:inverse_expanse_intense2": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse_intense2.json",
+  "material": "particles_blend_exclusion",
+  "texture": "crb:textures/bedrock_particle/lines.png"
+ },
+ "ds:inverse_expanse_intense2_big": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse_intense2_big.json",
+  "material": "particles_blend_exclusion",
+  "texture": "crb:textures/bedrock_particle/lines.png"
+ },
+ "ds:inverse_expanse_intense3": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse_intense3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/dark_lightning2.png"
+ },
+ "ds:inverse_expanse_intense3_big": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse_intense3_big.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/dark_lightning2.png"
+ },
+ "ds:inverse_expanse_intense4": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse_intense4.json",
+  "material": "particles_blend_exclusion",
+  "texture": "crb:textures/bedrock_particle/better_lightning.png"
+ },
+ "ds:inverse_expanse_intense4_big": {
+  "file": "crb:bedrock_particles/ds/inverse_expanse_intense4_big.json",
+  "material": "particles_blend_exclusion",
+  "texture": "crb:textures/bedrock_particle/better_lightning.png"
+ },
+ "ds:inverse_eye": {
+  "file": "crb:bedrock_particles/ds/inverse_eye.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/3d_triangle.png"
+ },
+ "ds:inverse_floor": {
+  "file": "crb:bedrock_particles/ds/inverse_floor.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/3d_triangle.png"
  },
  "ds:invert": {
   "file": "crb:bedrock_particles/ds/invert.json",
@@ -8919,6 +10449,51 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/smoke_04.png"
  },
+ "ds:jurisdiction": {
+  "file": "crb:bedrock_particles/ds/jurisdiction.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/whirlwind.png"
+ },
+ "ds:jurisdiction1": {
+  "file": "crb:bedrock_particles/ds/jurisdiction1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cleave.png"
+ },
+ "ds:jurisdiction2": {
+  "file": "crb:bedrock_particles/ds/jurisdiction2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cleave.png"
+ },
+ "ds:jurisdiction3": {
+  "file": "crb:bedrock_particles/ds/jurisdiction3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cleave.png"
+ },
+ "ds:jurisdiction4": {
+  "file": "crb:bedrock_particles/ds/jurisdiction4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cleave.png"
+ },
+ "ds:jurisdiction5": {
+  "file": "crb:bedrock_particles/ds/jurisdiction5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:jurisdiction6": {
+  "file": "crb:bedrock_particles/ds/jurisdiction6.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:jurisdiction7": {
+  "file": "crb:bedrock_particles/ds/jurisdiction7.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/rock.png"
+ },
+ "ds:jurisdiction8": {
+  "file": "crb:bedrock_particles/ds/jurisdiction8.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
  "ds:kaiju_eye": {
   "file": "crb:bedrock_particles/ds/kaiju_eye.json",
   "material": "particles_add",
@@ -9067,7 +10642,7 @@
  "ds:kashimo_domain6": {
   "file": "crb:bedrock_particles/ds/kashimo_domain6.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/electricity1.png"
+  "texture": "crb:textures/bedrock_particle/lightning_strike.png"
  },
  "ds:kashimo_domain_background1": {
   "file": "crb:bedrock_particles/ds/kashimo_domain_background1.json",
@@ -9134,6 +10709,11 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/glow.png"
  },
+ "ds:kick_down": {
+  "file": "crb:bedrock_particles/ds/kick_down.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
  "ds:kusakabe_ab1": {
   "file": "crb:bedrock_particles/ds/kusakabe_ab1.json",
   "material": "particles_add",
@@ -9167,17 +10747,17 @@
  "ds:lapse": {
   "file": "crb:bedrock_particles/ds/lapse.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:lapse1": {
   "file": "crb:bedrock_particles/ds/lapse1.json",
   "material": "particles_add",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
  },
  "ds:lapse2": {
   "file": "crb:bedrock_particles/ds/lapse2.json",
   "material": "particles_blend",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
  },
  "ds:lapse3": {
   "file": "crb:bedrock_particles/ds/lapse3.json",
@@ -9187,7 +10767,7 @@
  "ds:lapse4": {
   "file": "crb:bedrock_particles/ds/lapse4.json",
   "material": "particles_add",
-  "texture": null
+  "texture": "crb:textures/bedrock_particle/circle_in1.png"
  },
  "ds:lapse_energy": {
   "file": "crb:bedrock_particles/ds/lapse_energy.json",
@@ -9198,6 +10778,16 @@
   "file": "crb:bedrock_particles/ds/lapse_energy3.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/cursed_energyv2.png"
+ },
+ "ds:lapse_hand_new1": {
+  "file": "crb:bedrock_particles/ds/lapse_hand_new1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_09.png"
+ },
+ "ds:lapse_hand_new2": {
+  "file": "crb:bedrock_particles/ds/lapse_hand_new2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/small_aureole.png"
  },
  "ds:lapse_organs": {
   "file": "crb:bedrock_particles/ds/lapse_organs.json",
@@ -9304,6 +10894,11 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/sparks.png"
  },
+ "ds:large_area_intensity": {
+  "file": "crb:bedrock_particles/ds/large_area_intensity.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/lines.png"
+ },
  "ds:large_blow1": {
   "file": "crb:bedrock_particles/ds/large_blow1.json",
   "material": "particles_blend",
@@ -9312,7 +10907,12 @@
  "ds:large_dust": {
   "file": "crb:bedrock_particles/ds/large_dust.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/smoke_08.png"
+  "texture": "crb:textures/bedrock_particle/burst.png"
+ },
+ "ds:large_dust_xl": {
+  "file": "crb:bedrock_particles/ds/large_dust_xl.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/burst.png"
  },
  "ds:large_impact1": {
   "file": "crb:bedrock_particles/ds/large_impact1.json",
@@ -9339,8 +10939,38 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/smoke_08.png"
  },
+ "ds:large_slam1_p": {
+  "file": "crb:bedrock_particles/ds/large_slam1_p.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/swift.png"
+ },
+ "ds:large_slam1_p2": {
+  "file": "crb:bedrock_particles/ds/large_slam1_p2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/swift.png"
+ },
+ "ds:large_slam1_xl": {
+  "file": "crb:bedrock_particles/ds/large_slam1_xl.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/smoke_08.png"
+ },
  "ds:large_slam2": {
   "file": "crb:bedrock_particles/ds/large_slam2.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/rock.png"
+ },
+ "ds:large_slam2_p": {
+  "file": "crb:bedrock_particles/ds/large_slam2_p.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/trace_offset.png"
+ },
+ "ds:large_slam2_p2": {
+  "file": "crb:bedrock_particles/ds/large_slam2_p2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_offset.png"
+ },
+ "ds:large_slam2_xl": {
+  "file": "crb:bedrock_particles/ds/large_slam2_xl.json",
   "material": "particles_alpha",
   "texture": "crb:textures/bedrock_particle/rock.png"
  },
@@ -9349,10 +10979,50 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/smoke_08.png"
  },
+ "ds:large_slam3_p": {
+  "file": "crb:bedrock_particles/ds/large_slam3_p.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/burst.png"
+ },
+ "ds:large_slam3_p2": {
+  "file": "crb:bedrock_particles/ds/large_slam3_p2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/burst.png"
+ },
+ "ds:large_slam3_xl": {
+  "file": "crb:bedrock_particles/ds/large_slam3_xl.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/smoke_08.png"
+ },
+ "ds:large_slam4_p": {
+  "file": "crb:bedrock_particles/ds/large_slam4_p.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/smoke_04.png"
+ },
+ "ds:large_slam4_p2": {
+  "file": "crb:bedrock_particles/ds/large_slam4_p2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/smoke_04.png"
+ },
  "ds:large_slam5": {
   "file": "crb:bedrock_particles/ds/large_slam5.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/smoke_08.png"
+  "texture": "crb:textures/bedrock_particle/circle_01.png"
+ },
+ "ds:large_slam5_xl": {
+  "file": "crb:bedrock_particles/ds/large_slam5_xl.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_01.png"
+ },
+ "ds:large_slam_p": {
+  "file": "crb:bedrock_particles/ds/large_slam_p.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_01.png"
+ },
+ "ds:large_slam_p2": {
+  "file": "crb:bedrock_particles/ds/large_slam_p2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
  },
  "ds:large_sweep": {
   "file": "crb:bedrock_particles/ds/large_sweep.json",
@@ -9389,6 +11059,71 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/shockwaves.png"
  },
+ "ds:leaped": {
+  "file": "crb:bedrock_particles/ds/leaped.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_shocklines.png"
+ },
+ "ds:leaped1": {
+  "file": "crb:bedrock_particles/ds/leaped1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/wind_slash2.png"
+ },
+ "ds:leaped2": {
+  "file": "crb:bedrock_particles/ds/leaped2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:leaped3": {
+  "file": "crb:bedrock_particles/ds/leaped3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flashmark.png"
+ },
+ "ds:leaped4": {
+  "file": "crb:bedrock_particles/ds/leaped4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/punch2.png"
+ },
+ "ds:leaped5": {
+  "file": "crb:bedrock_particles/ds/leaped5.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/impact.png"
+ },
+ "ds:leaped_small": {
+  "file": "crb:bedrock_particles/ds/leaped_small.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_shocklines.png"
+ },
+ "ds:leaped_small1": {
+  "file": "crb:bedrock_particles/ds/leaped_small1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/wind_slash2.png"
+ },
+ "ds:leaped_small2": {
+  "file": "crb:bedrock_particles/ds/leaped_small2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:leaped_small3": {
+  "file": "crb:bedrock_particles/ds/leaped_small3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flashmark.png"
+ },
+ "ds:leaped_small4": {
+  "file": "crb:bedrock_particles/ds/leaped_small4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/punch2.png"
+ },
+ "ds:leaped_small5": {
+  "file": "crb:bedrock_particles/ds/leaped_small5.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/impact.png"
+ },
+ "ds:leaped_small_xl": {
+  "file": "crb:bedrock_particles/ds/leaped_small_xl.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_shocklines.png"
+ },
  "ds:left_dash1": {
   "file": "crb:bedrock_particles/ds/left_dash1.json",
   "material": "particles_blend",
@@ -9424,10 +11159,295 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/twirl.png"
  },
+ "ds:light_barrage_down": {
+  "file": "crb:bedrock_particles/ds/light_barrage_down.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/wind_slash.png"
+ },
+ "ds:light_barrage_down1": {
+  "file": "crb:bedrock_particles/ds/light_barrage_down1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:light_barrage_down10": {
+  "file": "crb:bedrock_particles/ds/light_barrage_down10.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:light_barrage_down11": {
+  "file": "crb:bedrock_particles/ds/light_barrage_down11.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/swift.png"
+ },
+ "ds:light_barrage_down12": {
+  "file": "crb:bedrock_particles/ds/light_barrage_down12.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_09.png"
+ },
+ "ds:light_barrage_down13": {
+  "file": "crb:bedrock_particles/ds/light_barrage_down13.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/star_08.png"
+ },
+ "ds:light_barrage_down14": {
+  "file": "crb:bedrock_particles/ds/light_barrage_down14.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/spark_02.png"
+ },
+ "ds:light_barrage_down15": {
+  "file": "crb:bedrock_particles/ds/light_barrage_down15.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/glint.png"
+ },
+ "ds:light_barrage_down2": {
+  "file": "crb:bedrock_particles/ds/light_barrage_down2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:light_barrage_down3": {
+  "file": "crb:bedrock_particles/ds/light_barrage_down3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/muzzle_04.png"
+ },
+ "ds:light_barrage_down4": {
+  "file": "crb:bedrock_particles/ds/light_barrage_down4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_10.png"
+ },
+ "ds:light_barrage_down5": {
+  "file": "crb:bedrock_particles/ds/light_barrage_down5.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circlepattern.png"
+ },
+ "ds:light_barrage_down6": {
+  "file": "crb:bedrock_particles/ds/light_barrage_down6.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/impact1.png"
+ },
+ "ds:light_barrage_down7": {
+  "file": "crb:bedrock_particles/ds/light_barrage_down7.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/light_glare_wave.png"
+ },
+ "ds:light_barrage_down8": {
+  "file": "crb:bedrock_particles/ds/light_barrage_down8.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/light_glare.png"
+ },
+ "ds:light_barrage_down9": {
+  "file": "crb:bedrock_particles/ds/light_barrage_down9.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/mystic.png"
+ },
+ "ds:light_beam1": {
+  "file": "crb:bedrock_particles/ds/light_beam1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:light_beam1b": {
+  "file": "crb:bedrock_particles/ds/light_beam1b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:light_beam2": {
+  "file": "crb:bedrock_particles/ds/light_beam2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_09.png"
+ },
+ "ds:light_beam_end": {
+  "file": "crb:bedrock_particles/ds/light_beam_end.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:light_beam_lose": {
+  "file": "crb:bedrock_particles/ds/light_beam_lose.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:light_charge_mid1": {
+  "file": "crb:bedrock_particles/ds/light_charge_mid1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:light_charge_mid2": {
+  "file": "crb:bedrock_particles/ds/light_charge_mid2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/base_circle2.png"
+ },
+ "ds:light_charge_small1": {
+  "file": "crb:bedrock_particles/ds/light_charge_small1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:light_charge_small2": {
+  "file": "crb:bedrock_particles/ds/light_charge_small2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_09.png"
+ },
+ "ds:light_charge_small_flash1": {
+  "file": "crb:bedrock_particles/ds/light_charge_small_flash1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/muzzle_04.png"
+ },
+ "ds:light_charge_small_flash2": {
+  "file": "crb:bedrock_particles/ds/light_charge_small_flash2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_06.png"
+ },
+ "ds:light_charge_small_flash3": {
+  "file": "crb:bedrock_particles/ds/light_charge_small_flash3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/glint.png"
+ },
+ "ds:light_charge_small_flash4": {
+  "file": "crb:bedrock_particles/ds/light_charge_small_flash4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:light_charge_small_flash5": {
+  "file": "crb:bedrock_particles/ds/light_charge_small_flash5.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/light_02.png"
+ },
+ "ds:light_charge_small_shoot": {
+  "file": "crb:bedrock_particles/ds/light_charge_small_shoot.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/light_02.png"
+ },
+ "ds:light_charge_small_shoot1": {
+  "file": "crb:bedrock_particles/ds/light_charge_small_shoot1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_09.png"
+ },
+ "ds:light_charge_small_shoot2": {
+  "file": "crb:bedrock_particles/ds/light_charge_small_shoot2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_10.png"
+ },
+ "ds:light_charge_small_shoot3": {
+  "file": "crb:bedrock_particles/ds/light_charge_small_shoot3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flare_02.png"
+ },
+ "ds:light_charge_small_shoot4": {
+  "file": "crb:bedrock_particles/ds/light_charge_small_shoot4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:light_charge_small_shoot5": {
+  "file": "crb:bedrock_particles/ds/light_charge_small_shoot5.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:light_charge_small_shoot6": {
+  "file": "crb:bedrock_particles/ds/light_charge_small_shoot6.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/impact1.png"
+ },
+ "ds:light_glare1": {
+  "file": "crb:bedrock_particles/ds/light_glare1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/light_glare.png"
+ },
+ "ds:light_glare2": {
+  "file": "crb:bedrock_particles/ds/light_glare2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/light_glare_wave.png"
+ },
+ "ds:light_kick1": {
+  "file": "crb:bedrock_particles/ds/light_kick1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/swift2.png"
+ },
+ "ds:light_kick2": {
+  "file": "crb:bedrock_particles/ds/light_kick2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_09.png"
+ },
+ "ds:light_kick3": {
+  "file": "crb:bedrock_particles/ds/light_kick3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/light_02.png"
+ },
+ "ds:light_kick4": {
+  "file": "crb:bedrock_particles/ds/light_kick4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/gravity_circle.png"
+ },
+ "ds:light_kick5": {
+  "file": "crb:bedrock_particles/ds/light_kick5.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/better_lightning.png"
+ },
+ "ds:light_kick6": {
+  "file": "crb:bedrock_particles/ds/light_kick6.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:light_orb1": {
+  "file": "crb:bedrock_particles/ds/light_orb1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:light_orb2": {
+  "file": "crb:bedrock_particles/ds/light_orb2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/beam_out.png"
+ },
+ "ds:light_orb3": {
+  "file": "crb:bedrock_particles/ds/light_orb3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_10.png"
+ },
+ "ds:light_orb4": {
+  "file": "crb:bedrock_particles/ds/light_orb4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/mystic.png"
+ },
+ "ds:light_orb5": {
+  "file": "crb:bedrock_particles/ds/light_orb5.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_09.png"
+ },
+ "ds:light_orb6": {
+  "file": "crb:bedrock_particles/ds/light_orb6.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/light_glare_wave.png"
+ },
+ "ds:light_orb_transform1": {
+  "file": "crb:bedrock_particles/ds/light_orb_transform1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/energy.png"
+ },
+ "ds:light_orb_transform2": {
+  "file": "crb:bedrock_particles/ds/light_orb_transform2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/fixed_crack2.png"
+ },
+ "ds:light_orb_transform3": {
+  "file": "crb:bedrock_particles/ds/light_orb_transform3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/trace_09.png"
+ },
+ "ds:light_orb_transform4": {
+  "file": "crb:bedrock_particles/ds/light_orb_transform4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/small_aureole.png"
+ },
  "ds:light_pierce1": {
   "file": "crb:bedrock_particles/ds/light_pierce1.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:light_pole_spin1": {
+  "file": "crb:bedrock_particles/ds/light_pole_spin1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_p4.png"
+ },
+ "ds:light_shatter": {
+  "file": "crb:bedrock_particles/ds/light_shatter.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/3d_triangle.png"
  },
  "ds:light_slash1": {
   "file": "crb:bedrock_particles/ds/light_slash1.json",
@@ -9449,6 +11469,26 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/basic_slash.png"
  },
+ "ds:light_spear": {
+  "file": "crb:bedrock_particles/ds/light_spear.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle.png"
+ },
+ "ds:light_spear1": {
+  "file": "crb:bedrock_particles/ds/light_spear1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/mystic.png"
+ },
+ "ds:light_spear2": {
+  "file": "crb:bedrock_particles/ds/light_spear2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/star_08.png"
+ },
+ "ds:light_spear_impact": {
+  "file": "crb:bedrock_particles/ds/light_spear_impact.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_10.png"
+ },
  "ds:light_stab1": {
   "file": "crb:bedrock_particles/ds/light_stab1.json",
   "material": "particles_add",
@@ -9468,6 +11508,21 @@
   "file": "crb:bedrock_particles/ds/light_stab4.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/trace_01.png"
+ },
+ "ds:light_trai2": {
+  "file": "crb:bedrock_particles/ds/light_trai2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:light_trail": {
+  "file": "crb:bedrock_particles/ds/light_trail.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:light_trail2": {
+  "file": "crb:bedrock_particles/ds/light_trail2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:lightbeam1": {
   "file": "crb:bedrock_particles/ds/lightbeam1.json",
@@ -9491,13 +11546,13 @@
  },
  "ds:lightning_area1": {
   "file": "crb:bedrock_particles/ds/lightning_area1.json",
-  "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/lightning_effect3.png"
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/better_lightning.png"
  },
  "ds:lightning_area1a": {
   "file": "crb:bedrock_particles/ds/lightning_area1a.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/lightning_effect3.png"
+  "texture": "crb:textures/bedrock_particle/better_lightning.png"
  },
  "ds:lightning_area2": {
   "file": "crb:bedrock_particles/ds/lightning_area2.json",
@@ -9517,7 +11572,7 @@
  "ds:lightning_cloak1": {
   "file": "crb:bedrock_particles/ds/lightning_cloak1.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/electricity1.png"
+  "texture": "crb:textures/bedrock_particle/better_lightning.png"
  },
  "ds:lightning_cloak2": {
   "file": "crb:bedrock_particles/ds/lightning_cloak2.json",
@@ -9588,6 +11643,21 @@
   "file": "crb:bedrock_particles/ds/lightning_fist1a.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/spark_02.png"
+ },
+ "ds:lightning_glow_line": {
+  "file": "crb:bedrock_particles/ds/lightning_glow_line.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:lightning_line_core": {
+  "file": "crb:bedrock_particles/ds/lightning_line_core.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/white.png"
+ },
+ "ds:lightning_line_outline": {
+  "file": "crb:bedrock_particles/ds/lightning_line_outline.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/black_outline.png"
  },
  "ds:lightning_palm1": {
   "file": "crb:bedrock_particles/ds/lightning_palm1.json",
@@ -9703,6 +11773,291 @@
   "file": "crb:bedrock_particles/ds/lightpellet2b.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/flare_01.png"
+ },
+ "ds:lightspeed_aura1": {
+  "file": "crb:bedrock_particles/ds/lightspeed_aura1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:lightspeed_aura2": {
+  "file": "crb:bedrock_particles/ds/lightspeed_aura2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:lightspeed_aura3": {
+  "file": "crb:bedrock_particles/ds/lightspeed_aura3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flare_02.png"
+ },
+ "ds:lightspeed_aura4": {
+  "file": "crb:bedrock_particles/ds/lightspeed_aura4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:lightspeed_charge": {
+  "file": "crb:bedrock_particles/ds/lightspeed_charge.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:lightspeed_charge1": {
+  "file": "crb:bedrock_particles/ds/lightspeed_charge1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_09.png"
+ },
+ "ds:lightspeed_charge2": {
+  "file": "crb:bedrock_particles/ds/lightspeed_charge2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flare_02.png"
+ },
+ "ds:lightspeed_charge3": {
+  "file": "crb:bedrock_particles/ds/lightspeed_charge3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:lightspeed_charge4": {
+  "file": "crb:bedrock_particles/ds/lightspeed_charge4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/lightning_sparks.png"
+ },
+ "ds:lightspeed_charge6": {
+  "file": "crb:bedrock_particles/ds/lightspeed_charge6.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/wind_slash.png"
+ },
+ "ds:lightspeed_charge7": {
+  "file": "crb:bedrock_particles/ds/lightspeed_charge7.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/rock.png"
+ },
+ "ds:lightspeed_charge8": {
+  "file": "crb:bedrock_particles/ds/lightspeed_charge8.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/after_wind.png"
+ },
+ "ds:lightspeed_charge9": {
+  "file": "crb:bedrock_particles/ds/lightspeed_charge9.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/smoke_04.png"
+ },
+ "ds:lightspeed_energy_inwards": {
+  "file": "crb:bedrock_particles/ds/lightspeed_energy_inwards.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:lightspeed_energy_outwards": {
+  "file": "crb:bedrock_particles/ds/lightspeed_energy_outwards.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:lightspeed_energy_outwards2": {
+  "file": "crb:bedrock_particles/ds/lightspeed_energy_outwards2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/light_glare.png"
+ },
+ "ds:lightspeed_energy_release": {
+  "file": "crb:bedrock_particles/ds/lightspeed_energy_release.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:lightspeed_energy_release1": {
+  "file": "crb:bedrock_particles/ds/lightspeed_energy_release1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:lightspeed_energy_release2": {
+  "file": "crb:bedrock_particles/ds/lightspeed_energy_release2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/light_glare_wave.png"
+ },
+ "ds:lightspeed_energy_release3": {
+  "file": "crb:bedrock_particles/ds/lightspeed_energy_release3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_06.png"
+ },
+ "ds:lightspeed_energy_release4": {
+  "file": "crb:bedrock_particles/ds/lightspeed_energy_release4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/mystic.png"
+ },
+ "ds:lightspeed_eradicate": {
+  "file": "crb:bedrock_particles/ds/lightspeed_eradicate.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/smoke_04.png"
+ },
+ "ds:lightspeed_eradicate1": {
+  "file": "crb:bedrock_particles/ds/lightspeed_eradicate1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/cleave2.png"
+ },
+ "ds:lightspeed_eradicate1b": {
+  "file": "crb:bedrock_particles/ds/lightspeed_eradicate1b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/cleave2.png"
+ },
+ "ds:lightspeed_eradicate2": {
+  "file": "crb:bedrock_particles/ds/lightspeed_eradicate2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flashmark.png"
+ },
+ "ds:lightspeed_eradicate2b": {
+  "file": "crb:bedrock_particles/ds/lightspeed_eradicate2b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flashmark.png"
+ },
+ "ds:lightspeed_eradicate3": {
+  "file": "crb:bedrock_particles/ds/lightspeed_eradicate3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:lightspeed_eradicate3b": {
+  "file": "crb:bedrock_particles/ds/lightspeed_eradicate3b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:lightspeed_eradicate4b": {
+  "file": "crb:bedrock_particles/ds/lightspeed_eradicate4b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/small_aureole.png"
+ },
+ "ds:lightspeed_eradicate5": {
+  "file": "crb:bedrock_particles/ds/lightspeed_eradicate5.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/rock2.png"
+ },
+ "ds:lightspeed_eradicate6": {
+  "file": "crb:bedrock_particles/ds/lightspeed_eradicate6.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/small_aureole.png"
+ },
+ "ds:lightspeed_eradicate7": {
+  "file": "crb:bedrock_particles/ds/lightspeed_eradicate7.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/rock.png"
+ },
+ "ds:lightspeed_eradicate8": {
+  "file": "crb:bedrock_particles/ds/lightspeed_eradicate8.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/swift.png"
+ },
+ "ds:lightspeed_eradicate9": {
+  "file": "crb:bedrock_particles/ds/lightspeed_eradicate9.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:lightspeed_eradicate_b": {
+  "file": "crb:bedrock_particles/ds/lightspeed_eradicate_b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/light_glare.png"
+ },
+ "ds:lightspeed_eradicate_start": {
+  "file": "crb:bedrock_particles/ds/lightspeed_eradicate_start.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:lightspeed_eradicate_start2": {
+  "file": "crb:bedrock_particles/ds/lightspeed_eradicate_start2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:lightspeed_intro1": {
+  "file": "crb:bedrock_particles/ds/lightspeed_intro1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:lightspeed_intro1b": {
+  "file": "crb:bedrock_particles/ds/lightspeed_intro1b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:lightspeed_intro2": {
+  "file": "crb:bedrock_particles/ds/lightspeed_intro2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:lightspeed_intro2b": {
+  "file": "crb:bedrock_particles/ds/lightspeed_intro2b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:lightspeed_intro3": {
+  "file": "crb:bedrock_particles/ds/lightspeed_intro3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flare_02.png"
+ },
+ "ds:lightspeed_intro3b": {
+  "file": "crb:bedrock_particles/ds/lightspeed_intro3b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flare_02.png"
+ },
+ "ds:lightspeed_intro4": {
+  "file": "crb:bedrock_particles/ds/lightspeed_intro4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/swift.png"
+ },
+ "ds:lightspeed_intro4b": {
+  "file": "crb:bedrock_particles/ds/lightspeed_intro4b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/swift.png"
+ },
+ "ds:lightspeed_intro5": {
+  "file": "crb:bedrock_particles/ds/lightspeed_intro5.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/swift2.png"
+ },
+ "ds:lightspeed_intro5b": {
+  "file": "crb:bedrock_particles/ds/lightspeed_intro5b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/swift2.png"
+ },
+ "ds:lightspeed_intro6b": {
+  "file": "crb:bedrock_particles/ds/lightspeed_intro6b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/light_glare_wave.png"
+ },
+ "ds:lightspeed_intro7": {
+  "file": "crb:bedrock_particles/ds/lightspeed_intro7.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:lightspeed_intro7b": {
+  "file": "crb:bedrock_particles/ds/lightspeed_intro7b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/rainbowstar.png"
+ },
+ "ds:lightspeed_intro8": {
+  "file": "crb:bedrock_particles/ds/lightspeed_intro8.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/rainbowstar.png"
+ },
+ "ds:lightspeed_intro8b": {
+  "file": "crb:bedrock_particles/ds/lightspeed_intro8b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:lightspeed_intro_end": {
+  "file": "crb:bedrock_particles/ds/lightspeed_intro_end.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_07.png"
+ },
+ "ds:lightspeed_pre_kick1": {
+  "file": "crb:bedrock_particles/ds/lightspeed_pre_kick1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:lightspeed_pre_kick2": {
+  "file": "crb:bedrock_particles/ds/lightspeed_pre_kick2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:lightspeed_pre_kick3": {
+  "file": "crb:bedrock_particles/ds/lightspeed_pre_kick3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:lightspeed_pre_kick4": {
+  "file": "crb:bedrock_particles/ds/lightspeed_pre_kick4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle3.png"
  },
  "ds:lightstrike1": {
   "file": "crb:bedrock_particles/ds/lightstrike1.json",
@@ -9857,7 +12212,12 @@
  "ds:limitless_suck6": {
   "file": "crb:bedrock_particles/ds/limitless_suck6.json",
   "material": "particles_add",
-  "texture": null
+  "texture": "crb:textures/bedrock_particle/flaredouble.png"
+ },
+ "ds:ltn_floor1": {
+  "file": "crb:bedrock_particles/ds/ltn_floor1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:mag_absorb1": {
   "file": "crb:bedrock_particles/ds/mag_absorb1.json",
@@ -10192,7 +12552,7 @@
  "ds:malevolent_kitchen_slashes12": {
   "file": "crb:bedrock_particles/ds/malevolent_kitchen_slashes12.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/trace_offset.png"
+  "texture": "crb:textures/bedrock_particle/rainbowstar.png"
  },
  "ds:malevolent_kitchen_slashes13": {
   "file": "crb:bedrock_particles/ds/malevolent_kitchen_slashes13.json",
@@ -10243,6 +12603,11 @@
   "file": "crb:bedrock_particles/ds/malevolent_kitchen_slashes21.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:malevolent_kitchen_slashes22": {
+  "file": "crb:bedrock_particles/ds/malevolent_kitchen_slashes22.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/fissure2.png"
  },
  "ds:malevolent_kitchen_slashes3": {
   "file": "crb:bedrock_particles/ds/malevolent_kitchen_slashes3.json",
@@ -10469,6 +12834,11 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/circle_05.png"
  },
+ "ds:mammoth_flick": {
+  "file": "crb:bedrock_particles/ds/mammoth_flick.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/glint.png"
+ },
  "ds:mandible_attack1": {
   "file": "crb:bedrock_particles/ds/mandible_attack1.json",
   "material": "particles_add",
@@ -10564,6 +12934,76 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/airgust.png"
  },
+ "ds:massive_explosion": {
+  "file": "crb:bedrock_particles/ds/massive_explosion.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_02.png"
+ },
+ "ds:massive_explosion1": {
+  "file": "crb:bedrock_particles/ds/massive_explosion1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:massive_explosion10": {
+  "file": "crb:bedrock_particles/ds/massive_explosion10.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/swift.png"
+ },
+ "ds:massive_explosion2": {
+  "file": "crb:bedrock_particles/ds/massive_explosion2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:massive_explosion3": {
+  "file": "crb:bedrock_particles/ds/massive_explosion3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/swift.png"
+ },
+ "ds:massive_explosion4": {
+  "file": "crb:bedrock_particles/ds/massive_explosion4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/punch2.png"
+ },
+ "ds:massive_explosion5": {
+  "file": "crb:bedrock_particles/ds/massive_explosion5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/trace_10.png"
+ },
+ "ds:massive_explosion6": {
+  "file": "crb:bedrock_particles/ds/massive_explosion6.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/impactwave.png"
+ },
+ "ds:massive_explosion7": {
+  "file": "crb:bedrock_particles/ds/massive_explosion7.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airburst.png"
+ },
+ "ds:massive_explosion8": {
+  "file": "crb:bedrock_particles/ds/massive_explosion8.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_p1.png"
+ },
+ "ds:massive_explosion9": {
+  "file": "crb:bedrock_particles/ds/massive_explosion9.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/smoke_04.png"
+ },
+ "ds:massive_explosion_line": {
+  "file": "crb:bedrock_particles/ds/massive_explosion_line.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/swift.png"
+ },
+ "ds:massive_explosion_wave": {
+  "file": "crb:bedrock_particles/ds/massive_explosion_wave.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/burst.png"
+ },
+ "ds:massive_explosion_wave2": {
+  "file": "crb:bedrock_particles/ds/massive_explosion_wave2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/rock.png"
+ },
  "ds:massive_punch1": {
   "file": "crb:bedrock_particles/ds/massive_punch1.json",
   "material": "particles_add",
@@ -10629,6 +13069,11 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/blood.png"
  },
+ "ds:max_dismantle1": {
+  "file": "crb:bedrock_particles/ds/max_dismantle1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/twirl_wide.png"
+ },
  "ds:max_dismantle_v1a": {
   "file": "crb:bedrock_particles/ds/max_dismantle_v1a.json",
   "material": "particles_add",
@@ -10693,6 +13138,21 @@
   "file": "crb:bedrock_particles/ds/maximum_cleave_shockwave3.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/shockwave_new2.png"
+ },
+ "ds:menacing_eye1": {
+  "file": "crb:bedrock_particles/ds/menacing_eye1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:menacing_eye2": {
+  "file": "crb:bedrock_particles/ds/menacing_eye2.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/circle_p2.png"
+ },
+ "ds:menacing_eye3": {
+  "file": "crb:bedrock_particles/ds/menacing_eye3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
  },
  "ds:message1": {
   "file": "crb:bedrock_particles/ds/message1.json",
@@ -10967,7 +13427,7 @@
  "ds:neck_slice": {
   "file": "crb:bedrock_particles/ds/neck_slice.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:negative_field1": {
   "file": "crb:bedrock_particles/ds/negative_field1.json",
@@ -11584,6 +14044,21 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/smoke_04.png"
  },
+ "ds:palmstrike_out1": {
+  "file": "crb:bedrock_particles/ds/palmstrike_out1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/muzzle_04.png"
+ },
+ "ds:palmstrike_out2": {
+  "file": "crb:bedrock_particles/ds/palmstrike_out2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/wind_slash.png"
+ },
+ "ds:palmstrike_out3": {
+  "file": "crb:bedrock_particles/ds/palmstrike_out3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/muzzle_04.png"
+ },
  "ds:paramita1": {
   "file": "crb:bedrock_particles/ds/paramita1.json",
   "material": "particles_add",
@@ -11622,12 +14097,17 @@
  "ds:parry2": {
   "file": "crb:bedrock_particles/ds/parry2.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:parry3": {
   "file": "crb:bedrock_particles/ds/parry3.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/circle_01.png"
+ },
+ "ds:parry_sparks": {
+  "file": "crb:bedrock_particles/ds/parry_sparks.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_01.png"
  },
  "ds:parrymarker": {
   "file": "crb:bedrock_particles/ds/parrymarker.json",
@@ -11908,6 +14388,11 @@
   "file": "crb:bedrock_particles/ds/perfection_star.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/symbolism_star.png"
+ },
+ "ds:piercing_blood_line": {
+  "file": "crb:bedrock_particles/ds/piercing_blood_line.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/white.png"
  },
  "ds:piercing_water": {
   "file": "crb:bedrock_particles/ds/piercing_water.json",
@@ -12429,6 +14914,11 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/square_particle.png"
  },
+ "ds:punch": {
+  "file": "crb:bedrock_particles/ds/punch.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
  "ds:punch1": {
   "file": "crb:bedrock_particles/ds/punch1.json",
   "material": "particles_add",
@@ -12442,12 +14932,22 @@
  "ds:punch3": {
   "file": "crb:bedrock_particles/ds/punch3.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:punch4": {
   "file": "crb:bedrock_particles/ds/punch4.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/punch1.png"
+ },
+ "ds:punch_air1": {
+  "file": "crb:bedrock_particles/ds/punch_air1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/swift.png"
+ },
+ "ds:punch_air2": {
+  "file": "crb:bedrock_particles/ds/punch_air2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/swift.png"
  },
  "ds:punch_clashes": {
   "file": "crb:bedrock_particles/ds/punch_clashes.json",
@@ -12544,6 +15044,61 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/lightning_effect0.png"
  },
+ "ds:push_through1": {
+  "file": "crb:bedrock_particles/ds/push_through1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:push_through2": {
+  "file": "crb:bedrock_particles/ds/push_through2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/swift.png"
+ },
+ "ds:push_through3": {
+  "file": "crb:bedrock_particles/ds/push_through3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flashmark.png"
+ },
+ "ds:push_through4": {
+  "file": "crb:bedrock_particles/ds/push_through4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/punch2.png"
+ },
+ "ds:push_through5": {
+  "file": "crb:bedrock_particles/ds/push_through5.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:push_through6": {
+  "file": "crb:bedrock_particles/ds/push_through6.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_10.png"
+ },
+ "ds:push_through7": {
+  "file": "crb:bedrock_particles/ds/push_through7.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/streaks.png"
+ },
+ "ds:push_through8": {
+  "file": "crb:bedrock_particles/ds/push_through8.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/air1.png"
+ },
+ "ds:push_through9": {
+  "file": "crb:bedrock_particles/ds/push_through9.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_09.png"
+ },
+ "ds:push_through_big1": {
+  "file": "crb:bedrock_particles/ds/push_through_big1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:push_through_big2": {
+  "file": "crb:bedrock_particles/ds/push_through_big2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_p4.png"
+ },
  "ds:pushed_up1": {
   "file": "crb:bedrock_particles/ds/pushed_up1.json",
   "material": "particles_blend",
@@ -12637,17 +15192,57 @@
  "ds:rabbit_escape": {
   "file": "crb:bedrock_particles/ds/rabbit_escape.json",
   "material": "particles_blend",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
  },
  "ds:rabbit_escape2": {
   "file": "crb:bedrock_particles/ds/rabbit_escape2.json",
   "material": "particles_blend",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
  },
  "ds:rabbit_escape3": {
   "file": "crb:bedrock_particles/ds/rabbit_escape3.json",
   "material": "particles_blend",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
+ },
+ "ds:radiant_nyoibo_swing1": {
+  "file": "crb:bedrock_particles/ds/radiant_nyoibo_swing1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/glowing_slash2.png"
+ },
+ "ds:radiant_nyoibo_swing1b": {
+  "file": "crb:bedrock_particles/ds/radiant_nyoibo_swing1b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/wind_slash.png"
+ },
+ "ds:radiant_nyoibo_swing2": {
+  "file": "crb:bedrock_particles/ds/radiant_nyoibo_swing2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/glowing_slash2.png"
+ },
+ "ds:radiant_nyoibo_swing2b": {
+  "file": "crb:bedrock_particles/ds/radiant_nyoibo_swing2b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/wind_slash.png"
+ },
+ "ds:radiant_nyoibo_swirl1": {
+  "file": "crb:bedrock_particles/ds/radiant_nyoibo_swirl1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:radiant_nyoibo_swirl2": {
+  "file": "crb:bedrock_particles/ds/radiant_nyoibo_swirl2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:radiant_nyoibo_swirl_big1": {
+  "file": "crb:bedrock_particles/ds/radiant_nyoibo_swirl_big1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:radiant_nyoibo_swirl_big2": {
+  "file": "crb:bedrock_particles/ds/radiant_nyoibo_swirl_big2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
  },
  "ds:rainbow": {
   "file": "crb:bedrock_particles/ds/rainbow.json",
@@ -12834,6 +15429,26 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/streaks.png"
  },
+ "ds:rapid_blood_slashed1": {
+  "file": "crb:bedrock_particles/ds/rapid_blood_slashed1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_burst1.png"
+ },
+ "ds:rapid_blood_slashed2": {
+  "file": "crb:bedrock_particles/ds/rapid_blood_slashed2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_splash1.png"
+ },
+ "ds:rapid_blood_slashed3": {
+  "file": "crb:bedrock_particles/ds/rapid_blood_slashed3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood_splash2.png"
+ },
+ "ds:rapid_blood_slashed4": {
+  "file": "crb:bedrock_particles/ds/rapid_blood_slashed4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/trace_01.png"
+ },
  "ds:rapid_cuts1": {
   "file": "crb:bedrock_particles/ds/rapid_cuts1.json",
   "material": "particles_add",
@@ -12858,6 +15473,136 @@
   "file": "crb:bedrock_particles/ds/rapid_dismantle4.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/cleave1.png"
+ },
+ "ds:rapid_punch1": {
+  "file": "crb:bedrock_particles/ds/rapid_punch1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:rapid_punch1b": {
+  "file": "crb:bedrock_particles/ds/rapid_punch1b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:rapid_punch2": {
+  "file": "crb:bedrock_particles/ds/rapid_punch2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/slash_curve1.png"
+ },
+ "ds:rapid_punch3": {
+  "file": "crb:bedrock_particles/ds/rapid_punch3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/streaks.png"
+ },
+ "ds:rapid_punches1": {
+  "file": "crb:bedrock_particles/ds/rapid_punches1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:rapid_punches2": {
+  "file": "crb:bedrock_particles/ds/rapid_punches2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/slash_curve1.png"
+ },
+ "ds:rapid_punches3": {
+  "file": "crb:bedrock_particles/ds/rapid_punches3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/air2.png"
+ },
+ "ds:rasen_cleave1": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cleave1.png"
+ },
+ "ds:rasen_cleave10_hit": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave10_hit.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:rasen_cleave1_hit": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave1_hit.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cleave1.png"
+ },
+ "ds:rasen_cleave2": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cleave1.png"
+ },
+ "ds:rasen_cleave2_hit": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave2_hit.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cleave2.png"
+ },
+ "ds:rasen_cleave3": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cleave2.png"
+ },
+ "ds:rasen_cleave3_hit": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave3_hit.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cleave2.png"
+ },
+ "ds:rasen_cleave4": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cleave_edge.png"
+ },
+ "ds:rasen_cleave4_hit": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave4_hit.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/dark_lightning2.png"
+ },
+ "ds:rasen_cleave5": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_p_outline3.png"
+ },
+ "ds:rasen_cleave5_hit": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave5_hit.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flashmark.png"
+ },
+ "ds:rasen_cleave6": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave6.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_01.png"
+ },
+ "ds:rasen_cleave6_hit": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave6_hit.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/rainbowstar.png"
+ },
+ "ds:rasen_cleave7": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave7.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/rainbowstar.png"
+ },
+ "ds:rasen_cleave7_hit": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave7_hit.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/rainbowstar.png"
+ },
+ "ds:rasen_cleave8": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave8.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/roughstar1.png"
+ },
+ "ds:rasen_cleave8_hit": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave8_hit.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cleave_edge.png"
+ },
+ "ds:rasen_cleave9_hit": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave9_hit.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_p_outline3.png"
+ },
+ "ds:rasen_cleave_hit": {
+  "file": "crb:bedrock_particles/ds/rasen_cleave_hit.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/whirlwind4.png"
  },
  "ds:ravage1": {
   "file": "crb:bedrock_particles/ds/ravage1.json",
@@ -12902,7 +15647,12 @@
  "ds:rct1": {
   "file": "crb:bedrock_particles/ds/rct1.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/cursed_energyv4.png"
+  "texture": "crb:textures/bedrock_particle/energy.png"
+ },
+ "ds:rct1_leg": {
+  "file": "crb:bedrock_particles/ds/rct1_leg.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/energy.png"
  },
  "ds:rct2": {
   "file": "crb:bedrock_particles/ds/rct2.json",
@@ -12912,17 +15662,22 @@
  "ds:rct3": {
   "file": "crb:bedrock_particles/ds/rct3.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/twirl_03.png"
+  "texture": "crb:textures/bedrock_particle/wind_slash.png"
  },
  "ds:rct_aura": {
   "file": "crb:bedrock_particles/ds/rct_aura.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/cursed_energyv4.png"
+  "texture": "crb:textures/bedrock_particle/energy.png"
  },
  "ds:rct_aura2": {
   "file": "crb:bedrock_particles/ds/rct_aura2.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/trace_01.png"
+ },
+ "ds:rct_countered": {
+  "file": "crb:bedrock_particles/ds/rct_countered.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:rct_obtain1": {
   "file": "crb:bedrock_particles/ds/rct_obtain1.json",
@@ -13044,13 +15799,63 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/aureole.png"
  },
+ "ds:red1_big": {
+  "file": "crb:bedrock_particles/ds/red1_big.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/circle.png"
+ },
+ "ds:red1_glow": {
+  "file": "crb:bedrock_particles/ds/red1_glow.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/shaded_aureole.png"
+ },
+ "ds:red1_glow2": {
+  "file": "crb:bedrock_particles/ds/red1_glow2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/beam_out.png"
+ },
+ "ds:red1_glow2_big": {
+  "file": "crb:bedrock_particles/ds/red1_glow2_big.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/beam_out.png"
+ },
+ "ds:red1_glow_big": {
+  "file": "crb:bedrock_particles/ds/red1_glow_big.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/shaded_aureole.png"
+ },
+ "ds:red1_grow": {
+  "file": "crb:bedrock_particles/ds/red1_grow.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/circle.png"
+ },
+ "ds:red1_grow_big": {
+  "file": "crb:bedrock_particles/ds/red1_grow_big.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/circle.png"
+ },
  "ds:red1_star": {
   "file": "crb:bedrock_particles/ds/red1_star.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/thin_star.png"
  },
+ "ds:red1_vortex": {
+  "file": "crb:bedrock_particles/ds/red1_vortex.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_in.png"
+ },
+ "ds:red1_vortex_big": {
+  "file": "crb:bedrock_particles/ds/red1_vortex_big.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_in.png"
+ },
  "ds:red1a": {
   "file": "crb:bedrock_particles/ds/red1a.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:red1a_big": {
+  "file": "crb:bedrock_particles/ds/red1a_big.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/aureole.png"
  },
@@ -13059,8 +15864,28 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/aureole.png"
  },
+ "ds:red1b_big": {
+  "file": "crb:bedrock_particles/ds/red1b_big.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/base_circle.png"
+ },
+ "ds:red1b_grow": {
+  "file": "crb:bedrock_particles/ds/red1b_grow.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/base_circle.png"
+ },
+ "ds:red1b_grow_big": {
+  "file": "crb:bedrock_particles/ds/red1b_grow_big.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/base_circle.png"
+ },
  "ds:red2": {
   "file": "crb:bedrock_particles/ds/red2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_p1.png"
+ },
+ "ds:red2_big": {
+  "file": "crb:bedrock_particles/ds/red2_big.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/circle_p1.png"
  },
@@ -13069,8 +15894,18 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/circle_p1.png"
  },
+ "ds:red2a_big": {
+  "file": "crb:bedrock_particles/ds/red2a_big.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_p1.png"
+ },
  "ds:red2b": {
   "file": "crb:bedrock_particles/ds/red2b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_p1.png"
+ },
+ "ds:red2b_big": {
+  "file": "crb:bedrock_particles/ds/red2b_big.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/circle_p1.png"
  },
@@ -13078,6 +15913,11 @@
   "file": "crb:bedrock_particles/ds/red3.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/flare_01.png"
+ },
+ "ds:red3_big": {
+  "file": "crb:bedrock_particles/ds/red3_big.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/ce_bubble.png"
  },
  "ds:red3a": {
   "file": "crb:bedrock_particles/ds/red3a.json",
@@ -13089,13 +15929,48 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/flare_01.png"
  },
+ "ds:red3b_big": {
+  "file": "crb:bedrock_particles/ds/red3b_big.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/splat.png"
+ },
  "ds:red4": {
   "file": "crb:bedrock_particles/ds/red4.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/circle_in.png"
  },
+ "ds:red4_big": {
+  "file": "crb:bedrock_particles/ds/red4_big.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_in1.png"
+ },
+ "ds:red4_fadeaway": {
+  "file": "crb:bedrock_particles/ds/red4_fadeaway.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_p1.png"
+ },
+ "ds:red4_fadeaway2": {
+  "file": "crb:bedrock_particles/ds/red4_fadeaway2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:red4_fadeaway2_big": {
+  "file": "crb:bedrock_particles/ds/red4_fadeaway2_big.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:red4_fadeaway_big": {
+  "file": "crb:bedrock_particles/ds/red4_fadeaway_big.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_p1.png"
+ },
  "ds:red4a": {
   "file": "crb:bedrock_particles/ds/red4a.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_in.png"
+ },
+ "ds:red4a_big": {
+  "file": "crb:bedrock_particles/ds/red4a_big.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/circle_in.png"
  },
@@ -13109,8 +15984,18 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/spark_05.png"
  },
+ "ds:red5_big": {
+  "file": "crb:bedrock_particles/ds/red5_big.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/spark_05.png"
+ },
  "ds:red5a": {
   "file": "crb:bedrock_particles/ds/red5a.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/spark_05.png"
+ },
+ "ds:red5a_big": {
+  "file": "crb:bedrock_particles/ds/red5a_big.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/spark_05.png"
  },
@@ -13119,8 +16004,18 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/aureole.png"
  },
+ "ds:red5b_big": {
+  "file": "crb:bedrock_particles/ds/red5b_big.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
  "ds:red6": {
   "file": "crb:bedrock_particles/ds/red6.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_in.png"
+ },
+ "ds:red6_big": {
+  "file": "crb:bedrock_particles/ds/red6_big.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/circle_in.png"
  },
@@ -13129,8 +16024,18 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/circle_in.png"
  },
+ "ds:red6a_big": {
+  "file": "crb:bedrock_particles/ds/red6a_big.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_in.png"
+ },
  "ds:red7": {
   "file": "crb:bedrock_particles/ds/red7.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/star_08.png"
+ },
+ "ds:red7_big": {
+  "file": "crb:bedrock_particles/ds/red7_big.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/star_08.png"
  },
@@ -13138,6 +16043,11 @@
   "file": "crb:bedrock_particles/ds/red_aura.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/energy.png"
+ },
+ "ds:red_beam_test": {
+  "file": "crb:bedrock_particles/ds/red_beam_test.json",
+  "material": "particles_blend_double_multiply",
+  "texture": "crb:textures/bedrock_particle/red_square.png"
  },
  "ds:red_chant2": {
   "file": "crb:bedrock_particles/ds/red_chant2.json",
@@ -13148,6 +16058,11 @@
   "file": "crb:bedrock_particles/ds/red_chant3.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/pillarsoflight.png"
+ },
+ "ds:red_chanted_flare": {
+  "file": "crb:bedrock_particles/ds/red_chanted_flare.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/glint.png"
  },
  "ds:red_ex": {
   "file": "crb:bedrock_particles/ds/red_ex.json",
@@ -13207,7 +16122,7 @@
  "ds:red_gate2": {
   "file": "crb:bedrock_particles/ds/red_gate2.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/gate.png"
+  "texture": "minecraft:textures/misc/white.png"
  },
  "ds:red_gate3": {
   "file": "crb:bedrock_particles/ds/red_gate3.json",
@@ -13247,20 +16162,65 @@
  "ds:red_impact2": {
   "file": "crb:bedrock_particles/ds/red_impact2.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:red_impact3": {
   "file": "crb:bedrock_particles/ds/red_impact3.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/twirl_03.png"
  },
+ "ds:red_large_fadeaway1": {
+  "file": "crb:bedrock_particles/ds/red_large_fadeaway1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_in.png"
+ },
+ "ds:red_large_fadeaway2_shrink": {
+  "file": "crb:bedrock_particles/ds/red_large_fadeaway2_shrink.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/red_ribbon.png"
+ },
+ "ds:red_large_fadeaway3_shrink": {
+  "file": "crb:bedrock_particles/ds/red_large_fadeaway3_shrink.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/red_ribbon.png"
+ },
  "ds:red_launch": {
   "file": "crb:bedrock_particles/ds/red_launch.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/wave.png"
  },
+ "ds:red_orb1": {
+  "file": "crb:bedrock_particles/ds/red_orb1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:red_orb2": {
+  "file": "crb:bedrock_particles/ds/red_orb2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circlepattern.png"
+ },
+ "ds:red_orb3": {
+  "file": "crb:bedrock_particles/ds/red_orb3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/circle_p1.png"
+ },
+ "ds:red_orb4": {
+  "file": "crb:bedrock_particles/ds/red_orb4.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/glow_energy1.png"
+ },
+ "ds:red_orb5": {
+  "file": "crb:bedrock_particles/ds/red_orb5.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/blood.png"
+ },
  "ds:red_out1": {
   "file": "crb:bedrock_particles/ds/red_out1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aura.png"
+ },
+ "ds:red_out1_big": {
+  "file": "crb:bedrock_particles/ds/red_out1_big.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/aura.png"
  },
@@ -13268,6 +16228,86 @@
   "file": "crb:bedrock_particles/ds/red_out2.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/aura.png"
+ },
+ "ds:red_out2_big": {
+  "file": "crb:bedrock_particles/ds/red_out2_big.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aura.png"
+ },
+ "ds:red_shoot1": {
+  "file": "crb:bedrock_particles/ds/red_shoot1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/glow_energy1.png"
+ },
+ "ds:red_shoot2": {
+  "file": "crb:bedrock_particles/ds/red_shoot2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/glow_energy1.png"
+ },
+ "ds:red_shoot3": {
+  "file": "crb:bedrock_particles/ds/red_shoot3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cursed_energyv1.png"
+ },
+ "ds:red_shoot4": {
+  "file": "crb:bedrock_particles/ds/red_shoot4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/flare_02.png"
+ },
+ "ds:red_shoot5": {
+  "file": "crb:bedrock_particles/ds/red_shoot5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/ember.png"
+ },
+ "ds:red_small_form1": {
+  "file": "crb:bedrock_particles/ds/red_small_form1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/wave.png"
+ },
+ "ds:red_small_form1b": {
+  "file": "crb:bedrock_particles/ds/red_small_form1b.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/wave.png"
+ },
+ "ds:red_small_form2": {
+  "file": "crb:bedrock_particles/ds/red_small_form2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flaredouble.png"
+ },
+ "ds:red_small_form2b": {
+  "file": "crb:bedrock_particles/ds/red_small_form2b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flaredouble.png"
+ },
+ "ds:red_small_form2c": {
+  "file": "crb:bedrock_particles/ds/red_small_form2c.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flaredouble.png"
+ },
+ "ds:red_small_form3": {
+  "file": "crb:bedrock_particles/ds/red_small_form3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:red_small_form4": {
+  "file": "crb:bedrock_particles/ds/red_small_form4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:red_small_form4b": {
+  "file": "crb:bedrock_particles/ds/red_small_form4b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:red_small_form5": {
+  "file": "crb:bedrock_particles/ds/red_small_form5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/shaded_aureole.png"
+ },
+ "ds:red_small_form5b": {
+  "file": "crb:bedrock_particles/ds/red_small_form5b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:red_star": {
   "file": "crb:bedrock_particles/ds/red_star.json",
@@ -13343,6 +16383,11 @@
   "file": "crb:bedrock_particles/ds/return_domain.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/return.png"
+ },
+ "ds:ricochet_trail": {
+  "file": "crb:bedrock_particles/ds/ricochet_trail.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:rift0": {
   "file": "crb:bedrock_particles/ds/rift0.json",
@@ -13697,7 +16742,7 @@
  "ds:roughenergy_refill2": {
   "file": "crb:bedrock_particles/ds/roughenergy_refill2.json",
   "material": "particles_blend",
-  "texture": null
+  "texture": "crb:textures/bedrock_particle/energy.png"
  },
  "ds:roughenergy_refill3": {
   "file": "crb:bedrock_particles/ds/roughenergy_refill3.json",
@@ -13728,6 +16773,11 @@
   "file": "crb:bedrock_particles/ds/rubble7.json",
   "material": "particles_alpha",
   "texture": "crb:textures/bedrock_particle/rock.png"
+ },
+ "ds:rubble_area": {
+  "file": "crb:bedrock_particles/ds/rubble_area.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/smoke_06.png"
  },
  "ds:rubble_rain": {
   "file": "crb:bedrock_particles/ds/rubble_rain.json",
@@ -13859,6 +16909,31 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/aureole.png"
  },
+ "ds:seeking_dark_explode": {
+  "file": "crb:bedrock_particles/ds/seeking_dark_explode.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/fissure4.png"
+ },
+ "ds:seeking_dark_explode1": {
+  "file": "crb:bedrock_particles/ds/seeking_dark_explode1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:seeking_dark_explode2": {
+  "file": "crb:bedrock_particles/ds/seeking_dark_explode2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/impact1.png"
+ },
+ "ds:seeking_dark_explode3": {
+  "file": "crb:bedrock_particles/ds/seeking_dark_explode3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/wind_slash.png"
+ },
+ "ds:seeking_dark_explode4": {
+  "file": "crb:bedrock_particles/ds/seeking_dark_explode4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/fissure4.png"
+ },
  "ds:sever_slash1": {
   "file": "crb:bedrock_particles/ds/sever_slash1.json",
   "material": "particles_add",
@@ -13944,6 +17019,26 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/white_slash1.png"
  },
+ "ds:shadowgarden_aura1": {
+  "file": "crb:bedrock_particles/ds/shadowgarden_aura1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/fissure1.png"
+ },
+ "ds:shadowgarden_aura2": {
+  "file": "crb:bedrock_particles/ds/shadowgarden_aura2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/beam_out.png"
+ },
+ "ds:shadowgarden_aura3": {
+  "file": "crb:bedrock_particles/ds/shadowgarden_aura3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:shadowgarden_aura3b": {
+  "file": "crb:bedrock_particles/ds/shadowgarden_aura3b.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/mystic.png"
+ },
  "ds:shadowgarden_red1": {
   "file": "crb:bedrock_particles/ds/shadowgarden_red1.json",
   "material": "particles_add",
@@ -14012,17 +17107,17 @@
  "ds:shikigami_appear": {
   "file": "crb:bedrock_particles/ds/shikigami_appear.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/smoke_01.png"
+  "texture": "crb:textures/bedrock_particle/blood.png"
  },
  "ds:shikigami_appear2": {
   "file": "crb:bedrock_particles/ds/shikigami_appear2.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/smoke_01.png"
+  "texture": "crb:textures/bedrock_particle/blood.png"
  },
  "ds:shikigami_appear3": {
   "file": "crb:bedrock_particles/ds/shikigami_appear3.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/smoke_01.png"
+  "texture": "crb:textures/bedrock_particle/blood.png"
  },
  "ds:shikigami_bubble": {
   "file": "crb:bedrock_particles/ds/shikigami_bubble.json",
@@ -14174,6 +17269,31 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/flare_01.png"
  },
+ "ds:sight_eyes1": {
+  "file": "crb:bedrock_particles/ds/sight_eyes1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/sighteye1.png"
+ },
+ "ds:sight_eyes2": {
+  "file": "crb:bedrock_particles/ds/sight_eyes2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/sighteye2.png"
+ },
+ "ds:sight_eyes3": {
+  "file": "crb:bedrock_particles/ds/sight_eyes3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/sighteye1.png"
+ },
+ "ds:sight_eyes4": {
+  "file": "crb:bedrock_particles/ds/sight_eyes4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/sighteye1.png"
+ },
+ "ds:sight_eyes5": {
+  "file": "crb:bedrock_particles/ds/sight_eyes5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/sighteye1.png"
+ },
  "ds:simple_domain1": {
   "file": "crb:bedrock_particles/ds/simple_domain1.json",
   "material": "particles_add",
@@ -14249,10 +17369,50 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/simpledomain2.png"
  },
+ "ds:sketch_agile1": {
+  "file": "crb:bedrock_particles/ds/sketch_agile1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/agile1.png"
+ },
+ "ds:sketch_agile2": {
+  "file": "crb:bedrock_particles/ds/sketch_agile2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/agile2.png"
+ },
+ "ds:sketch_agile3": {
+  "file": "crb:bedrock_particles/ds/sketch_agile3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/agile2.png"
+ },
+ "ds:sketch_agile4": {
+  "file": "crb:bedrock_particles/ds/sketch_agile4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/agile1.png"
+ },
+ "ds:sketch_agile5": {
+  "file": "crb:bedrock_particles/ds/sketch_agile5.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/agile1.png"
+ },
+ "ds:skid_mark1": {
+  "file": "crb:bedrock_particles/ds/skid_mark1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/smoke_01.png"
+ },
  "ds:skid_sparks1": {
   "file": "crb:bedrock_particles/ds/skid_sparks1.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/star_06.png"
+ },
+ "ds:skidding1": {
+  "file": "crb:bedrock_particles/ds/skidding1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/molten.png"
+ },
+ "ds:skidding2": {
+  "file": "crb:bedrock_particles/ds/skidding2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_01.png"
  },
  "ds:sky_clash1": {
   "file": "crb:bedrock_particles/ds/sky_clash1.json",
@@ -14437,7 +17597,7 @@
  "ds:slice1": {
   "file": "crb:bedrock_particles/ds/slice1.json",
   "material": "particles_blend",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
  },
  "ds:slot1": {
   "file": "crb:bedrock_particles/ds/slot1.json",
@@ -14517,7 +17677,7 @@
  "ds:small_waffle": {
   "file": "crb:bedrock_particles/ds/small_waffle.json",
   "material": "particles_blend",
-  "texture": null
+  "texture": "crb:textures/bedrock_particle/waffle.png"
  },
  "ds:smallcleaves": {
   "file": "crb:bedrock_particles/ds/smallcleaves.json",
@@ -14533,6 +17693,11 @@
   "file": "crb:bedrock_particles/ds/smoke_impact1.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/twirl_02.png"
+ },
+ "ds:smokey_area": {
+  "file": "crb:bedrock_particles/ds/smokey_area.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/after_wind.png"
  },
  "ds:sonido1": {
   "file": "crb:bedrock_particles/ds/sonido1.json",
@@ -14729,6 +17894,46 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/aureole.png"
  },
+ "ds:spacetime_rip": {
+  "file": "crb:bedrock_particles/ds/spacetime_rip.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/wavering.png"
+ },
+ "ds:spacetime_rip1": {
+  "file": "crb:bedrock_particles/ds/spacetime_rip1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/rainbowstar2.png"
+ },
+ "ds:spacetime_rip2": {
+  "file": "crb:bedrock_particles/ds/spacetime_rip2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/light_glare_wave.png"
+ },
+ "ds:spacetime_rip3": {
+  "file": "crb:bedrock_particles/ds/spacetime_rip3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/beam_out.png"
+ },
+ "ds:spacetime_rip4": {
+  "file": "crb:bedrock_particles/ds/spacetime_rip4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/fissure4.png"
+ },
+ "ds:spacetime_rip5": {
+  "file": "crb:bedrock_particles/ds/spacetime_rip5.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/fissure4.png"
+ },
+ "ds:spacetime_rip6": {
+  "file": "crb:bedrock_particles/ds/spacetime_rip6.json",
+  "material": "particles_blend_exclusion",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:spacetime_rip7": {
+  "file": "crb:bedrock_particles/ds/spacetime_rip7.json",
+  "material": "particles_blend_exclusion",
+  "texture": "crb:textures/bedrock_particle/fixed_crack2.png"
+ },
  "ds:spacial_blitz1": {
   "file": "crb:bedrock_particles/ds/spacial_blitz1.json",
   "material": "particles_add",
@@ -14872,7 +18077,7 @@
  "ds:spinecut1": {
   "file": "crb:bedrock_particles/ds/spinecut1.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:spinning1": {
   "file": "crb:bedrock_particles/ds/spinning1.json",
@@ -14913,6 +18118,16 @@
   "file": "crb:bedrock_particles/ds/stars2.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/star_04.png"
+ },
+ "ds:steaming": {
+  "file": "crb:bedrock_particles/ds/steaming.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/after_wind.png"
+ },
+ "ds:steaming_box": {
+  "file": "crb:bedrock_particles/ds/steaming_box.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/after_wind.png"
  },
  "ds:step": {
   "file": "crb:bedrock_particles/ds/step.json",
@@ -15134,6 +18349,16 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/lightning_strike.png"
  },
+ "ds:strike1": {
+  "file": "crb:bedrock_particles/ds/strike1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/impactwave.png"
+ },
+ "ds:strike1_xl": {
+  "file": "crb:bedrock_particles/ds/strike1_xl.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/impactwave.png"
+ },
  "ds:strong_cleave1": {
   "file": "crb:bedrock_particles/ds/strong_cleave1.json",
   "material": "particles_blend",
@@ -15153,6 +18378,41 @@
   "file": "crb:bedrock_particles/ds/strong_cleave4.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/star_outline2.png"
+ },
+ "ds:strong_energy_hand1": {
+  "file": "crb:bedrock_particles/ds/strong_energy_hand1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cursed_energyv1.png"
+ },
+ "ds:strong_energy_hand1b": {
+  "file": "crb:bedrock_particles/ds/strong_energy_hand1b.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cursed_energyv1.png"
+ },
+ "ds:strong_energy_hand1red": {
+  "file": "crb:bedrock_particles/ds/strong_energy_hand1red.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cursed_energyv1.png"
+ },
+ "ds:strong_energy_hand1redb2": {
+  "file": "crb:bedrock_particles/ds/strong_energy_hand1redb2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/glow_energy1.png"
+ },
+ "ds:strong_energy_hand1redb3": {
+  "file": "crb:bedrock_particles/ds/strong_energy_hand1redb3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/dark_lightning2.png"
+ },
+ "ds:strong_energy_hand1redb4": {
+  "file": "crb:bedrock_particles/ds/strong_energy_hand1redb4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/energy.png"
+ },
+ "ds:strong_energy_hand2": {
+  "file": "crb:bedrock_particles/ds/strong_energy_hand2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/cursed_energyv1.png"
  },
  "ds:stronger_cleave1": {
   "file": "crb:bedrock_particles/ds/stronger_cleave1.json",
@@ -15347,7 +18607,7 @@
  "ds:swamp_puddle3": {
   "file": "crb:bedrock_particles/ds/swamp_puddle3.json",
   "material": "particles_blend",
-  "texture": null
+  "texture": "crb:textures/bedrock_particle/splat.png"
  },
  "ds:swamp_puddle4": {
   "file": "crb:bedrock_particles/ds/swamp_puddle4.json",
@@ -15517,12 +18777,12 @@
  "ds:thezone1": {
   "file": "crb:bedrock_particles/ds/thezone1.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/blackflash1.png"
+  "texture": "crb:textures/bedrock_particle/blackflash.png"
  },
  "ds:thezone2": {
   "file": "crb:bedrock_particles/ds/thezone2.json",
   "material": "particles_blend",
-  "texture": "crb:textures/bedrock_particle/trace_03.png"
+  "texture": "crb:textures/bedrock_particle/dark_lightning2.png"
  },
  "ds:thousand_cuts": {
   "file": "crb:bedrock_particles/ds/thousand_cuts.json",
@@ -15669,6 +18929,56 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/aureole.png"
  },
+ "ds:timestop_air1": {
+  "file": "crb:bedrock_particles/ds/timestop_air1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/air2.png"
+ },
+ "ds:timestop_air10": {
+  "file": "crb:bedrock_particles/ds/timestop_air10.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:timestop_air2": {
+  "file": "crb:bedrock_particles/ds/timestop_air2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/air1.png"
+ },
+ "ds:timestop_air3": {
+  "file": "crb:bedrock_particles/ds/timestop_air3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:timestop_air4": {
+  "file": "crb:bedrock_particles/ds/timestop_air4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:timestop_air5": {
+  "file": "crb:bedrock_particles/ds/timestop_air5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/rock.png"
+ },
+ "ds:timestop_air6": {
+  "file": "crb:bedrock_particles/ds/timestop_air6.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/rock2.png"
+ },
+ "ds:timestop_air7": {
+  "file": "crb:bedrock_particles/ds/timestop_air7.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:timestop_air8": {
+  "file": "crb:bedrock_particles/ds/timestop_air8.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:timestop_air9": {
+  "file": "crb:bedrock_particles/ds/timestop_air9.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/small_aureole.png"
+ },
  "ds:todo_glare1": {
   "file": "crb:bedrock_particles/ds/todo_glare1.json",
   "material": "particles_blend",
@@ -15709,6 +19019,11 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/blood.png"
  },
+ "ds:toji_awaken_full": {
+  "file": "crb:bedrock_particles/ds/toji_awaken_full.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/blood.png"
+ },
  "ds:toji_awaken_jump": {
   "file": "crb:bedrock_particles/ds/toji_awaken_jump.json",
   "material": "particles_blend",
@@ -15727,7 +19042,7 @@
  "ds:traiL_test": {
   "file": "crb:bedrock_particles/ds/trail_test.json",
   "material": "particles_add",
-  "texture": null
+  "texture": "minecraft:textures/block/white_wool.png"
  },
  "ds:transfigure_death": {
   "file": "crb:bedrock_particles/ds/transfigure_death.json",
@@ -15759,15 +19074,20 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/blood.png"
  },
+ "ds:transparent_area": {
+  "file": "crb:bedrock_particles/ds/transparent_area.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/entity/white.png"
+ },
  "ds:truephaser": {
   "file": "crb:bedrock_particles/ds/truephaser.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:truephaser2": {
   "file": "crb:bedrock_particles/ds/truephaser2.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/regeneration_aureole.png"
+  "texture": "crb:textures/bedrock_particle/aureole.png"
  },
  "ds:trueslash1": {
   "file": "crb:bedrock_particles/ds/trueslash1.json",
@@ -15859,6 +19179,36 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/airburst.png"
  },
+ "ds:twin_vent_swirl": {
+  "file": "crb:bedrock_particles/ds/twin_vent_swirl.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/whirlwind.png"
+ },
+ "ds:twin_wall1": {
+  "file": "crb:bedrock_particles/ds/twin_wall1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/whirlwind.png"
+ },
+ "ds:twin_wall2": {
+  "file": "crb:bedrock_particles/ds/twin_wall2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/trace_05.png"
+ },
+ "ds:twin_wall3": {
+  "file": "crb:bedrock_particles/ds/twin_wall3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flames3.png"
+ },
+ "ds:twin_wall4": {
+  "file": "crb:bedrock_particles/ds/twin_wall4.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:twin_wall5": {
+  "file": "crb:bedrock_particles/ds/twin_wall5.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/blood.png"
+ },
  "ds:twinstrikes1": {
   "file": "crb:bedrock_particles/ds/twinstrikes1.json",
   "material": "particles_blend",
@@ -15892,7 +19242,7 @@
  "ds:unlimited_enter": {
   "file": "crb:bedrock_particles/ds/unlimited_enter.json",
   "material": "particles_add",
-  "texture": null
+  "texture": "minecraft:textures/block/white_wool.png"
  },
  "ds:unlimited_enter2": {
   "file": "crb:bedrock_particles/ds/unlimited_enter2.json",
@@ -16017,7 +19367,7 @@
  "ds:unlimited_void_1_9": {
   "file": "crb:bedrock_particles/ds/unlimited_void_1_9.json",
   "material": "particles_blend",
-  "texture": null
+  "texture": "minecraft:textures/block/white_wool.png"
  },
  "ds:unlimited_void_background1": {
   "file": "crb:bedrock_particles/ds/unlimited_void_background1.json",
@@ -16137,7 +19487,7 @@
  "ds:unobtanium_ore": {
   "file": "crb:bedrock_particles/ds/unobtanium_ore.json",
   "material": "particles_add",
-  "texture": null
+  "texture": "minecraft:textures/misc/white.png"
  },
  "ds:unobtanium_ore2": {
   "file": "crb:bedrock_particles/ds/unobtanium_ore2.json",
@@ -16449,8 +19799,18 @@
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/bubble1.png"
  },
+ "ds:water_burst1_xl": {
+  "file": "crb:bedrock_particles/ds/water_burst1_xl.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/bubble1.png"
+ },
  "ds:water_burst2": {
   "file": "crb:bedrock_particles/ds/water_burst2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/flame_04.png"
+ },
+ "ds:water_burst2_xl": {
+  "file": "crb:bedrock_particles/ds/water_burst2_xl.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/flame_04.png"
  },
@@ -16459,13 +19819,28 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/flame_04.png"
  },
+ "ds:water_burst3_xl": {
+  "file": "crb:bedrock_particles/ds/water_burst3_xl.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/flame_04.png"
+ },
  "ds:water_burst4": {
   "file": "crb:bedrock_particles/ds/water_burst4.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/bubble1.png"
  },
+ "ds:water_burst4_xl": {
+  "file": "crb:bedrock_particles/ds/water_burst4_xl.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/bubble1.png"
+ },
  "ds:water_burst5": {
   "file": "crb:bedrock_particles/ds/water_burst5.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/smoke_01.png"
+ },
+ "ds:water_burst5_xl": {
+  "file": "crb:bedrock_particles/ds/water_burst5_xl.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/smoke_01.png"
  },
@@ -16624,6 +19999,21 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/thin_star.png"
  },
+ "ds:wind_around1": {
+  "file": "crb:bedrock_particles/ds/wind_around1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/wind_slash2.png"
+ },
+ "ds:wind_around2": {
+  "file": "crb:bedrock_particles/ds/wind_around2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/wind_slash.png"
+ },
+ "ds:wind_around3": {
+  "file": "crb:bedrock_particles/ds/wind_around3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
  "ds:wind_aura": {
   "file": "crb:bedrock_particles/ds/wind_aura.json",
   "material": "particles_add",
@@ -16658,6 +20048,11 @@
   "file": "crb:bedrock_particles/ds/wind_spear2.json",
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/circle_p1.png"
+ },
+ "ds:windimpact": {
+  "file": "crb:bedrock_particles/ds/windimpact.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/impactwave.png"
  },
  "ds:windstomp1": {
   "file": "crb:bedrock_particles/ds/windstomp1.json",
@@ -16877,7 +20272,7 @@
  "ds:world_slash": {
   "file": "crb:bedrock_particles/ds/world_slash.json",
   "material": "particles_alpha",
-  "texture": null
+  "texture": "minecraft:textures/block/white_wool.png"
  },
  "ds:world_slash1": {
   "file": "crb:bedrock_particles/ds/world_slash1.json",
@@ -16922,12 +20317,12 @@
  "ds:world_slash_charge11": {
   "file": "crb:bedrock_particles/ds/world_slash_charge11.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/radiance_aureole.png"
+  "texture": "crb:textures/bedrock_particle/circle_01.png"
  },
  "ds:world_slash_charge12": {
   "file": "crb:bedrock_particles/ds/world_slash_charge12.json",
   "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/radiance_aureole.png"
+  "texture": "crb:textures/bedrock_particle/circle_01.png"
  },
  "ds:world_slash_charge13": {
   "file": "crb:bedrock_particles/ds/world_slash_charge13.json",
@@ -17239,10 +20634,185 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/circle_paint.png"
  },
+ "ds:yingyang1": {
+  "file": "crb:bedrock_particles/ds/yingyang1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:yingyang1b": {
+  "file": "crb:bedrock_particles/ds/yingyang1b.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/aureole.png"
+ },
+ "ds:yingyang2": {
+  "file": "crb:bedrock_particles/ds/yingyang2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/star_08.png"
+ },
+ "ds:yingyang2b": {
+  "file": "crb:bedrock_particles/ds/yingyang2b.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/star_08.png"
+ },
+ "ds:yinyang1": {
+  "file": "crb:bedrock_particles/ds/yinyang1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/yinyang.png"
+ },
+ "ds:yinyang2": {
+  "file": "crb:bedrock_particles/ds/yinyang2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/light_02.png"
+ },
+ "ds:yinyang_collide1": {
+  "file": "crb:bedrock_particles/ds/yinyang_collide1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/starry.png"
+ },
+ "ds:yinyang_collide2": {
+  "file": "crb:bedrock_particles/ds/yinyang_collide2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/small_aureole.png"
+ },
+ "ds:yinyang_collide3": {
+  "file": "crb:bedrock_particles/ds/yinyang_collide3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/small_opaque_particle.png"
+ },
+ "ds:yinyang_collide4": {
+  "file": "crb:bedrock_particles/ds/yinyang_collide4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/fixed_crack.png"
+ },
+ "ds:yinyang_form1": {
+  "file": "crb:bedrock_particles/ds/yinyang_form1.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:yinyang_form1b": {
+  "file": "crb:bedrock_particles/ds/yinyang_form1b.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/star_08.png"
+ },
+ "ds:yinyang_form2": {
+  "file": "crb:bedrock_particles/ds/yinyang_form2.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/star_08.png"
+ },
+ "ds:yinyang_form2b": {
+  "file": "crb:bedrock_particles/ds/yinyang_form2b.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/star_08.png"
+ },
+ "ds:yinyang_form3": {
+  "file": "crb:bedrock_particles/ds/yinyang_form3.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/rainbowstar2.png"
+ },
+ "ds:yinyang_form3b": {
+  "file": "crb:bedrock_particles/ds/yinyang_form3b.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/rainbowstar2.png"
+ },
+ "ds:yinyang_smash1": {
+  "file": "crb:bedrock_particles/ds/yinyang_smash1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/crater.png"
+ },
+ "ds:yinyang_smash2": {
+  "file": "crb:bedrock_particles/ds/yinyang_smash2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/crater.png"
+ },
+ "ds:yinyang_smash3": {
+  "file": "crb:bedrock_particles/ds/yinyang_smash3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/fissure4.png"
+ },
  "ds:youbrat": {
   "file": "crb:bedrock_particles/ds/youbrat.json",
   "material": "particles_blend",
   "texture": "crb:textures/bedrock_particle/youbrat.png"
+ },
+ "ds:yuji_dismantle": {
+  "file": "crb:bedrock_particles/ds/yuji_dismantle.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/scissor_dismantle.png"
+ },
+ "ds:yuji_dismantle_decay1": {
+  "file": "crb:bedrock_particles/ds/yuji_dismantle_decay1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cleave_decay1.png"
+ },
+ "ds:yuji_dismantle_decay2": {
+  "file": "crb:bedrock_particles/ds/yuji_dismantle_decay2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cleave_decay2.png"
+ },
+ "ds:yuji_dismantle_decay3": {
+  "file": "crb:bedrock_particles/ds/yuji_dismantle_decay3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/cleave_decay3.png"
+ },
+ "ds:yuji_dismantle_shockwave": {
+  "file": "crb:bedrock_particles/ds/yuji_dismantle_shockwave.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/shockwave_new.png"
+ },
+ "ds:yuji_dismantle_stop1": {
+  "file": "crb:bedrock_particles/ds/yuji_dismantle_stop1.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:yuji_dismantle_stop10": {
+  "file": "crb:bedrock_particles/ds/yuji_dismantle_stop10.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/thin_star.png"
+ },
+ "ds:yuji_dismantle_stop2": {
+  "file": "crb:bedrock_particles/ds/yuji_dismantle_stop2.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:yuji_dismantle_stop3": {
+  "file": "crb:bedrock_particles/ds/yuji_dismantle_stop3.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/rock.png"
+ },
+ "ds:yuji_dismantle_stop4": {
+  "file": "crb:bedrock_particles/ds/yuji_dismantle_stop4.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/rock2.png"
+ },
+ "ds:yuji_dismantle_stop5": {
+  "file": "crb:bedrock_particles/ds/yuji_dismantle_stop5.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:yuji_dismantle_stop6": {
+  "file": "crb:bedrock_particles/ds/yuji_dismantle_stop6.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/airgust.png"
+ },
+ "ds:yuji_dismantle_stop7": {
+  "file": "crb:bedrock_particles/ds/yuji_dismantle_stop7.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_p_outline2.png"
+ },
+ "ds:yuji_dismantle_stop8": {
+  "file": "crb:bedrock_particles/ds/yuji_dismantle_stop8.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:yuji_dismantle_stop9": {
+  "file": "crb:bedrock_particles/ds/yuji_dismantle_stop9.json",
+  "material": "particles_add",
+  "texture": "crb:textures/bedrock_particle/arrow.png"
+ },
+ "ds:yuji_dismantle_wide": {
+  "file": "crb:bedrock_particles/ds/yuji_dismantle_wide.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/circle_p4.png"
  },
  "ds:yuji_domain_clash1": {
   "file": "crb:bedrock_particles/ds/yuji_domain_clash1.json",
@@ -17314,11 +20884,6 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/yuji_outline.png"
  },
- "mcdp_v:knockback_roar_particle_2": {
-  "file": "crb:bedrock_particles/mcdp_v/knockback_roar_particle_2.json",
-  "material": "particles_add",
-  "texture": "crb:textures/bedrock_particle/particles.png"
- },
  "minecraft:critical_hit_emitter": {
   "file": "crb:bedrock_particles/minecraft/critical_hit_emitter.json",
   "material": "particles_blend",
@@ -17329,13 +20894,38 @@
   "material": "particles_add",
   "texture": "crb:textures/bedrock_particle/particles.png"
  },
- "minecraft:knockback_roar_particle": {
-  "file": "crb:bedrock_particles/minecraft/knockback_roar_particle.json",
+ "minecraft:explosion_manual": {
+  "file": "crb:bedrock_particles/minecraft/explosion_manual.json",
   "material": "particles_alpha",
   "texture": "crb:textures/bedrock_particle/particles.png"
  },
- "sam:knockback_roar_alternative": {
-  "file": "crb:bedrock_particles/sam/knockback_roar_alternative.json",
+ "minecraft:explosion_particle": {
+  "file": "crb:bedrock_particles/minecraft/explosion_particle.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/particles.png"
+ },
+ "minecraft:huge_explosion_emitter": {
+  "file": "crb:bedrock_particles/minecraft/huge_explosion_emitter.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/particles.png"
+ },
+ "minecraft:huge_explosion_lab_misc_emitter": {
+  "file": "crb:bedrock_particles/minecraft/huge_explosion_lab_misc_emitter.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/particles.png"
+ },
+ "minecraft:knockback_roar_particle": {
+  "file": "crb:bedrock_particles/minecraft/knockback_roar_particle.json",
+  "material": "particles_blend",
+  "texture": "crb:textures/bedrock_particle/smoke_04.png"
+ },
+ "minecraft:large_explosion": {
+  "file": "crb:bedrock_particles/minecraft/large_explosion.json",
+  "material": "particles_alpha",
+  "texture": "crb:textures/bedrock_particle/particles.png"
+ },
+ "minecraft:misc_fire_vapor_particle": {
+  "file": "crb:bedrock_particles/minecraft/misc_fire_vapor_particle.json",
   "material": "particles_alpha",
   "texture": "crb:textures/bedrock_particle/particles.png"
  }
