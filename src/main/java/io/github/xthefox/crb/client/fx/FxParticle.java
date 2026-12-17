@@ -158,7 +158,7 @@ final class FxParticle extends Particle {
             double ageS = age * FxEmitter.DT;
             int frame = def.stretchToLifetime ? (int) (ageS / lifeSeconds * max) : (int) (ageS * def.framesPerSecond);
             frame = def.loopFlipbook ? Math.floorMod(frame, max) : Math.min(frame, max - 1);
-            double fu = bu + def.flipStep[0] * frame, fv = bv + def.flipStep[1] * frame;
+            double fu = bu + def.flipStep[0].eval(ctx) * frame, fv = bv + def.flipStep[1].eval(ctx) * frame;
             u0 = (float) (fu / tw); v0 = (float) (fv / th); u1 = (float) ((fu + su) / tw); v1 = (float) ((fv + sv) / th);
         } else if (def.uv != null) {
             double uu = def.uv[0].eval(ctx), vv = def.uv[1].eval(ctx), su = def.uvSize[0].eval(ctx), sv = def.uvSize[1].eval(ctx);

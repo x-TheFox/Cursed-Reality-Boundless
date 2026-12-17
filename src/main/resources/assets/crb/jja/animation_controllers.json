@@ -187,6 +187,42 @@
    }
   }
  },
+ "controller.animation.blood_orbs1": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     {
+      "blood_orbs_idle1": "query.property('property:ct_particle') == 2"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.blood_orbs2": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     {
+      "blood_orbs_idle2": "query.property('property:ct_particle') == 3"
+     }
+    ]
+   }
+  }
+ },
+ "controller.animation.blood_orbs3": {
+  "initial_state": "default",
+  "states": {
+   "default": {
+    "animations": [
+     {
+      "blood_orbs_idle3": "query.property('property:ct_particle') == 4"
+     }
+    ]
+   }
+  }
+ },
  "controller.animation.bluelemon_idle": {
   "initial_state": "idle",
   "states": {

@@ -43,6 +43,24 @@ public record FxRenderType(ResourceLocation texture, FxDef.Material material) im
                 RenderSystem.defaultBlendFunc();
                 RenderSystem.depthMask(false);
             }
+            case EXCLUSION, MULTIPLY, DOUBLE_MULTIPLY, PREMULTIPLIED -> {
+                // RP/particles/{invert,red_tint2,black_tint}.particle.json.
+                // Preserve alpha for Veil and the next translucent layer.
+                RenderSystem.enableBlend();
+                var src = switch (material) {
+                    case EXCLUSION -> GlStateManager.SourceFactor.ONE_MINUS_DST_COLOR;
+                    case PREMULTIPLIED -> GlStateManager.SourceFactor.ONE;
+                    default -> GlStateManager.SourceFactor.DST_COLOR;
+                };
+                var dst = switch (material) {
+                    case EXCLUSION -> GlStateManager.DestFactor.ONE_MINUS_SRC_COLOR;
+                    case DOUBLE_MULTIPLY -> GlStateManager.DestFactor.SRC_COLOR;
+                    case PREMULTIPLIED -> GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA;
+                    default -> GlStateManager.DestFactor.ZERO;
+                };
+                RenderSystem.blendFuncSeparate(src, dst, GlStateManager.SourceFactor.ZERO, GlStateManager.DestFactor.ONE);
+                RenderSystem.depthMask(false);
+            }
             case ALPHA -> {
                 RenderSystem.disableBlend();
                 RenderSystem.depthMask(true);

@@ -118,7 +118,7 @@ public final class AnimationEffects implements ResourceManagerReloadListener {
             if (e == null) continue;
             Vec3 pos = worldPos(e, p.effect().at());
             float yaw = e instanceof LivingEntity l ? l.yBodyRot : e.getYRot();
-            if (p.effect().particle() != null) BedrockFX.INSTANCE.spawn(p.effect().particle(), pos, yaw, null);
+            if (p.effect().particle() != null) BedrockFX.INSTANCE.spawn(p.effect().particle(), pos, yaw, e);
             if (p.effect().sound() != null) {
                 SoundCues.resolve(p.effect().sound()).ifPresent(id -> Minecraft.getInstance().getSoundManager().play(
                         new SimpleSoundInstance(SoundEvent.createVariableRangeEvent(id), SoundSource.PLAYERS, 1f, 1f, random, pos.x, pos.y, pos.z)));

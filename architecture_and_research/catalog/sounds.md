@@ -1,11 +1,12 @@
 # Sound events
 
-Total: **416**
+Total: **530**
 
 | id | category | files |
 |---|---|---|
 | `ambient.weather.thunder` | weather | sounds/ambient/weather/thunder1, sounds/ambient/weather/thunder2, sounds/ambient/weather/thunder3 |
 | `mob.200hollow` | hostile | sounds/main/200hollow |
+| `mob.adapt` | hostile | sounds/music/adapt |
 | `mob.alarm` | hostile | sounds/main/alarm |
 | `mob.ambient_glitch` | hostile | sounds/ambient_glitch |
 | `mob.asleep` | hostile | sounds/main/asleep |
@@ -14,6 +15,7 @@ Total: **416**
 | `mob.attorney` | hostile | sounds/main/attorney |
 | `mob.bang` | hostile | sounds/main/bang |
 | `mob.bass` | hostile | sounds/main/bass |
+| `mob.big_bang` | hostile | sounds/main/big_bang |
 | `mob.blackflash` | hostile | sounds/main/blackflash |
 | `mob.blackflash2` | hostile | sounds/main/blackflash2 |
 | `mob.blade1` | hostile | sounds/main/yoru1 |
@@ -32,6 +34,8 @@ Total: **416**
 | `mob.blood2` | hostile | sounds/main/blood2 |
 | `mob.blood3` | hostile | sounds/main/blood3 |
 | `mob.blood4` | hostile | sounds/main/blood4 |
+| `mob.blood_clap` | hostile | sounds/main/blood_clap |
+| `mob.blood_use` | hostile | sounds/main/blood_use |
 | `mob.bonk` | hostile | sounds/main/bonk |
 | `mob.brat` | hostile | sounds/main/brat |
 | `mob.brat2` | hostile | sounds/main/brat2 |
@@ -47,6 +51,8 @@ Total: **416**
 | `mob.cartoon_laugh` | hostile | sounds/main/cartoon_laugh |
 | `mob.cero` | hostile | sounds/main/cero |
 | `mob.chant` | hostile | sounds/main/chant |
+| `mob.charge` | hostile | sounds/main/charge |
+| `mob.charge2` | hostile | sounds/main/charge2 |
 | `mob.chimera1` | hostile | sounds/main/chimera1 |
 | `mob.clang1` | hostile | sounds/main/clang1 |
 | `mob.clap` | hostile | sounds/main/clap |
@@ -61,7 +67,11 @@ Total: **416**
 | `mob.cursed_speech` | hostile | sounds/main/cursed_speech1, sounds/main/cursed_speech2 |
 | `mob.cursed_tune` | hostile | sounds/main/cursed_tune |
 | `mob.deadlysentencing` | hostile | sounds/main/deadlysentencing |
+| `mob.deadlysentencing1b` | hostile | sounds/main/deadlysentencing1b |
 | `mob.deathgamble1` | hostile | sounds/main/deathgamble1 |
+| `mob.dessert` | hostile | sounds/main/dessert |
+| `mob.dessert1` | hostile | sounds/music/dessert1 |
+| `mob.dessert2` | hostile | sounds/main/dessert2 |
 | `mob.disfigure1` | hostile | sounds/main/disfigure1 |
 | `mob.disfigure2` | hostile | sounds/main/disfigure2 |
 | `mob.disfigure3` | hostile | sounds/main/disfigure3 |
@@ -70,18 +80,24 @@ Total: **416**
 | `mob.distort2` | hostile | sounds/music/distort2 |
 | `mob.distort3` | hostile | sounds/music/distort3 |
 | `mob.distort4` | hostile | sounds/music/distort4 |
+| `mob.distort_boom` | hostile | sounds/main/distort_boom |
 | `mob.distortblow1` | hostile | sounds/main/distortblow1 |
+| `mob.divine_light1` | hostile | sounds/main/divine_light1 |
+| `mob.divine_light2` | hostile | sounds/main/divine_light2 |
 | `mob.drill` | hostile | sounds/main/drill |
 | `mob.dukelaugh` | hostile | sounds/main/dukelaugh |
-| `mob.electric1` | hostile | sounds/main/electricity2 |
+| `mob.electric1` | hostile | sounds/main/electricity1 |
+| `mob.electric2` | hostile | sounds/main/electricity2 |
 | `mob.electric3` | hostile | sounds/main/electricity3 |
 | `mob.electric4` | hostile | sounds/main/electricity4 |
 | `mob.electricity` | hostile | sounds/main/electricity1, sounds/main/electricity2, sounds/main/electricity3, sounds/main/electricity4 |
 | `mob.elephant` | hostile | sounds/main/elephant |
 | `mob.enraged_yuji1` | hostile | sounds/main/enraged_yuji1 |
 | `mob.enraged_yuji2` | hostile | sounds/main/enraged_yuji2 |
+| `mob.epic_slash` | hostile | sounds/music/epic_slash |
 | `mob.eye` | hostile | sounds/main/eye |
 | `mob.fart` | hostile | sounds/main/fart |
+| `mob.firework_boom` | hostile | sounds/main/firework_boom |
 | `mob.first_blackflash` | hostile | sounds/music/first_blackflash |
 | `mob.flash` | hostile | sounds/main/flash |
 | `mob.forcedroles` | hostile | sounds/main/forcedroles |
@@ -93,9 +109,21 @@ Total: **416**
 | `mob.fuga_shoot` | hostile | sounds/main/fuga_shoot |
 | `mob.gambaregambare1` | hostile | sounds/main/gambaregambare1 |
 | `mob.gambaregambare2` | hostile | sounds/main/gambaregambare2 |
+| `mob.gate_close1` | hostile | sounds/main/gate_close1 |
+| `mob.gate_close2` | hostile | sounds/main/gate_close2 |
+| `mob.gate_close3` | hostile | sounds/main/gate_close3 |
+| `mob.gate_open1` | hostile | sounds/main/gate_open1 |
+| `mob.gate_open2` | hostile | sounds/main/gate_open2 |
 | `mob.gatling` | hostile | sounds/main/gatling |
+| `mob.gavel` | hostile | sounds/music/gavel |
 | `mob.get` | hostile | sounds/main/get |
 | `mob.getready` | hostile | sounds/main/getready |
+| `mob.glass1` | hostile | sounds/main/glass1 |
+| `mob.glass2` | hostile | sounds/main/glass2 |
+| `mob.glass3` | hostile | sounds/main/glass3 |
+| `mob.glass_crunch1` | hostile | sounds/main/glass_crunch1 |
+| `mob.glass_crunch2` | hostile | sounds/main/glass_crunch2 |
+| `mob.glass_crunch3` | hostile | sounds/main/glass_crunch3 |
 | `mob.glitch` | hostile | sounds/glitch1, sounds/glitch2, sounds/glitch3 |
 | `mob.glitch1` | hostile | sounds/glitch1 |
 | `mob.glitch2` | hostile | sounds/glitch2 |
@@ -106,9 +134,19 @@ Total: **416**
 | `mob.glitchtalk1` | hostile | sounds/glitchtalk1 |
 | `mob.glitchtalk2` | hostile | sounds/glitchtalk2 |
 | `mob.glock` | hostile | sounds/main/glock |
+| `mob.gojo_fail_red` | hostile | sounds/main/gojo_fail_red |
 | `mob.gojo_high` | hostile | sounds/main/gojo_high |
 | `mob.gojo_red1` | hostile | sounds/main/gojo_red1 |
 | `mob.gojo_red2` | hostile | sounds/main/gojo_red2 |
+| `mob.gojo_red3a` | hostile | sounds/main/gojo_red3a |
+| `mob.gojo_red3b` | hostile | sounds/main/gojo_red3b |
+| `mob.gojo_red4` | hostile | sounds/main/gojo_red4 |
+| `mob.gore` | hostile | sounds/main/gore |
+| `mob.granite1` | hostile | sounds/main/granite1 |
+| `mob.granite2` | hostile | sounds/main/granite2 |
+| `mob.granite3` | hostile | sounds/main/granite3 |
+| `mob.granite4` | hostile | sounds/main/granite4 |
+| `mob.granite_blast` | hostile | sounds/main/granite_blast |
 | `mob.heartbeat` | hostile | sounds/main/heartbeat |
 | `mob.heavy_swing` | hostile | sounds/main/heavy_swing |
 | `mob.heh` | hostile | sounds/main/heh |
@@ -119,6 +157,8 @@ Total: **416**
 | `mob.hollow1` | hostile | sounds/main/hollow1 |
 | `mob.hollow2` | hostile | sounds/main/hollow2 |
 | `mob.honoredone` | hostile | sounds/main/honoredone |
+| `mob.icebreaker1` | hostile | sounds/main/icebreaker1 |
+| `mob.icebreaker2` | hostile | sounds/main/icebreaker2 |
 | `mob.idiot` | hostile | sounds/main/idiot |
 | `mob.impact` | hostile | sounds/main/impact |
 | `mob.impact1` | hostile | sounds/main/impact1 |
@@ -134,8 +174,10 @@ Total: **416**
 | `mob.innate2` | hostile | sounds/main/innate2 |
 | `mob.innate3` | hostile | sounds/main/innate3 |
 | `mob.innate4` | hostile | sounds/main/innate4 |
+| `mob.insects` | hostile | sounds/main/insects |
 | `mob.instant_body` | hostile | sounds/main/instant_body |
 | `mob.instant_body_break` | hostile | sounds/main/instant_body_break |
+| `mob.jacobs_ladder` | hostile | sounds/music/jacobs_ladder |
 | `mob.jcut` | hostile | sounds/main/judgement |
 | `mob.jogodomain` | hostile | sounds/main/jogodomain |
 | `mob.kai` | hostile | sounds/main/kai |
@@ -146,6 +188,17 @@ Total: **416**
 | `mob.kokusen` | hostile | sounds/main/kokusen |
 | `mob.kokusen2` | hostile | sounds/main/kokusen2 |
 | `mob.kokusen3` | hostile | sounds/main/kokusen3 |
+| `mob.kokusen4` | hostile | sounds/main/kokusen4 |
+| `mob.leeches` | hostile | sounds/main/leeches |
+| `mob.light_charge` | hostile | sounds/main/light_charge |
+| `mob.light_charge1` | hostile | sounds/main/light_charge1 |
+| `mob.light_charge2` | hostile | sounds/main/light_charge2 |
+| `mob.light_charge3` | hostile | sounds/main/light_charge3 |
+| `mob.light_charge4` | hostile | sounds/main/light_charge4 |
+| `mob.lightspeed1` | hostile | sounds/main/lightspeed1 |
+| `mob.lightspeed2` | hostile | sounds/main/lightspeed2 |
+| `mob.machinegun_barrage1` | hostile | sounds/main/machinegun_barrage1 |
+| `mob.machinegun_barrage2` | hostile | sounds/main/machinegun_barrage2 |
 | `mob.magic1` | hostile | sounds/main/magic1 |
 | `mob.magic2` | hostile | sounds/main/magic2 |
 | `mob.magic3` | hostile | sounds/main/magic3 |
@@ -166,25 +219,37 @@ Total: **416**
 | `mob.mahito_trulycurse2` | hostile | sounds/main/mahito_trulycurse2 |
 | `mob.malevolentkitchen` | hostile | sounds/main/malevolentkitchen |
 | `mob.malevolentshrine1` | hostile | sounds/main/malevolentshrine1 |
+| `mob.mammoth_light` | hostile | sounds/main/mammoth_light |
+| `mob.maxblue1` | hostile | sounds/main/maxblue1 |
+| `mob.maxblue2` | hostile | sounds/main/maxblue2 |
 | `mob.megunacutscene1` | hostile | sounds/main/megunacutscene1 |
 | `mob.metal1` | hostile | sounds/main/metal1 |
 | `mob.metal2` | hostile | sounds/main/metal2 |
 | `mob.mountain_buster` | hostile | sounds/main/mountain_buster |
 | `mob.nue` | hostile | sounds/main/nue |
+| `mob.nuked1` | hostile | sounds/music/nuked1 |
+| `mob.nuked2` | hostile | sounds/music/nuked2 |
+| `mob.nuked3` | hostile | sounds/music/nuked3 |
 | `mob.openspace` | hostile | sounds/main/openspace |
 | `mob.orochi` | hostile | sounds/main/orochi |
 | `mob.parry` | hostile | sounds/main/parry1, sounds/main/parry2, sounds/main/parry3 |
 | `mob.phone` | hostile | sounds/main/phone |
 | `mob.phone2` | hostile | sounds/main/phone2 |
+| `mob.piercing_blood1` | hostile | sounds/main/piercing_blood1 |
+| `mob.piercing_blood2` | hostile | sounds/main/piercing_blood2 |
+| `mob.piercing_blood3` | hostile | sounds/main/piercing_blood3 |
 | `mob.punch` | hostile | sounds/main/punch1, sounds/main/punch2 |
 | `mob.punch1` | hostile | sounds/main/punch1 |
 | `mob.punch2` | hostile | sounds/main/punch2 |
+| `mob.random_slashes` | hostile | sounds/main/sword_swing1, sounds/main/slice, sounds/main/slice1, sounds/main/slice2, sounds/main/slash, sounds/main/slash1 |
 | `mob.rapidcleave` | hostile | sounds/main/rapidcleave |
 | `mob.rapiddismantle` | hostile | sounds/main/rapiddismantle |
+| `mob.rct_output` | hostile | sounds/main/rct_output |
 | `mob.red1` | hostile | sounds/main/red1 |
 | `mob.red2` | hostile | sounds/main/red2 |
 | `mob.red3` | hostile | sounds/main/red3 |
 | `mob.ring` | hostile | sounds/main/ring |
+| `mob.rubble1` | hostile | sounds/main/rubble1 |
 | `mob.scopehim` | hostile | sounds/main/scopehim |
 | `mob.sekiro` | hostile | sounds/main/sekiro |
 | `mob.sharko` | hostile | sounds/main/sharko |
@@ -221,6 +286,8 @@ Total: **416**
 | `mob.speech_runaway` | hostile | sounds/main/speech_runaway |
 | `mob.speech_sleep` | hostile | sounds/main/speech_sleep |
 | `mob.speech_stop` | hostile | sounds/main/speech_stop |
+| `mob.splat` | hostile | sounds/main/splat |
+| `mob.star_use` | hostile | sounds/main/star_use |
 | `mob.stomp` | hostile | sounds/main/step_1, sounds/main/step_2, sounds/main/step_3, sounds/main/step_4, sounds/main/step_4 |
 | `mob.strike` | hostile | sounds/main/strike |
 | `mob.strong_punch1` | hostile | sounds/main/strong_punch1 |
@@ -234,9 +301,11 @@ Total: **416**
 | `mob.sukunaawaken2` | hostile | sounds/main/sukunaawaken2 |
 | `mob.sukunaawaken3` | hostile | sounds/main/sukunaawaken3 |
 | `mob.sukunamode` | hostile | sounds/main/sukunamode |
+| `mob.supernova` | hostile | sounds/main/supernova |
 | `mob.sword` | hostile | sounds/main/sword |
 | `mob.swordslash` | hostile | sounds/main/sword_swing1, sounds/main/sword_swing2, sounds/main/sword_swing3, sounds/main/sword_swing4, sounds/main/sword_swing4 |
 | `mob.tear` | hostile | sounds/main/tear |
+| `mob.theresstillmore` | hostile | sounds/main/theresstillmore |
 | `mob.tinnitus` | hostile | sounds/main/tinnitus |
 | `mob.todo_asktype1` | hostile | sounds/main/todo_asktype1 |
 | `mob.todo_asktype2` | hostile | sounds/main/todo_asktype2 |
@@ -248,6 +317,7 @@ Total: **416**
 | `mob.turbulence` | hostile | sounds/main/turbulence |
 | `mob.water` | hostile | sounds/main/water |
 | `mob.wcssay` | hostile | sounds/main/wcssay |
+| `mob.whirl` | hostile | sounds/main/whirl |
 | `mob.whoop1` | hostile | sounds/main/whoop1 |
 | `mob.whoop2` | hostile | sounds/main/whoop2 |
 | `mob.whoop3` | hostile | sounds/main/whoop3 |
@@ -261,9 +331,16 @@ Total: **416**
 | `mob.youdiehere` | hostile | sounds/main/youdiehere |
 | `mob.youjujutsusorcerers` | hostile | sounds/main/youjujutsusorcerers |
 | `mob.youvedoneitnow` | hostile | sounds/main/youvedoneitnow |
+| `mob.yuji_dismantle` | hostile | sounds/music/yuji_dismantle |
 | `mob.yuji_domain` | hostile | sounds/music/yuji_domain |
+| `mob.yuji_voice1` | hostile | sounds/main/yuji_voice1 |
+| `mob.yuji_voice2` | hostile | sounds/main/yuji_voice2 |
+| `mob.yuji_voice3` | hostile | sounds/main/yuji_voice3 |
+| `mob.zomba` | hostile | sounds/main/zomba |
 | `music.200hollow2` | music | sounds/music/200hollow2 |
 | `music.adapt` | music | sounds/music/adapt |
+| `music.aizo` | music | sounds/music/aizo |
+| `music.aizo_start` | music | sounds/music/aizo_start |
 | `music.alarm` | music | sounds/main/alarm |
 | `music.alwaysbetonahakari` | music | sounds/music/alwaysbetonahakari |
 | `music.atomic` | music | sounds/music/atomic |
@@ -274,7 +351,11 @@ Total: **416**
 | `music.bass1` | music | sounds/music/bass1 |
 | `music.bass2` | music | sounds/music/bass2 |
 | `music.bass3` | music | sounds/music/bass3 |
+| `music.bass5` | music | sounds/music/bass5 |
 | `music.bassboost` | music | sounds/music/bassboost |
+| `music.big_bang` | music | sounds/main/big_bang |
+| `music.blackflash_sfx1` | music | sounds/main/blackflash |
+| `music.blackflash_sfx2` | music | sounds/main/blackflash2 |
 | `music.blade1` | music | sounds/main/yoru1 |
 | `music.blade2` | music | sounds/main/yoru2 |
 | `music.blitz` | music | sounds/main/blitz2 |
@@ -294,15 +375,19 @@ Total: **416**
 | `music.deathgamble2` | music | sounds/music/deathgamble2 |
 | `music.deathgambleend` | music | sounds/music/deathgambleend |
 | `music.deathgamblesfx1` | music | sounds/music/deathgamblesfx1 |
+| `music.dessert1` | music | sounds/music/dessert1 |
 | `music.distort1` | music | sounds/music/distort1 |
 | `music.distort2` | music | sounds/music/distort2 |
 | `music.distort3` | music | sounds/music/distort3 |
+| `music.distort_boom` | music | sounds/main/distort_boom |
 | `music.domainbreak` | music | sounds/music/domainbreak |
 | `music.domainclash1` | music | sounds/music/domainclash1 |
+| `music.domainclash2` | music | sounds/music/domainclash2 |
 | `music.domainclashing` | music | sounds/music/domainclashing |
 | `music.dukelaugh` | music | sounds/main/dukelaugh |
 | `music.energy` | music | sounds/music/energy1 |
 | `music.enuma` | music | sounds/music/enuma |
+| `music.epic_slash` | music | sounds/music/epic_slash |
 | `music.eye` | music | sounds/music/eye |
 | `music.flashstep` | music | sounds/music/flashstep |
 | `music.fuga_music` | music | sounds/music/fuga_music |
@@ -316,12 +401,16 @@ Total: **416**
 | `music.glitch_start` | music | sounds/glitch_start |
 | `music.glitchtalk1` | music | sounds/glitchtalk1 |
 | `music.glitchtalk2` | music | sounds/glitchtalk2 |
+| `music.gojo_red3a` | music | sounds/main/gojo_red3a |
+| `music.gojo_red3b` | music | sounds/main/gojo_red3b |
 | `music.gojoblackflash` | music | sounds/music/gojoblackflash |
 | `music.heian_awakening` | music | sounds/music/heian_awakening |
 | `music.hiddeninventorydialogue_end` | music | sounds/main/hiddeninventorydialogue_end |
+| `music.hidoina` | music | sounds/music/hidoina |
 | `music.hollow1` | music | sounds/music/hollow1 |
 | `music.hollow2` | music | sounds/music/hollow2 |
 | `music.hollow3` | music | sounds/music/hollow3 |
+| `music.icebreaker2` | music | sounds/main/icebreaker2 |
 | `music.improvisedpurple1` | music | sounds/music/improvisedpurple1 |
 | `music.improvisedpurple2` | music | sounds/music/improvisedpurple2 |
 | `music.incomplete_shrine` | music | sounds/music/incomplete_shrine |
@@ -336,17 +425,28 @@ Total: **416**
 | `music.itadoriblackflash2` | music | sounds/music/itadoriblackflash2 |
 | `music.jackpot` | music | sounds/music/jackpot |
 | `music.jackpot2` | music | sounds/music/jackpot2 |
+| `music.jacob_start` | music | sounds/main/star_use |
+| `music.jacobs_ladder` | music | sounds/music/jacobs_ladder |
+| `music.jacobs_ladder_longer` | music | sounds/music/jacobs_ladder_longer |
 | `music.jogodomain2` | music | sounds/music/jogodomain2 |
 | `music.kaiju` | music | sounds/main/kaiju |
 | `music.knowyourplace` | music | sounds/main/knowyourplace |
 | `music.kokusen3` | music | sounds/main/kokusen3 |
+| `music.kokusen4` | music | sounds/main/kokusen4 |
 | `music.laser1` | music | sounds/music/laser1 |
 | `music.legendary` | music | sounds/music/legendary |
+| `music.lightspeed1` | music | sounds/main/lightspeed1 |
+| `music.lightspeed2` | music | sounds/main/lightspeed2 |
 | `music.limitlesspurple1` | music | sounds/music/limitlesspurple1 |
 | `music.loudimpact` | music | sounds/main/shock1 |
+| `music.machinegun_barrage1` | music | sounds/main/machinegun_barrage1 |
+| `music.machinegun_barrage2` | music | sounds/main/machinegun_barrage2 |
 | `music.mahito_02_domain2` | music | sounds/music/mahito_02_domain2 |
 | `music.mahito_domain2` | music | sounds/music/mahito_domain2 |
 | `music.mahoraga` | music | sounds/music/mahoraga |
+| `music.mahoraga_howls` | music | sounds/music/mahoraga_howls |
+| `music.mahoraga_theme2` | music | sounds/music/mahoraga_theme2 |
+| `music.mahoraga_theme3` | music | sounds/music/mahoraga_theme3 |
 | `music.mahoragasummon` | music | sounds/music/mahoragasummon |
 | `music.malevolent_kitchen` | music | sounds/music/malevolent_kitchen |
 | `music.malevolent_kitchen2` | music | sounds/music/malevolent_kitchen2 |
@@ -362,6 +462,9 @@ Total: **416**
 | `music.meteoric` | music | sounds/main/meteoric2 |
 | `music.nanamiblackflash` | music | sounds/music/nanamiblackflash |
 | `music.nuke` | music | sounds/music/nuke |
+| `music.nuked1` | music | sounds/music/nuked1 |
+| `music.nuked2` | music | sounds/music/nuked2 |
+| `music.nuked3` | music | sounds/music/nuked3 |
 | `music.objection` | music | sounds/main/objection |
 | `music.oisatoru` | music | sounds/music/oisatoru |
 | `music.onrush` | music | sounds/music/onrush |
@@ -379,12 +482,14 @@ Total: **416**
 | `music.rare` | music | sounds/music/rare |
 | `music.ready` | music | sounds/ready |
 | `music.red2` | music | sounds/main/red2 |
+| `music.red3` | music | sounds/main/red3 |
 | `music.ring` | music | sounds/main/ring |
 | `music.ryomensukuna` | music | sounds/music/ryomensukuna |
 | `music.sekiro` | music | sounds/main/sekiro |
 | `music.shadowgarden` | music | sounds/music/shadowgarden |
 | `music.shrineformation` | music | sounds/music/shrineformation |
 | `music.skyfall` | music | sounds/music/skyfall |
+| `music.snap` | music | sounds/music/snap |
 | `music.soul` | music | sounds/main/soul |
 | `music.sparkle` | music | sounds/music/sparkle |
 | `music.spinning` | music | sounds/music/spinning |
@@ -396,25 +501,34 @@ Total: **416**
 | `music.sukunavoice3` | music | sounds/main/sukunavoice3 |
 | `music.takada` | music | sounds/music/takada |
 | `music.takada_bell` | music | sounds/music/takada_bell |
+| `music.tasteofiron` | music | sounds/music/tasteofiron |
 | `music.tear` | music | sounds/main/tear |
-| `music.tempmusic` | music | sounds/tempmusic |
+| `music.tempmusic` | music | sounds/music/tempmusic |
 | `music.thunderclap1` | music | sounds/music/thunderclap1 |
 | `music.thunderclap2` | music | sounds/music/thunderclap1 |
 | `music.time3` | music | sounds/music/time3 |
+| `music.tinnitus` | music | sounds/main/tinnitus |
 | `music.todo_blackflash1` | music | sounds/music/todo_blackflash1 |
 | `music.todo_blackflash2` | music | sounds/music/todo_blackflash2 |
 | `music.toji` | music | sounds/music/toji |
 | `music.toji_awaken` | music | sounds/music/toji_awaken |
 | `music.train` | music | sounds/music/train |
 | `music.tukadonka` | music | sounds/music/tukadonka |
+| `music.turbulence` | music | sounds/main/turbulence |
 | `music.ultra1` | music | sounds/ultra1 |
 | `music.ultra2` | music | sounds/ultra2 |
 | `music.wcs` | music | sounds/music/wcs |
+| `music.whirl` | music | sounds/main/whirl |
 | `music.world_slash1` | music | sounds/music/worldslash1 |
 | `music.world_slash2` | music | sounds/music/worldslash2 |
+| `music.yuji_dismantle` | music | sounds/music/yuji_dismantle |
 | `music.yutablackflash` | music | sounds/music/yutablackflash |
+| `random.barrage` | hostile | sounds/main/barrage1, sounds/main/barrage2, sounds/main/barrage3, sounds/main/punch1, sounds/main/punch2 |
 | `random.blocked` | hostile | sounds/main/blocked, sounds/main/blocked2, sounds/main/blocked3, sounds/main/blocked4 |
 | `random.disfigure` | hostile | sounds/main/disfigure1, sounds/main/disfigure2, sounds/main/disfigure3 |
+| `random.glass_break` | hostile | sounds/main/glass1, sounds/main/glass2, sounds/main/glass3 |
+| `random.glass_crunch` | hostile | sounds/main/glass_crunch1, sounds/main/glass_crunch2, sounds/main/glass_crunch3 |
+| `random.punches` | hostile | sounds/main/punch1, sounds/main/punch2, sounds/main/strong_punch1, sounds/main/strong_punch2, sounds/main/strong_punch3 |
 | `random.slice` | hostile | sounds/main/sword, sounds/main/slice, sounds/main/slice1, sounds/main/slice2, sounds/main/slice3, sounds/main/slice4 |
 | `random.sprint` | hostile | sounds/main/step1, sounds/main/step2 |
 | `random.strong_punch` | hostile | sounds/main/strong_punch1, sounds/main/strong_punch2, sounds/main/strong_punch3 |

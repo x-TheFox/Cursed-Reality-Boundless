@@ -1,4 +1,9 @@
 {
+ "geometry.afterimage": {
+  "bones": 83,
+  "file": "crb:geo/afterimage.geo.json",
+  "source": "models/entity/afterimage.geo.json"
+ },
  "geometry.agito": {
   "bones": 26,
   "file": "crb:geo/agito.geo.json",
@@ -23,6 +28,11 @@
   "bones": 5,
   "file": "crb:geo/ammo.geo.json",
   "source": "models/entity/weapons/ammo.geo.json"
+ },
+ "geometry.anomaly": {
+  "bones": 9,
+  "file": "crb:geo/anomaly.geo.json",
+  "source": "models/entity/ano.json"
  },
  "geometry.astaroth_lament": {
   "bones": 17,
@@ -88,6 +98,16 @@
   "bones": 3,
   "file": "crb:geo/black_blade.geo.json",
   "source": "models/entity/weapons/black_blade.geo.json"
+ },
+ "geometry.bloodline": {
+  "bones": 11,
+  "file": "crb:geo/bloodline.geo.json",
+  "source": "models/entity/bloodline.geo.json"
+ },
+ "geometry.blue_tint": {
+  "bones": 3,
+  "file": "crb:geo/blue_tint.geo.json",
+  "source": "models/entity/blue_tint.geo.json"
  },
  "geometry.bluelemon": {
   "bones": 26,
@@ -158,6 +178,11 @@
   "file": "crb:geo/bull.geo.json",
   "source": "models/entity/shikigami/bull.geo.json"
  },
+ "geometry.burnt_leg": {
+  "bones": 3,
+  "file": "crb:geo/burnt_leg.geo.json",
+  "source": "models/entity/burnt_leg.geo.json"
+ },
  "geometry.butter_plushie": {
   "bones": 6,
   "file": "crb:geo/butter_plushie.geo.json",
@@ -194,9 +219,8 @@
   "source": "models/entity/chaos.geo.json"
  },
  "geometry.chimera_spine": {
-  "bones": 26,
+  "bones": 25,
   "file": "crb:geo/chimera_spine.geo.json",
-  "poly_mesh": "crb:jja/poly_mesh/chimera_spine.json",
   "source": "models/entity/shikigami/chimera_spine.geo.json"
  },
  "geometry.chosso_plushie": {
@@ -289,6 +313,35 @@
   "file": "crb:geo/cursed_eye_drop.geo.json",
   "source": "models/entity/relics/cursed_eye_drop.geo.json"
  },
+ "geometry.cutscene_air": {
+  "bones": 4,
+  "file": "crb:geo/cutscene_air.geo.json",
+  "poly_mesh": "crb:jja/poly_mesh/cutscene_air.json",
+  "source": "models/entity/particles/cutscene_air.geo.json"
+ },
+ "geometry.cutscene_impact": {
+  "bones": 2,
+  "file": "crb:geo/cutscene_impact.geo.json",
+  "poly_mesh": "crb:jja/poly_mesh/cutscene_impact.json",
+  "source": "models/entity/particles/cutscene_impact.geo.json"
+ },
+ "geometry.cutscene_impact2": {
+  "bones": 2,
+  "file": "crb:geo/cutscene_impact2.geo.json",
+  "poly_mesh": "crb:jja/poly_mesh/cutscene_impact2.json",
+  "source": "models/entity/particles/cutscene_impact2.geo.json"
+ },
+ "geometry.dabura": {
+  "bones": 108,
+  "file": "crb:geo/dabura.geo.json",
+  "poly_mesh": "crb:jja/poly_mesh/dabura.json",
+  "source": "models/entity/entities/dabura.geo.json"
+ },
+ "geometry.dabura_face": {
+  "bones": 3,
+  "file": "crb:geo/dabura_face.geo.json",
+  "source": "models/entity/entities/dabura_face.geo.json"
+ },
  "geometry.dackmug": {
   "bones": 5,
   "file": "crb:geo/dackmug.geo.json",
@@ -348,7 +401,7 @@
   "source": "models/entity/domain_stuff/domain_barrier_inside.geo.json"
  },
  "geometry.domain_inside_barrier": {
-  "bones": 1,
+  "bones": 2,
   "file": "crb:geo/domain_inside_barrier.geo.json",
   "poly_mesh": "crb:jja/poly_mesh/domain_inside_barrier.json",
   "source": "models/entity/domain_inside_barrier.geo.json"
@@ -472,6 +525,12 @@
   "bones": 7,
   "file": "crb:geo/fuga_spear.geo.json",
   "source": "models/entity/sukuna/fuga_spear.json"
+ },
+ "geometry.galaxy_tube": {
+  "bones": 1,
+  "file": "crb:geo/galaxy_tube.geo.json",
+  "poly_mesh": "crb:jja/poly_mesh/galaxy_tube.json",
+  "source": "models/entity/galaxy_tube_geo.json"
  },
  "geometry.gamblers_hoodie": {
   "bones": 10,
@@ -649,14 +708,20 @@
   "source": "models/entity/weapons/hiten_spear.geo.json"
  },
  "geometry.hollow_basket": {
-  "bones": 17,
+  "bones": 3,
   "file": "crb:geo/hollow_basket.geo.json",
+  "poly_mesh": "crb:jja/poly_mesh/hollow_basket.json",
   "source": "models/entity/sukuna/hollow_basket.geo.json"
  },
  "geometry.impact_frame": {
   "bones": 1,
   "file": "crb:geo/impact_frame.geo.json",
   "source": "models/entity/materials/impact_frame.geo.json"
+ },
+ "geometry.impact_spin": {
+  "bones": 3,
+  "file": "crb:geo/impact_spin.geo.json",
+  "source": "models/entity/materials/impact_spin.geo.json"
  },
  "geometry.innate_sukuna": {
   "bones": 16,
@@ -690,6 +755,12 @@
   "file": "crb:geo/inventory_curse2.geo.json",
   "source": "models/entity/inventory_curse2.geo.json"
  },
+ "geometry.inverse_crossing": {
+  "bones": 96,
+  "file": "crb:geo/inverse_crossing.geo.json",
+  "poly_mesh": "crb:jja/poly_mesh/inverse_crossing.json",
+  "source": "models/entity/light/inverse_crossing.geo.json"
+ },
  "geometry.inversionbox": {
   "bones": 1,
   "file": "crb:geo/inversionbox.geo.json",
@@ -704,6 +775,11 @@
   "bones": 1,
   "file": "crb:geo/inversionbox_big.geo.json",
   "source": "models/entity/materials/inversionbox_big.geo.json"
+ },
+ "geometry.inversionbox_med": {
+  "bones": 1,
+  "file": "crb:geo/inversionbox_med.geo.json",
+  "source": "models/entity/materials/inversionbox_med.geo.json"
  },
  "geometry.inverted_spear": {
   "bones": 12,
@@ -732,7 +808,7 @@
   "source": "models/entity/jfk.geo.json"
  },
  "geometry.jogo": {
-  "bones": 12,
+  "bones": 14,
   "file": "crb:geo/jogo.geo.json",
   "source": "models/entity/curses/jogo.geo.json"
  },
@@ -891,13 +967,28 @@
   "file": "crb:geo/lemon_plushie.geo.json",
   "source": "models/blocks/lemon_plushie.geo.json"
  },
+ "geometry.light_pole": {
+  "bones": 1,
+  "file": "crb:geo/light_pole.geo.json",
+  "source": "models/entity/light/light_pole.geo.json"
+ },
+ "geometry.light_pole_item": {
+  "bones": 4,
+  "file": "crb:geo/light_pole_item.geo.json",
+  "source": "models/entity/light/light_pole_item.geo.json"
+ },
+ "geometry.lightbeams": {
+  "bones": 78,
+  "file": "crb:geo/lightbeams.geo.json",
+  "source": "models/entity/light/lightbeams.geo.json"
+ },
  "geometry.lizard_curse": {
   "bones": 24,
   "file": "crb:geo/lizard_curse.geo.json",
   "source": "models/entity/curses/lizard_curse.geo.json"
  },
  "geometry.locator_players": {
-  "bones": 60,
+  "bones": 72,
   "file": "crb:geo/locator_players.geo.json",
   "source": "models/entity/locator_player.geo.json"
  },
@@ -977,9 +1068,14 @@
   "source": "models/blocks/mahito_plushie.geo.json"
  },
  "geometry.mahoraga": {
-  "bones": 48,
+  "bones": 51,
   "file": "crb:geo/mahoraga.geo.json",
   "source": "models/entity/shikigami/rabbits.geo.json"
+ },
+ "geometry.mahoraga_limb": {
+  "bones": 3,
+  "file": "crb:geo/mahoraga_limb.geo.json",
+  "source": "models/entity/shikigami/mahoraga_limb.geo.json"
  },
  "geometry.mahoraga_ritual1": {
   "bones": 205,
@@ -1034,7 +1130,17 @@
  "geometry.maximum_meteor": {
   "bones": 45,
   "file": "crb:geo/maximum_meteor.geo.json",
-  "source": "models/entity/disaster_flames/meteor.geo.json"
+  "source": "models/entity/disaster_flames/meteor_geo.json"
+ },
+ "geometry.maximum_meteor_outline": {
+  "bones": 14,
+  "file": "crb:geo/maximum_meteor_outline.geo.json",
+  "source": "models/entity/disaster_flames/meteor_geo.json"
+ },
+ "geometry.maximum_meteor_outline2": {
+  "bones": 14,
+  "file": "crb:geo/maximum_meteor_outline2.geo.json",
+  "source": "models/entity/disaster_flames/meteor_geo.json"
  },
  "geometry.megaphone": {
   "bones": 4,
@@ -1090,6 +1196,11 @@
   "bones": 31,
   "file": "crb:geo/mob_model.geo.json",
   "source": "models/entity/mob_model.geo.json"
+ },
+ "geometry.modulo_yuji": {
+  "bones": 62,
+  "file": "crb:geo/modulo_yuji.geo.json",
+  "source": "models/entity/entities/modulo_yuji.geo.json"
  },
  "geometry.molten_hands": {
   "bones": 3,
@@ -1264,7 +1375,7 @@
   "source": "models/entity/fits/pigs_crown.geo.json"
  },
  "geometry.playermodel": {
-  "bones": 18,
+  "bones": 21,
   "file": "crb:geo/playermodel.geo.json",
   "source": "models/entity/humanoidmodel.geo.json"
  },
@@ -1302,6 +1413,12 @@
   "bones": 11,
   "file": "crb:geo/principle_yaga.geo.json",
   "source": "models/entity/entities/principle_yaga.geo.json"
+ },
+ "geometry.prison_realm": {
+  "bones": 92,
+  "file": "crb:geo/prison_realm.geo.json",
+  "poly_mesh": "crb:jja/poly_mesh/prison_realm.json",
+  "source": "models/entity/relics/prison_realm.geo.json"
  },
  "geometry.projectile": {
   "bones": 7,
@@ -1453,10 +1570,20 @@
   "file": "crb:geo/sixeyesb.geo.json",
   "source": "models/entity/sixeyesb.geo.json"
  },
+ "geometry.slash_template": {
+  "bones": 3,
+  "file": "crb:geo/slash_template.geo.json",
+  "source": "models/entity/slash_template.json"
+ },
  "geometry.slaughter_demon": {
   "bones": 32,
   "file": "crb:geo/slaughter_demon.geo.json",
   "source": "models/entity/weapons/slaughter_demon.geo.json"
+ },
+ "geometry.slaughter_demon2": {
+  "bones": 4,
+  "file": "crb:geo/slaughter_demon2.geo.json",
+  "source": "models/entity/weapons/slaughter_demon2.geo.json"
  },
  "geometry.slots": {
   "bones": 14,
@@ -1518,10 +1645,15 @@
   "file": "crb:geo/speech_tattoos.geo.json",
   "source": "models/entity/speech_tattoos.json"
  },
+ "geometry.stone_rocks": {
+  "bones": 14,
+  "file": "crb:geo/stone_rocks.geo.json",
+  "source": "models/entity/stone_rocks.geo.json"
+ },
  "geometry.storm_spear": {
   "bones": 26,
   "file": "crb:geo/storm_spear.geo.json",
-  "source": "models/entity/door.geo.json"
+  "source": "models/entity/door.json"
  },
  "geometry.strange_vile": {
   "bones": 8,
@@ -1534,12 +1666,12 @@
   "source": "models/entity/strange_vile_drop.geo.json"
  },
  "geometry.student_gojo": {
-  "bones": 11,
+  "bones": 19,
   "file": "crb:geo/student_gojo.geo.json",
   "source": "models/entity/entities/student_gojo.geo.json"
  },
  "geometry.student_gojo2": {
-  "bones": 11,
+  "bones": 19,
   "file": "crb:geo/student_gojo2.geo.json",
   "source": "models/entity/entities/student_gojo2.geo.json"
  },
@@ -1762,7 +1894,7 @@
  "geometry.volcano_head": {
   "bones": 4,
   "file": "crb:geo/volcano_head.geo.json",
-  "source": "models/entity/curses/volcano_head.geo.json"
+  "source": "models/entity/disaster_flames/volcano_head.geo.json"
  },
  "geometry.watcher": {
   "bones": 53,
@@ -1784,13 +1916,18 @@
   "file": "crb:geo/woman_model2.geo.json",
   "source": "models/entity/woman_model2.geo.json"
  },
+ "geometry.x_snip": {
+  "bones": 13,
+  "file": "crb:geo/x_snip.geo.json",
+  "source": "models/entity/x_snip.geo.json"
+ },
  "geometry.xero_plushie": {
   "bones": 6,
   "file": "crb:geo/xero_plushie.geo.json",
   "source": "models/blocks/xero_plushie.geo.json"
  },
  "geometry.yuji": {
-  "bones": 8,
+  "bones": 53,
   "file": "crb:geo/yuji.geo.json",
   "source": "models/entity/yuji.geo.json"
  },
@@ -1813,6 +1950,11 @@
   "bones": 7,
   "file": "crb:geo/yuji_fit.geo.json",
   "source": "models/entity/fits/yuji_fit.geo.json"
+ },
+ "geometry.yuji_hoodie": {
+  "bones": 7,
+  "file": "crb:geo/yuji_hoodie.geo.json",
+  "source": "models/entity/fits/yuji_hoodie.json"
  },
  "geometry.yuji_plushie": {
   "bones": 15,

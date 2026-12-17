@@ -413,6 +413,19 @@
    "default": "crb:textures/entity/lovetrain/pachinko_v5.png"
   }
  },
+ "ds:cooldown": {
+  "animations": {},
+  "geometry": {
+   "default": null
+  },
+  "scripts": {
+   "parent_setup": "variable.boot_layer_visible = 0.0;"
+  },
+  "textures": {
+   "default": null,
+   "enchanted": null
+  }
+ },
  "ds:core_component": {
   "animations": {
    "idle": "animation.component2.idle"
@@ -1180,6 +1193,19 @@
    "default": "crb:textures/models/gojocloak.png"
   }
  },
+ "ds:gojo_fists": {
+  "animations": {},
+  "geometry": {
+   "default": null
+  },
+  "scripts": {
+   "parent_setup": "variable.boot_layer_visible = 0.0;"
+  },
+  "textures": {
+   "default": null,
+   "enchanted": null
+  }
+ },
  "ds:gojo_torso": {
   "animations": {
    "idle": "animation.gojo_torso.idle"
@@ -1739,6 +1765,97 @@
    "default": "crb:textures/models/astaroth_lament.png"
   }
  },
+ "ds:light1": {
+  "animations": {},
+  "geometry": {
+   "default": null
+  },
+  "scripts": {
+   "parent_setup": "variable.boot_layer_visible = 0.0;"
+  },
+  "textures": {
+   "default": null,
+   "enchanted": null
+  }
+ },
+ "ds:light2": {
+  "animations": {},
+  "geometry": {
+   "default": null
+  },
+  "scripts": {
+   "parent_setup": "variable.boot_layer_visible = 0.0;"
+  },
+  "textures": {
+   "default": null,
+   "enchanted": null
+  }
+ },
+ "ds:light3": {
+  "animations": {},
+  "geometry": {
+   "default": null
+  },
+  "scripts": {
+   "parent_setup": "variable.boot_layer_visible = 0.0;"
+  },
+  "textures": {
+   "default": null,
+   "enchanted": null
+  }
+ },
+ "ds:light4": {
+  "animations": {},
+  "geometry": {
+   "default": null
+  },
+  "scripts": {
+   "parent_setup": "variable.boot_layer_visible = 0.0;"
+  },
+  "textures": {
+   "default": null,
+   "enchanted": null
+  }
+ },
+ "ds:light5": {
+  "animations": {},
+  "geometry": {
+   "default": null
+  },
+  "scripts": {
+   "parent_setup": "variable.boot_layer_visible = 0.0;"
+  },
+  "textures": {
+   "default": null,
+   "enchanted": null
+  }
+ },
+ "ds:light_fists": {
+  "animations": {},
+  "geometry": {
+   "default": null
+  },
+  "scripts": {
+   "parent_setup": "variable.boot_layer_visible = 0.0;"
+  },
+  "textures": {
+   "default": null,
+   "enchanted": null
+  }
+ },
+ "ds:light_technique": {
+  "animations": {},
+  "geometry": {
+   "default": null
+  },
+  "scripts": {
+   "parent_setup": "variable.boot_layer_visible = 0.0;"
+  },
+  "textures": {
+   "default": null,
+   "enchanted": null
+  }
+ },
  "ds:lightning1": {
   "animations": {},
   "geometry": {
@@ -2088,6 +2205,19 @@
   }
  },
  "ds:miracles_technique": {
+  "animations": {},
+  "geometry": {
+   "default": null
+  },
+  "scripts": {
+   "parent_setup": "variable.boot_layer_visible = 0.0;"
+  },
+  "textures": {
+   "default": null,
+   "enchanted": null
+  }
+ },
+ "ds:modulo_yuji_fists": {
   "animations": {},
   "geometry": {
    "default": null
@@ -2614,6 +2744,19 @@
    "default": "crb:textures/entity/outfitmale_sorcerer.png"
   }
  },
+ "ds:soul_dismantle": {
+  "animations": {},
+  "geometry": {
+   "default": null
+  },
+  "scripts": {
+   "parent_setup": "variable.boot_layer_visible = 0.0;"
+  },
+  "textures": {
+   "default": null,
+   "enchanted": null
+  }
+ },
  "ds:soul_shrine1": {
   "animations": {},
   "geometry": {
@@ -3068,6 +3211,19 @@
    "enchanted": null
   }
  },
+ "ds:yuji_blood_manipulation": {
+  "animations": {},
+  "geometry": {
+   "default": null
+  },
+  "scripts": {
+   "parent_setup": "variable.boot_layer_visible = 0.0;"
+  },
+  "textures": {
+   "default": null,
+   "enchanted": null
+  }
+ },
  "ds:yuji_fists": {
   "animations": {},
   "geometry": {
@@ -3097,6 +3253,18 @@
   },
   "textures": {
    "default": "crb:textures/models/yuji_fit.png"
+  }
+ },
+ "ds:yuji_hoodie": {
+  "animations": {
+   "idle": "animation.yuji_hoodie.idle"
+  },
+  "geometry": {
+   "default": "crb:geo/yuji_hoodie.geo.json"
+  },
+  "scripts": {},
+  "textures": {
+   "default": "crb:textures/models/yuji_hoodie.png"
   }
  },
  "ds:yuji_technique": {

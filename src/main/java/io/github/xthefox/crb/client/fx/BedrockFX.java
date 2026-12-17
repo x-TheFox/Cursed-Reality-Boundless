@@ -60,6 +60,7 @@ public final class BedrockFX extends SimpleJsonResourceReloadListener {
         }
         defs = Map.copyOf(loaded);
         emitters.clear();
+        aliveCache = 0;
         CRB.LOG.info("Loaded {} Bedrock particle effects ({} failed)", defs.size(), failed);
     }
 
@@ -74,7 +75,8 @@ public final class BedrockFX extends SimpleJsonResourceReloadListener {
             Entity caster = ClientMoves.anchor(m, cue);
             if (caster == null) return;
             Vec3 at = CuePositions.resolve(cue.array("at"), caster.position(), caster.getEyeHeight(), caster.getYRot(), caster.getXRot());
-            INSTANCE.spawn(cue.str("particle", ""), at, 0, null);
+            String id = cue.str("particle", "");
+            INSTANCE.spawn(id, at, caster.getYRot(), caster, m.random.nextLong());
         });
     }
 
@@ -84,10 +86,15 @@ public final class BedrockFX extends SimpleJsonResourceReloadListener {
 
     /** Spawns an effect at a world position. Returns false if the effect is unknown or the budget is full. */
     public boolean spawn(String id, Vec3 pos, float yaw, Entity attachTo) {
+        return spawn(id, pos, yaw, attachTo, ThreadLocalRandom.current().nextLong());
+    }
+
+    private boolean spawn(String id, Vec3 pos, float yaw, Entity attachTo, long seed) {
         FxDef def = def(id);
         ClientLevel level = Minecraft.getInstance().level;
         if (def == null || level == null || emitters.size() >= MAX_EMITTERS) return false;
-        emitters.add(new FxEmitter(def, level, pos, yaw, attachTo, ThreadLocalRandom.current().nextLong()));
+        Entity anchor = def.localPosition || def.localVelocity || def.localRotation ? attachTo : null;
+        emitters.add(new FxEmitter(def, level, pos, yaw, anchor, seed));
         return true;
     }
 
@@ -97,6 +104,9 @@ public final class BedrockFX extends SimpleJsonResourceReloadListener {
 
     private int aliveCache;
 
+    // Count every spawn immediately. A single large burst used to bypass the per-tick snapshot.
+    void particleAdded() { aliveCache++; }
+
     int totalAlive() {
         return aliveCache;
     }
@@ -104,6 +114,7 @@ public final class BedrockFX extends SimpleJsonResourceReloadListener {
     public void tick() {
         if (Minecraft.getInstance().level == null) {
             emitters.clear();
+        aliveCache = 0;
             return;
         }
         int alive = 0;
@@ -120,6 +131,7 @@ public final class BedrockFX extends SimpleJsonResourceReloadListener {
 
     public void clear() {
         emitters.clear();
+        aliveCache = 0;
     }
 
     public int emitterCount() {

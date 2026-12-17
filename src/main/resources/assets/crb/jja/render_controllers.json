@@ -152,6 +152,25 @@
    "Texture.default"
   ]
  },
+ "controller.render.blue_tint": {
+  "arrays": {
+   "textures": {
+    "Array.skins": [
+     "Texture.textureoff",
+     "Texture.blue_tint"
+    ]
+   }
+  },
+  "geometry": "Geometry.blue_tint",
+  "materials": [
+   {
+    "*": "Material.blend"
+   }
+  ],
+  "textures": [
+   "query.property('property:blue_tint') == 1 ? Texture.blue_tint : (query.property('property:blue_tint') == 0 ? Texture.textureoff)"
+  ]
+ },
  "controller.render.body_transfigure": {
   "arrays": {
    "geometries": {
@@ -204,6 +223,31 @@
   ],
   "textures": [
    "Array.variants[query.property('property:body_transfigure')]"
+  ]
+ },
+ "controller.render.burnt_leg": {
+  "arrays": {
+   "geometries": {
+    "Array.variants": [
+     "Geometry.nothing",
+     "Geometry.burnt_leg"
+    ]
+   },
+   "textures": {
+    "Array.variants": [
+     "Texture.textureoff",
+     "Texture.burnt_leg"
+    ]
+   }
+  },
+  "geometry": "Array.variants[query.property('property:burnt_leg')]",
+  "materials": [
+   {
+    "*": "Material.default"
+   }
+  ],
+  "textures": [
+   "Array.variants[query.property('property:burnt_leg')]"
   ]
  },
  "controller.render.butterjaffa_sword": {
@@ -264,6 +308,106 @@
    "Array.variants[query.property('property:colours')]"
   ]
  },
+ "controller.render.ct_accessory": {
+  "arrays": {
+   "geometries": {
+    "Array.variants": [
+     "Geometry.textureoff",
+     "Geometry.volcano_head"
+    ]
+   },
+   "textures": {
+    "Array.variants": [
+     "Texture.textureoff",
+     "Texture.volcano_head"
+    ]
+   }
+  },
+  "geometry": "Array.variants[query.property('property:ct_accessory')]",
+  "materials": [
+   {
+    "*": "Material.default"
+   }
+  ],
+  "textures": [
+   "Array.variants[query.property('property:ct_accessory')]"
+  ]
+ },
+ "controller.render.cutscene_air": {
+  "geometry": "Geometry.air",
+  "ignore_lighting": true,
+  "materials": [
+   {
+    "*": "Material.air"
+   }
+  ],
+  "textures": [
+   "Texture.air"
+  ]
+ },
+ "controller.render.cutscene_impact": {
+  "geometry": "Geometry.impact",
+  "ignore_lighting": true,
+  "materials": [
+   {
+    "*": "Material.impact"
+   }
+  ],
+  "textures": [
+   "Texture.impact"
+  ]
+ },
+ "controller.render.cutscene_impact2": {
+  "geometry": "Geometry.impact2",
+  "ignore_lighting": true,
+  "materials": [
+   {
+    "*": "Material.outline_base_additive"
+   }
+  ],
+  "textures": [
+   "Texture.impact2"
+  ]
+ },
+ "controller.render.cutscene_impact2_outline": {
+  "geometry": "Geometry.impact2",
+  "ignore_lighting": true,
+  "materials": [
+   {
+    "*": "Material.outline"
+   }
+  ],
+  "textures": [
+   "Texture.impact2"
+  ]
+ },
+ "controller.render.dabura_face": {
+  "arrays": {
+   "geometries": {
+    "Array.variants": [
+     "Geometry.nothing",
+     "Geometry.dabura_face",
+     "Geometry.dabura_face"
+    ]
+   },
+   "textures": {
+    "Array.variants": [
+     "Texture.textureoff",
+     "Texture.dabura_face1",
+     "Texture.dabura_face2"
+    ]
+   }
+  },
+  "geometry": "Array.variants[query.property('property:dabura_face')]",
+  "materials": [
+   {
+    "*": "Material.blend"
+   }
+  ],
+  "textures": [
+   "Array.variants[query.property('property:dabura_face')]"
+  ]
+ },
  "controller.render.divergent_fists": {
   "arrays": {
    "textures": {
@@ -281,6 +425,167 @@
   ],
   "textures": [
    "query.property('property:divergent_fists') == 1 ? Texture.textureoff : (query.property('property:divergent_fists') == 0 ? Texture.textureoff)"
+  ]
+ },
+ "controller.render.domain_barrier": {
+  "arrays": {
+   "geometries": {
+    "Array.variants": [
+     "Geometry.textureoff",
+     "Geometry.barrier"
+    ]
+   },
+   "textures": {
+    "Array.variants": [
+     "Texture.textureoff",
+     "Texture.barrier"
+    ]
+   }
+  },
+  "geometry": "Array.variants[query.property('property:barrier')]",
+  "materials": [
+   {
+    "*": "Material.barrier"
+   }
+  ],
+  "textures": [
+   "Array.variants[query.property('property:barrier')]"
+  ]
+ },
+ "controller.render.ds_fade_area": {
+  "arrays": {
+   "textures": {
+    "Array.fade": [
+     "Texture.f00",
+     "Texture.f01",
+     "Texture.f02",
+     "Texture.f03",
+     "Texture.f04",
+     "Texture.f05",
+     "Texture.f06",
+     "Texture.f07",
+     "Texture.f08",
+     "Texture.f09",
+     "Texture.f10",
+     "Texture.f11",
+     "Texture.f12",
+     "Texture.f13",
+     "Texture.f14",
+     "Texture.f15",
+     "Texture.f16",
+     "Texture.f17",
+     "Texture.f18",
+     "Texture.f19",
+     "Texture.f20",
+     "Texture.f21",
+     "Texture.f22",
+     "Texture.f23",
+     "Texture.f24",
+     "Texture.f25",
+     "Texture.f26",
+     "Texture.f27",
+     "Texture.f28",
+     "Texture.f29",
+     "Texture.f30",
+     "Texture.f31",
+     "Texture.f32",
+     "Texture.f33",
+     "Texture.f34",
+     "Texture.f35",
+     "Texture.f36",
+     "Texture.f37",
+     "Texture.f38",
+     "Texture.f39",
+     "Texture.f40",
+     "Texture.f41",
+     "Texture.f42",
+     "Texture.f43",
+     "Texture.f44",
+     "Texture.f45",
+     "Texture.f46",
+     "Texture.f47",
+     "Texture.f48",
+     "Texture.f49",
+     "Texture.f50"
+    ]
+   }
+  },
+  "geometry": "Geometry.default",
+  "materials": [
+   {
+    "*": "Material.default"
+   }
+  ],
+  "part_visibility": [
+   {
+    "*": "query.property('ds:fade') > 0"
+   }
+  ],
+  "textures": [
+   "Array.fade[query.property('ds:fade')]"
+  ]
+ },
+ "controller.render.ds_meteor": {
+  "geometry": "Geometry.default",
+  "materials": [
+   {
+    "*": "Material.default"
+   }
+  ],
+  "textures": [
+   "Texture.default"
+  ]
+ },
+ "controller.render.ds_meteor_flame_inner": {
+  "arrays": {
+   "textures": {
+    "Array.flame": [
+     "Texture.flame_0",
+     "Texture.flame_1",
+     "Texture.flame_2",
+     "Texture.flame_3",
+     "Texture.flame_4",
+     "Texture.flame_5",
+     "Texture.flame_6",
+     "Texture.flame_7"
+    ]
+   }
+  },
+  "geometry": "Geometry.outline_inner",
+  "ignore_lighting": true,
+  "materials": [
+   {
+    "*": "Material.outline"
+   }
+  ],
+  "textures": [
+   "Array.flame[Math.mod(Math.floor(q.life_time * 10), 8)]"
+  ]
+ },
+ "controller.render.ds_meteor_flame_outer": {
+  "arrays": {
+   "textures": {
+    "Array.flame": [
+     "Texture.flame_0",
+     "Texture.flame_1",
+     "Texture.flame_2",
+     "Texture.flame_3",
+     "Texture.flame_4",
+     "Texture.flame_5",
+     "Texture.flame_6",
+     "Texture.flame_7"
+    ]
+   }
+  },
+  "geometry": "Geometry.outline_outer",
+  "ignore_lighting": true,
+  "materials": [
+   {
+    "*": "Material.outline"
+   }
+  ],
+  "textures": [
+   "Array.flame[Math.mod(Math.floor(q.life_time * 10), 8)]"
   ]
  },
  "controller.render.evidence": {
@@ -679,13 +984,15 @@
    "geometries": {
     "Array.variants": [
      "Geometry.nothing",
-     "Geometry.hazy_moon"
+     "Geometry.hazy_moon",
+     "Geometry.light_pole_item"
     ]
    },
    "textures": {
     "Array.variants": [
      "Texture.textureoff",
-     "Texture.hazy_moon"
+     "Texture.hazy_moon",
+     "Texture.light_pole_item"
     ]
    }
   },
@@ -846,6 +1153,46 @@
    "Array.variants[query.property('property:hollow_basket')]"
   ]
  },
+ "controller.render.impact_spin_black": {
+  "geometry": "Geometry.default",
+  "ignore_lighting": true,
+  "materials": [
+   {
+    "*": "Material.default"
+   }
+  ],
+  "part_visibility": [
+   {
+    "*": false
+   },
+   {
+    "black_half": true
+   }
+  ],
+  "textures": [
+   "Texture.black"
+  ]
+ },
+ "controller.render.impact_spin_white": {
+  "geometry": "Geometry.default",
+  "ignore_lighting": true,
+  "materials": [
+   {
+    "*": "Material.default"
+   }
+  ],
+  "part_visibility": [
+   {
+    "*": false
+   },
+   {
+    "white_half": true
+   }
+  ],
+  "textures": [
+   "Texture.white"
+  ]
+ },
  "controller.render.impactblack": {
   "geometry": "Geometry.inversionbox",
   "ignore_lighting": true,
@@ -856,6 +1203,18 @@
   ],
   "textures": [
    "Texture.black"
+  ]
+ },
+ "controller.render.impactc1": {
+  "geometry": "Geometry.inversionbox",
+  "ignore_lighting": true,
+  "materials": [
+   {
+    "*": "Material.impact1"
+   }
+  ],
+  "textures": [
+   "Texture.impactc1"
   ]
  },
  "controller.render.inventory_curse": {
@@ -1180,7 +1539,7 @@
    }
   ],
   "textures": [
-   "query.property('property:mahoraga_wheel') == 1 ? Texture.mahoraga_wheel : (query.property('property:mahoraga_wheel') == 0 ? Texture.textureoff)"
+   "query.property('property:mahoraga_wheel') == 1 ? Texture.mahoraga_wheel : Texture.textureoff"
   ]
  },
  "controller.render.mahoraga_wheel2": {
@@ -1200,7 +1559,7 @@
    }
   ],
   "textures": [
-   "query.property('property:mahoraga_wheel2') == 1 ? Texture.mahoraga_wheel2 : (query.property('property:mahoraga_wheel2') == 0 ? Texture.textureoff)"
+   "query.property('property:mahoraga_wheel') == 2 ? Texture.mahoraga_wheel2 : Texture.textureoff"
   ]
  },
  "controller.render.megumi_phase": {
@@ -1253,17 +1612,6 @@
   ],
   "textures": [
    "Array.variants[query.property('property:megumi')]"
-  ]
- },
- "controller.render.middleroot": {
-  "geometry": "geometry.playermodel",
-  "materials": [
-   {
-    "*": "material.default"
-   }
-  ],
-  "textures": [
-   "texture.textureoff"
   ]
  },
  "controller.render.miracle": {
@@ -1535,34 +1883,6 @@
    "Array.variants[query.property('property:pachinkohand1')]"
   ]
  },
- "controller.render.player.first_person": {
-  "geometry": "Geometry.default",
-  "materials": [
-   {
-    "*": "Material.default"
-   }
-  ],
-  "part_visibility": [
-   {
-    "*": false
-   },
-   {
-    "rightArm": "query.property('property:body_transformation') == 0"
-   },
-   {
-    "rightSleeve": "query.property('property:body_transformation') == 0"
-   },
-   {
-    "leftArm": "query.property('property:body_transformation') == 0"
-   },
-   {
-    "leftSleeve": "query.property('property:body_transformation') == 0"
-   }
-  ],
-  "textures": [
-   "Texture.default"
-  ]
- },
  "controller.render.player.third_person": {
   "geometry": "Geometry.default",
   "materials": [
@@ -1791,30 +2111,11 @@
   "ignore_lighting": true,
   "materials": [
    {
-    "*": "Material.emissive"
+    "*": "Material.additive"
    }
   ],
   "textures": [
    "query.property('property:sixeyes') == 1 ? Texture.sixeyes : (query.property('property:sixeyes') == 0 ? Texture.textureoff)"
-  ]
- },
- "controller.render.sixeyesb": {
-  "arrays": {
-   "textures": {
-    "Array.skins": [
-     "Texture.textureoff",
-     "Texture.sixeyesb"
-    ]
-   }
-  },
-  "geometry": "Geometry.sixeyesb",
-  "materials": [
-   {
-    "*": "Material.default"
-   }
-  ],
-  "textures": [
-   "query.property('property:sixeyesb') == 1 ? Texture.sixeyesb : (query.property('property:sixeyesb') == 0 ? Texture.textureoff)"
   ]
  },
  "controller.render.skincolour": {
@@ -1842,6 +2143,33 @@
   ],
   "textures": [
    "Array.variants[query.property('property:skincolour')]"
+  ]
+ },
+ "controller.render.slash_template": {
+  "arrays": {
+   "geometries": {
+    "Array.variants": [
+     "Geometry.nothing",
+     "Geometry.slash_template",
+     "Geometry.slash_template"
+    ]
+   },
+   "textures": {
+    "Array.variants": [
+     "Texture.textureoff",
+     "Texture.black_slash",
+     "Texture.red_slash"
+    ]
+   }
+  },
+  "geometry": "Array.variants[query.property('property:slash_model')]",
+  "materials": [
+   {
+    "*": "Material.entity_emissive_alpha"
+   }
+  ],
+  "textures": [
+   "Array.variants[query.property('property:slash_model')]"
   ]
  },
  "controller.render.soul_sword_back": {
@@ -2149,13 +2477,15 @@
    "geometries": {
     "Array.variants": [
      "Geometry.textureoff",
-     "Geometry.calamity_claws"
+     "Geometry.calamity_claws",
+     "Geometry.slaughter_demon"
     ]
    },
    "textures": {
     "Array.variants": [
      "Texture.textureoff",
-     "Texture.calamity_claws"
+     "Texture.calamity_claws",
+     "Texture.slaughter_demon_red"
     ]
    }
   },

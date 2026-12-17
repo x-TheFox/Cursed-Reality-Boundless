@@ -20,7 +20,7 @@ import java.util.TreeMap;
  * precompiled. Field names follow the Bedrock component names.
  */
 public final class FxDef {
-    public enum Material { ADD, BLEND, ALPHA }
+    public enum Material { ADD, BLEND, ALPHA, EXCLUSION, MULTIPLY, DOUBLE_MULTIPLY, PREMULTIPLIED }
     public enum Shape { POINT, SPHERE, BOX, DISC }
     public enum Direction { OUTWARDS, INWARDS, VECTOR }
     public enum Facing { ROTATE_XYZ, ROTATE_Y, LOOKAT_XYZ, LOOKAT_Y, LOOKAT_DIRECTION, DIRECTION_X, DIRECTION_Y, DIRECTION_Z,
@@ -75,7 +75,7 @@ public final class FxDef {
     public Expr[] uv, uvSize;
     public boolean flipbook;
     public Expr[] flipBase, flipSize;
-    public float[] flipStep = {0, 0};
+    public Expr[] flipStep = {Molang.ZERO, Molang.ZERO};
     public float framesPerSecond = 8;
     public Expr maxFrame = Molang.ONE;
     public boolean stretchToLifetime, loopFlipbook;
@@ -103,7 +103,11 @@ public final class FxDef {
             if (tex != null) d.texture = textureResolver.apply(tex);
             String mat = str(brp, "material");
             if (mat != null) {
-                if (mat.equals("particles_add") || mat.contains("additive")) d.material = Material.ADD;
+                if (mat.endsWith("_double_multiply")) d.material = Material.DOUBLE_MULTIPLY;
+                else if (mat.endsWith("_multiply")) d.material = Material.MULTIPLY;
+                else if (mat.endsWith("_exclusion")) d.material = Material.EXCLUSION;
+                else if (mat.endsWith("_premultiplied_alpha")) d.material = Material.PREMULTIPLIED;
+                else if (mat.equals("particles_add") || mat.contains("additive")) d.material = Material.ADD;
                 else if (mat.equals("particles_alpha") || mat.equals("particles_blend_opaque")) d.material = Material.ALPHA;
             }
         }
@@ -232,8 +236,8 @@ public final class FxDef {
                     d.flipbook = true;
                     d.flipBase = vec2(fb.get("base_UV"));
                     d.flipSize = vec2(fb.get("size_UV"));
-                    JsonArray step = fb.has("step_UV") && fb.get("step_UV").isJsonArray() ? fb.getAsJsonArray("step_UV") : null;
-                    if (step != null) d.flipStep = new float[]{step.get(0).getAsFloat(), step.get(1).getAsFloat()};
+                    // RP/particles/domain_smash3*: step_UV can contain Molang, even on single-frame sheets.
+                    d.flipStep = vec2(fb.get("step_UV"));
                     d.framesPerSecond = num(fb, "frames_per_second", 8);
                     d.maxFrame = expr(fb.get("max_frame"), Molang.ONE);
                     d.stretchToLifetime = bool(fb, "stretch_to_lifetime");

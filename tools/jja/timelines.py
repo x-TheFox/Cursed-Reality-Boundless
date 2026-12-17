@@ -893,6 +893,10 @@ def extract(path: Path, durations: dict):
 
 
 def main():
+    if not (FN / "tick.json").exists():
+        raise SystemExit("Missing JJA behavior pack, check JJA_ROOT")
+    (REPO / "src/main/resources/data/crb").mkdir(parents=True, exist_ok=True)
+    (OUT.parent / "jja").mkdir(parents=True, exist_ok=True)
     durations = known_durations()
     if OUT.exists():
         import shutil

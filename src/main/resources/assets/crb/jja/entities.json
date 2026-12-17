@@ -1,4 +1,147 @@
 {
+ "ds:afterimage": {
+  "animations": {
+   "attack.rotations": {
+    "vanilla": "animation.humanoid.attack.rotations"
+   },
+   "bob": {
+    "vanilla": "animation.humanoid.bob"
+   },
+   "bow_and_arrow": {
+    "vanilla": "animation.humanoid.bow_and_arrow"
+   },
+   "brandish_spear": {
+    "vanilla": "animation.humanoid.brandish_spear"
+   },
+   "charging": {
+    "vanilla": "animation.humanoid.charging"
+   },
+   "damage_nearby_mobs": {
+    "vanilla": "animation.humanoid.damage_nearby_mobs"
+   },
+   "holding": {
+    "vanilla": "animation.humanoid.holding"
+   },
+   "humanoid_big_head": {
+    "vanilla": "animation.humanoid.big_head"
+   },
+   "look_at_target_default": {
+    "vanilla": "animation.humanoid.look_at_target.default"
+   },
+   "look_at_target_gliding": {
+    "vanilla": "animation.humanoid.look_at_target.gliding"
+   },
+   "look_at_target_swimming": {
+    "vanilla": "animation.humanoid.look_at_target.swimming"
+   },
+   "move": {
+    "vanilla": "animation.humanoid.move"
+   },
+   "riding.arms": {
+    "vanilla": "animation.humanoid.riding.arms"
+   },
+   "riding.legs": {
+    "vanilla": "animation.humanoid.riding.legs"
+   },
+   "sneaking": {
+    "vanilla": "animation.humanoid.sneaking"
+   },
+   "swimming": {
+    "vanilla": "animation.humanoid.swimming"
+   },
+   "use_item_progress": {
+    "vanilla": "animation.humanoid.use_item_progress"
+   },
+   "zombie_attack_bare_hand": {
+    "vanilla": "animation.zombie.attack_bare_hand"
+   },
+   "zombie_swimming": {
+    "vanilla": "animation.zombie.swimming"
+   }
+  },
+  "geometry": {
+   "default": "crb:geo/afterimage.geo.json"
+  },
+  "materials": {
+   "default": "zombie"
+  },
+  "particle_effects": {
+   "afterimage_black1": "ds:afterimage_black1",
+   "afterimage_black2": "ds:afterimage_black2",
+   "afterimage_black3": "ds:afterimage_black3",
+   "afterimage_black4": "ds:afterimage_black4",
+   "afterimage_black5": "ds:afterimage_black5",
+   "afterimage_blue1": "ds:afterimage_blue1",
+   "afterimage_blue2": "ds:afterimage_blue2",
+   "afterimage_blue3": "ds:afterimage_blue3",
+   "afterimage_blue4": "ds:afterimage_blue4",
+   "afterimage_blue5": "ds:afterimage_blue5",
+   "afterimage_green1": "ds:afterimage_green1",
+   "afterimage_green2": "ds:afterimage_green2",
+   "afterimage_green3": "ds:afterimage_green3",
+   "afterimage_green4": "ds:afterimage_green4",
+   "afterimage_green5": "ds:afterimage_green5",
+   "afterimage_lightblue1": "ds:afterimage_lightblue1",
+   "afterimage_lightblue2": "ds:afterimage_lightblue2",
+   "afterimage_lightblue3": "ds:afterimage_lightblue3",
+   "afterimage_lightblue4": "ds:afterimage_lightblue4",
+   "afterimage_lightblue5": "ds:afterimage_lightblue5",
+   "afterimage_orange1": "ds:afterimage_orange1",
+   "afterimage_orange2": "ds:afterimage_orange2",
+   "afterimage_orange3": "ds:afterimage_orange3",
+   "afterimage_orange4": "ds:afterimage_orange4",
+   "afterimage_orange5": "ds:afterimage_orange5",
+   "afterimage_pink1": "ds:afterimage_pink1",
+   "afterimage_pink2": "ds:afterimage_pink2",
+   "afterimage_pink3": "ds:afterimage_pink3",
+   "afterimage_pink4": "ds:afterimage_pink4",
+   "afterimage_pink5": "ds:afterimage_pink5",
+   "afterimage_purple1": "ds:afterimage_purple1",
+   "afterimage_purple2": "ds:afterimage_purple2",
+   "afterimage_purple3": "ds:afterimage_purple3",
+   "afterimage_purple4": "ds:afterimage_purple4",
+   "afterimage_purple5": "ds:afterimage_purple5",
+   "afterimage_red1": "ds:afterimage_red1",
+   "afterimage_red2": "ds:afterimage_red2",
+   "afterimage_red3": "ds:afterimage_red3",
+   "afterimage_red4": "ds:afterimage_red4",
+   "afterimage_red5": "ds:afterimage_red5",
+   "afterimage_white1": "ds:afterimage_white1",
+   "afterimage_white2": "ds:afterimage_white2",
+   "afterimage_white3": "ds:afterimage_white3",
+   "afterimage_white4": "ds:afterimage_white4",
+   "afterimage_white5": "ds:afterimage_white5",
+   "afterimage_yellow1": "ds:afterimage_yellow1",
+   "afterimage_yellow2": "ds:afterimage_yellow2",
+   "afterimage_yellow3": "ds:afterimage_yellow3",
+   "afterimage_yellow4": "ds:afterimage_yellow4",
+   "afterimage_yellow5": "ds:afterimage_yellow5",
+   "forwards_impact1": "ds:forwards_impact1",
+   "forwards_impact2": "ds:forwards_impact2",
+   "forwards_impact3": "ds:forwards_impact3",
+   "forwards_impact4": "ds:forwards_impact4"
+  },
+  "render_controllers": [
+   "controller.render.zombie"
+  ],
+  "scripts": {
+   "pre_animation": [
+    "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+    "variable.tcos1 = -variable.tcos0;",
+    "variable.attack_body_rot_y = Math.sin(Math.sqrt(variable.attack_time) * 360.0) * 11.46;",
+    "variable.cos_attack_body_rot_y = Math.cos(variable.attack_body_rot_y);",
+    "variable.sin_attack_body_rot_y = Math.sin(variable.attack_body_rot_y);",
+    "variable.internal_swim_pos = Math.mod(query.modified_distance_moved, 26.0);",
+    "variable.attack = Math.sin((1.0 - (1.0 - variable.attack_time) * (1.0 - variable.attack_time)) * 180.0) * 57.3;",
+    "variable.attack2 = Math.sin(variable.attack_time * 180.0) * 57.3;",
+    "variable.z_bob = Math.cos(query.life_time * 103.13244) * 2.865 + 2.865;",
+    "variable.x_bob = Math.sin(query.life_time * 76.776372) * 2.865;"
+   ]
+  },
+  "sound_effects": {},
+  "source": "entity/afterimage.json",
+  "textures": {}
+ },
  "ds:agito": {
   "animations": {
    "move": {
@@ -43,6 +186,38 @@
   "source": "entity/shikigami/agito.json",
   "textures": {
    "default": "crb:textures/entity/shikigami/agito.png"
+  }
+ },
+ "ds:anomaly": {
+  "animations": {},
+  "geometry": {
+   "default": "crb:geo/anomaly.geo.json"
+  },
+  "materials": {
+   "default": "entity_emissive_alpha"
+  },
+  "particle_effects": {},
+  "render_controllers": [
+   "controller.render.zombie"
+  ],
+  "scripts": {
+   "pre_animation": [
+    "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+    "variable.tcos1 = -variable.tcos0;",
+    "variable.attack_body_rot_y = Math.sin(Math.sqrt(variable.attack_time) * 360.0) * 11.46;",
+    "variable.cos_attack_body_rot_y = Math.cos(variable.attack_body_rot_y);",
+    "variable.sin_attack_body_rot_y = Math.sin(variable.attack_body_rot_y);",
+    "variable.internal_swim_pos = Math.mod(query.modified_distance_moved, 26.0);",
+    "variable.attack = Math.sin((1.0 - (1.0 - variable.attack_time) * (1.0 - variable.attack_time)) * 180.0) * 57.3;",
+    "variable.attack2 = Math.sin(variable.attack_time * 180.0) * 57.3;",
+    "variable.z_bob = Math.cos(query.life_time * 103.13244) * 2.865 + 2.865;",
+    "variable.x_bob = Math.sin(query.life_time * 76.776372) * 2.865;"
+   ]
+  },
+  "sound_effects": {},
+  "source": "entity/anomaly.json",
+  "textures": {
+   "default": "crb:textures/entity/black_box.png"
   }
  },
  "ds:astaroth": {
@@ -1402,6 +1577,27 @@
    "default": "crb:textures/entity/shikigami/black_wolf.png"
   }
  },
+ "ds:blackout_box": {
+  "animations": {},
+  "geometry": {
+   "default": "crb:geo/inversionbox_big.geo.json"
+  },
+  "materials": {
+   "default": "blackout_box"
+  },
+  "particle_effects": {},
+  "render_controllers": [
+   "controller.render.default"
+  ],
+  "scripts": {
+   "should_update_bones_and_effects_offscreen": true
+  },
+  "sound_effects": {},
+  "source": "entity/materials/blackout_frame.json",
+  "textures": {
+   "default": "crb:textures/entity/black.png"
+  }
+ },
  "ds:blitz_crystal_drop": {
   "animations": {
    "idle": {
@@ -1433,6 +1629,42 @@
   "source": "entity/itemdrops/blitz_crystal.json",
   "textures": {
    "default": "crb:textures/models/blitz_crystal.png"
+  }
+ },
+ "ds:blue_tint": {
+  "animations": {
+   "hi": {
+    "animation": "animation.impact_frame.wh",
+    "file": "crb:animations/impact_frame.animation.json"
+   }
+  },
+  "geometry": {
+   "default": "crb:geo/impact_frame.geo.json",
+   "pachinko": "crb:geo/impact_frame.geo.json"
+  },
+  "materials": {
+   "default": "impact_frame1",
+   "default1": "impact_frame2"
+  },
+  "particle_effects": {
+   "particle": "ds:de_white",
+   "particle1": "ds:pachinko_ambient"
+  },
+  "render_controllers": [
+   "controller.render.default",
+   "controller.render.pachinko"
+  ],
+  "scripts": {
+   "animate": [
+    "hi"
+   ],
+   "should_update_bones_and_effects_offscreen": true
+  },
+  "sound_effects": {},
+  "source": "entity/materials/blue_tint.json",
+  "textures": {
+   "default": "crb:textures/entity/blue_tint.png",
+   "pachinko": "crb:textures/entity/white.png"
   }
  },
  "ds:bluelemon": {
@@ -1874,6 +2106,77 @@
    "transfigured_colour1": "crb:textures/entity/body_repel.png",
    "transfigured_colour2": "crb:textures/entity/body_repel2.png",
    "transfigured_colour3": "crb:textures/entity/body_repel3.png"
+  }
+ },
+ "ds:brighten_area": {
+  "animations": {},
+  "geometry": {
+   "default": "crb:geo/inversionbox_big.geo.json"
+  },
+  "materials": {
+   "default": "brighten_fade"
+  },
+  "particle_effects": {},
+  "render_controllers": [
+   "controller.render.ds_fade_area"
+  ],
+  "scripts": {
+   "should_update_bones_and_effects_offscreen": true
+  },
+  "sound_effects": {},
+  "source": "entity/materials/brighten_area.json",
+  "textures": {
+   "f00": "crb:textures/entity/fade_area/brighten_00.png",
+   "f01": "crb:textures/entity/fade_area/brighten_01.png",
+   "f02": "crb:textures/entity/fade_area/brighten_02.png",
+   "f03": "crb:textures/entity/fade_area/brighten_03.png",
+   "f04": "crb:textures/entity/fade_area/brighten_04.png",
+   "f05": "crb:textures/entity/fade_area/brighten_05.png",
+   "f06": "crb:textures/entity/fade_area/brighten_06.png",
+   "f07": "crb:textures/entity/fade_area/brighten_07.png",
+   "f08": "crb:textures/entity/fade_area/brighten_08.png",
+   "f09": "crb:textures/entity/fade_area/brighten_09.png",
+   "f10": "crb:textures/entity/fade_area/brighten_10.png",
+   "f11": "crb:textures/entity/fade_area/brighten_11.png",
+   "f12": "crb:textures/entity/fade_area/brighten_12.png",
+   "f13": "crb:textures/entity/fade_area/brighten_13.png",
+   "f14": "crb:textures/entity/fade_area/brighten_14.png",
+   "f15": "crb:textures/entity/fade_area/brighten_15.png",
+   "f16": "crb:textures/entity/fade_area/brighten_16.png",
+   "f17": "crb:textures/entity/fade_area/brighten_17.png",
+   "f18": "crb:textures/entity/fade_area/brighten_18.png",
+   "f19": "crb:textures/entity/fade_area/brighten_19.png",
+   "f20": "crb:textures/entity/fade_area/brighten_20.png",
+   "f21": "crb:textures/entity/fade_area/brighten_21.png",
+   "f22": "crb:textures/entity/fade_area/brighten_22.png",
+   "f23": "crb:textures/entity/fade_area/brighten_23.png",
+   "f24": "crb:textures/entity/fade_area/brighten_24.png",
+   "f25": "crb:textures/entity/fade_area/brighten_25.png",
+   "f26": "crb:textures/entity/fade_area/brighten_26.png",
+   "f27": "crb:textures/entity/fade_area/brighten_27.png",
+   "f28": "crb:textures/entity/fade_area/brighten_28.png",
+   "f29": "crb:textures/entity/fade_area/brighten_29.png",
+   "f30": "crb:textures/entity/fade_area/brighten_30.png",
+   "f31": "crb:textures/entity/fade_area/brighten_31.png",
+   "f32": "crb:textures/entity/fade_area/brighten_32.png",
+   "f33": "crb:textures/entity/fade_area/brighten_33.png",
+   "f34": "crb:textures/entity/fade_area/brighten_34.png",
+   "f35": "crb:textures/entity/fade_area/brighten_35.png",
+   "f36": "crb:textures/entity/fade_area/brighten_36.png",
+   "f37": "crb:textures/entity/fade_area/brighten_37.png",
+   "f38": "crb:textures/entity/fade_area/brighten_38.png",
+   "f39": "crb:textures/entity/fade_area/brighten_39.png",
+   "f40": "crb:textures/entity/fade_area/brighten_40.png",
+   "f41": "crb:textures/entity/fade_area/brighten_41.png",
+   "f42": "crb:textures/entity/fade_area/brighten_42.png",
+   "f43": "crb:textures/entity/fade_area/brighten_43.png",
+   "f44": "crb:textures/entity/fade_area/brighten_44.png",
+   "f45": "crb:textures/entity/fade_area/brighten_45.png",
+   "f46": "crb:textures/entity/fade_area/brighten_46.png",
+   "f47": "crb:textures/entity/fade_area/brighten_47.png",
+   "f48": "crb:textures/entity/fade_area/brighten_48.png",
+   "f49": "crb:textures/entity/fade_area/brighten_49.png",
+   "f50": "crb:textures/entity/fade_area/brighten_50.png"
   }
  },
  "ds:brute": {
@@ -3534,6 +3837,443 @@
   "sound_effects": {},
   "source": "entity/cursed_veil.json",
   "textures": {}
+ },
+ "ds:cutscene_models": {
+  "animations": {},
+  "geometry": {
+   "air": "crb:geo/cutscene_air.geo.json",
+   "impact": "crb:geo/cutscene_impact.geo.json",
+   "impact2": "crb:geo/cutscene_impact2.geo.json"
+  },
+  "materials": {
+   "air": "entity_alphablend",
+   "impact": "entity_emissive_alpha",
+   "outline": "outline",
+   "outline_base_additive": "outline_base_additive"
+  },
+  "particle_effects": {
+   "ground_melt": "ds:ground_melt",
+   "ground_melt2": "ds:ground_melt2"
+  },
+  "render_controllers": [
+   "controller.render.cutscene_air",
+   "controller.render.cutscene_impact",
+   "controller.render.cutscene_impact2",
+   "controller.render.cutscene_impact2_outline"
+  ],
+  "scripts": {
+   "should_update_bones_and_effects_offscreen": true
+  },
+  "sound_effects": {},
+  "source": "entity/particles/cutscene_models_entity.client.json",
+  "textures": {
+   "air": "crb:textures/entity/cutscene_air.png",
+   "impact": "crb:textures/entity/cutscene_impact.png",
+   "impact2": "crb:textures/entity/cutscene_impact.png"
+  }
+ },
+ "ds:dabura": {
+  "animations": {
+   "admire": {
+    "vanilla": "animation.piglin.admire"
+   },
+   "bob": {
+    "vanilla": "animation.humanoid.bob"
+   },
+   "celebrate_hunt": {
+    "vanilla": "animation.piglin.celebrate_hunt"
+   },
+   "celebrate_hunt_special": {
+    "vanilla": "animation.piglin.celebrate_hunt_special"
+   },
+   "crossbow_charge": {
+    "vanilla": "animation.piglin.crossbow.charge"
+   },
+   "crossbow_hold": {
+    "vanilla": "animation.piglin.crossbow.hold"
+   },
+   "humanoid_big_head": {
+    "vanilla": "animation.humanoid.big_head"
+   },
+   "idle": {
+    "animation": "animation.dabura.idle",
+    "file": "crb:animations/dabura.animation.json"
+   },
+   "look_at_target_controller": {
+    "controller": "controller.animation.humanoid.look_at_target"
+   },
+   "look_at_target_default": {
+    "vanilla": "animation.humanoid.look_at_target.default"
+   },
+   "look_at_target_gliding": {
+    "vanilla": "animation.humanoid.look_at_target.gliding"
+   },
+   "look_at_target_swimming": {
+    "vanilla": "animation.humanoid.look_at_target.swimming"
+   },
+   "move": {
+    "vanilla": "animation.piglin.move"
+   },
+   "piglin_attack_controller": {
+    "controller": "controller.animation.piglin.attack"
+   },
+   "riding.arms": {
+    "vanilla": "animation.humanoid.riding.arms"
+   },
+   "riding.legs": {
+    "vanilla": "animation.humanoid.riding.legs"
+   },
+   "riding_controller": {
+    "controller": "controller.animation.humanoid.riding"
+   }
+  },
+  "geometry": {
+   "dabura_face": "crb:geo/dabura_face.geo.json",
+   "default": "crb:geo/dabura.geo.json",
+   "light_pole_item": "crb:geo/light_pole_item.geo.json"
+  },
+  "materials": {
+   "additive": "entity_beam_additive",
+   "blend": "entity_alphablend",
+   "default": "zombie",
+   "entity_emissive_alpha": "entity_emissive_alpha"
+  },
+  "particle_effects": {
+   "ankle_cutter": "ds:ankle_cutter",
+   "back_dash1": "ds:back_dash1",
+   "back_dash2": "ds:back_dash2",
+   "bazooka": "ds:bazooka",
+   "blood_slashed1": "ds:blood_slashed1",
+   "blood_slashed2": "ds:blood_slashed2",
+   "blood_slashed3": "ds:blood_slashed3",
+   "blood_slashed4": "ds:blood_slashed4",
+   "blood_slashed5": "ds:blood_slashed5",
+   "blood_slashed6": "ds:blood_slashed6",
+   "blow0": "ds:blow0",
+   "blow1": "ds:blow1",
+   "blow2": "ds:punch_mob",
+   "blow3": "ds:blow3",
+   "blow4": "ds:blow4",
+   "blow5": "ds:blow5",
+   "blow6": "ds:blow6",
+   "blow7": "ds:blow7",
+   "clash1": "ds:clash1",
+   "clash2": "ds:clash2",
+   "clash3": "ds:clash3",
+   "clash4": "ds:clash4",
+   "crashout1": "ds:crashout1",
+   "crashout2": "ds:crashout2",
+   "crashout3": "ds:crashout3",
+   "crashout4": "ds:crashout4",
+   "crashout5": "ds:crashout5",
+   "cursed_energy_hand1": "ds:cursed_energy_hand1",
+   "darkness_charge1": "ds:darkness_charge1",
+   "darkness_charge2": "ds:darkness_charge2",
+   "darkness_charge3": "ds:darkness_charge3",
+   "darkness_charge4": "ds:darkness_charge4",
+   "darkness_charge5": "ds:darkness_charge5",
+   "darkness_charge6": "ds:darkness_charge6",
+   "darkness_charge7": "ds:darkness_charge7",
+   "darkness_charge8": "ds:darkness_charge8",
+   "devastation_ray_start1": "ds:devastation_ray_start1",
+   "devastation_ray_start2": "ds:devastation_ray_start2",
+   "devastation_ray_start3": "ds:devastation_ray_start3",
+   "devastation_ray_start4": "ds:devastation_ray_start4",
+   "devastation_ray_start5": "ds:devastation_ray_start5",
+   "devastation_ray_start6": "ds:devastation_ray_start6",
+   "devastation_ray_start7": "ds:devastation_ray_start7",
+   "devastation_ray_start8": "ds:devastation_ray_start8",
+   "divergent1": "ds:divergent1",
+   "divergent2": "ds:divergent2",
+   "divergent_ac1": "ds:divergent_ac1",
+   "divergent_ac2": "ds:divergent_ac2",
+   "divergent_ac3": "ds:divergent_ac3",
+   "divergent_ac4": "ds:divergent_ac4",
+   "divergent_ac5": "ds:divergent_ac5",
+   "divergent_ac6": "ds:divergent_ac6",
+   "divergent_slow1": "ds:divergent_slow1",
+   "divergent_slow2": "ds:divergent_slow2",
+   "downspeed1": "ds:downspeed1",
+   "fist_charge1": "ds:fist_charge1",
+   "fist_charge2": "ds:fist_charge2",
+   "flashstrike1": "ds:flashstrike1",
+   "flashstrike2": "ds:flashstrike2",
+   "flashstrike3": "ds:flashstrike3",
+   "flashstrike4": "ds:flashstrike4",
+   "flashstrike5": "ds:flashstrike5",
+   "glare1": "ds:glare1",
+   "inverted_slash1": "ds:inverted_slash1",
+   "inverted_slash2": "ds:inverted_slash2",
+   "inverted_slash3": "ds:inverted_slash3",
+   "inverted_slash4": "ds:inverted_slash4",
+   "inverted_slash5": "ds:inverted_slash5",
+   "inverted_slash6": "ds:inverted_slash6",
+   "inverted_slash7": "ds:inverted_slash7",
+   "inverted_slash8": "ds:inverted_slash8",
+   "left_dash1": "ds:left_dash1",
+   "left_dash2": "ds:left_dash2",
+   "light_beam1": "ds:light_beam1",
+   "light_beam2": "ds:light_beam2",
+   "light_beam3": "ds:light_beam3",
+   "light_beam4": "ds:light_beam4",
+   "light_beam5": "ds:light_beam5",
+   "light_charge_mid1": "ds:light_charge_mid1",
+   "light_charge_mid2": "ds:light_charge_mid2",
+   "light_charge_small1": "ds:light_charge_small1",
+   "light_charge_small2": "ds:light_charge_small2",
+   "light_charge_small_flash1": "ds:light_charge_small_flash1",
+   "light_charge_small_flash2": "ds:light_charge_small_flash2",
+   "light_charge_small_flash3": "ds:light_charge_small_flash3",
+   "light_charge_small_flash4": "ds:light_charge_small_flash4",
+   "light_charge_small_flash5": "ds:light_charge_small_flash5",
+   "light_charge_small_shoot1": "ds:light_charge_small_shoot1",
+   "light_charge_small_shoot2": "ds:light_charge_small_shoot2",
+   "light_charge_small_shoot3": "ds:light_charge_small_shoot3",
+   "light_charge_small_shoot4": "ds:light_charge_small_shoot4",
+   "light_charge_small_shoot5": "ds:light_charge_small_shoot5",
+   "light_charge_small_shoot6": "ds:light_charge_small_shoot6",
+   "light_charge_small_shoot7": "ds:light_charge_small_shoot7",
+   "light_charge_small_shoot8": "ds:light_charge_small_shoot8",
+   "light_glare1": "ds:light_glare1",
+   "light_glare2": "ds:light_glare2",
+   "light_kick1": "ds:light_kick1",
+   "light_kick2": "ds:light_kick2",
+   "light_kick3": "ds:light_kick3",
+   "light_kick4": "ds:light_kick4",
+   "light_pole_spin1": "ds:light_pole_spin1",
+   "lightspeed_aura1": "ds:lightspeed_aura1",
+   "lightspeed_aura2": "ds:lightspeed_aura2",
+   "lightspeed_aura3": "ds:lightspeed_aura3",
+   "lightspeed_aura4": "ds:lightspeed_aura4",
+   "lightspeed_aura5": "ds:lightspeed_aura5",
+   "mob_punches1": "ds:mob_punches1",
+   "mob_punches2": "ds:mob_punches2",
+   "playful_swing1": "ds:playful_swing1",
+   "playful_swing2": "ds:playful_swing2",
+   "playful_swing3": "ds:playful_swing3",
+   "playful_swing4": "ds:playful_swing4",
+   "punch_shockwave": "ds:punch_shockwave",
+   "punch_warning": "ds:punch_warning",
+   "radiant_nyoibo_swing1": "ds:radiant_nyoibo_swing1",
+   "radiant_nyoibo_swing1b": "ds:radiant_nyoibo_swing1b",
+   "radiant_nyoibo_swing2": "ds:radiant_nyoibo_swing2",
+   "radiant_nyoibo_swing2b": "ds:radiant_nyoibo_swing2b",
+   "radiant_nyoibo_swirl1": "ds:radiant_nyoibo_swirl1",
+   "radiant_nyoibo_swirl2": "ds:radiant_nyoibo_swirl2",
+   "radiant_nyoibo_swirl_big1": "ds:radiant_nyoibo_swirl_big1",
+   "radiant_nyoibo_swirl_big2": "ds:radiant_nyoibo_swirl_big2",
+   "rct1": "ds:rct1",
+   "rct1_leg": "ds:rct1_leg",
+   "rct2": "ds:rct2",
+   "rct3": "ds:rct3",
+   "rct4": "ds:rct4",
+   "rct5": "ds:rct5",
+   "red_out1": "ds:red_out1",
+   "red_out2": "ds:red_out2",
+   "right_dash1": "ds:right_dash1",
+   "right_dash2": "ds:right_dash2",
+   "running1": "ds:running1",
+   "shoulderbash1": "ds:shoulderbash1",
+   "shoulderbash2": "ds:shoulderbash2",
+   "shoulderbash3": "ds:shoulderbash3",
+   "shoulderbash4": "ds:shoulderbash4",
+   "shoulderbash5": "ds:shoulderbash5",
+   "smoke_impact1": "ds:smoke_impact1",
+   "soul_slash1": "ds:soul_slash1",
+   "soul_slash1b": "ds:soul_slash1b",
+   "soul_slash2": "ds:soul_slash2",
+   "soul_slash2b": "ds:soul_slash2b",
+   "soul_slash3": "ds:soul_slash3",
+   "soul_slash3b": "ds:soul_slash3b",
+   "soul_slash4": "ds:soul_slash4",
+   "soul_slash4b": "ds:soul_slash4b",
+   "soul_slash5": "ds:soul_slash5",
+   "soul_slash5b": "ds:soul_slash5b",
+   "soul_slash5c": "ds:soul_slash5c",
+   "soul_slash5d": "ds:soul_slash5d",
+   "soul_slice1": "ds:soul_slice1",
+   "soul_slice2": "ds:soul_slice2",
+   "soul_slice3": "ds:soul_slice3",
+   "soul_slice4": "ds:soul_slice4",
+   "soul_up_slice1": "ds:soul_up_slice1",
+   "soul_up_slice2": "ds:soul_up_slice2",
+   "soul_up_slice3": "ds:soul_up_slice3",
+   "soul_up_slice4": "ds:soul_up_slice4",
+   "temp": "ds:temp",
+   "throw1": "ds:throw1",
+   "throw2": "ds:throw2",
+   "throw3": "ds:throw3",
+   "throw4": "ds:throw4",
+   "timestop_air1": "ds:timestop_air1",
+   "timestop_air10": "ds:timestop_air10",
+   "timestop_air2": "ds:timestop_air2",
+   "timestop_air3": "ds:timestop_air3",
+   "timestop_air4": "ds:timestop_air4",
+   "timestop_air5": "ds:timestop_air5",
+   "timestop_air6": "ds:timestop_air6",
+   "timestop_air7": "ds:timestop_air7",
+   "timestop_air8": "ds:timestop_air8",
+   "timestop_air9": "ds:timestop_air9",
+   "weapon_toss": "ds:weapon_toss",
+   "wrongway1": "ds:wrongway1",
+   "wrongway2": "ds:wrongway2",
+   "wrongway3": "ds:wrongway3"
+  },
+  "render_controllers": [
+   "controller.render.default",
+   "controller.render.dabura_face",
+   "controller.render.hazy_moon"
+  ],
+  "scripts": {
+   "animate": [
+    {
+     "admire": "query.is_admiring"
+    },
+    {
+     "humanoid_big_head": "query.is_baby"
+    },
+    {
+     "celebrate_hunt": "query.is_celebrating"
+    },
+    {
+     "celebrate_hunt_special": "query.is_celebrating_special"
+    },
+    "move",
+    "bob",
+    "idle",
+    "look_at_target_controller",
+    "piglin_attack_controller",
+    "riding_controller"
+   ],
+   "pre_animation": [
+    "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+    "variable.attack = Math.sin((1.0 - (1.0 - variable.attack_time) * (1.0 - variable.attack_time)) * 180.0) * 57.3;",
+    "variable.attack2 = Math.sin(variable.attack_time * 180.0) * 57.3;",
+    "variable.z_bob = Math.cos(query.life_time * 103.13244) * 2.865 + 2.865;",
+    "variable.x_bob = Math.sin(query.life_time * 76.776372) * 2.865;"
+   ]
+  },
+  "sound_effects": {
+   "blocked": "random.blocked",
+   "bullet": "mob.strike",
+   "explode_sound": "random.explode",
+   "fizz_sound": "random.fizz",
+   "flap": "mob.enderdragon.flap",
+   "magic1": "mob.magic1",
+   "movement": "mob.enderdragon.flap",
+   "punch1": "mob.punch1",
+   "sheath": "armor.equip_chain",
+   "shock1": "mob.shock1",
+   "slash1": "mob.slash1",
+   "sniper": "mob.bullet",
+   "splat": "mob.slime.jump",
+   "step_sound": "random.sprint",
+   "stomp": "mob.stomp",
+   "swordslash": "mob.swordslash",
+   "whoop": "random.whoop",
+   "whoosh": "random.whoosh",
+   "whoosh_sound": "mob.witch.throw",
+   "wind": "mob.wind"
+  },
+  "source": "entity/entities/dabura.json",
+  "textures": {
+   "dabura_face1": "crb:textures/entity/dabura_face1.png",
+   "dabura_face2": "crb:textures/entity/dabura_face2.png",
+   "default": "crb:textures/entity/dabura.png",
+   "light_pole_item": "crb:textures/entity/light_pole_item.png"
+  }
+ },
+ "ds:darken": {
+  "animations": {},
+  "geometry": {
+   "default": "crb:geo/inversionbox_big.geo.json"
+  },
+  "materials": {
+   "default": "darken"
+  },
+  "particle_effects": {},
+  "render_controllers": [
+   "controller.render.default"
+  ],
+  "scripts": {
+   "should_update_bones_and_effects_offscreen": true
+  },
+  "sound_effects": {},
+  "source": "entity/materials/darken.json",
+  "textures": {
+   "default": "crb:textures/entity/transparent_black.png"
+  }
+ },
+ "ds:darken_area": {
+  "animations": {},
+  "geometry": {
+   "default": "crb:geo/inversionbox_big.geo.json"
+  },
+  "materials": {
+   "default": "darken_fade"
+  },
+  "particle_effects": {},
+  "render_controllers": [
+   "controller.render.ds_fade_area"
+  ],
+  "scripts": {
+   "should_update_bones_and_effects_offscreen": true
+  },
+  "sound_effects": {},
+  "source": "entity/materials/darken_area.json",
+  "textures": {
+   "f00": "crb:textures/entity/fade_area/darken_00.png",
+   "f01": "crb:textures/entity/fade_area/darken_01.png",
+   "f02": "crb:textures/entity/fade_area/darken_02.png",
+   "f03": "crb:textures/entity/fade_area/darken_03.png",
+   "f04": "crb:textures/entity/fade_area/darken_04.png",
+   "f05": "crb:textures/entity/fade_area/darken_05.png",
+   "f06": "crb:textures/entity/fade_area/darken_06.png",
+   "f07": "crb:textures/entity/fade_area/darken_07.png",
+   "f08": "crb:textures/entity/fade_area/darken_08.png",
+   "f09": "crb:textures/entity/fade_area/darken_09.png",
+   "f10": "crb:textures/entity/fade_area/darken_10.png",
+   "f11": "crb:textures/entity/fade_area/darken_11.png",
+   "f12": "crb:textures/entity/fade_area/darken_12.png",
+   "f13": "crb:textures/entity/fade_area/darken_13.png",
+   "f14": "crb:textures/entity/fade_area/darken_14.png",
+   "f15": "crb:textures/entity/fade_area/darken_15.png",
+   "f16": "crb:textures/entity/fade_area/darken_16.png",
+   "f17": "crb:textures/entity/fade_area/darken_17.png",
+   "f18": "crb:textures/entity/fade_area/darken_18.png",
+   "f19": "crb:textures/entity/fade_area/darken_19.png",
+   "f20": "crb:textures/entity/fade_area/darken_20.png",
+   "f21": "crb:textures/entity/fade_area/darken_21.png",
+   "f22": "crb:textures/entity/fade_area/darken_22.png",
+   "f23": "crb:textures/entity/fade_area/darken_23.png",
+   "f24": "crb:textures/entity/fade_area/darken_24.png",
+   "f25": "crb:textures/entity/fade_area/darken_25.png",
+   "f26": "crb:textures/entity/fade_area/darken_26.png",
+   "f27": "crb:textures/entity/fade_area/darken_27.png",
+   "f28": "crb:textures/entity/fade_area/darken_28.png",
+   "f29": "crb:textures/entity/fade_area/darken_29.png",
+   "f30": "crb:textures/entity/fade_area/darken_30.png",
+   "f31": "crb:textures/entity/fade_area/darken_31.png",
+   "f32": "crb:textures/entity/fade_area/darken_32.png",
+   "f33": "crb:textures/entity/fade_area/darken_33.png",
+   "f34": "crb:textures/entity/fade_area/darken_34.png",
+   "f35": "crb:textures/entity/fade_area/darken_35.png",
+   "f36": "crb:textures/entity/fade_area/darken_36.png",
+   "f37": "crb:textures/entity/fade_area/darken_37.png",
+   "f38": "crb:textures/entity/fade_area/darken_38.png",
+   "f39": "crb:textures/entity/fade_area/darken_39.png",
+   "f40": "crb:textures/entity/fade_area/darken_40.png",
+   "f41": "crb:textures/entity/fade_area/darken_41.png",
+   "f42": "crb:textures/entity/fade_area/darken_42.png",
+   "f43": "crb:textures/entity/fade_area/darken_43.png",
+   "f44": "crb:textures/entity/fade_area/darken_44.png",
+   "f45": "crb:textures/entity/fade_area/darken_45.png",
+   "f46": "crb:textures/entity/fade_area/darken_46.png",
+   "f47": "crb:textures/entity/fade_area/darken_47.png",
+   "f48": "crb:textures/entity/fade_area/darken_48.png",
+   "f49": "crb:textures/entity/fade_area/darken_49.png",
+   "f50": "crb:textures/entity/fade_area/darken_50.png"
+  }
  },
  "ds:deadly_sentencing": {
   "animations": {
@@ -6522,6 +7262,32 @@
   "source": "entity/!front_vfx.json",
   "textures": {}
  },
+ "ds:galaxy_tube": {
+  "animations": {},
+  "geometry": {
+   "default": "crb:geo/galaxy_tube.geo.json"
+  },
+  "materials": {
+   "default": "entity_emissive_alpha"
+  },
+  "particle_effects": {
+   "kashimo_domain_background1": "ds:kashimo_domain_background1"
+  },
+  "render_controllers": [
+   "controller.render.default"
+  ],
+  "scripts": {
+   "animate": [
+    "idle"
+   ],
+   "should_update_bones_and_effects_offscreen": true
+  },
+  "sound_effects": {},
+  "source": "entity/light/galaxy_tube.json",
+  "textures": {
+   "default": "crb:textures/entity/galaxy.png"
+  }
+ },
  "ds:gavel_throw": {
   "animations": {
    "idle": {
@@ -8634,6 +9400,7 @@
    "explode_sound": "random.explode",
    "fizz_sound": "random.fizz",
    "flap": "mob.enderdragon.flap",
+   "gavel": "mob.gavel",
    "magic1": "mob.magic1",
    "movement": "mob.enderdragon.flap",
    "punch1": "mob.punch1",
@@ -8770,7 +9537,13 @@
    "gamble_start3": "ds:gamble_start3",
    "gamble_start4": "ds:gamble_start4",
    "idle_clash1": "ds:idle_clash1",
-   "idle_clash2": "ds:idle_clash2"
+   "idle_clash2": "ds:idle_clash2",
+   "idle_clash3": "ds:idle_clash3",
+   "idle_gamble_new1": "ds:idle_gamble_new1",
+   "idle_gamble_new2": "ds:idle_gamble_new2",
+   "idle_gamble_new3": "ds:idle_gamble_new3",
+   "idle_gamble_new4": "ds:idle_gamble_new4",
+   "idle_gamble_new6": "ds:idle_gamble_new6"
   },
   "render_controllers": [
    "controller.render.default"
@@ -9439,6 +10212,87 @@
   "source": "entity/entities/inumaki.json",
   "textures": {
    "default": "crb:textures/entity/inumaki.png"
+  }
+ },
+ "ds:inverse_crossing": {
+  "animations": {
+   "idle": {
+    "animation": "animation.inverse_crossing",
+    "file": "crb:animations/inverse_crossing.animation.json"
+   }
+  },
+  "geometry": {
+   "default": "crb:geo/inverse_crossing.geo.json"
+  },
+  "materials": {
+   "default": "entity_emissive_alpha"
+  },
+  "particle_effects": {
+   "inverse_crossing1": "ds:inverse_crossing1",
+   "inverse_crossing2": "ds:inverse_crossing2",
+   "inverse_crossing3": "ds:inverse_crossing3",
+   "inverse_crossing4": "ds:inverse_crossing4",
+   "inverse_crossing5": "ds:inverse_crossing5",
+   "inverse_crossing6": "ds:inverse_crossing6",
+   "inverse_crossing7": "ds:inverse_crossing7",
+   "inverse_crossing8": "ds:inverse_crossing8",
+   "inverse_eye": "ds:inverse_eye"
+  },
+  "render_controllers": [
+   "controller.render.default"
+  ],
+  "scripts": {
+   "animate": [
+    "idle"
+   ],
+   "should_update_bones_and_effects_offscreen": true
+  },
+  "sound_effects": {},
+  "source": "entity/light/inverse_crossing.json",
+  "textures": {
+   "default": "crb:textures/entity/inverse_crossing.png"
+  }
+ },
+ "ds:inverse_crossing_clashing": {
+  "animations": {
+   "idle": {
+    "animation": "animation.inverse_crossing_clash",
+    "file": "crb:animations/inverse_crossing.animation.json"
+   }
+  },
+  "geometry": {
+   "default": "crb:geo/inverse_crossing.geo.json"
+  },
+  "materials": {
+   "default": "entity_emissive_alpha"
+  },
+  "particle_effects": {
+   "inverse_crossing1": "ds:inverse_crossing1",
+   "inverse_crossing2": "ds:inverse_crossing2",
+   "inverse_crossing3": "ds:inverse_crossing3",
+   "inverse_crossing4": "ds:inverse_crossing4",
+   "inverse_crossing5": "ds:inverse_crossing5",
+   "inverse_crossing6": "ds:inverse_crossing6",
+   "inverse_crossing7": "ds:inverse_crossing7",
+   "inverse_crossing8": "ds:inverse_crossing8",
+   "inverse_crossing_clash1": "ds:inverse_crossing_clash1",
+   "inverse_crossing_clash2": "ds:inverse_crossing_clash2",
+   "inverse_crossing_clash3": "ds:inverse_crossing_clash3",
+   "inverse_crossing_clash4": "ds:inverse_crossing_clash4"
+  },
+  "render_controllers": [
+   "controller.render.default"
+  ],
+  "scripts": {
+   "animate": [
+    "idle"
+   ],
+   "should_update_bones_and_effects_offscreen": true
+  },
+  "sound_effects": {},
+  "source": "entity/domain_entities/inverse_crossing_clashing.json",
+  "textures": {
+   "default": "crb:textures/entity/inverse_crossing.png"
   }
  },
  "ds:inverted_spear_drop": {
@@ -11625,7 +12479,12 @@
    "hollow_basket": "crb:geo/hollow_basket.geo.json"
   },
   "materials": {
-   "default": "zombie"
+   "additive": "entity_beam_additive",
+   "animated": "player_animated",
+   "blend": "entity_alphablend",
+   "cape": "entity_alphatest",
+   "default": "entity_alphatest",
+   "entity_emissive_alpha": "entity_emissive_alpha"
   },
   "particle_effects": {
    "amber_beast1": "ds:amber_beast1",
@@ -11795,7 +12654,7 @@
   },
   "render_controllers": [
    "controller.render.default",
-   "controller.render.hollow_basket2"
+   "controller.render.hollow_basket"
   ],
   "scripts": {
    "animate": [
@@ -13152,6 +14011,177 @@
   "source": "entity/entities/curses/leech_curse.json",
   "textures": {
    "default": "crb:textures/entity/curses/leech_curse.png"
+  }
+ },
+ "ds:light_beams": {
+  "animations": {
+   "temp": {
+    "controller": "controller.animation.temp"
+   }
+  },
+  "geometry": {
+   "default": "crb:geo/lightbeams.geo.json"
+  },
+  "materials": {
+   "default": "entity_beam_additive"
+  },
+  "particle_effects": {
+   "desolation_slash1": "ds:desolation_slash1",
+   "desolation_slash2": "ds:desolation_slash2",
+   "desolation_start1": "ds:desolation_start1"
+  },
+  "render_controllers": [
+   "controller.render.default"
+  ],
+  "scripts": {
+   "animate": [
+    "temp"
+   ],
+   "should_update_bones_and_effects_offscreen": true
+  },
+  "sound_effects": {
+   "blocked": "random.blocked",
+   "bullet": "mob.strike",
+   "explode_sound": "random.explode",
+   "fizz_sound": "random.fizz",
+   "flap": "mob.enderdragon.flap",
+   "magic1": "mob.magic1",
+   "movement": "mob.enderdragon.flap",
+   "punch1": "mob.punch1",
+   "sheath": "armor.equip_chain",
+   "shock1": "mob.shock1",
+   "slash1": "mob.slash1",
+   "sniper": "mob.bullet",
+   "splat": "mob.slime.jump",
+   "step_sound": "random.sprint",
+   "stomp": "mob.stomp",
+   "swordslash": "mob.swordslash",
+   "whoop": "random.whoop",
+   "whoosh": "random.whoosh",
+   "whoosh_sound": "mob.witch.throw",
+   "wind": "mob.wind"
+  },
+  "source": "entity/light/light_beams.json",
+  "textures": {
+   "default": "crb:textures/models/lightbeams.png"
+  }
+ },
+ "ds:light_blast_vfx": {
+  "animations": {},
+  "geometry": {
+   "locator_players": "crb:geo/locator_players.geo.json"
+  },
+  "materials": {
+   "additive": "entity_beam_additive",
+   "blend": "entity_beam_additive",
+   "default": "entity_beam_additive",
+   "entity_emissive_alpha": "entity_beam_additive",
+   "outline": "outline",
+   "outline_base_additive": "outline_base_additive"
+  },
+  "particle_effects": {
+   "air_forward_big": "ds:air_forward_big",
+   "beam_air_big": "ds:beam_air_big",
+   "beam_air_big2": "ds:beam_air_big2",
+   "devastation_ray_start1": "ds:devastation_ray_start1",
+   "devastation_ray_start2": "ds:devastation_ray_start2",
+   "devastation_ray_start3": "ds:devastation_ray_start3",
+   "devastation_ray_start4": "ds:devastation_ray_start4",
+   "devastation_ray_start5": "ds:devastation_ray_start5",
+   "devastation_ray_start6": "ds:devastation_ray_start6",
+   "devastation_ray_start7": "ds:devastation_ray_start7",
+   "granite_blast_beam_air1": "ds:granite_blast_beam_air1",
+   "granite_blast_beam_air2": "ds:granite_blast_beam_air2",
+   "granite_blast_beam_air3": "ds:granite_blast_beam_air3",
+   "granite_blast_beam_air4": "ds:granite_blast_beam_air4",
+   "granite_blast_beam_air5": "ds:granite_blast_beam_air5",
+   "light_beam1b": "ds:light_beam1b",
+   "light_beam2b": "ds:light_beam2b",
+   "light_beam3": "ds:light_beam3",
+   "light_beam3b": "ds:light_beam3b",
+   "light_beam4": "ds:light_beam4",
+   "light_beam4b": "ds:light_beam4b",
+   "light_beam5b": "ds:light_beam5b",
+   "light_beam6b": "ds:light_beam6b",
+   "light_beam_air1": "ds:light_beam_air1",
+   "light_beam_air2": "ds:light_beam_air2",
+   "light_beam_air3": "ds:light_beam_air3",
+   "light_beam_air4": "ds:light_beam_air4",
+   "light_beam_air5": "ds:light_beam_air5",
+   "light_beam_end": "ds:light_beam_end",
+   "light_beam_lose": "ds:light_beam_lose",
+   "light_charge_mid1": "ds:light_charge_mid1",
+   "light_charge_mid2": "ds:light_charge_mid2",
+   "light_charge_small1": "ds:light_charge_small1",
+   "light_charge_small2": "ds:light_charge_small2",
+   "light_charge_small_flash1": "ds:light_charge_small_flash1",
+   "light_charge_small_flash2": "ds:light_charge_small_flash2",
+   "light_charge_small_flash3": "ds:light_charge_small_flash3",
+   "light_charge_small_flash4": "ds:light_charge_small_flash4",
+   "light_charge_small_flash5": "ds:light_charge_small_flash5",
+   "light_charge_small_shoot1": "ds:light_charge_small_shoot1",
+   "light_charge_small_shoot2": "ds:light_charge_small_shoot2",
+   "light_charge_small_shoot3": "ds:light_charge_small_shoot3",
+   "light_charge_small_shoot4": "ds:light_charge_small_shoot4",
+   "light_charge_small_shoot5": "ds:light_charge_small_shoot5",
+   "light_charge_small_shoot6": "ds:light_charge_small_shoot6",
+   "pistol1": "ds:pistol1",
+   "pistol2": "ds:pistol2",
+   "pistol3": "ds:pistol3",
+   "pistol4": "ds:pistol4",
+   "pistol5": "ds:pistol5"
+  },
+  "render_controllers": [
+   "controller.render.default",
+   "controller.render.locator_players",
+   "controller.render.granite_cero",
+   "controller.render.granite_cero_outline"
+  ],
+  "scripts": {
+   "animate": [
+    "idle"
+   ],
+   "should_update_bones_and_effects_offscreen": true
+  },
+  "sound_effects": {},
+  "source": "entity/particles/light_blast_vfx.client.json",
+  "textures": {
+   "default": "crb:textures/entity/light.png"
+  }
+ },
+ "ds:light_pole": {
+  "animations": {
+   "idle": {
+    "vanilla": "animation.arrow.move"
+   },
+   "move": {
+    "vanilla": "animation.arrow.move"
+   }
+  },
+  "geometry": {
+   "default": "crb:geo/light_pole.geo.json"
+  },
+  "materials": {
+   "default": "entity_beam_additive"
+  },
+  "particle_effects": {},
+  "render_controllers": [
+   "controller.render.arrow",
+   "controller.render.default"
+  ],
+  "scripts": {
+   "animate": [
+    "move"
+   ],
+   "pre_animation": [
+    "variable.shake = query.shake_time - query.frame_alpha;",
+    "variable.shake_power = variable.shake > 0.0 ? -Math.sin(variable.shake * 200.0) * variable.shake : 0.0;"
+   ]
+  },
+  "sound_effects": {},
+  "source": "entity/light/light_pole.json",
+  "textures": {
+   "default": "crb:textures/models/lightbeams.png"
   }
  },
  "ds:lizard_curse": {
@@ -14515,6 +15545,140 @@
    "default": "crb:textures/entity/mahito.png"
   }
  },
+ "ds:mahoraga_domain_break": {
+  "animations": {
+   "move": {
+    "animation": "animation.mahoraga.move",
+    "file": "crb:animations/rabbits.animation.json"
+   },
+   "movement_controller": {
+    "controller": "controller.animation.mahoraga.movement"
+   },
+   "sprint": {
+    "animation": "animation.mahoraga.sprint",
+    "file": "crb:animations/rabbits.animation.json"
+   },
+   "static": {
+    "animation": "animation.mahoraga.static",
+    "file": "crb:animations/rabbits.animation.json"
+   }
+  },
+  "geometry": {
+   "default": "crb:geo/mahoraga.geo.json"
+  },
+  "materials": {
+   "default": "entity_alphatest"
+  },
+  "particle_effects": {
+   "blood": "ds:blood",
+   "blood_hit": "ds:blood_hit",
+   "blood_hit1": "ds:blood_hit1",
+   "blood_hit2": "ds:blood_hit1",
+   "blood_hit3": "ds:blood_hit3",
+   "blood_hit4": "ds:blood_hit4",
+   "blood_hit5": "ds:blood_hit5",
+   "blood_hit6": "ds:blood_hit6",
+   "blood_regen1": "ds:blood_regen1",
+   "blood_spray": "ds:blood_spray",
+   "blow0": "ds:blow0",
+   "blow1": "ds:blow1",
+   "blow2": "ds:blow2",
+   "blow3": "ds:blow3",
+   "blow4": "ds:blow4",
+   "blow5": "ds:blow5",
+   "blow6": "ds:blow6",
+   "blow7": "ds:blow7",
+   "exorcism_aura": "ds:exorcism_aura",
+   "mahoraga_slash1": "ds:mahoraga_slash1",
+   "mahoraga_slash2": "ds:mahoraga_slash2",
+   "mahoraga_slash3": "ds:mahoraga_slash3",
+   "mahoraga_slash4": "ds:mahoraga_slash4",
+   "mahoraga_slash5": "ds:mahoraga_slash5",
+   "mahoraga_slash6": "ds:mahoraga_slash6",
+   "mahoraga_slash7": "ds:mahoraga_slash7",
+   "punch_warning": "ds:punch_warning",
+   "stomp1": "ds:stomp1",
+   "temp": "ds:temp"
+  },
+  "render_controllers": [
+   "controller.render.default"
+  ],
+  "scripts": {
+   "animate": [
+    "movement_controller"
+   ],
+   "pre_animation": [
+    "variable.attack = Math.sin(variable.attack_time * 30.0);",
+    "variable.random = math.round(math.random(0,1));"
+   ]
+  },
+  "sound_effects": {
+   "blocked": "random.blocked",
+   "bullet": "mob.strike",
+   "explode_sound": "random.explode",
+   "fizz_sound": "random.fizz",
+   "flap": "mob.enderdragon.flap",
+   "magic1": "mob.magic1",
+   "movement": "mob.enderdragon.flap",
+   "punch1": "mob.punch1",
+   "sheath": "armor.equip_chain",
+   "shock1": "mob.shock1",
+   "slash1": "mob.slash1",
+   "sniper": "mob.bullet",
+   "splat": "mob.slime.jump",
+   "step_sound": "random.sprint",
+   "stomp": "mob.stomp",
+   "swordslash": "mob.swordslash",
+   "whoop": "random.whoop",
+   "whoosh": "random.whoosh",
+   "whoosh_sound": "mob.witch.throw",
+   "wind": "mob.wind"
+  },
+  "source": "entity/shikigami/mahoraga_domain_break.json",
+  "textures": {
+   "default": "crb:textures/entity/shikigami/mahoraga.png"
+  }
+ },
+ "ds:mahoraga_limb": {
+  "animations": {
+   "idle": {
+    "animation": "animation.mahoraga_limb.idle",
+    "file": "crb:animations/mahoraga_limb.animation.json"
+   },
+   "move": {
+    "vanilla": "animation.arrow.move"
+   }
+  },
+  "geometry": {
+   "default": "crb:geo/mahoraga_limb.geo.json"
+  },
+  "materials": {
+   "default": "arrow"
+  },
+  "particle_effects": {
+   "blood_spray": "ds:blood_spray"
+  },
+  "render_controllers": [
+   "controller.render.arrow"
+  ],
+  "scripts": {
+   "animate": [
+    "move",
+    "idle"
+   ],
+   "pre_animation": [
+    "variable.shake = query.shake_time - query.frame_alpha;",
+    "variable.shake_power = variable.shake > 0.0 ? -Math.sin(variable.shake * 200.0) * variable.shake : 0.0;"
+   ]
+  },
+  "sound_effects": {
+   "whoop": "random.whoop"
+  },
+  "source": "entity/shikigami/mahoraga_limb.json",
+  "textures": {
+   "default": "crb:textures/entity/shikigami/mahoraga.png"
+  }
+ },
  "ds:mahoraga_ritual1": {
   "animations": {},
   "geometry": {
@@ -14610,6 +15774,17 @@
    "default": "entity_alphatest"
   },
   "particle_effects": {
+   "blood": "ds:blood",
+   "blood_hit": "ds:blood_hit",
+   "blood_hit1": "ds:blood_hit1",
+   "blood_hit2": "ds:blood_hit1",
+   "blood_hit3": "ds:blood_hit3",
+   "blood_hit4": "ds:blood_hit4",
+   "blood_hit5": "ds:blood_hit5",
+   "blood_hit6": "ds:blood_hit6",
+   "blood_regen1": "ds:blood_regen1",
+   "blood_spray": "ds:blood_spray",
+   "blood_spray2": "ds:blood_spray2",
    "blow0": "ds:blow0",
    "blow1": "ds:blow1",
    "blow2": "ds:blow2",
@@ -14694,6 +15869,17 @@
    "default": "entity_alphatest"
   },
   "particle_effects": {
+   "blood": "ds:blood",
+   "blood_hit": "ds:blood_hit",
+   "blood_hit1": "ds:blood_hit1",
+   "blood_hit2": "ds:blood_hit1",
+   "blood_hit3": "ds:blood_hit3",
+   "blood_hit4": "ds:blood_hit4",
+   "blood_hit5": "ds:blood_hit5",
+   "blood_hit6": "ds:blood_hit6",
+   "blood_regen1": "ds:blood_regen1",
+   "blood_spray": "ds:blood_spray",
+   "blood_spray2": "ds:blood_spray2",
    "blow0": "ds:blow0",
    "blow1": "ds:blow1",
    "blow2": "ds:blow2",
@@ -15659,7 +16845,8 @@
     "variable.attack2 = Math.sin(variable.attack_time * 180.0) * 57.3;",
     "variable.z_bob = Math.cos(query.life_time * 103.13244) * 2.865 + 2.865;",
     "variable.x_bob = Math.sin(query.life_time * 76.776372) * 2.865;"
-   ]
+   ],
+   "should_update_bones_and_effects_offscreen": true
   },
   "sound_effects": {
    "blocked": "random.blocked",
@@ -15755,10 +16942,13 @@
    }
   },
   "geometry": {
-   "default": "crb:geo/maximum_meteor.geo.json"
+   "default": "crb:geo/maximum_meteor.geo.json",
+   "outline_inner": "crb:geo/maximum_meteor_outline.geo.json",
+   "outline_outer": "crb:geo/maximum_meteor_outline2.geo.json"
   },
   "materials": {
-   "default": "entity_emissive_alpha"
+   "default": "meteor_core",
+   "outline": "outline"
   },
   "particle_effects": {
    "fire_trail": "ds:fire_trail",
@@ -15769,7 +16959,9 @@
    "meteor_shoot5": "ds:meteor_shoot5"
   },
   "render_controllers": [
-   "controller.render.zombie"
+   "controller.render.ds_meteor",
+   "controller.render.ds_meteor_flame_outer",
+   "controller.render.ds_meteor_flame_inner"
   ],
   "scripts": {
    "pre_animation": [
@@ -15788,7 +16980,15 @@
   "sound_effects": {},
   "source": "entity/disaster_flames/meteor.json",
   "textures": {
-   "default": "crb:textures/models/meteor_texture.png"
+   "default": "crb:textures/models/meteor_texture.png",
+   "flame_0": "crb:textures/models/meteor_flame_0.png",
+   "flame_1": "crb:textures/models/meteor_flame_1.png",
+   "flame_2": "crb:textures/models/meteor_flame_2.png",
+   "flame_3": "crb:textures/models/meteor_flame_3.png",
+   "flame_4": "crb:textures/models/meteor_flame_4.png",
+   "flame_5": "crb:textures/models/meteor_flame_5.png",
+   "flame_6": "crb:textures/models/meteor_flame_6.png",
+   "flame_7": "crb:textures/models/meteor_flame_7.png"
   }
  },
  "ds:miwa": {
@@ -16025,6 +17225,410 @@
    "default": "crb:textures/entity/miwa_fit.png",
    "hazy_moon": "crb:textures/models/jfk.png",
    "katana2": "crb:textures/models/katana2.png"
+  }
+ },
+ "ds:modulo_yuji": {
+  "animations": {
+   "admire": {
+    "vanilla": "animation.piglin.admire"
+   },
+   "bob": {
+    "vanilla": "animation.humanoid.bob"
+   },
+   "celebrate_hunt": {
+    "vanilla": "animation.piglin.celebrate_hunt"
+   },
+   "celebrate_hunt_special": {
+    "vanilla": "animation.piglin.celebrate_hunt_special"
+   },
+   "crossbow_charge": {
+    "vanilla": "animation.piglin.crossbow.charge"
+   },
+   "crossbow_hold": {
+    "vanilla": "animation.piglin.crossbow.hold"
+   },
+   "humanoid_big_head": {
+    "vanilla": "animation.humanoid.big_head"
+   },
+   "look_at_target_controller": {
+    "controller": "controller.animation.humanoid.look_at_target"
+   },
+   "look_at_target_default": {
+    "vanilla": "animation.humanoid.look_at_target.default"
+   },
+   "look_at_target_gliding": {
+    "vanilla": "animation.humanoid.look_at_target.gliding"
+   },
+   "look_at_target_swimming": {
+    "vanilla": "animation.humanoid.look_at_target.swimming"
+   },
+   "move": {
+    "vanilla": "animation.piglin.move"
+   },
+   "piglin_attack_controller": {
+    "controller": "controller.animation.piglin.attack"
+   },
+   "riding.arms": {
+    "vanilla": "animation.humanoid.riding.arms"
+   },
+   "riding.legs": {
+    "vanilla": "animation.humanoid.riding.legs"
+   },
+   "riding_controller": {
+    "controller": "controller.animation.humanoid.riding"
+   }
+  },
+  "geometry": {
+   "default": "crb:geo/modulo_yuji.geo.json"
+  },
+  "materials": {
+   "default": "zombie"
+  },
+  "particle_effects": {
+   "ankle_cutter": "ds:ankle_cutter",
+   "annihlation1": "ds:annihlation1",
+   "annihlation2": "ds:annihlation2",
+   "annihlation_end1": "ds:annihlation_end1",
+   "annihlation_end2": "ds:annihlation_end2",
+   "annihlation_end3": "ds:annihlation_end3",
+   "annihlation_end4": "ds:annihlation_end4",
+   "annihlation_end5": "ds:annihlation_end5",
+   "back_dash1": "ds:back_dash1",
+   "back_dash2": "ds:back_dash2",
+   "bazooka": "ds:bazooka",
+   "black_flash_forwards_big1": "ds:black_flash_forwards_big1",
+   "blackfists1": "ds:blackfists1",
+   "blackfists1b": "ds:blackfists1b",
+   "blackfists2": "ds:blackfists2",
+   "blackfists3": "ds:blackfists3",
+   "blackfists4": "ds:blackfists4",
+   "blood_converge1": "ds:blood_converge1",
+   "blood_converge2": "ds:blood_converge2",
+   "blood_converge3": "ds:blood_converge3",
+   "blood_converge4": "ds:blood_converge4",
+   "blood_convergence": "ds:blood_convergence",
+   "blood_convergence_burst1": "ds:blood_convergence_burst1",
+   "blood_convergence_burst10": "ds:blood_convergence_burst10",
+   "blood_convergence_burst11": "ds:blood_convergence_burst11",
+   "blood_convergence_burst2": "ds:blood_convergence_burst2",
+   "blood_convergence_burst3": "ds:blood_convergence_burst3",
+   "blood_convergence_burst4": "ds:blood_convergence_burst4",
+   "blood_convergence_burst5": "ds:blood_convergence_burst5",
+   "blood_convergence_burst6": "ds:blood_convergence_burst6",
+   "blood_convergence_burst7": "ds:blood_convergence_burst7",
+   "blood_convergence_burst8": "ds:blood_convergence_burst8",
+   "blood_convergence_burst9": "ds:blood_convergence_burst9",
+   "blood_convergence_steam": "ds:blood_convergence_steam",
+   "blood_slashed1": "ds:blood_slashed1",
+   "blood_slashed2": "ds:blood_slashed2",
+   "blood_slashed3": "ds:blood_slashed3",
+   "blood_slashed4": "ds:blood_slashed4",
+   "blood_slashed5": "ds:blood_slashed5",
+   "blood_slashed6": "ds:blood_slashed6",
+   "blow0": "ds:blow0",
+   "blow1": "ds:blow1",
+   "blow2": "ds:punch_mob",
+   "blow3": "ds:blow3",
+   "blow4": "ds:blow4",
+   "blow5": "ds:blow5",
+   "blow6": "ds:blow6",
+   "blow7": "ds:blow7",
+   "clash1": "ds:clash1",
+   "clash2": "ds:clash2",
+   "clash3": "ds:clash3",
+   "clash4": "ds:clash4",
+   "cleave_attack1": "ds:cleave_attack1",
+   "cleave_attack1b": "ds:cleave_attack1b",
+   "cleave_attack1c": "ds:cleave_attack1c",
+   "cleave_attack1d": "ds:cleave_attack1d",
+   "crashout1": "ds:crashout1",
+   "crashout2": "ds:crashout2",
+   "crashout3": "ds:crashout3",
+   "crashout4": "ds:crashout4",
+   "crashout5": "ds:crashout5",
+   "cursed_energy_hand1": "ds:cursed_energy_hand1",
+   "dash_blitz1": "ds:dash_blitz1",
+   "dash_blitz2": "ds:dash_blitz2",
+   "deadly_claw1": "ds:deadly_claw1",
+   "deadly_claw2": "ds:deadly_claw2",
+   "deadly_claw3": "ds:deadly_claw3",
+   "dirt2": "ds:dirt2",
+   "dirt4": "ds:dirt4",
+   "dismantle_attack1": "ds:dismantle_attack1",
+   "dismantle_attack12": "ds:dismantle_attack12",
+   "dismantle_attack1b": "ds:dismantle_attack1b",
+   "dismantle_attack1b2": "ds:dismantle_attack1b2",
+   "dismantle_attack1c": "ds:dismantle_attack1c",
+   "dismantle_attack1c2": "ds:dismantle_attack1c2",
+   "dismantle_attack1d": "ds:dismantle_attack1d",
+   "dismantle_attack1d2": "ds:dismantle_attack1d2",
+   "dismantle_attack1e": "ds:dismantle_attack1e",
+   "dismantle_attack1e2": "ds:dismantle_attack1e2",
+   "dismantle_attack_big1": "ds:dismantle_attack_big1",
+   "dismantle_attack_grid1": "ds:dismantle_attack_grid1",
+   "dismantle_attack_grid2": "ds:dismantle_attack_grid2",
+   "dismantle_attack_grid3": "ds:dismantle_attack_grid3",
+   "dismantle_attack_grid4": "ds:dismantle_attack_grid4",
+   "dismantle_down1": "ds:dismantle_down1",
+   "dismantle_down2": "ds:dismantle_down2",
+   "dismantle_down3": "ds:dismantle_down3",
+   "dismantle_small": "ds:dismantle_small",
+   "divergent1": "ds:divergent1",
+   "divergent2": "ds:divergent2",
+   "divergent_ac1": "ds:divergent_ac1",
+   "divergent_ac2": "ds:divergent_ac2",
+   "divergent_ac3": "ds:divergent_ac3",
+   "divergent_ac4": "ds:divergent_ac4",
+   "divergent_ac5": "ds:divergent_ac5",
+   "divergent_ac6": "ds:divergent_ac6",
+   "divergent_red1": "ds:divergent_red1",
+   "divergent_slow1": "ds:divergent_slow1",
+   "divergent_slow2": "ds:divergent_slow2",
+   "downspeed1": "ds:downspeed1",
+   "finalflash1": "ds:finalflash1",
+   "finalflash2": "ds:finalflash2",
+   "finalflash3": "ds:finalflash3",
+   "finalflash4": "ds:finalflash4",
+   "finalflash5": "ds:finalflash5",
+   "finalflash6": "ds:finalflash6",
+   "finalflash7": "ds:finalflash7",
+   "finalflash8": "ds:finalflash8",
+   "finalflash9": "ds:finalflash9",
+   "fist_charge1": "ds:fist_charge1",
+   "fist_charge2": "ds:fist_charge2",
+   "flashstrike1": "ds:flashstrike1",
+   "flashstrike2": "ds:flashstrike2",
+   "flashstrike3": "ds:flashstrike3",
+   "flashstrike4": "ds:flashstrike4",
+   "flashstrike5": "ds:flashstrike5",
+   "floor_cleave1": "ds:floor_cleave1",
+   "floor_cleave2": "ds:floor_cleave2",
+   "floor_cleave3": "ds:floor_cleave3",
+   "floor_cleave4": "ds:floor_cleave4",
+   "floor_cleave5": "ds:floor_cleave5",
+   "floor_cleave_big1": "ds:floor_cleave_big1",
+   "floor_cleave_big2": "ds:floor_cleave_big2",
+   "floor_cleave_big3": "ds:floor_cleave_big3",
+   "floor_snip1": "ds:floor_snip1",
+   "glare1": "ds:glare1",
+   "ground_step1": "ds:ground_step1",
+   "ground_step2": "ds:ground_step2",
+   "heavy_dismantle1": "ds:heavy_dismantle1",
+   "heian_cleave1": "ds:heian_cleave1",
+   "heian_cleave2": "ds:heian_cleave2",
+   "heian_cleave3": "ds:heian_cleave3",
+   "heian_cleave4": "ds:heian_cleave4",
+   "heian_cleave5": "ds:heian_cleave5",
+   "heian_cleave6": "ds:heian_cleave6",
+   "heian_cleave7": "ds:heian_cleave7",
+   "heian_eye1": "ds:heian_eye1",
+   "heian_eye2": "ds:heian_eye2",
+   "heian_eye3": "ds:heian_eye3",
+   "heian_impact1": "ds:heian_impact1",
+   "heian_impact2": "ds:heian_impact2",
+   "heian_impact3": "ds:heian_impact3",
+   "heian_impact4": "ds:heian_impact4",
+   "instant_star": "ds:instant_star",
+   "inverted_slash1": "ds:inverted_slash1",
+   "inverted_slash2": "ds:inverted_slash2",
+   "inverted_slash3": "ds:inverted_slash3",
+   "inverted_slash4": "ds:inverted_slash4",
+   "inverted_slash5": "ds:inverted_slash5",
+   "inverted_slash6": "ds:inverted_slash6",
+   "inverted_slash7": "ds:inverted_slash7",
+   "inverted_slash8": "ds:inverted_slash8",
+   "left_dash1": "ds:left_dash1",
+   "left_dash2": "ds:left_dash2",
+   "mob_punches1": "ds:mob_punches1",
+   "mob_punches2": "ds:mob_punches2",
+   "okarun_star": "ds:okarun_star",
+   "playful_swing1": "ds:playful_swing1",
+   "playful_swing2": "ds:playful_swing2",
+   "playful_swing3": "ds:playful_swing3",
+   "playful_swing4": "ds:playful_swing4",
+   "punch_shockwave": "ds:punch_shockwave",
+   "punch_warning": "ds:punch_warning",
+   "rampage1": "ds:rampage1",
+   "rampage2": "ds:rampage2",
+   "rampage3": "ds:rampage3",
+   "rampage4": "ds:rampage4",
+   "rampage5": "ds:rampage5",
+   "rampage6": "ds:rampage6",
+   "rampage7": "ds:rampage7",
+   "rasen_cleave1": "ds:rasen_cleave1",
+   "rasen_cleave2": "ds:rasen_cleave2",
+   "rasen_cleave3": "ds:rasen_cleave3",
+   "rasen_cleave4": "ds:rasen_cleave4",
+   "rasen_cleave5": "ds:rasen_cleave5",
+   "rasen_cleave6": "ds:rasen_cleave6",
+   "rasen_cleave7": "ds:rasen_cleave7",
+   "rasen_cleave8": "ds:rasen_cleave8",
+   "ravage1": "ds:ravage1",
+   "ravage2": "ds:ravage2",
+   "ravage3": "ds:ravage3",
+   "ravage4": "ds:ravage4",
+   "ravage5": "ds:ravage5",
+   "ravaging1": "ds:ravaging1",
+   "ravaging2": "ds:ravaging2",
+   "ravaging3": "ds:ravaging3",
+   "ravaging4": "ds:ravaging4",
+   "rct1": "ds:rct1",
+   "rct2": "ds:rct2",
+   "rct3": "ds:rct3",
+   "rct4": "ds:rct4",
+   "rct5": "ds:rct5",
+   "red_out1": "ds:red_out1",
+   "red_out2": "ds:red_out2",
+   "red_star": "ds:red_star",
+   "red_streaks": "ds:red_streaks",
+   "right_dash1": "ds:right_dash1",
+   "right_dash2": "ds:right_dash2",
+   "running1": "ds:running1",
+   "shoulderbash1": "ds:shoulderbash1",
+   "shoulderbash2": "ds:shoulderbash2",
+   "shoulderbash3": "ds:shoulderbash3",
+   "shoulderbash4": "ds:shoulderbash4",
+   "shoulderbash5": "ds:shoulderbash5",
+   "smoke_impact1": "ds:smoke_impact1",
+   "soul_cleave_dash1": "ds:soul_cleave_dash1",
+   "soul_cleave_dash1b": "ds:soul_cleave_dash1b",
+   "soul_cleave_dash2": "ds:soul_cleave_dash2",
+   "soul_cleave_slice1": "ds:soul_cleave_slice1",
+   "soul_cleave_slice2": "ds:soul_cleave_slice2",
+   "soul_cleave_slice3": "ds:soul_cleave_slice3",
+   "soul_cleave_slice4": "ds:soul_cleave_slice4",
+   "soul_cleave_slice5": "ds:soul_cleave_slice5",
+   "soul_cleave_slice6": "ds:soul_cleave_slice6",
+   "soul_cleave_snip": "ds:soul_cleave_snip",
+   "soul_slash1": "ds:soul_slash1",
+   "soul_slash1b": "ds:soul_slash1b",
+   "soul_slash2": "ds:soul_slash2",
+   "soul_slash2b": "ds:soul_slash2b",
+   "soul_slash3": "ds:soul_slash3",
+   "soul_slash3b": "ds:soul_slash3b",
+   "soul_slash4": "ds:soul_slash4",
+   "soul_slash4b": "ds:soul_slash4b",
+   "soul_slash5": "ds:soul_slash5",
+   "soul_slash5b": "ds:soul_slash5b",
+   "soul_slash5c": "ds:soul_slash5c",
+   "soul_slash5d": "ds:soul_slash5d",
+   "soul_slice1": "ds:soul_slice1",
+   "soul_slice2": "ds:soul_slice2",
+   "soul_slice3": "ds:soul_slice3",
+   "soul_slice4": "ds:soul_slice4",
+   "soul_up_slice1": "ds:soul_up_slice1",
+   "soul_up_slice2": "ds:soul_up_slice2",
+   "soul_up_slice3": "ds:soul_up_slice3",
+   "soul_up_slice4": "ds:soul_up_slice4",
+   "strong_cleave1": "ds:strong_cleave1",
+   "strong_cleave2": "ds:strong_cleave2",
+   "strong_cleave3": "ds:strong_cleave3",
+   "strong_cleave4": "ds:strong_cleave4",
+   "stronger_cleave1": "ds:stronger_cleave1",
+   "stronger_cleave2": "ds:stronger_cleave2",
+   "stronger_cleave3": "ds:stronger_cleave3",
+   "stronger_cleave4": "ds:stronger_cleave4",
+   "stronger_cleave5": "ds:stronger_cleave5",
+   "temp": "ds:temp",
+   "throw1": "ds:throw1",
+   "throw2": "ds:throw2",
+   "throw3": "ds:throw3",
+   "throw4": "ds:throw4",
+   "turbo_intensity4": "ds:turbo_intensity4",
+   "waffle_cleave1": "ds:waffle_cleave1",
+   "waffle_cleave2": "ds:waffle_cleave2",
+   "waffle_cleave3": "ds:waffle_cleave3",
+   "waffle_cleave4": "ds:waffle_cleave4",
+   "weapon_toss": "ds:weapon_toss",
+   "world_slash_handstar1": "ds:world_slash_handstar1",
+   "world_slash_handstar2": "ds:world_slash_handstar2",
+   "worldslash_n1": "ds:worldslash_n1",
+   "worldslash_n2": "ds:worldslash_n2",
+   "worldslash_n3": "ds:worldslash_n3",
+   "worldslash_n4": "ds:worldslash_n4",
+   "worldslash_n5": "ds:worldslash_n5",
+   "worldslash_n6": "ds:worldslash_n6",
+   "worldslash_n7": "ds:worldslash_n7",
+   "worldslash_n8": "ds:worldslash_n8",
+   "worldslash_n9": "ds:worldslash_n9",
+   "wrongway1": "ds:wrongway1",
+   "wrongway2": "ds:wrongway2",
+   "wrongway3": "ds:wrongway3",
+   "yuji_dismantle_decay1": "ds:yuji_dismantle_decay1",
+   "yuji_dismantle_decay2": "ds:yuji_dismantle_decay2",
+   "yuji_dismantle_decay3": "ds:yuji_dismantle_decay3",
+   "yuji_dismantle_shockwave": "ds:yuji_dismantle_shockwave",
+   "yuji_dismantle_stop1": "ds:yuji_dismantle_stop1",
+   "yuji_dismantle_stop10": "ds:yuji_dismantle_stop10",
+   "yuji_dismantle_stop2": "ds:yuji_dismantle_stop2",
+   "yuji_dismantle_stop3": "ds:yuji_dismantle_stop3",
+   "yuji_dismantle_stop4": "ds:yuji_dismantle_stop4",
+   "yuji_dismantle_stop5": "ds:yuji_dismantle_stop5",
+   "yuji_dismantle_stop6": "ds:yuji_dismantle_stop6",
+   "yuji_dismantle_stop7": "ds:yuji_dismantle_stop7",
+   "yuji_dismantle_stop8": "ds:yuji_dismantle_stop8",
+   "yuji_dismantle_stop9": "ds:yuji_dismantle_stop9",
+   "yuji_dismantle_wide": "ds:yuji_dismantle_wide"
+  },
+  "render_controllers": [
+   "controller.render.default",
+   "controller.render.yuji_face",
+   "controller.render.weapon_hands",
+   "controller.render.heart"
+  ],
+  "scripts": {
+   "animate": [
+    {
+     "admire": "query.is_admiring"
+    },
+    {
+     "humanoid_big_head": "query.is_baby"
+    },
+    {
+     "celebrate_hunt": "query.is_celebrating"
+    },
+    {
+     "celebrate_hunt_special": "query.is_celebrating_special"
+    },
+    "move",
+    "bob",
+    "look_at_target_controller",
+    "piglin_attack_controller",
+    "riding_controller"
+   ],
+   "pre_animation": [
+    "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+    "variable.attack = Math.sin((1.0 - (1.0 - variable.attack_time) * (1.0 - variable.attack_time)) * 180.0) * 57.3;",
+    "variable.attack2 = Math.sin(variable.attack_time * 180.0) * 57.3;",
+    "variable.z_bob = Math.cos(query.life_time * 103.13244) * 2.865 + 2.865;",
+    "variable.x_bob = Math.sin(query.life_time * 76.776372) * 2.865;"
+   ]
+  },
+  "sound_effects": {
+   "blocked": "random.blocked",
+   "bullet": "mob.strike",
+   "explode_sound": "random.explode",
+   "fizz_sound": "random.fizz",
+   "flap": "mob.enderdragon.flap",
+   "magic1": "mob.magic1",
+   "movement": "mob.enderdragon.flap",
+   "punch1": "mob.punch1",
+   "sheath": "armor.equip_chain",
+   "shock1": "mob.shock1",
+   "slash1": "mob.slash1",
+   "sniper": "mob.bullet",
+   "splat": "mob.slime.jump",
+   "step_sound": "random.sprint",
+   "stomp": "mob.stomp",
+   "swordslash": "mob.swordslash",
+   "whoop": "random.whoop",
+   "whoosh": "random.whoosh",
+   "whoosh_sound": "mob.witch.throw",
+   "wind": "mob.wind"
+  },
+  "source": "entity/entities/yuji_modulo.json",
+  "textures": {
+   "default": "crb:textures/entity/modulo_yuji.png"
   }
  },
  "ds:molten_hands": {
@@ -16529,7 +18133,8 @@
   "sound_effects": {},
   "source": "entity/mysterious_artifact.json",
   "textures": {
-   "default": "crb:textures/entity/mysterious_artifact.png"
+   "default": "crb:textures/entity/mysterious_artifact.png",
+   "enlightened": "crb:textures/entity/mysterious_artifact.png"
   }
  },
  "ds:no_finishers_dummy": {
@@ -18150,11 +19755,15 @@
   },
   "particle_effects": {
    "200hollow_purple1": "ds:200hollow_purple1",
+   "200hollow_purple10": "ds:200hollow_purple10",
    "200hollow_purple2": "ds:200hollow_purple2",
    "200hollow_purple3": "ds:200hollow_purple3",
    "200hollow_purple4": "ds:200hollow_purple4",
    "200hollow_purple5": "ds:200hollow_purple5",
    "200hollow_purple6": "ds:200hollow_purple6",
+   "200hollow_purple7": "ds:200hollow_purple7",
+   "200hollow_purple8": "ds:200hollow_purple8",
+   "200hollow_purple9": "ds:200hollow_purple9",
    "air_passage1": "ds:air_passage1",
    "air_passage2": "ds:air_passage2",
    "air_passage3": "ds:air_passage3",
@@ -18179,6 +19788,14 @@
    "blue_wisdom5": "ds:blue_wisdom5",
    "blue_wisdom6": "ds:blue_wisdom6",
    "blue_wisdom7": "ds:blue_wisdom7",
+   "darkness_charge1": "ds:darkness_charge1",
+   "darkness_charge2": "ds:darkness_charge2",
+   "darkness_charge3": "ds:darkness_charge3",
+   "darkness_charge4": "ds:darkness_charge4",
+   "darkness_charge5": "ds:darkness_charge5",
+   "darkness_charge6": "ds:darkness_charge6",
+   "darkness_charge7": "ds:darkness_charge7",
+   "darkness_charge8": "ds:darkness_charge8",
    "deadly_rising_slash_end1": "ds:deadly_rising_slash_end1",
    "deadly_rising_slash_end2": "ds:deadly_rising_slash_end2",
    "deadly_rising_slash_end3": "ds:deadly_rising_slash_end3",
@@ -18329,6 +19946,7 @@
    "lapseblue5": "ds:lapseblue5",
    "lapseblue6": "ds:lapseblue6",
    "lapseblue7": "ds:lapseblue7",
+   "max_dismantle1": "ds:max_dismantle1",
    "max_dismantle_v1a": "ds:max_dismantle_v1a",
    "max_dismantle_v1b": "ds:max_dismantle_v1b",
    "max_dismantle_v1c": "ds:max_dismantle_v1c",
@@ -18405,7 +20023,11 @@
    "waffle3": "ds:waffle3",
    "waffle4": "ds:waffle4",
    "waffle5": "ds:waffle5",
-   "waffle_end": "ds:waffle_end"
+   "waffle_end": "ds:waffle_end",
+   "yingyang1": "ds:yingyang1",
+   "yingyang1b": "ds:yingyang1b",
+   "yingyang2": "ds:yingyang2",
+   "yingyang2b": "ds:yingyang2b"
   },
   "render_controllers": [
    "controller.render.zombie"
@@ -18426,6 +20048,374 @@
   },
   "sound_effects": {},
   "source": "entity/projectile.json",
+  "textures": {}
+ },
+ "ds:projectile_nododge": {
+  "animations": {
+   "attack.rotations": {
+    "vanilla": "animation.humanoid.attack.rotations"
+   },
+   "bob": {
+    "vanilla": "animation.humanoid.bob"
+   },
+   "bow_and_arrow": {
+    "vanilla": "animation.humanoid.bow_and_arrow"
+   },
+   "brandish_spear": {
+    "vanilla": "animation.humanoid.brandish_spear"
+   },
+   "charging": {
+    "vanilla": "animation.humanoid.charging"
+   },
+   "damage_nearby_mobs": {
+    "vanilla": "animation.humanoid.damage_nearby_mobs"
+   },
+   "holding": {
+    "vanilla": "animation.humanoid.holding"
+   },
+   "humanoid_big_head": {
+    "vanilla": "animation.humanoid.big_head"
+   },
+   "look_at_target_default": {
+    "vanilla": "animation.humanoid.look_at_target.default"
+   },
+   "look_at_target_gliding": {
+    "vanilla": "animation.humanoid.look_at_target.gliding"
+   },
+   "look_at_target_swimming": {
+    "vanilla": "animation.humanoid.look_at_target.swimming"
+   },
+   "move": {
+    "vanilla": "animation.humanoid.move"
+   },
+   "riding.arms": {
+    "vanilla": "animation.humanoid.riding.arms"
+   },
+   "riding.legs": {
+    "vanilla": "animation.humanoid.riding.legs"
+   },
+   "sneaking": {
+    "vanilla": "animation.humanoid.sneaking"
+   },
+   "swimming": {
+    "vanilla": "animation.humanoid.swimming"
+   },
+   "use_item_progress": {
+    "vanilla": "animation.humanoid.use_item_progress"
+   },
+   "zombie_attack_bare_hand": {
+    "vanilla": "animation.zombie.attack_bare_hand"
+   },
+   "zombie_swimming": {
+    "vanilla": "animation.zombie.swimming"
+   }
+  },
+  "geometry": {
+   "default": "crb:geo/projectile.geo.json"
+  },
+  "materials": {
+   "default": "zombie"
+  },
+  "particle_effects": {
+   "200hollow_purple1": "ds:200hollow_purple1",
+   "200hollow_purple10": "ds:200hollow_purple10",
+   "200hollow_purple2": "ds:200hollow_purple2",
+   "200hollow_purple3": "ds:200hollow_purple3",
+   "200hollow_purple4": "ds:200hollow_purple4",
+   "200hollow_purple5": "ds:200hollow_purple5",
+   "200hollow_purple6": "ds:200hollow_purple6",
+   "200hollow_purple7": "ds:200hollow_purple7",
+   "200hollow_purple8": "ds:200hollow_purple8",
+   "200hollow_purple9": "ds:200hollow_purple9",
+   "air_passage1": "ds:air_passage1",
+   "air_passage2": "ds:air_passage2",
+   "air_passage3": "ds:air_passage3",
+   "air_passage4": "ds:air_passage4",
+   "bazooka": "ds:bazooka",
+   "blue_phase1": "ds:blue_phase1",
+   "blue_phase2": "ds:blue_phase2",
+   "blue_phase3": "ds:blue_phase3",
+   "blue_phase4": "ds:blue_phase4",
+   "blue_phase5": "ds:blue_phase5",
+   "blue_phase6": "ds:blue_phase6",
+   "blue_twilight1": "ds:blue_twilight1",
+   "blue_twilight2": "ds:blue_twilight2",
+   "blue_twilight3": "ds:blue_twilight3",
+   "blue_twilight4": "ds:blue_twilight4",
+   "blue_twilight5": "ds:blue_twilight5",
+   "blue_twilight6": "ds:blue_twilight6",
+   "blue_wisdom1": "ds:blue_wisdom1",
+   "blue_wisdom2": "ds:blue_wisdom2",
+   "blue_wisdom3": "ds:blue_wisdom3",
+   "blue_wisdom4": "ds:blue_wisdom4",
+   "blue_wisdom5": "ds:blue_wisdom5",
+   "blue_wisdom6": "ds:blue_wisdom6",
+   "blue_wisdom7": "ds:blue_wisdom7",
+   "darkness_charge1": "ds:darkness_charge1",
+   "darkness_charge2": "ds:darkness_charge2",
+   "darkness_charge3": "ds:darkness_charge3",
+   "darkness_charge4": "ds:darkness_charge4",
+   "darkness_charge5": "ds:darkness_charge5",
+   "darkness_charge6": "ds:darkness_charge6",
+   "darkness_charge7": "ds:darkness_charge7",
+   "darkness_charge8": "ds:darkness_charge8",
+   "deadly_rising_slash_end1": "ds:deadly_rising_slash_end1",
+   "deadly_rising_slash_end2": "ds:deadly_rising_slash_end2",
+   "deadly_rising_slash_end3": "ds:deadly_rising_slash_end3",
+   "deadly_rising_slash_left_up": "ds:deadly_rising_slash_right_up",
+   "deadly_rising_slash_left_up2": "ds:deadly_rising_slash_righ_up2",
+   "deadly_rising_slash_mid": "ds:deadly_rising_slash_mid",
+   "deadly_rising_slash_mid2": "ds:deadly_rising_slash_mid2",
+   "deadly_rising_slash_right_up": "ds:deadly_rising_slash_left_up",
+   "deadly_rising_slash_right_up2": "ds:deadly_rising_slash_left_up2",
+   "dirt2": "ds:dirt2",
+   "dirt4": "ds:dirt4",
+   "dismantle1": "ds:dismantle1",
+   "dismantle2": "ds:dismantle2",
+   "dismantle_attack1": "ds:dismantle_attack1",
+   "dismantle_attack12": "ds:dismantle_attack12",
+   "dismantle_attack1b": "ds:dismantle_attack1b",
+   "dismantle_attack1b2": "ds:dismantle_attack1b2",
+   "dismantle_attack1c": "ds:dismantle_attack1c",
+   "dismantle_attack1c2": "ds:dismantle_attack1c2",
+   "dismantle_attack1d": "ds:dismantle_attack1d",
+   "dismantle_attack1d2": "ds:dismantle_attack1d2",
+   "dismantle_attack1e": "ds:dismantle_attack1e",
+   "dismantle_attack1e2": "ds:dismantle_attack1e2",
+   "dismantle_attack_big1": "ds:dismantle_attack_big1",
+   "dismantle_attack_big2": "ds:dismantle_attack_big2",
+   "dismantle_attack_grid1": "ds:dismantle_attack_grid1",
+   "dismantle_attack_grid2": "ds:dismantle_attack_grid2",
+   "dismantle_attack_grid3": "ds:dismantle_attack_grid3",
+   "dismantle_attack_grid4": "ds:dismantle_attack_grid4",
+   "dismantle_attack_rapid": "ds:dismantle_attack_rapid",
+   "dismantle_attack_rapid2": "ds:dismantle_attack_rapid2",
+   "dismantle_attack_rapid3": "ds:dismantle_attack_rapid3",
+   "dismantle_attack_wide": "ds:dismantle_attack_wide",
+   "dismantle_down1": "ds:dismantle_down1",
+   "dismantle_down2": "ds:dismantle_down2",
+   "dismantle_down3": "ds:dismantle_down3",
+   "electro_cannon_orb": "ds:electro_cannon_orb",
+   "electro_cannon_orb1": "ds:electro_cannon_orb1",
+   "electro_cannon_orb2": "ds:electro_cannon_orb2",
+   "electro_cannon_orb3": "ds:electro_cannon_orb3",
+   "electro_cannon_orb4": "ds:electro_cannon_orb4",
+   "electro_cannon_orb5": "ds:electro_cannon_orb5",
+   "electro_clash1": "ds:electro_clash1",
+   "electro_clash2": "ds:electro_clash2",
+   "electro_clash3": "ds:electro_clash3",
+   "electro_clash4": "ds:electro_clash4",
+   "electro_clash5": "ds:electro_clash5",
+   "energy_orb1": "ds:energy_orb1",
+   "energy_orb2": "ds:energy_orb2",
+   "energy_orb3": "ds:energy_orb3",
+   "energy_orb4": "ds:energy_orb4",
+   "extermination_slicer1": "ds:extermination_slicer1",
+   "extermination_slicer2": "ds:extermination_slicer2",
+   "fireball_l1": "ds:fireball_l1",
+   "fireball_l2": "ds:fireball_l2",
+   "fireball_l3": "ds:fireball_l3",
+   "fireball_l4": "ds:fireball_l4",
+   "fireball_m1": "ds:fireball_m1",
+   "fireball_m2": "ds:fireball_m2",
+   "fireball_m3": "ds:fireball_m3",
+   "fireball_m4": "ds:fireball_m4",
+   "fireball_m5": "ds:fireball_m5",
+   "fireball_m6": "ds:fireball_m6",
+   "fireball_s1": "ds:fireball_s1",
+   "fireball_s2": "ds:fireball_s2",
+   "fireball_s3": "ds:fireball_s3",
+   "fireball_s4": "ds:fireball_s4",
+   "fireball_s5": "ds:fireball_s5",
+   "fireball_s6": "ds:fireball_s6",
+   "fuga_head1": "ds:fuga_head1",
+   "fuga_head2": "ds:fuga_head2",
+   "fuga_head3": "ds:fuga_head3",
+   "fuga_head4": "ds:fuga_head4",
+   "fuga_head5": "ds:fuga_head5",
+   "fuga_head6": "ds:fuga_head6",
+   "fuga_scythe_slash1": "ds:fuga_scythe_slash1",
+   "fuga_scythe_slash2": "ds:fuga_scythe_slash2",
+   "fuga_scythe_slash3": "ds:fuga_scythe_slash4",
+   "fuga_scythe_slash4": "ds:fuga_scythe_slash4",
+   "fuga_scythe_slash5": "ds:fuga_scythe_slash5",
+   "fuga_scythe_slash6": "ds:fuga_scythe_slash6",
+   "fuga_shoot1": "ds:fuga_shoot1",
+   "fuga_shoot2": "ds:fuga_shoot2",
+   "fuga_shoot3": "ds:fuga_shoot3",
+   "fuga_shoot4": "ds:fuga_shoot4",
+   "fuga_trail1": "ds:fuga_trail1",
+   "fuga_trail2": "ds:fuga_trail2",
+   "fuga_trail3": "ds:fuga_trai13",
+   "fuga_trail4": "ds:fuga_trail4",
+   "fuga_trail5": "ds:fuga_trail5",
+   "hollow_blue": "ds:hollow_blue",
+   "hollow_blue0": "ds:hollow_blue0",
+   "hollow_blue_trail": "ds:hollow_blue_trail",
+   "hollow_purple1": "ds:hollow_purple1",
+   "hollow_purple10": "ds:hollow_purple10",
+   "hollow_purple11": "ds:hollow_purple11",
+   "hollow_purple2": "ds:hollow_purple2",
+   "hollow_purple3": "ds:hollow_purple3",
+   "hollow_purple4": "ds:hollow_purple4",
+   "hollow_purple5": "ds:hollow_purple5",
+   "hollow_purple6": "ds:hollow_purple6",
+   "hollow_purple7": "ds:hollow_purple7",
+   "hollow_purple8": "ds:hollow_purple8",
+   "hollow_purple9": "ds:hollow_purple9",
+   "hollow_red": "ds:hollow_red",
+   "hollow_red0": "ds:hollow_red0",
+   "hollow_red_trail": "ds:hollow_red_trail",
+   "imaginary_blue": "ds:imaginary_blue",
+   "imaginary_blue_splash1": "ds:imaginary_blue_splash1",
+   "imaginary_blue_splash2": "ds:imaginary_blue_splash2",
+   "imaginary_blue_splash3": "ds:imaginary_blue_splash3",
+   "imaginary_blue_splash4": "ds:imaginary_blue_splash4",
+   "imaginary_blue_trail": "ds:imaginary_blue_trail",
+   "imaginary_collide1": "ds:imaginary_collide1",
+   "imaginary_collide2": "ds:imaginary_collide2",
+   "imaginary_collide3": "ds:imaginary_collide3",
+   "imaginary_collide4": "ds:imaginary_collide4",
+   "imaginary_collide5": "ds:imaginary_collide5",
+   "imaginary_collide6": "ds:imaginary_collide6",
+   "imaginary_collide7": "ds:imaginary_collide7",
+   "imaginary_collide8": "ds:imaginary_collide8",
+   "imaginary_collide9": "ds:imaginary_collide9",
+   "imaginary_purple1": "ds:imaginary_purple1",
+   "imaginary_purple2": "ds:imaginary_purple2",
+   "imaginary_purple3": "ds:imaginary_purple3",
+   "imaginary_purple4": "ds:imaginary_purple4",
+   "imaginary_purple5": "ds:imaginary_purple5",
+   "imaginary_purple6": "ds:imaginary_purple6",
+   "imaginary_purple7": "ds:imaginary_purple7",
+   "imaginary_red": "ds:imaginary_red",
+   "imaginary_red_splash1": "ds:imaginary_red_splash1",
+   "imaginary_red_splash2": "ds:imaginary_red_splash2",
+   "imaginary_red_splash3": "ds:imaginary_red_splash3",
+   "imaginary_red_splash4": "ds:imaginary_red_splash4",
+   "imaginary_red_trail": "ds:imaginary_red_trail",
+   "inferno_punch_ex1": "ds:inferno_punch_ex1",
+   "inferno_punch_ex2": "ds:inferno_punch_ex2",
+   "inferno_punch_ex3": "ds:inferno_punch_ex3",
+   "inferno_punch_ex4": "ds:inferno_punch_ex4",
+   "inferno_punch_ex5": "ds:inferno_punch_ex5",
+   "kusakabe_ab1": "ds:kusakabe_ab1",
+   "lapse_energy": "ds:lapse_energy",
+   "lapse_energy2": "ds:lapse_energy2",
+   "lapseblue1": "ds:lapseblue1",
+   "lapseblue2": "ds:lapseblue2",
+   "lapseblue3": "ds:lapseblue3",
+   "lapseblue4": "ds:lapseblue4",
+   "lapseblue5": "ds:lapseblue5",
+   "lapseblue6": "ds:lapseblue6",
+   "lapseblue7": "ds:lapseblue7",
+   "max_dismantle1": "ds:max_dismantle1",
+   "max_dismantle_v1a": "ds:max_dismantle_v1a",
+   "max_dismantle_v1b": "ds:max_dismantle_v1b",
+   "max_dismantle_v1c": "ds:max_dismantle_v1c",
+   "maximum_cleave_shockwave1": "ds:maximum_cleave_shockwave1",
+   "maximum_cleave_shockwave2": "ds:maximum_cleave_shockwave2",
+   "maximum_cleave_shockwave3": "ds:maximum_cleave_shockwave3",
+   "origin_slash_proj1": "ds:origin_slash_proj1",
+   "origin_slash_proj2": "ds:origin_slash_proj2",
+   "origin_slash_proj3": "ds:origin_slash_proj3",
+   "paramita1": "ds:paramita1",
+   "paramita2": "ds:paramita2",
+   "paramita3": "ds:paramita3",
+   "paramita4": "ds:paramita4",
+   "paramita5": "ds:paramita5",
+   "paramita6": "ds:paramita6",
+   "paramita7": "ds:paramita7",
+   "red1": "ds:red1",
+   "red2": "ds:red2",
+   "red3": "ds:red3",
+   "red4": "ds:red4",
+   "red5": "ds:red5",
+   "red6": "ds:red6",
+   "red7": "ds:red7",
+   "red_orb1": "ds:red_orb1",
+   "red_orb2": "ds:red_orb2",
+   "red_orb3": "ds:red_orb3",
+   "red_orb4": "ds:red_orb4",
+   "red_orb5": "ds:red_orb5",
+   "rend_line1": "ds:rend_line1",
+   "rend_line2": "ds:rend_line2",
+   "rend_line3": "ds:rend_line3",
+   "rend_line4": "ds:rend_line4",
+   "rubble_sucked_big": "ds:rubble_sucked_big",
+   "sever_slash1": "ds:sever_slash1",
+   "sever_slash2": "ds:sever_slash2",
+   "sever_slash3": "ds:sever_slash3",
+   "sever_slash4": "ds:sever_slash4",
+   "shadow_dance1": "ds:shadow_dance1",
+   "shadow_dance2": "ds:shadow_dance2",
+   "shadow_dance3": "ds:shadow_dance3",
+   "shadow_dance4": "ds:shadow_dance4",
+   "slash_basic1": "ds:slash_basic1",
+   "slaughter_ab1": "ds:slaughter_ab1",
+   "slaughter_ab1a": "ds:slaughter_ab1a",
+   "slaughter_ab1b": "ds:slaughter_ab1b",
+   "slaughter_ab2": "ds:slaughter_ab2",
+   "slaughter_ab2a": "ds:slaughter_ab2a",
+   "slaughter_demon1": "ds:slaughter_demon1",
+   "slaughter_demon1a": "ds:slaughter_demon1a",
+   "slaughter_demon2": "ds:slaughter_demon2",
+   "slaughter_demon2a": "ds:slaughter_demon2a",
+   "slaughter_demon3": "ds:slaughter_demon3",
+   "slaughter_demon3a": "ds:slaughter_demon3a",
+   "slaughter_demon4": "ds:slaughter_demon4",
+   "slaughter_demon4a": "ds:slaughter_demon4a",
+   "slaughter_demon5": "ds:slaughter_demon5",
+   "slaughter_demon5a": "ds:slaughter_demon5a",
+   "storm_slash1": "ds:storm_slash1",
+   "storm_slash2": "ds:storm_slash2",
+   "storm_slash3": "ds:storm_slash3",
+   "storm_slash4": "ds:storm_slash4",
+   "throughout_heaven1": "ds:throughout_heaven1",
+   "throughout_heaven2": "ds:throughout_heaven2",
+   "unlimited_enter": "ds:unlimited_enter",
+   "unlimited_enter1": "ds:unlimited_enter1",
+   "unlimited_enter2": "ds:unlimited_enter2",
+   "unlimited_enter3": "ds:unlimited_enter3",
+   "unlimited_enter_backgroundv1": "ds:unlimited_enter_backgroundv1",
+   "unlimited_enter_backgroundv2": "ds:unlimited_enter_backgroundv2",
+   "unlimited_enter_backgroundv3": "ds:unlimited_enter_backgroundv3",
+   "vertical_worldslash1": "ds:vertical_worldslash1",
+   "void_slash_proj1": "ds:void_slash_proj1",
+   "void_slash_proj2": "ds:void_slash_proj2",
+   "vorpal_strike1": "ds:vorpal_strike1",
+   "vorpal_strike2": "ds:vorpal_strike2",
+   "vorpal_strike3": "ds:vorpal_strike3",
+   "waffle1": "ds:waffle1",
+   "waffle2": "ds:waffle2",
+   "waffle3": "ds:waffle3",
+   "waffle4": "ds:waffle4",
+   "waffle5": "ds:waffle5",
+   "waffle_end": "ds:waffle_end",
+   "yingyang1": "ds:yingyang1",
+   "yingyang1b": "ds:yingyang1b",
+   "yingyang2": "ds:yingyang2",
+   "yingyang2b": "ds:yingyang2b"
+  },
+  "render_controllers": [
+   "controller.render.zombie"
+  ],
+  "scripts": {
+   "pre_animation": [
+    "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+    "variable.tcos1 = -variable.tcos0;",
+    "variable.attack_body_rot_y = Math.sin(Math.sqrt(variable.attack_time) * 360.0) * 11.46;",
+    "variable.cos_attack_body_rot_y = Math.cos(variable.attack_body_rot_y);",
+    "variable.sin_attack_body_rot_y = Math.sin(variable.attack_body_rot_y);",
+    "variable.internal_swim_pos = Math.mod(query.modified_distance_moved, 26.0);",
+    "variable.attack = Math.sin((1.0 - (1.0 - variable.attack_time) * (1.0 - variable.attack_time)) * 180.0) * 57.3;",
+    "variable.attack2 = Math.sin(variable.attack_time * 180.0) * 57.3;",
+    "variable.z_bob = Math.cos(query.life_time * 103.13244) * 2.865 + 2.865;",
+    "variable.x_bob = Math.sin(query.life_time * 76.776372) * 2.865;"
+   ]
+  },
+  "sound_effects": {},
+  "source": "entity/projectile - Copy.json",
   "textures": {}
  },
  "ds:q_sorcerer": {
@@ -19112,6 +21102,30 @@
    "default": "crb:textures/models/glocks.png"
   }
  },
+ "ds:red_tint_shrine": {
+  "animations": {},
+  "geometry": {
+   "inversionbox": "crb:geo/inversionbox2.geo.json"
+  },
+  "materials": {
+   "alphablend": "entity_alphablend",
+   "alphatest": "entity_alphatest",
+   "entity_emissive_alpha": "entity_emissive_alpha",
+   "impact1": "impact3"
+  },
+  "particle_effects": {},
+  "render_controllers": [
+   "controller.render.impactc1"
+  ],
+  "scripts": {
+   "should_update_bones_and_effects_offscreen": true
+  },
+  "sound_effects": {},
+  "source": "entity/materials/shrinetest.json",
+  "textures": {
+   "impactc1": "crb:textures/entity/red.png"
+  }
+ },
  "ds:resonant_chamber": {
   "animations": {},
   "geometry": {
@@ -19330,7 +21344,8 @@
   "sound_effects": {},
   "source": "entity/zombie2.json",
   "textures": {
-   "default": "crb:textures/models/rift_stabilizer.png"
+   "default": "crb:textures/models/rift_stabilizer.png",
+   "enlightened": "crb:textures/models/rift_stabilizer.png"
   }
  },
  "ds:riko_amanai": {
@@ -20047,7 +22062,7 @@
    "default": "crb:geo/chimera_spine.geo.json"
   },
   "materials": {
-   "default": "entity_emissive_alpha"
+   "default": "entity_beam_additive"
   },
   "particle_effects": {
    "shadow_clash1": "ds:shadow_clash1",
@@ -20156,91 +22171,40 @@
  },
  "ds:shadowgarden": {
   "animations": {
-   "attack.rotations": {
-    "vanilla": "animation.humanoid.attack.rotations"
-   },
-   "bob": {
-    "vanilla": "animation.humanoid.bob"
-   },
-   "bow_and_arrow": {
-    "vanilla": "animation.humanoid.bow_and_arrow"
-   },
-   "brandish_spear": {
-    "vanilla": "animation.humanoid.brandish_spear"
-   },
-   "charging": {
-    "vanilla": "animation.humanoid.charging"
-   },
-   "damage_nearby_mobs": {
-    "vanilla": "animation.humanoid.damage_nearby_mobs"
-   },
-   "holding": {
-    "vanilla": "animation.humanoid.holding"
-   },
-   "humanoid_big_head": {
-    "vanilla": "animation.humanoid.big_head"
-   },
-   "look_at_target_default": {
-    "vanilla": "animation.humanoid.look_at_target.default"
-   },
-   "look_at_target_gliding": {
-    "vanilla": "animation.humanoid.look_at_target.gliding"
-   },
-   "look_at_target_swimming": {
-    "vanilla": "animation.humanoid.look_at_target.swimming"
-   },
-   "move": {
-    "vanilla": "animation.humanoid.move"
-   },
-   "riding.arms": {
-    "vanilla": "animation.humanoid.riding.arms"
-   },
-   "riding.legs": {
-    "vanilla": "animation.humanoid.riding.legs"
-   },
-   "sneaking": {
-    "vanilla": "animation.humanoid.sneaking"
-   },
-   "swimming": {
-    "vanilla": "animation.humanoid.swimming"
-   },
-   "use_item_progress": {
-    "vanilla": "animation.humanoid.use_item_progress"
-   },
-   "zombie_attack_bare_hand": {
-    "vanilla": "animation.zombie.attack_bare_hand"
-   },
-   "zombie_swimming": {
-    "vanilla": "animation.zombie.swimming"
+   "idle": {
+    "animation": "animation.shadowgarden.idle",
+    "file": "crb:animations/10shadows.animation.json"
    }
   },
   "geometry": {
+   "barrier": "crb:geo/domain_barrier_inside.geo.json",
    "default": "crb:geo/chimera_spine.geo.json"
   },
   "materials": {
-   "default": "zombie"
+   "barrier": "entity_alphatest",
+   "default": "entity_beam_additive"
   },
-  "particle_effects": {},
+  "particle_effects": {
+   "shadowgarden_aura1": "ds:shadowgarden_aura1",
+   "shadowgarden_aura2": "ds:shadowgarden_aura2",
+   "shadowgarden_aura3": "ds:shadowgarden_aura3",
+   "shadowgarden_aura4": "ds:shadowgarden_aura4",
+   "shadowgarden_aura5": "ds:shadowgarden_aura5"
+  },
   "render_controllers": [
-   "controller.render.zombie"
+   "controller.render.default",
+   "controller.render.domain_barrier"
   ],
   "scripts": {
-   "pre_animation": [
-    "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
-    "variable.tcos1 = -variable.tcos0;",
-    "variable.attack_body_rot_y = Math.sin(Math.sqrt(variable.attack_time) * 360.0) * 11.46;",
-    "variable.cos_attack_body_rot_y = Math.cos(variable.attack_body_rot_y);",
-    "variable.sin_attack_body_rot_y = Math.sin(variable.attack_body_rot_y);",
-    "variable.internal_swim_pos = Math.mod(query.modified_distance_moved, 26.0);",
-    "variable.attack = Math.sin((1.0 - (1.0 - variable.attack_time) * (1.0 - variable.attack_time)) * 180.0) * 57.3;",
-    "variable.attack2 = Math.sin(variable.attack_time * 180.0) * 57.3;",
-    "variable.z_bob = Math.cos(query.life_time * 103.13244) * 2.865 + 2.865;",
-    "variable.x_bob = Math.sin(query.life_time * 76.776372) * 2.865;"
-   ]
+   "animate": [
+    "idle"
+   ],
+   "should_update_bones_and_effects_offscreen": true
   },
   "sound_effects": {},
   "source": "entity/shikigami/shadowgarden.json",
   "textures": {
+   "barrier": "crb:textures/entity/domain_barrier.png",
    "default": "crb:textures/entity/shikigami/chimera_spine.png"
   }
  },
@@ -27036,6 +29000,365 @@
    "default": "crb:textures/models/undying_crystal.png"
   }
  },
+ "ds:unkillable": {
+  "animations": {
+   "attack.rotations": {
+    "vanilla": "animation.humanoid.attack.rotations"
+   },
+   "bob": {
+    "vanilla": "animation.humanoid.bob"
+   },
+   "bow_and_arrow": {
+    "vanilla": "animation.humanoid.bow_and_arrow"
+   },
+   "brandish_spear": {
+    "vanilla": "animation.humanoid.brandish_spear"
+   },
+   "charging": {
+    "vanilla": "animation.humanoid.charging"
+   },
+   "damage_nearby_mobs": {
+    "vanilla": "animation.humanoid.damage_nearby_mobs"
+   },
+   "holding": {
+    "vanilla": "animation.humanoid.holding"
+   },
+   "humanoid_big_head": {
+    "vanilla": "animation.humanoid.big_head"
+   },
+   "look_at_target_default": {
+    "vanilla": "animation.humanoid.look_at_target.default"
+   },
+   "look_at_target_gliding": {
+    "vanilla": "animation.humanoid.look_at_target.gliding"
+   },
+   "look_at_target_swimming": {
+    "vanilla": "animation.humanoid.look_at_target.swimming"
+   },
+   "move": {
+    "vanilla": "animation.humanoid.move"
+   },
+   "riding.arms": {
+    "vanilla": "animation.humanoid.riding.arms"
+   },
+   "riding.legs": {
+    "vanilla": "animation.humanoid.riding.legs"
+   },
+   "sneaking": {
+    "vanilla": "animation.humanoid.sneaking"
+   },
+   "swimming": {
+    "vanilla": "animation.humanoid.swimming"
+   },
+   "use_item_progress": {
+    "vanilla": "animation.humanoid.use_item_progress"
+   },
+   "zombie_attack_bare_hand": {
+    "vanilla": "animation.zombie.attack_bare_hand"
+   },
+   "zombie_swimming": {
+    "vanilla": "animation.zombie.swimming"
+   }
+  },
+  "geometry": {
+   "default": "crb:geo/projectile.geo.json"
+  },
+  "materials": {
+   "default": "zombie"
+  },
+  "particle_effects": {
+   "200hollow_purple1": "ds:200hollow_purple1",
+   "200hollow_purple10": "ds:200hollow_purple10",
+   "200hollow_purple2": "ds:200hollow_purple2",
+   "200hollow_purple3": "ds:200hollow_purple3",
+   "200hollow_purple4": "ds:200hollow_purple4",
+   "200hollow_purple5": "ds:200hollow_purple5",
+   "200hollow_purple6": "ds:200hollow_purple6",
+   "200hollow_purple7": "ds:200hollow_purple7",
+   "200hollow_purple8": "ds:200hollow_purple8",
+   "200hollow_purple9": "ds:200hollow_purple9",
+   "air_passage1": "ds:air_passage1",
+   "air_passage2": "ds:air_passage2",
+   "air_passage3": "ds:air_passage3",
+   "air_passage4": "ds:air_passage4",
+   "bazooka": "ds:bazooka",
+   "blue_phase1": "ds:blue_phase1",
+   "blue_phase2": "ds:blue_phase2",
+   "blue_phase3": "ds:blue_phase3",
+   "blue_phase4": "ds:blue_phase4",
+   "blue_phase5": "ds:blue_phase5",
+   "blue_phase6": "ds:blue_phase6",
+   "blue_twilight1": "ds:blue_twilight1",
+   "blue_twilight2": "ds:blue_twilight2",
+   "blue_twilight3": "ds:blue_twilight3",
+   "blue_twilight4": "ds:blue_twilight4",
+   "blue_twilight5": "ds:blue_twilight5",
+   "blue_twilight6": "ds:blue_twilight6",
+   "blue_wisdom1": "ds:blue_wisdom1",
+   "blue_wisdom2": "ds:blue_wisdom2",
+   "blue_wisdom3": "ds:blue_wisdom3",
+   "blue_wisdom4": "ds:blue_wisdom4",
+   "blue_wisdom5": "ds:blue_wisdom5",
+   "blue_wisdom6": "ds:blue_wisdom6",
+   "blue_wisdom7": "ds:blue_wisdom7",
+   "darkness_charge1": "ds:darkness_charge1",
+   "darkness_charge2": "ds:darkness_charge2",
+   "darkness_charge3": "ds:darkness_charge3",
+   "darkness_charge4": "ds:darkness_charge4",
+   "darkness_charge5": "ds:darkness_charge5",
+   "darkness_charge6": "ds:darkness_charge6",
+   "darkness_charge7": "ds:darkness_charge7",
+   "darkness_charge8": "ds:darkness_charge8",
+   "deadly_rising_slash_end1": "ds:deadly_rising_slash_end1",
+   "deadly_rising_slash_end2": "ds:deadly_rising_slash_end2",
+   "deadly_rising_slash_end3": "ds:deadly_rising_slash_end3",
+   "deadly_rising_slash_left_up": "ds:deadly_rising_slash_right_up",
+   "deadly_rising_slash_left_up2": "ds:deadly_rising_slash_righ_up2",
+   "deadly_rising_slash_mid": "ds:deadly_rising_slash_mid",
+   "deadly_rising_slash_mid2": "ds:deadly_rising_slash_mid2",
+   "deadly_rising_slash_right_up": "ds:deadly_rising_slash_left_up",
+   "deadly_rising_slash_right_up2": "ds:deadly_rising_slash_left_up2",
+   "dirt2": "ds:dirt2",
+   "dirt4": "ds:dirt4",
+   "dismantle1": "ds:dismantle1",
+   "dismantle2": "ds:dismantle2",
+   "dismantle_attack1": "ds:dismantle_attack1",
+   "dismantle_attack12": "ds:dismantle_attack12",
+   "dismantle_attack1b": "ds:dismantle_attack1b",
+   "dismantle_attack1b2": "ds:dismantle_attack1b2",
+   "dismantle_attack1c": "ds:dismantle_attack1c",
+   "dismantle_attack1c2": "ds:dismantle_attack1c2",
+   "dismantle_attack1d": "ds:dismantle_attack1d",
+   "dismantle_attack1d2": "ds:dismantle_attack1d2",
+   "dismantle_attack1e": "ds:dismantle_attack1e",
+   "dismantle_attack1e2": "ds:dismantle_attack1e2",
+   "dismantle_attack_big1": "ds:dismantle_attack_big1",
+   "dismantle_attack_big2": "ds:dismantle_attack_big2",
+   "dismantle_attack_grid1": "ds:dismantle_attack_grid1",
+   "dismantle_attack_grid2": "ds:dismantle_attack_grid2",
+   "dismantle_attack_grid3": "ds:dismantle_attack_grid3",
+   "dismantle_attack_grid4": "ds:dismantle_attack_grid4",
+   "dismantle_attack_rapid": "ds:dismantle_attack_rapid",
+   "dismantle_attack_rapid2": "ds:dismantle_attack_rapid2",
+   "dismantle_attack_rapid3": "ds:dismantle_attack_rapid3",
+   "dismantle_attack_wide": "ds:dismantle_attack_wide",
+   "dismantle_down1": "ds:dismantle_down1",
+   "dismantle_down2": "ds:dismantle_down2",
+   "dismantle_down3": "ds:dismantle_down3",
+   "electro_cannon_orb": "ds:electro_cannon_orb",
+   "electro_cannon_orb1": "ds:electro_cannon_orb1",
+   "electro_cannon_orb2": "ds:electro_cannon_orb2",
+   "electro_cannon_orb3": "ds:electro_cannon_orb3",
+   "electro_cannon_orb4": "ds:electro_cannon_orb4",
+   "electro_cannon_orb5": "ds:electro_cannon_orb5",
+   "electro_clash1": "ds:electro_clash1",
+   "electro_clash2": "ds:electro_clash2",
+   "electro_clash3": "ds:electro_clash3",
+   "electro_clash4": "ds:electro_clash4",
+   "electro_clash5": "ds:electro_clash5",
+   "energy_orb1": "ds:energy_orb1",
+   "energy_orb2": "ds:energy_orb2",
+   "energy_orb3": "ds:energy_orb3",
+   "energy_orb4": "ds:energy_orb4",
+   "extermination_slicer1": "ds:extermination_slicer1",
+   "extermination_slicer2": "ds:extermination_slicer2",
+   "fireball_l1": "ds:fireball_l1",
+   "fireball_l2": "ds:fireball_l2",
+   "fireball_l3": "ds:fireball_l3",
+   "fireball_l4": "ds:fireball_l4",
+   "fireball_m1": "ds:fireball_m1",
+   "fireball_m2": "ds:fireball_m2",
+   "fireball_m3": "ds:fireball_m3",
+   "fireball_m4": "ds:fireball_m4",
+   "fireball_m5": "ds:fireball_m5",
+   "fireball_m6": "ds:fireball_m6",
+   "fireball_s1": "ds:fireball_s1",
+   "fireball_s2": "ds:fireball_s2",
+   "fireball_s3": "ds:fireball_s3",
+   "fireball_s4": "ds:fireball_s4",
+   "fireball_s5": "ds:fireball_s5",
+   "fireball_s6": "ds:fireball_s6",
+   "fuga_head1": "ds:fuga_head1",
+   "fuga_head2": "ds:fuga_head2",
+   "fuga_head3": "ds:fuga_head3",
+   "fuga_head4": "ds:fuga_head4",
+   "fuga_head5": "ds:fuga_head5",
+   "fuga_head6": "ds:fuga_head6",
+   "fuga_scythe_slash1": "ds:fuga_scythe_slash1",
+   "fuga_scythe_slash2": "ds:fuga_scythe_slash2",
+   "fuga_scythe_slash3": "ds:fuga_scythe_slash4",
+   "fuga_scythe_slash4": "ds:fuga_scythe_slash4",
+   "fuga_scythe_slash5": "ds:fuga_scythe_slash5",
+   "fuga_scythe_slash6": "ds:fuga_scythe_slash6",
+   "fuga_shoot1": "ds:fuga_shoot1",
+   "fuga_shoot2": "ds:fuga_shoot2",
+   "fuga_shoot3": "ds:fuga_shoot3",
+   "fuga_shoot4": "ds:fuga_shoot4",
+   "fuga_trail1": "ds:fuga_trail1",
+   "fuga_trail2": "ds:fuga_trail2",
+   "fuga_trail3": "ds:fuga_trai13",
+   "fuga_trail4": "ds:fuga_trail4",
+   "fuga_trail5": "ds:fuga_trail5",
+   "hollow_blue": "ds:hollow_blue",
+   "hollow_blue0": "ds:hollow_blue0",
+   "hollow_blue_trail": "ds:hollow_blue_trail",
+   "hollow_purple1": "ds:hollow_purple1",
+   "hollow_purple10": "ds:hollow_purple10",
+   "hollow_purple11": "ds:hollow_purple11",
+   "hollow_purple2": "ds:hollow_purple2",
+   "hollow_purple3": "ds:hollow_purple3",
+   "hollow_purple4": "ds:hollow_purple4",
+   "hollow_purple5": "ds:hollow_purple5",
+   "hollow_purple6": "ds:hollow_purple6",
+   "hollow_purple7": "ds:hollow_purple7",
+   "hollow_purple8": "ds:hollow_purple8",
+   "hollow_purple9": "ds:hollow_purple9",
+   "hollow_red": "ds:hollow_red",
+   "hollow_red0": "ds:hollow_red0",
+   "hollow_red_trail": "ds:hollow_red_trail",
+   "imaginary_blue": "ds:imaginary_blue",
+   "imaginary_blue_splash1": "ds:imaginary_blue_splash1",
+   "imaginary_blue_splash2": "ds:imaginary_blue_splash2",
+   "imaginary_blue_splash3": "ds:imaginary_blue_splash3",
+   "imaginary_blue_splash4": "ds:imaginary_blue_splash4",
+   "imaginary_blue_trail": "ds:imaginary_blue_trail",
+   "imaginary_collide1": "ds:imaginary_collide1",
+   "imaginary_collide2": "ds:imaginary_collide2",
+   "imaginary_collide3": "ds:imaginary_collide3",
+   "imaginary_collide4": "ds:imaginary_collide4",
+   "imaginary_collide5": "ds:imaginary_collide5",
+   "imaginary_collide6": "ds:imaginary_collide6",
+   "imaginary_collide7": "ds:imaginary_collide7",
+   "imaginary_collide8": "ds:imaginary_collide8",
+   "imaginary_collide9": "ds:imaginary_collide9",
+   "imaginary_purple1": "ds:imaginary_purple1",
+   "imaginary_purple2": "ds:imaginary_purple2",
+   "imaginary_purple3": "ds:imaginary_purple3",
+   "imaginary_purple4": "ds:imaginary_purple4",
+   "imaginary_purple5": "ds:imaginary_purple5",
+   "imaginary_purple6": "ds:imaginary_purple6",
+   "imaginary_purple7": "ds:imaginary_purple7",
+   "imaginary_red": "ds:imaginary_red",
+   "imaginary_red_splash1": "ds:imaginary_red_splash1",
+   "imaginary_red_splash2": "ds:imaginary_red_splash2",
+   "imaginary_red_splash3": "ds:imaginary_red_splash3",
+   "imaginary_red_splash4": "ds:imaginary_red_splash4",
+   "imaginary_red_trail": "ds:imaginary_red_trail",
+   "inferno_punch_ex1": "ds:inferno_punch_ex1",
+   "inferno_punch_ex2": "ds:inferno_punch_ex2",
+   "inferno_punch_ex3": "ds:inferno_punch_ex3",
+   "inferno_punch_ex4": "ds:inferno_punch_ex4",
+   "inferno_punch_ex5": "ds:inferno_punch_ex5",
+   "kusakabe_ab1": "ds:kusakabe_ab1",
+   "lapse_energy": "ds:lapse_energy",
+   "lapse_energy2": "ds:lapse_energy2",
+   "lapseblue1": "ds:lapseblue1",
+   "lapseblue2": "ds:lapseblue2",
+   "lapseblue3": "ds:lapseblue3",
+   "lapseblue4": "ds:lapseblue4",
+   "lapseblue5": "ds:lapseblue5",
+   "lapseblue6": "ds:lapseblue6",
+   "lapseblue7": "ds:lapseblue7",
+   "max_dismantle1": "ds:max_dismantle1",
+   "max_dismantle_v1a": "ds:max_dismantle_v1a",
+   "max_dismantle_v1b": "ds:max_dismantle_v1b",
+   "max_dismantle_v1c": "ds:max_dismantle_v1c",
+   "maximum_cleave_shockwave1": "ds:maximum_cleave_shockwave1",
+   "maximum_cleave_shockwave2": "ds:maximum_cleave_shockwave2",
+   "maximum_cleave_shockwave3": "ds:maximum_cleave_shockwave3",
+   "origin_slash_proj1": "ds:origin_slash_proj1",
+   "origin_slash_proj2": "ds:origin_slash_proj2",
+   "origin_slash_proj3": "ds:origin_slash_proj3",
+   "paramita1": "ds:paramita1",
+   "paramita2": "ds:paramita2",
+   "paramita3": "ds:paramita3",
+   "paramita4": "ds:paramita4",
+   "paramita5": "ds:paramita5",
+   "paramita6": "ds:paramita6",
+   "paramita7": "ds:paramita7",
+   "red1": "ds:red1",
+   "red2": "ds:red2",
+   "red3": "ds:red3",
+   "red4": "ds:red4",
+   "red5": "ds:red5",
+   "red6": "ds:red6",
+   "red7": "ds:red7",
+   "rend_line1": "ds:rend_line1",
+   "rend_line2": "ds:rend_line2",
+   "rend_line3": "ds:rend_line3",
+   "rend_line4": "ds:rend_line4",
+   "rubble_sucked_big": "ds:rubble_sucked_big",
+   "sever_slash1": "ds:sever_slash1",
+   "sever_slash2": "ds:sever_slash2",
+   "sever_slash3": "ds:sever_slash3",
+   "sever_slash4": "ds:sever_slash4",
+   "shadow_dance1": "ds:shadow_dance1",
+   "shadow_dance2": "ds:shadow_dance2",
+   "shadow_dance3": "ds:shadow_dance3",
+   "shadow_dance4": "ds:shadow_dance4",
+   "slash_basic1": "ds:slash_basic1",
+   "slaughter_ab1": "ds:slaughter_ab1",
+   "slaughter_ab1a": "ds:slaughter_ab1a",
+   "slaughter_ab1b": "ds:slaughter_ab1b",
+   "slaughter_ab2": "ds:slaughter_ab2",
+   "slaughter_ab2a": "ds:slaughter_ab2a",
+   "slaughter_demon1": "ds:slaughter_demon1",
+   "slaughter_demon1a": "ds:slaughter_demon1a",
+   "slaughter_demon2": "ds:slaughter_demon2",
+   "slaughter_demon2a": "ds:slaughter_demon2a",
+   "slaughter_demon3": "ds:slaughter_demon3",
+   "slaughter_demon3a": "ds:slaughter_demon3a",
+   "slaughter_demon4": "ds:slaughter_demon4",
+   "slaughter_demon4a": "ds:slaughter_demon4a",
+   "slaughter_demon5": "ds:slaughter_demon5",
+   "slaughter_demon5a": "ds:slaughter_demon5a",
+   "storm_slash1": "ds:storm_slash1",
+   "storm_slash2": "ds:storm_slash2",
+   "storm_slash3": "ds:storm_slash3",
+   "storm_slash4": "ds:storm_slash4",
+   "throughout_heaven1": "ds:throughout_heaven1",
+   "throughout_heaven2": "ds:throughout_heaven2",
+   "unlimited_enter": "ds:unlimited_enter",
+   "unlimited_enter1": "ds:unlimited_enter1",
+   "unlimited_enter2": "ds:unlimited_enter2",
+   "unlimited_enter3": "ds:unlimited_enter3",
+   "unlimited_enter_backgroundv1": "ds:unlimited_enter_backgroundv1",
+   "unlimited_enter_backgroundv2": "ds:unlimited_enter_backgroundv2",
+   "unlimited_enter_backgroundv3": "ds:unlimited_enter_backgroundv3",
+   "vertical_worldslash1": "ds:vertical_worldslash1",
+   "void_slash_proj1": "ds:void_slash_proj1",
+   "void_slash_proj2": "ds:void_slash_proj2",
+   "vorpal_strike1": "ds:vorpal_strike1",
+   "vorpal_strike2": "ds:vorpal_strike2",
+   "vorpal_strike3": "ds:vorpal_strike3",
+   "waffle1": "ds:waffle1",
+   "waffle2": "ds:waffle2",
+   "waffle3": "ds:waffle3",
+   "waffle4": "ds:waffle4",
+   "waffle5": "ds:waffle5",
+   "waffle_end": "ds:waffle_end"
+  },
+  "render_controllers": [
+   "controller.render.zombie"
+  ],
+  "scripts": {
+   "pre_animation": [
+    "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+    "variable.tcos1 = -variable.tcos0;",
+    "variable.attack_body_rot_y = Math.sin(Math.sqrt(variable.attack_time) * 360.0) * 11.46;",
+    "variable.cos_attack_body_rot_y = Math.cos(variable.attack_body_rot_y);",
+    "variable.sin_attack_body_rot_y = Math.sin(variable.attack_body_rot_y);",
+    "variable.internal_swim_pos = Math.mod(query.modified_distance_moved, 26.0);",
+    "variable.attack = Math.sin((1.0 - (1.0 - variable.attack_time) * (1.0 - variable.attack_time)) * 180.0) * 57.3;",
+    "variable.attack2 = Math.sin(variable.attack_time * 180.0) * 57.3;",
+    "variable.z_bob = Math.cos(query.life_time * 103.13244) * 2.865 + 2.865;",
+    "variable.x_bob = Math.sin(query.life_time * 76.776372) * 2.865;"
+   ]
+  },
+  "sound_effects": {},
+  "source": "entity/unkillable.json",
+  "textures": {}
+ },
  "ds:void_eye": {
   "animations": {
    "attack.rotations": {
@@ -28217,6 +30540,27 @@
    "admire": {
     "vanilla": "animation.piglin.admire"
    },
+   "blood_orbs1_controller": {
+    "controller": "controller.animation.blood_orbs1"
+   },
+   "blood_orbs2_controller": {
+    "controller": "controller.animation.blood_orbs2"
+   },
+   "blood_orbs3_controller": {
+    "controller": "controller.animation.blood_orbs3"
+   },
+   "blood_orbs_idle1": {
+    "animation": "animation.blood_orbs_idle1",
+    "file": "crb:animations/blood_orbs.animation.json"
+   },
+   "blood_orbs_idle2": {
+    "animation": "animation.blood_orbs_idle2",
+    "file": "crb:animations/blood_orbs.animation.json"
+   },
+   "blood_orbs_idle3": {
+    "animation": "animation.blood_orbs_idle3",
+    "file": "crb:animations/blood_orbs.animation.json"
+   },
    "bob": {
     "vanilla": "animation.humanoid.bob"
    },
@@ -28264,8 +30608,12 @@
    }
   },
   "geometry": {
+   "bloodline": "crb:geo/bloodline.geo.json",
    "calamity_claws": "crb:geo/calamity_claws.geo.json",
    "default": "crb:geo/yuji.geo.json",
+   "slash_template": "crb:geo/slash_template.geo.json",
+   "slaughter_demon": "crb:geo/slaughter_demon2.geo.json",
+   "x_snip": "crb:geo/x_snip.geo.json",
    "yuji_face": "crb:geo/yuji_face.geo.json"
   },
   "materials": {
@@ -28273,14 +30621,50 @@
   },
   "particle_effects": {
    "ankle_cutter": "ds:ankle_cutter",
+   "annihlation1": "ds:annihlation1",
+   "annihlation2": "ds:annihlation2",
+   "annihlation_end1": "ds:annihlation_end1",
+   "annihlation_end2": "ds:annihlation_end2",
+   "annihlation_end3": "ds:annihlation_end3",
+   "annihlation_end4": "ds:annihlation_end4",
+   "annihlation_end5": "ds:annihlation_end5",
    "back_dash1": "ds:back_dash1",
    "back_dash2": "ds:back_dash2",
    "bazooka": "ds:bazooka",
+   "black_flash_forwards_big1": "ds:black_flash_forwards_big1",
    "blackfists1": "ds:blackfists1",
    "blackfists1b": "ds:blackfists1b",
    "blackfists2": "ds:blackfists2",
    "blackfists3": "ds:blackfists3",
    "blackfists4": "ds:blackfists4",
+   "blood_converge1": "ds:blood_converge1",
+   "blood_converge2": "ds:blood_converge2",
+   "blood_converge3": "ds:blood_converge3",
+   "blood_converge4": "ds:blood_converge4",
+   "blood_convergence": "ds:blood_convergence",
+   "blood_convergence_burst1": "ds:blood_convergence_burst1",
+   "blood_convergence_burst10": "ds:blood_convergence_burst10",
+   "blood_convergence_burst11": "ds:blood_convergence_burst11",
+   "blood_convergence_burst2": "ds:blood_convergence_burst2",
+   "blood_convergence_burst3": "ds:blood_convergence_burst3",
+   "blood_convergence_burst4": "ds:blood_convergence_burst4",
+   "blood_convergence_burst5": "ds:blood_convergence_burst5",
+   "blood_convergence_burst6": "ds:blood_convergence_burst6",
+   "blood_convergence_burst7": "ds:blood_convergence_burst7",
+   "blood_convergence_burst8": "ds:blood_convergence_burst8",
+   "blood_convergence_burst9": "ds:blood_convergence_burst9",
+   "blood_convergence_steam": "ds:blood_convergence_steam",
+   "blood_diluted": "ds:blood_diluted",
+   "blood_orb1": "ds:blood_orb1",
+   "blood_orb1_quick": "ds:blood_orb1_quick",
+   "blood_orb1_quick2": "ds:blood_orb1_quick2",
+   "blood_orb1_quick3": "ds:blood_orb1_quick3",
+   "blood_orb2": "ds:blood_orb2",
+   "blood_orb3": "ds:blood_orb3",
+   "blood_orb_big1": "ds:blood_orb_big1",
+   "blood_orb_big2": "ds:blood_orb_big2",
+   "blood_orb_big3": "ds:blood_orb_big3",
+   "blood_orb_big4": "ds:blood_orb_big4",
    "blood_slashed1": "ds:blood_slashed1",
    "blood_slashed2": "ds:blood_slashed2",
    "blood_slashed3": "ds:blood_slashed3",
@@ -28299,12 +30683,62 @@
    "clash2": "ds:clash2",
    "clash3": "ds:clash3",
    "clash4": "ds:clash4",
+   "cleave_attack1": "ds:cleave_attack1",
+   "cleave_attack1b": "ds:cleave_attack1b",
+   "cleave_attack1c": "ds:cleave_attack1c",
+   "cleave_attack1d": "ds:cleave_attack1d",
+   "close_shave": "ds:close_shave_main",
    "crashout1": "ds:crashout1",
    "crashout2": "ds:crashout2",
    "crashout3": "ds:crashout3",
    "crashout4": "ds:crashout4",
    "crashout5": "ds:crashout5",
+   "crimson_kamehameha1": "ds:crimson_kamehameha1",
+   "crimson_kamehameha10": "ds:crimson_kamehameha10",
+   "crimson_kamehameha2": "ds:crimson_kamehameha2",
+   "crimson_kamehameha3": "ds:crimson_kamehameha3",
+   "crimson_kamehameha4": "ds:crimson_kamehameha4",
+   "crimson_kamehameha5": "ds:crimson_kamehameha5",
+   "crimson_kamehameha6": "ds:crimson_kamehameha6",
+   "crimson_kamehameha7": "ds:crimson_kamehameha7",
+   "crimson_kamehameha8": "ds:crimson_kamehameha8",
+   "crimson_kamehameha9": "ds:crimson_kamehameha9",
    "cursed_energy_hand1": "ds:cursed_energy_hand1",
+   "dash_blitz1": "ds:dash_blitz1",
+   "dash_blitz2": "ds:dash_blitz2",
+   "deadly_claw1": "ds:deadly_claw1",
+   "deadly_claw2": "ds:deadly_claw2",
+   "deadly_claw3": "ds:deadly_claw3",
+   "dirt2": "ds:dirt2",
+   "dirt4": "ds:dirt4",
+   "dismantle_amp1_arm": "ds:dismantle_amp1_arm",
+   "dismantle_amp1_torso": "ds:dismantle_amp1_torso",
+   "dismantle_amp2_arm": "ds:dismantle_amp2_arm",
+   "dismantle_amp2_torso": "ds:dismantle_amp2_torso",
+   "dismantle_amp3_arm": "ds:dismantle_amp3_arm",
+   "dismantle_amp3_torso": "ds:dismantle_amp3_torso",
+   "dismantle_amp4_arm": "ds:dismantle_amp4_arm",
+   "dismantle_amp4_torso": "ds:dismantle_amp4_torso",
+   "dismantle_amp5_torso": "ds:dismantle_amp5_torso",
+   "dismantle_attack1": "ds:dismantle_attack1",
+   "dismantle_attack12": "ds:dismantle_attack12",
+   "dismantle_attack1b": "ds:dismantle_attack1b",
+   "dismantle_attack1b2": "ds:dismantle_attack1b2",
+   "dismantle_attack1c": "ds:dismantle_attack1c",
+   "dismantle_attack1c2": "ds:dismantle_attack1c2",
+   "dismantle_attack1d": "ds:dismantle_attack1d",
+   "dismantle_attack1d2": "ds:dismantle_attack1d2",
+   "dismantle_attack1e": "ds:dismantle_attack1e",
+   "dismantle_attack1e2": "ds:dismantle_attack1e2",
+   "dismantle_attack_big1": "ds:dismantle_attack_big1",
+   "dismantle_attack_grid1": "ds:dismantle_attack_grid1",
+   "dismantle_attack_grid2": "ds:dismantle_attack_grid2",
+   "dismantle_attack_grid3": "ds:dismantle_attack_grid3",
+   "dismantle_attack_grid4": "ds:dismantle_attack_grid4",
+   "dismantle_down1": "ds:dismantle_down1",
+   "dismantle_down2": "ds:dismantle_down2",
+   "dismantle_down3": "ds:dismantle_down3",
+   "dismantle_small": "ds:dismantle_small",
    "divergent1": "ds:divergent1",
    "divergent2": "ds:divergent2",
    "divergent_ac1": "ds:divergent_ac1",
@@ -28313,9 +30747,22 @@
    "divergent_ac4": "ds:divergent_ac4",
    "divergent_ac5": "ds:divergent_ac5",
    "divergent_ac6": "ds:divergent_ac6",
+   "divergent_red1": "ds:divergent_red1",
    "divergent_slow1": "ds:divergent_slow1",
    "divergent_slow2": "ds:divergent_slow2",
    "downspeed1": "ds:downspeed1",
+   "fade_trimmer1": "ds:fade_trimmer1",
+   "fade_trimmer1b": "ds:fade_trimmer1b",
+   "fade_trimmer1c": "ds:fade_trimmer1c",
+   "fade_trimmer2": "ds:fade_trimmer2",
+   "fade_trimmer2b": "ds:fade_trimmer2b",
+   "fade_trimmer2c": "ds:fade_trimmer2c",
+   "fade_trimmer3": "ds:fade_trimmer3",
+   "fade_trimmer3b": "ds:fade_trimmer3b",
+   "fade_trimmer3c": "ds:fade_trimmer3c",
+   "fade_trimmer4": "ds:fade_trimmer4",
+   "fade_trimmer4b": "ds:fade_trimmer4b",
+   "fade_trimmer4c": "ds:fade_trimmer4c",
    "finalflash1": "ds:finalflash1",
    "finalflash2": "ds:finalflash2",
    "finalflash3": "ds:finalflash3",
@@ -28341,7 +30788,31 @@
    "floor_cleave_big2": "ds:floor_cleave_big2",
    "floor_cleave_big3": "ds:floor_cleave_big3",
    "floor_snip1": "ds:floor_snip1",
+   "focused_shockwave1": "ds:focused_shockwave",
+   "focused_shockwave2": "ds:focused_shockwave2",
+   "focused_shockwave3": "ds:focused_shockwave3",
    "glare1": "ds:glare1",
+   "ground_step1": "ds:ground_step1",
+   "ground_step2": "ds:ground_step2",
+   "heavy_dismantle1": "ds:heavy_dismantle1",
+   "heian_cleave1": "ds:heian_cleave1",
+   "heian_cleave2": "ds:heian_cleave2",
+   "heian_cleave3": "ds:heian_cleave3",
+   "heian_cleave4": "ds:heian_cleave4",
+   "heian_cleave5": "ds:heian_cleave5",
+   "heian_cleave6": "ds:heian_cleave6",
+   "heian_cleave7": "ds:heian_cleave7",
+   "heian_eye1": "ds:heian_eye1",
+   "heian_eye2": "ds:heian_eye2",
+   "heian_eye3": "ds:heian_eye3",
+   "heian_impact1": "ds:heian_impact1",
+   "heian_impact2": "ds:heian_impact2",
+   "heian_impact3": "ds:heian_impact3",
+   "heian_impact4": "ds:heian_impact4",
+   "instant_star": "ds:instant_star",
+   "intense_knockback1": "ds:intense_knockback1",
+   "intense_knockback2": "ds:intense_knockback2",
+   "intense_knockback3": "ds:intense_knockback3",
    "inverted_slash1": "ds:inverted_slash1",
    "inverted_slash2": "ds:inverted_slash2",
    "inverted_slash3": "ds:inverted_slash3",
@@ -28352,14 +30823,45 @@
    "inverted_slash8": "ds:inverted_slash8",
    "left_dash1": "ds:left_dash1",
    "left_dash2": "ds:left_dash2",
+   "menacing_eye1": "ds:menacing_eye1",
+   "menacing_eye2": "ds:menacing_eye2",
+   "menacing_eye3": "ds:menacing_eye3",
    "mob_punches1": "ds:mob_punches1",
    "mob_punches2": "ds:mob_punches2",
+   "okarun_star": "ds:okarun_star",
    "playful_swing1": "ds:playful_swing1",
    "playful_swing2": "ds:playful_swing2",
    "playful_swing3": "ds:playful_swing3",
    "playful_swing4": "ds:playful_swing4",
+   "punch_air1": "ds:punch_air1",
+   "punch_air2": "ds:punch_air2",
    "punch_shockwave": "ds:punch_shockwave",
    "punch_warning": "ds:punch_warning",
+   "rampage1": "ds:rampage1",
+   "rampage2": "ds:rampage2",
+   "rampage3": "ds:rampage3",
+   "rampage4": "ds:rampage4",
+   "rampage5": "ds:rampage5",
+   "rampage6": "ds:rampage6",
+   "rampage7": "ds:rampage7",
+   "rapid_punch1b": "ds:rapid_punch1b",
+   "rasen_cleave1": "ds:rasen_cleave1",
+   "rasen_cleave2": "ds:rasen_cleave2",
+   "rasen_cleave3": "ds:rasen_cleave3",
+   "rasen_cleave4": "ds:rasen_cleave4",
+   "rasen_cleave5": "ds:rasen_cleave5",
+   "rasen_cleave6": "ds:rasen_cleave6",
+   "rasen_cleave7": "ds:rasen_cleave7",
+   "rasen_cleave8": "ds:rasen_cleave8",
+   "ravage1": "ds:ravage1",
+   "ravage2": "ds:ravage2",
+   "ravage3": "ds:ravage3",
+   "ravage4": "ds:ravage4",
+   "ravage5": "ds:ravage5",
+   "ravaging1": "ds:ravaging1",
+   "ravaging2": "ds:ravaging2",
+   "ravaging3": "ds:ravaging3",
+   "ravaging4": "ds:ravaging4",
    "rct1": "ds:rct1",
    "rct2": "ds:rct2",
    "rct3": "ds:rct3",
@@ -28367,6 +30869,8 @@
    "rct5": "ds:rct5",
    "red_out1": "ds:red_out1",
    "red_out2": "ds:red_out2",
+   "red_star": "ds:red_star",
+   "red_streaks": "ds:red_streaks",
    "right_dash1": "ds:right_dash1",
    "right_dash2": "ds:right_dash2",
    "running1": "ds:running1",
@@ -28375,6 +30879,13 @@
    "shoulderbash3": "ds:shoulderbash3",
    "shoulderbash4": "ds:shoulderbash4",
    "shoulderbash5": "ds:shoulderbash5",
+   "sketch_agile1": "ds:sketch_agile1",
+   "sketch_agile2": "ds:sketch_agile2",
+   "sketch_agile3": "ds:sketch_agile3",
+   "sketch_agile4": "ds:sketch_agile4",
+   "sketch_agile5": "ds:sketch_agile5",
+   "skidding1": "ds:skidding1",
+   "skidding2": "ds:skidding2",
    "smoke_impact1": "ds:smoke_impact1",
    "soul_cleave_dash1": "ds:soul_cleave_dash1",
    "soul_cleave_dash1b": "ds:soul_cleave_dash1b",
@@ -28406,16 +30917,93 @@
    "soul_up_slice2": "ds:soul_up_slice2",
    "soul_up_slice3": "ds:soul_up_slice3",
    "soul_up_slice4": "ds:soul_up_slice4",
+   "strong_cleave1": "ds:strong_cleave1",
+   "strong_cleave2": "ds:strong_cleave2",
+   "strong_cleave3": "ds:strong_cleave3",
+   "strong_cleave4": "ds:strong_cleave4",
+   "strong_energy_hand1": "ds:strong_energy_hand1",
+   "strong_energy_hand1b": "ds:strong_energy_hand1b",
+   "strong_energy_hand1red": "ds:strong_energy_hand1red",
+   "strong_energy_hand1redb": "ds:strong_energy_hand1redb",
+   "strong_energy_hand1redb2": "ds:strong_energy_hand1redb2",
+   "strong_energy_hand1redb3": "ds:strong_energy_hand1redb3",
+   "strong_energy_hand2": "ds:strong_energy_hand2",
+   "strong_energy_hand2red": "ds:strong_energy_hand2red",
+   "stronger_cleave1": "ds:stronger_cleave1",
+   "stronger_cleave2": "ds:stronger_cleave2",
+   "stronger_cleave3": "ds:stronger_cleave3",
+   "stronger_cleave4": "ds:stronger_cleave4",
+   "stronger_cleave5": "ds:stronger_cleave5",
    "temp": "ds:temp",
    "throw1": "ds:throw1",
    "throw2": "ds:throw2",
    "throw3": "ds:throw3",
    "throw4": "ds:throw4",
    "turbo_intensity4": "ds:turbo_intensity4",
+   "waffle_cleave1": "ds:waffle_cleave1",
+   "waffle_cleave2": "ds:waffle_cleave2",
+   "waffle_cleave3": "ds:waffle_cleave3",
+   "waffle_cleave4": "ds:waffle_cleave4",
    "weapon_toss": "ds:weapon_toss",
+   "world_slash_handstar1": "ds:world_slash_handstar1",
+   "world_slash_handstar2": "ds:world_slash_handstar2",
+   "worldslash_n1": "ds:worldslash_n1",
+   "worldslash_n2": "ds:worldslash_n2",
+   "worldslash_n3": "ds:worldslash_n3",
+   "worldslash_n4": "ds:worldslash_n4",
+   "worldslash_n5": "ds:worldslash_n5",
+   "worldslash_n6": "ds:worldslash_n6",
+   "worldslash_n7": "ds:worldslash_n7",
+   "worldslash_n8": "ds:worldslash_n8",
+   "worldslash_n9": "ds:worldslash_n9",
    "wrongway1": "ds:wrongway1",
    "wrongway2": "ds:wrongway2",
-   "wrongway3": "ds:wrongway3"
+   "wrongway3": "ds:wrongway3",
+   "yuji_dismantle_decay1": "ds:yuji_dismantle_decay1",
+   "yuji_dismantle_decay2": "ds:yuji_dismantle_decay2",
+   "yuji_dismantle_decay3": "ds:yuji_dismantle_decay3",
+   "yuji_dismantle_shockwave": "ds:yuji_dismantle_shockwave",
+   "yuji_dismantle_stop1": "ds:yuji_dismantle_stop1",
+   "yuji_dismantle_stop10": "ds:yuji_dismantle_stop10",
+   "yuji_dismantle_stop2": "ds:yuji_dismantle_stop2",
+   "yuji_dismantle_stop3": "ds:yuji_dismantle_stop3",
+   "yuji_dismantle_stop4": "ds:yuji_dismantle_stop4",
+   "yuji_dismantle_stop5": "ds:yuji_dismantle_stop5",
+   "yuji_dismantle_stop6": "ds:yuji_dismantle_stop6",
+   "yuji_dismantle_stop7": "ds:yuji_dismantle_stop7",
+   "yuji_dismantle_stop8": "ds:yuji_dismantle_stop8",
+   "yuji_dismantle_stop9": "ds:yuji_dismantle_stop9",
+   "yuji_dismantle_wide": "ds:yuji_dismantle_wide",
+   "yuji_erupt_small_in1": "ds:yuji_erupt_small_in1",
+   "yuji_erupt_small_in2": "ds:yuji_erupt_small_in2",
+   "yuji_erupt_small_in3": "ds:yuji_erupt_small_in3",
+   "yuji_erupt_small_in4": "ds:yuji_erupt_small_in4",
+   "yuji_flames_erupt1": "ds:yuji_flames_erupt1",
+   "yuji_flames_erupt2": "ds:yuji_flames_erupt2",
+   "yuji_flames_erupt3": "ds:yuji_flames_erupt3",
+   "yuji_flames_erupt4": "ds:yuji_flames_erupt4",
+   "yuji_flames_small1": "ds:yuji_flames_small1",
+   "yuji_flames_small1_longer": "ds:yuji_flames_small1_longer",
+   "yuji_flames_small2": "ds:yuji_flames_small2",
+   "yuji_flames_small2_longer": "ds:yuji_flames_small2_longer",
+   "yuji_flames_small3": "ds:yuji_flames_small3",
+   "yuji_flames_small3_longer": "ds:yuji_flames_small3_longer",
+   "yuji_flames_small_in1": "ds:yuji_flames_small_in1",
+   "yuji_flames_small_in2": "ds:yuji_flames_small_in2",
+   "yuji_flames_small_in3": "ds:yuji_flames_small_in3",
+   "yuji_flames_small_in4": "ds:yuji_flames_small_in4",
+   "yuji_fuga_converge1": "ds:yuji_fuga_converge1",
+   "yuji_fuga_converge2": "ds:yuji_fuga_converge2",
+   "yuji_fuga_converge3": "ds:yuji_fuga_converge3",
+   "yuji_fuga_orb1": "ds:yuji_fuga_orb1",
+   "yuji_fuga_orb2": "ds:yuji_fuga_orb2",
+   "yuji_glowhand": "ds:yuji_glowhand",
+   "yuji_speedblitzing1": "ds:yuji_speedblitzing1",
+   "yuji_speedblitzing2": "ds:yuji_speedblitzing2",
+   "yuji_speedblitzing3": "ds:yuji_speedblitzing3",
+   "yuji_walk_intense1": "ds:yuji_walk_intense1",
+   "yuji_walk_intense2": "ds:yuji_walk_intense2",
+   "yuji_walk_intense3": "ds:yuji_walk_intense3"
   },
   "render_controllers": [
    "controller.render.default",
@@ -28441,7 +31029,10 @@
     "bob",
     "look_at_target_controller",
     "piglin_attack_controller",
-    "riding_controller"
+    "riding_controller",
+    "blood_orbs1_controller",
+    "blood_orbs2_controller",
+    "blood_orbs3_controller"
    ],
    "pre_animation": [
     "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
@@ -28473,10 +31064,17 @@
    "whoosh_sound": "mob.witch.throw",
    "wind": "mob.wind"
   },
-  "source": "entity/entities/yuji_preshibuya - Copy.json",
+  "source": "entity/entities/yuji_itadori_awakened_client.json",
   "textures": {
+   "black_outline": "crb:textures/entity/black.png",
+   "black_slash": "crb:textures/bedrock_particle/slash_temp1.png",
+   "blood": "crb:textures/entity/blood.png",
    "calamity_claws": "crb:textures/models/calamity_claws.png",
    "default": "crb:textures/entity/yuji_itadori_awakened.png",
+   "red_slash": "crb:textures/bedrock_particle/blood_cleave.png",
+   "slaughter_demon_red": "crb:textures/entity/slaughter_demon_red.png",
+   "snip_white": "crb:textures/bedrock_particle/snip_white3.png",
+   "white_outline": "crb:textures/entity/white.png",
    "yuji_face1": "crb:textures/entity/yuji_face1b.png",
    "yuji_face2": "crb:textures/entity/yuji_face2b.png",
    "yuji_face3": "crb:textures/entity/yuji_face3b.png"
@@ -28552,6 +31150,37 @@
   "textures": {
    "default": "crb:textures/entity/black.png",
    "pachinko": "crb:textures/entity/white.png"
+  }
+ },
+ "gg:impact_spin": {
+  "animations": {
+   "spin": {
+    "animation": "animation.impact_spin.spin",
+    "file": "crb:animations/impact_spin.animation.json"
+   }
+  },
+  "geometry": {
+   "default": "crb:geo/impact_spin.geo.json"
+  },
+  "materials": {
+   "default": "impact_spin"
+  },
+  "particle_effects": {},
+  "render_controllers": [
+   "controller.render.impact_spin_white",
+   "controller.render.impact_spin_black"
+  ],
+  "scripts": {
+   "animate": [
+    "spin"
+   ],
+   "should_update_bones_and_effects_offscreen": true
+  },
+  "sound_effects": {},
+  "source": "entity/impact_spin.entity.json",
+  "textures": {
+   "black": "crb:textures/entity/black.png",
+   "white": "crb:textures/entity/white.png"
   }
  },
  "minecraft:armor_stand": {
@@ -28659,6 +31288,27 @@
    "blink": {
     "controller": "controller.animation.persona.blink"
    },
+   "blood_orbs1_controller": {
+    "controller": "controller.animation.blood_orbs1"
+   },
+   "blood_orbs2_controller": {
+    "controller": "controller.animation.blood_orbs2"
+   },
+   "blood_orbs3_controller": {
+    "controller": "controller.animation.blood_orbs3"
+   },
+   "blood_orbs_idle1": {
+    "animation": "animation.blood_orbs_idle1",
+    "file": "crb:animations/blood_orbs.animation.json"
+   },
+   "blood_orbs_idle2": {
+    "animation": "animation.blood_orbs_idle2",
+    "file": "crb:animations/blood_orbs.animation.json"
+   },
+   "blood_orbs_idle3": {
+    "animation": "animation.blood_orbs_idle3",
+    "file": "crb:animations/blood_orbs.animation.json"
+   },
    "bob": {
     "vanilla": "animation.player.bob"
    },
@@ -28685,6 +31335,9 @@
    },
    "damage_nearby_mobs": {
     "vanilla": "animation.humanoid.damage_nearby_mobs"
+   },
+   "falling": {
+    "vanilla": "animation.player.falling"
    },
    "first_person_attack_controller": {
     "controller": "controller.animation.player.first_person_attack"
@@ -28805,6 +31458,9 @@
     "animation": "animation.instant_body.walk",
     "file": "crb:animations/instant_body.animation.json"
    },
+   "jump": {
+    "vanilla": "animation.player.jump"
+   },
    "look_at_target": {
     "controller": "controller.animation.humanoid.look_at_target"
    },
@@ -28858,9 +31514,6 @@
    "moving": {
     "vanilla": "animation.player.moving"
    },
-   "okarun": {
-    "controller": "controller.animation.okarun_idle"
-   },
    "riding.arms": {
     "vanilla": "animation.player.riding.arms"
    },
@@ -28885,6 +31538,9 @@
    "sneaking": {
     "vanilla": "animation.player.sneaking"
    },
+   "sprint": {
+    "vanilla": "animation.player.sprint"
+   },
    "swimming": {
     "vanilla": "animation.player.swim"
    },
@@ -28899,6 +31555,9 @@
    },
    "use_item_progress": {
     "vanilla": "animation.humanoid.use_item_progress"
+   },
+   "walk": {
+    "vanilla": "animation.player.walk"
    }
   },
   "geometry": {
@@ -28906,6 +31565,7 @@
    "body_drill": "crb:geo/body_drill.geo.json",
    "body_metal": "crb:geo/body_metal.geo.json",
    "body_transfigure": "crb:geo/body_transfigure.geo.json",
+   "burnt_leg": "crb:geo/burnt_leg.geo.json",
    "calamity_claws": "crb:geo/calamity_claws.geo.json",
    "default": "crb:geo/playermodel.geo.json",
    "dual_souls": "crb:geo/dual_souls.geo.json",
@@ -28924,13 +31584,13 @@
    "hiten_left": "crb:geo/hiten_left.geo.json",
    "hollow_basket": "crb:geo/hollow_basket.geo.json",
    "instant_body": "crb:geo/instant_body.geo.json",
-   "inventory_curse": "crb:geo/inventory_curse.geo.json",
    "joystick": "crb:geo/joystick.geo.json",
    "kamutoke": "crb:geo/kamutoke.geo.json",
    "kamutoke_right": "crb:geo/kamutoke_right.geo.json",
    "katana2": "crb:geo/katana2.geo.json",
    "katana2_sheathed": "crb:geo/katana2_sheathed.geo.json",
    "katana3": "crb:geo/katana3.geo.json",
+   "light_pole_item": "crb:geo/light_pole_item.geo.json",
    "locator_players": "crb:geo/locator_players.geo.json",
    "mahoraga_wheel": "crb:geo/mahoraga_wheel.geo.json",
    "mahoraga_wheel2": "crb:geo/mahoraga_wheel2.geo.json",
@@ -28938,7 +31598,6 @@
    "miracle": "crb:geo/miracle.geo.json",
    "mouth_handsigns": "crb:geo/mouth_handsigns.geo.json",
    "murder_manifestation": "crb:geo/murder_manifestation.geo.json",
-   "okarun": "crb:geo/okarunmask.geo.json",
    "pachinkohand1": "crb:geo/pachinko_hand.geo.json",
    "pachinkohand2": "crb:geo/pachinko_hand.geo.json",
    "pachinkohand3": "crb:geo/pachinko_hand.geo.json",
@@ -28949,12 +31608,10 @@
    "rock_item2": "crb:geo/rock_item2.geo.json",
    "six_souls": "crb:geo/six_souls.geo.json",
    "sixeyes": "crb:geo/sixeyes.geo.json",
-   "sixeyesb": "crb:geo/sixeyesb.geo.json",
    "special_charm": "crb:geo/special_charm.geo.json",
    "speech_tattoos": "crb:geo/speech_tattoos.geo.json",
    "sukuna_markings": "crb:geo/sukuna_markings.geo.json",
    "sukuna_markings2": "crb:geo/sukuna_markings2.geo.json",
-   "torn_limb": "crb:geo/torn_limb.geo.json",
    "volcano_head": "crb:geo/volcano_head.geo.json",
    "yuji_rage": "crb:geo/yuji_rage.geo.json"
   },
@@ -28964,7 +31621,10 @@
    "blend": "entity_alphablend",
    "cape": "entity_alphatest",
    "default": "entity_alphatest",
-   "entity_emissive_alpha": "entity_emissive_alpha"
+   "entity_emissive_alpha": "entity_emissive_alpha",
+   "entity_exclusion": "entity_exclusion",
+   "outline": "outline",
+   "outline_base_additive": "outline_base_additive"
   },
   "particle_effects": {
    "200purple_clap1": "ds:200purple_clap1",
@@ -28977,6 +31637,8 @@
    "200purple_suck5": "ds:200purple_suck5",
    "absorption_glow": "ds:absorption_glow",
    "absorption_h": "ds:absorption_h",
+   "air_forward": "ds:air_forward",
+   "air_forward_big": "ds:air_forward_big",
    "air_passage1": "ds:air_passage1",
    "air_passage2": "ds:air_passage2",
    "air_passage3": "ds:air_passage3",
@@ -29008,6 +31670,10 @@
    "back_dash1": "ds:back_dash1",
    "back_dash2": "ds:back_dash2",
    "bazooka": "ds:bazooka",
+   "beam_air": "ds:beam_air",
+   "beam_air2": "ds:beam_air2",
+   "beam_air2_big": "ds:beam_air_big2",
+   "beam_air_big": "ds:beam_air_big",
    "beheaded2": "ds:beheaded2",
    "beyblade1": "ds:beyblade1",
    "beyblade2": "ds:beyblade2",
@@ -29036,6 +31702,24 @@
    "blackfists4": "ds:blackfists4",
    "blackflash_forwards1": "ds:blackflash_forwards1",
    "blackflash_forwards3": "ds:blackflash_forwards3",
+   "blood_converge1": "ds:blood_converge1",
+   "blood_converge2": "ds:blood_converge2",
+   "blood_converge3": "ds:blood_converge3",
+   "blood_converge4": "ds:blood_converge4",
+   "blood_convergence": "ds:blood_convergence",
+   "blood_convergence_burst1": "ds:blood_convergence_burst1",
+   "blood_convergence_burst10": "ds:blood_convergence_burst10",
+   "blood_convergence_burst11": "ds:blood_convergence_burst11",
+   "blood_convergence_burst2": "ds:blood_convergence_burst2",
+   "blood_convergence_burst3": "ds:blood_convergence_burst3",
+   "blood_convergence_burst4": "ds:blood_convergence_burst4",
+   "blood_convergence_burst5": "ds:blood_convergence_burst5",
+   "blood_convergence_burst6": "ds:blood_convergence_burst6",
+   "blood_convergence_burst7": "ds:blood_convergence_burst7",
+   "blood_convergence_burst8": "ds:blood_convergence_burst8",
+   "blood_convergence_burst9": "ds:blood_convergence_burst9",
+   "blood_convergence_line": "ds:blood_convergence_line",
+   "blood_convergence_steam": "ds:blood_convergence_steam",
    "blood_slashed1": "ds:blood_slashed1",
    "blood_slashed2": "ds:blood_slashed2",
    "blood_slashed3": "ds:blood_slashed3",
@@ -29050,6 +31734,9 @@
    "blow5": "ds:blow5",
    "blow6": "ds:blow6",
    "blow7": "ds:blow7",
+   "bluefist1": "ds:bluefist1",
+   "bluefist2": "ds:bluefist2",
+   "bluefist3": "ds:bluefist3",
    "bolt_barrage1": "ds:bolt_barrage1",
    "bolt_barrage1a": "ds:bolt_barrage1a",
    "bolt_barrage2": "ds:bolt_barrage2",
@@ -29143,11 +31830,27 @@
    "cyclone_drill8": "ds:cyclone_drill8",
    "cyclone_drill_s1": "ds:cyclone_drill_s1",
    "cyclone_drill_s2": "ds:cyclone_drill_s2",
+   "darkness_charge1": "ds:darkness_charge1",
+   "darkness_charge2": "ds:darkness_charge2",
+   "darkness_charge3": "ds:darkness_charge3",
+   "darkness_charge4": "ds:darkness_charge4",
+   "darkness_charge5": "ds:darkness_charge5",
+   "darkness_charge6": "ds:darkness_charge6",
+   "darkness_charge7": "ds:darkness_charge7",
+   "darkness_charge8": "ds:darkness_charge8",
    "dash_blitz1": "ds:dash_blitz1",
    "dash_blitz2": "ds:dash_blitz2",
    "deadly_claw1": "ds:deadly_claw1",
    "deadly_claw2": "ds:deadly_claw2",
    "deadly_claw3": "ds:deadly_claw3",
+   "devastation_ray_start1": "ds:devastation_ray_start1",
+   "devastation_ray_start2": "ds:devastation_ray_start2",
+   "devastation_ray_start3": "ds:devastation_ray_start3",
+   "devastation_ray_start4": "ds:devastation_ray_start4",
+   "devastation_ray_start5": "ds:devastation_ray_start5",
+   "devastation_ray_start6": "ds:devastation_ray_start6",
+   "devastation_ray_start7": "ds:devastation_ray_start7",
+   "devastation_ray_start8": "ds:devastation_ray_start8",
    "devastator_charge": "ds:devastator_charge",
    "dirt1": "ds:dirt1",
    "dirt2": "ds:dirt2",
@@ -29313,6 +32016,11 @@
    "focus_charge1": "ds:focus_charge1",
    "focus_glare": "ds:focus_glare",
    "focus_glare2": "ds:focus_glare2",
+   "focused_shockwave1": "ds:focused_shockwave",
+   "focused_shockwave2": "ds:focused_shockwave2",
+   "focused_shockwave3": "ds:focused_shockwave3",
+   "forwards_red_wind1": "ds:forwards_red_wind1",
+   "forwards_red_wind2": "ds:forwards_red_wind2",
    "frog_cero1": "ds:frog_cero1",
    "frog_cero2": "ds:frog_cero2",
    "frog_cero_flash1": "ds:frog_cero_flash1",
@@ -29520,6 +32228,9 @@
    "kusakabe_attack1": "ds:kusakabe_attack1",
    "kusakabe_attack2": "ds:kusakabe_attack2",
    "kusakabe_attack3": "ds:kusakabe_attack3",
+   "lapse": "ds:lapse",
+   "lapse_hand_new1": "ds:lapse_hand_new1",
+   "lapse_hand_new2": "ds:lapse_hand_new2",
    "lapse_pull1": "ds:lapse_pull1",
    "lapse_pull5": "ds:lapse_pull5",
    "lapseblue": "ds:lapseblue",
@@ -29530,6 +32241,45 @@
    "large_blow1": "ds:large_blow1",
    "left_dash1": "ds:left_dash1",
    "left_dash2": "ds:left_dash2",
+   "light_beam1": "ds:light_beam1",
+   "light_beam2": "ds:light_beam2",
+   "light_beam3": "ds:light_beam3",
+   "light_beam4": "ds:light_beam4",
+   "light_beam5": "ds:light_beam5",
+   "light_charge_mid1": "ds:light_charge_mid1",
+   "light_charge_mid2": "ds:light_charge_mid2",
+   "light_charge_small1": "ds:light_charge_small1",
+   "light_charge_small2": "ds:light_charge_small2",
+   "light_charge_small_flash1": "ds:light_charge_small_flash1",
+   "light_charge_small_flash2": "ds:light_charge_small_flash2",
+   "light_charge_small_flash3": "ds:light_charge_small_flash3",
+   "light_charge_small_flash4": "ds:light_charge_small_flash4",
+   "light_charge_small_flash5": "ds:light_charge_small_flash5",
+   "light_charge_small_shoot1": "ds:light_charge_small_shoot1",
+   "light_charge_small_shoot2": "ds:light_charge_small_shoot2",
+   "light_charge_small_shoot3": "ds:light_charge_small_shoot3",
+   "light_charge_small_shoot4": "ds:light_charge_small_shoot4",
+   "light_charge_small_shoot5": "ds:light_charge_small_shoot5",
+   "light_charge_small_shoot6": "ds:light_charge_small_shoot6",
+   "light_charge_small_shoot7": "ds:light_charge_small_shoot7",
+   "light_charge_small_shoot8": "ds:light_charge_small_shoot8",
+   "light_glare1": "ds:light_glare1",
+   "light_glare2": "ds:light_glare2",
+   "light_kick1": "ds:light_kick1",
+   "light_kick2": "ds:light_kick2",
+   "light_kick3": "ds:light_kick3",
+   "light_kick4": "ds:light_kick4",
+   "light_orb1": "ds:light_orb1",
+   "light_orb2": "ds:light_orb2",
+   "light_orb3": "ds:light_orb3",
+   "light_orb4": "ds:light_orb4",
+   "light_orb5": "ds:light_orb5",
+   "light_orb6": "ds:light_orb6",
+   "light_orb_transform1": "ds:light_orb_transform1",
+   "light_orb_transform2": "ds:light_orb_transform2",
+   "light_orb_transform3": "ds:light_orb_transform3",
+   "light_orb_transform4": "ds:light_orb_transform4",
+   "light_pole_spin1": "ds:light_pole_spin1",
    "light_slash1": "ds:light_slash1",
    "light_slash2": "ds:light_slash2",
    "light_slash3": "ds:light_slash3",
@@ -29547,6 +32297,11 @@
    "lightning_palm1a": "ds:lightning_palm1a",
    "lightning_palm2": "ds:lightning_palm2",
    "lightning_palm2a": "ds:lightning_palm2a",
+   "lightspeed_aura1": "ds:lightspeed_aura1",
+   "lightspeed_aura2": "ds:lightspeed_aura2",
+   "lightspeed_aura3": "ds:lightspeed_aura3",
+   "lightspeed_aura4": "ds:lightspeed_aura4",
+   "lightspeed_aura5": "ds:lightspeed_aura5",
    "limitless_spawnblue1": "ds:limitless_spawnblue1",
    "limitless_spawnblue2": "ds:limitless_spawnblue2",
    "limitless_spawnred1": "ds:limitless_spawnred1",
@@ -29573,9 +32328,6 @@
    "nyoi_staff_spin1": "ds:nyoi_staff_spin1",
    "nyoi_staff_spin2": "ds:nyoi_staff_spin2",
    "objection": "ds:objection",
-   "okarun_aura1": "ds:okarun_aura1",
-   "okarun_aura2": "ds:okarun_aura2",
-   "okarun_aura3": "ds:okarun_aura3",
    "okarun_boost1": "ds:okarun_boost1",
    "okarun_boost2": "ds:okarun_boost2",
    "okarun_boost3": "ds:okarun_boost3",
@@ -29583,8 +32335,6 @@
    "okarun_boost5": "ds:okarun_boost5",
    "okarun_boost6": "ds:okarun_boost6",
    "okarun_boost7": "ds:okarun_boost7",
-   "okarun_hair1": "ds:okarun_hair1",
-   "okarun_hair2": "ds:okarun_hair2",
    "okarun_star": "ds:okarun_star",
    "ora_1": "ds:ora_1",
    "ora_2": "ds:ora_2",
@@ -29631,6 +32381,9 @@
    "palmblast_ex2": "ds:palmblast_ex2",
    "palmblast_ex3": "ds:palmblast_ex3",
    "palmblast_smoke": "ds:palmblast_smoke",
+   "palmstrike_out1": "ds:palmstrike_out1",
+   "palmstrike_out2": "ds:palmstrike_out2",
+   "palmstrike_out3": "ds:palmstrike_out3",
    "piercing_water": "ds:piercing_water",
    "piercing_water1": "ds:piercing_water1",
    "piercing_water2": "ds:piercing_water2",
@@ -29693,6 +32446,8 @@
    "power_leap2": "ds:power_leap2",
    "power_leap3": "ds:power_leap3",
    "prime_death1": "ds:prime_death1",
+   "punch_air1": "ds:punch_air1",
+   "punch_air2": "ds:punch_air2",
    "punch_impact": "ds:punch_impact",
    "punch_impact1": "ds:punch_impact1",
    "punch_impact2": "ds:punch_impact2",
@@ -29705,6 +32460,19 @@
    "purple_energy1": "ds:purple_energy1",
    "purple_energy2": "ds:purple_energy2",
    "purple_energy_hands1": "ds:purple_energy_hands1",
+   "push_through1": "ds:push_through1",
+   "push_through10": "ds:push_through10",
+   "push_through2": "ds:push_through2",
+   "push_through3": "ds:push_through3",
+   "push_through4": "ds:push_through4",
+   "push_through5": "ds:push_through5",
+   "push_through6": "ds:push_through6",
+   "push_through7": "ds:push_through7",
+   "push_through8": "ds:push_through8",
+   "push_through9": "ds:push_through9",
+   "push_through_big1": "ds:push_through_big1",
+   "push_through_big2": "ds:push_through_big2",
+   "push_through_big3": "ds:push_through_big3",
    "pushed_up_backwards1": "ds:pushed_up_backwards1",
    "pushed_up_forwards1": "ds:pushed_up_forwards1",
    "pushed_up_forwards1b": "ds:pushed_up_forwards1b",
@@ -29715,6 +32483,14 @@
    "quick_slowdash1": "ds:quick_slowdash1",
    "quick_slowdash2": "ds:quick_slowdash2",
    "quick_slowdash_floor": "ds:quick_slowdash_floor",
+   "radiant_nyoibo_swing1": "ds:radiant_nyoibo_swing1",
+   "radiant_nyoibo_swing1b": "ds:radiant_nyoibo_swing1b",
+   "radiant_nyoibo_swing2": "ds:radiant_nyoibo_swing2",
+   "radiant_nyoibo_swing2b": "ds:radiant_nyoibo_swing2b",
+   "radiant_nyoibo_swirl1": "ds:radiant_nyoibo_swirl1",
+   "radiant_nyoibo_swirl2": "ds:radiant_nyoibo_swirl2",
+   "radiant_nyoibo_swirl_big1": "ds:radiant_nyoibo_swirl_big1",
+   "radiant_nyoibo_swirl_big2": "ds:radiant_nyoibo_swirl_big2",
    "rampage1": "ds:rampage1",
    "rampage2": "ds:rampage2",
    "rampage3": "ds:rampage3",
@@ -29727,6 +32503,20 @@
    "rapid_assault_blitz1": "ds:rapid_assault_blitz1",
    "rapid_assault_blitz1b": "ds:rapid_assault_blitz1b",
    "rapid_assault_blitz2": "ds:rapid_assault_blitz2",
+   "rapid_punch1": "ds:rapid_punch1",
+   "rapid_punch2": "ds:rapid_punch2",
+   "rapid_punch3": "ds:rapid_punch3",
+   "rapid_punches1": "ds:rapid_punches1",
+   "rapid_punches2": "ds:rapid_punches2",
+   "rapid_punches3": "ds:rapid_punches3",
+   "rasen_cleave1": "ds:rasen_cleave1",
+   "rasen_cleave2": "ds:rasen_cleave2",
+   "rasen_cleave3": "ds:rasen_cleave3",
+   "rasen_cleave4": "ds:rasen_cleave4",
+   "rasen_cleave5": "ds:rasen_cleave5",
+   "rasen_cleave6": "ds:rasen_cleave6",
+   "rasen_cleave7": "ds:rasen_cleave7",
+   "rasen_cleave8": "ds:rasen_cleave8",
    "ravage1": "ds:ravage1",
    "ravage2": "ds:ravage2",
    "ravage3": "ds:ravage3",
@@ -29737,36 +32527,89 @@
    "ravaging3": "ds:ravaging3",
    "ravaging4": "ds:ravaging4",
    "rct1": "ds:rct1",
+   "rct1_leg": "ds:rct1_leg",
    "rct2": "ds:rct2",
    "rct3": "ds:rct3",
    "rct4": "ds:rct4",
    "rct5": "ds:rct5",
    "red1": "ds:red1",
+   "red1_big": "ds:red1_big",
+   "red1_glow": "ds:red1_glow",
+   "red1_glow2": "ds:red1_glow2",
+   "red1_glow2_big": "ds:red1_glow2_big",
+   "red1_glow_big": "ds:red1_glow_big",
+   "red1_grow": "ds:red1_grow",
+   "red1_grow_big": "ds:red1_grow_big",
+   "red1_vortex": "ds:red1_vortex",
+   "red1_vortex_big": "ds:red1_vortex_big",
    "red1a": "ds:red1a",
+   "red1a_big": "ds:red1a_big",
    "red1b": "ds:red1b",
+   "red1b_big": "ds:red1b_big",
+   "red1b_grow": "ds:red1b_grow",
+   "red1b_grow_big": "ds:red1b_grow_big",
    "red2": "ds:red2",
+   "red2_big": "ds:red2_big",
    "red2a": "ds:red2a",
+   "red2a_big": "ds:red2a_big",
    "red2b": "ds:red2b",
+   "red2b_big": "ds:red2b_big",
    "red3": "ds:red3",
+   "red3_big": "ds:red3_big",
    "red3a": "ds:red3a",
    "red3b": "ds:red3b",
+   "red3b_big": "ds:red3b_big",
    "red4": "ds:red4",
+   "red4_big": "ds:red4_big",
+   "red4_fadeaway": "ds:red4_fadeaway",
+   "red4_fadeaway2": "ds:red4_fadeaway2",
+   "red4_fadeaway2_big": "ds:red4_fadeaway2_big",
+   "red4_fadeaway_big": "ds:red4_fadeaway_big",
    "red4a": "ds:red4a",
+   "red4a_big": "ds:red4a_big",
    "red4b": "ds:red4b",
    "red5": "ds:red5",
+   "red5_big": "ds:red5_big",
    "red5a": "ds:red5a",
+   "red5a_big": "ds:red5a_big",
    "red5b": "ds:red5b",
+   "red5b_big": "ds:red5b_big",
    "red6": "ds:red6",
+   "red6_big": "ds:red6_big",
    "red6a": "ds:red6a",
+   "red6a_big": "ds:red6a_big",
    "red6b": "ds:red6b",
    "red7": "ds:red7",
+   "red7_big": "ds:red7_big",
    "red7a": "ds:red7a",
    "red7b": "ds:red7b",
+   "red_chanted_flare": "ds:red_chanted_flare",
+   "red_large_fadeaway1": "ds:red_large_fadeaway1",
+   "red_large_fadeaway2": "ds:red_large_fadeaway2_shrink",
+   "red_large_fadeaway3": "ds:red_large_fadeaway3_shrink",
    "red_launch": "ds:red_launch",
    "red_launch2": "ds:red_launch2",
    "red_launch3": "ds:red_launch3",
    "red_out1": "ds:red_out1",
+   "red_out1_big": "ds:red_out1_big",
    "red_out2": "ds:red_out2",
+   "red_out2_big": "ds:red_out2_big",
+   "red_shoot1": "ds:red_shoot1",
+   "red_shoot2": "ds:red_shoot2",
+   "red_shoot3": "ds:red_shoot3",
+   "red_shoot4": "ds:red_shoot4",
+   "red_shoot5": "ds:red_shoot5",
+   "red_small_form1": "ds:red_small_form1",
+   "red_small_form1b": "ds:red_small_form1b",
+   "red_small_form2": "ds:red_small_form2",
+   "red_small_form2b": "ds:red_small_form2b",
+   "red_small_form2c": "ds:red_small_form2c",
+   "red_small_form3": "ds:red_small_form3",
+   "red_small_form4": "ds:red_small_form4",
+   "red_small_form4b": "ds:red_small_form4b",
+   "red_small_form5": "ds:red_small_form5",
+   "red_small_form5b": "ds:red_small_form5b",
+   "red_small_form6": "ds:red_small_form6",
    "red_star": "ds:red_star",
    "red_star_eye": "ds:red_star_eye",
    "red_streaks": "ds:red_streaks",
@@ -29870,6 +32713,14 @@
    "strong_cleave2": "ds:strong_cleave2",
    "strong_cleave3": "ds:strong_cleave3",
    "strong_cleave4": "ds:strong_cleave4",
+   "strong_energy_hand1": "ds:strong_energy_hand1",
+   "strong_energy_hand1b": "ds:strong_energy_hand1b",
+   "strong_energy_hand1red": "ds:strong_energy_hand1red",
+   "strong_energy_hand1redb": "ds:strong_energy_hand1redb",
+   "strong_energy_hand1redb2": "ds:strong_energy_hand1redb2",
+   "strong_energy_hand1redb3": "ds:strong_energy_hand1redb3",
+   "strong_energy_hand2": "ds:strong_energy_hand2",
+   "strong_energy_hand2red": "ds:strong_energy_hand2red",
    "stronger_cleave1": "ds:stronger_cleave1",
    "stronger_cleave2": "ds:stronger_cleave2",
    "stronger_cleave3": "ds:stronger_cleave3",
@@ -29897,6 +32748,16 @@
    "throw4": "ds:throw4",
    "thunderclap_charge": "ds:thunderclap_charge",
    "thunderclap_charge1": "ds:thunderclap_charge1",
+   "timestop_air1": "ds:timestop_air1",
+   "timestop_air10": "ds:timestop_air10",
+   "timestop_air2": "ds:timestop_air2",
+   "timestop_air3": "ds:timestop_air3",
+   "timestop_air4": "ds:timestop_air4",
+   "timestop_air5": "ds:timestop_air5",
+   "timestop_air6": "ds:timestop_air6",
+   "timestop_air7": "ds:timestop_air7",
+   "timestop_air8": "ds:timestop_air8",
+   "timestop_air9": "ds:timestop_air9",
    "todo_glare1": "ds:todo_glare1",
    "todo_glare2": "ds:todo_glare2",
    "truephaser": "ds:truephaser",
@@ -29954,7 +32815,23 @@
    "worldslash_n9": "ds:worldslash_n9",
    "wrongway1": "ds:wrongway1",
    "wrongway2": "ds:wrongway2",
-   "wrongway3": "ds:wrongway3"
+   "wrongway3": "ds:wrongway3",
+   "yuji_dismantle": "ds:yuji_dismantle",
+   "yuji_dismantle_decay1": "ds:yuji_dismantle_decay1",
+   "yuji_dismantle_decay2": "ds:yuji_dismantle_decay2",
+   "yuji_dismantle_decay3": "ds:yuji_dismantle_decay3",
+   "yuji_dismantle_shockwave": "ds:yuji_dismantle_shockwave",
+   "yuji_dismantle_stop1": "ds:yuji_dismantle_stop1",
+   "yuji_dismantle_stop10": "ds:yuji_dismantle_stop10",
+   "yuji_dismantle_stop2": "ds:yuji_dismantle_stop2",
+   "yuji_dismantle_stop3": "ds:yuji_dismantle_stop3",
+   "yuji_dismantle_stop4": "ds:yuji_dismantle_stop4",
+   "yuji_dismantle_stop5": "ds:yuji_dismantle_stop5",
+   "yuji_dismantle_stop6": "ds:yuji_dismantle_stop6",
+   "yuji_dismantle_stop7": "ds:yuji_dismantle_stop7",
+   "yuji_dismantle_stop8": "ds:yuji_dismantle_stop8",
+   "yuji_dismantle_stop9": "ds:yuji_dismantle_stop9",
+   "yuji_dismantle_wide": "ds:yuji_dismantle_wide"
   },
   "render_controllers": [
    {
@@ -29972,18 +32849,14 @@
    {
     "controller.render.player.map": "variable.map_face_icon"
    },
-   "controller.render.particlelocator2",
    {
-    "controller.render.locator_player": "!variable.is_first_person"
+    "controller.render.locator_players": "!variable.is_first_person"
    },
    {
     "controller.render.katana2": "!variable.is_first_person"
    },
    {
     "controller.render.hazy_moon": "!variable.is_first_person"
-   },
-   {
-    "controller.render.katana2_off": "!variable.is_first_person"
    },
    {
     "controller.render.sukuna_markings": "!variable.is_first_person"
@@ -29993,9 +32866,6 @@
    },
    {
     "controller.render.sixeyes": "!variable.is_first_person"
-   },
-   {
-    "controller.render.sixeyesb": "!variable.is_first_person"
    },
    {
     "controller.render.pachinkohand1": "!variable.is_first_person"
@@ -30022,19 +32892,16 @@
     "controller.render.evidence": "!variable.is_first_person"
    },
    {
-    "controller.render.volcano_head": "!variable.is_first_person"
+    "controller.render.ct_accessory": "!variable.is_first_person"
    },
    {
-    "controller.render.middleroot": "!variable.is_first_person"
+    "controller.render.burnt_leg": "!variable.is_first_person"
    },
    {
     "controller.render.heart": "!variable.is_first_person"
    },
    {
     "controller.render.heart_wound": "!variable.is_first_person"
-   },
-   {
-    "controller.render.execution_sword": "!variable.is_first_person"
    },
    {
     "controller.render.fuga_spear": "!variable.is_first_person"
@@ -30044,12 +32911,6 @@
    },
    {
     "controller.render.fuga_scythe": "!variable.is_first_person"
-   },
-   {
-    "controller.render.okarun": "!variable.is_first_person"
-   },
-   {
-    "controller.render.torn_limb": "!variable.is_first_person"
    },
    {
     "controller.render.heian_sukuna": "!variable.is_first_person"
@@ -30067,19 +32928,18 @@
     "controller.render.hollow_basket": "!variable.is_first_person"
    },
    {
-    "controller.render.player.first_person": "!variable.is_first_person"
-   },
-   {
     "controller.render.body_transfigure": "!variable.is_first_person"
    },
    {
     "controller.render.mahito_weapons": "!variable.is_first_person"
+   },
+   {
+    "controller.render.slash_template": "!variable.is_first_person"
    }
   ],
   "scripts": {
    "animate": [
     "root",
-    "okarun",
     "mahito_blade",
     "mahito_heavy",
     "heian_sukuna",
@@ -30089,7 +32949,9 @@
     "walk",
     "jump",
     "falling",
-    "abilitying_idle",
+    "blood_orbs1_controller",
+    "blood_orbs2_controller",
+    "blood_orbs3_controller",
     "sprint"
    ],
    "initialize": [
@@ -30108,16 +32970,19 @@
     "variable.first_person_rotation_factor = math.sin((1 - variable.attack_time) * 180.0);",
     "variable.hand_bob = query.life_time < 0.01 ? 0.0 : variable.hand_bob + ((query.is_on_ground && query.is_alive ? math.clamp(math.sqrt(math.pow(query.position_delta(0), 2.0) + math.pow(query.position_delta(2), 2.0)), 0.0, 0.1) : 0.0) - variable.hand_bob) * 0.02;",
     "variable.map_angle = math.clamp(1 - variable.player_x_rotation / 45.1, 0.0, 1.0);",
-    "variable.item_use_normalized = query.main_hand_item_use_duration / query.main_hand_item_max_duration;"
+    "variable.item_use_normalized = query.main_hand_item_use_duration / query.main_hand_item_max_duration;",
+    "variable.melee_spear_equipped = 0.0;"
    ],
    "scale": "0.9375"
   },
   "sound_effects": {
    "blocked": "random.blocked",
    "bullet": "mob.strike",
+   "distort3": "mob.distort3",
    "explode_sound": "random.explode",
    "fizz_sound": "random.fizz",
    "flap": "mob.enderdragon.flap",
+   "gavel": "mob.gavel",
    "magic1": "mob.magic1",
    "movement": "mob.enderdragon.flap",
    "punch1": "mob.punch1",
@@ -30134,14 +32999,17 @@
    "whoosh_sound": "mob.witch.throw",
    "wind": "mob.wind"
   },
-  "source": "entity/player.entity.json",
+  "source": "entity/player_entity.json",
   "textures": {
+   "black_outline": "crb:textures/entity/black.png",
+   "black_slash": "crb:textures/bedrock_particle/slash_temp1.png",
    "body_clankers": "crb:textures/entity/clankers.png",
+   "burnt_leg": "crb:textures/entity/burnt_leg.png",
    "calamity_claws": "crb:textures/models/calamity_claws.png",
    "dual_souls": "crb:textures/entity/transfigured_human_dual.png",
    "evidence": "crb:textures/models/evidence.png",
    "execution_sword": "crb:textures/models/execution_sword.png",
-   "extermination_sword": "crb:textures/entity/shikigami/mahoraga.png",
+   "extermination_sword": "crb:textures/entity/shikigami/mahoraga_sword.png",
    "fuga_scythe": "crb:textures/models/fuga_scythe.png",
    "fuga_spear": "crb:textures/models/fuga_spear.png",
    "gavel": "crb:textures/models/gavel.png",
@@ -30153,12 +33021,12 @@
    "hiten": "crb:textures/models/hiten.png",
    "hollow_basket": "crb:textures/models/hollow_basket.png",
    "instant_body": "crb:textures/entity/instant_body.png",
-   "inventory_curse": "crb:textures/models/inventory_curse.png",
-   "joystick": "crb:textures/entity/lovetrain/slots.png",
+   "joystick": "crb:textures/entity/lovetrain/joystick.png",
    "kamutoke": "crb:textures/models/kamutoke.png",
    "katana2": "crb:textures/models/katana2.png",
-   "mahoraga_wheel": "crb:textures/entity/shikigami/mahoraga.png",
-   "mahoraga_wheel2": "crb:textures/entity/shikigami/mahoraga.png",
+   "light_pole_item": "crb:textures/entity/light_pole_item.png",
+   "mahoraga_wheel": "crb:textures/entity/shikigami/mahoraga_wheel.png",
+   "mahoraga_wheel2": "crb:textures/entity/shikigami/mahoraga_wheel.png",
    "megaphone": "crb:textures/models/megaphone.png",
    "metal_texture": "crb:textures/entity/metal_texture.png",
    "miracle0": "crb:textures/entity/miracle0.png",
@@ -30169,17 +33037,18 @@
    "miracle5": "crb:textures/entity/miracle5.png",
    "miracle6": "crb:textures/entity/miracle6.png",
    "murder_manifestation": "crb:textures/entity/murder_manifestation.png",
-   "okarun": "crb:textures/models/okarun_mask.png",
    "pachinkohand1": "crb:textures/entity/lovetrain/pachinko_v1.png",
    "pachinkohand2": "crb:textures/entity/lovetrain/pachinko_v2.png",
    "pachinkohand3": "crb:textures/entity/lovetrain/pachinko_v3.png",
    "pachinkohand4": "crb:textures/entity/lovetrain/pachinko_v4.png",
    "playful_cloud": "crb:textures/models/playful_cloud.png",
+   "red_slash": "crb:textures/bedrock_particle/blood_cleave.png",
    "rippedfinger": "crb:textures/models/sukuna_finger.png",
    "rock_item": "crb:textures/entity/shikigami/rock.png",
    "six_souls": "crb:textures/entity/transfigured_human_four.png",
    "sixeyes": "crb:textures/entity/sixeyes.png",
-   "sixeyesb": "crb:textures/entity/sixeyesb.png",
+   "slaughter_demon_red": "crb:textures/entity/slaughter_demon_red.png",
+   "snip_white": "crb:textures/bedrock_particle/snip_white3.png",
    "special_charm": "crb:textures/models/special_charm.png",
    "speech_tattoos": "crb:textures/entity/speech_tattoos.png",
    "sukuna_markings": "crb:textures/models/sukuna_markings.png",
@@ -30190,8 +33059,8 @@
    "sukuna_markings_glowred0": "crb:textures/models/sukuna_markings_glowred2.png",
    "sukuna_markings_glowred1": "crb:textures/models/sukuna_markings_glowred3.png",
    "textureoff": "crb:textures/entity/textureoff.png",
-   "torn_limb": "crb:textures/models/torn_limb.png",
    "volcano_head": "crb:textures/models/volcano_head.png",
+   "white_outline": "crb:textures/entity/white.png",
    "yuji_rage": "crb:textures/entity/yuji_rage.png"
   }
  }

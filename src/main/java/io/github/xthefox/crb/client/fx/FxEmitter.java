@@ -112,7 +112,9 @@ public final class FxEmitter {
     private void spawnParticle() {
         MolangContext p = new MolangContext(random);
         p.copyFrom(ctx);
-        p.set(MolangContext.PARTICLE_RANDOM_1, random.nextDouble());
+        double randomOne = random.nextDouble();
+        p.set(MolangContext.PARTICLE_RANDOM_1, randomOne);
+        p.set(MolangContext.slot("random"), randomOne);
         p.set(MolangContext.PARTICLE_RANDOM_2, random.nextDouble());
         p.set(MolangContext.PARTICLE_RANDOM_3, random.nextDouble());
         p.set(MolangContext.PARTICLE_RANDOM_4, random.nextDouble());
@@ -139,8 +141,16 @@ public final class FxEmitter {
             rotateY(local, yaw);
             rotateY(vel, yaw);
         }
+        if (def.localVelocity && !def.localPosition && attached != null) {
+            // Snowstorm velocities use blocks per second, entity motion uses blocks per tick.
+            Vec3 inherited = attached.getDeltaMovement().scale(1 / DT);
+            vel[0] += inherited.x;
+            vel[1] += inherited.y;
+            vel[2] += inherited.z;
+        }
         FxParticle particle = new FxParticle(level, this, p, local, vel);
         alive++;
+        BedrockFX.INSTANCE.particleAdded();
         if (BedrockFX.DEBUG) io.github.xthefox.crb.CRB.LOG.info("fx {} particle at {},{},{} vel {},{},{}", def.id,
                 particle.debugPos()[0], particle.debugPos()[1], particle.debugPos()[2], vel[0], vel[1], vel[2]);
         net.minecraft.client.Minecraft.getInstance().particleEngine.add(particle);

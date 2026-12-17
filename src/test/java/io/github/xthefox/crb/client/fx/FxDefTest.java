@@ -41,8 +41,23 @@ class FxDefTest {
             }
         }
         assertTrue(failures.isEmpty(), failures.size() + " failed: " + failures.subList(0, Math.min(10, failures.size())));
-        assertTrue(n > 3400, "parsed " + n);
+        assertEquals(4186, n, "unique effects in the Modulo manifest");
         assertTrue(gradients > 3000 && flipbooks > 500, gradients + " gradients, " + flipbooks + " flipbooks");
+    }
+
+    @Test
+    void flipbookExpressionsAndMaterialModes() {
+        var d = FxDef.parse(JsonParser.parseString("""
+            {"particle_effect":{"description":{"identifier":"ds:sample",
+            "basic_render_parameters":{"material":"particles_blend_exclusion"}},
+            "components":{"minecraft:particle_appearance_billboard":{"uv":{
+            "flipbook":{"step_UV":["math.floor(variable.particle_random_1 * 4)",64]}}}}}}
+            """).getAsJsonObject(), ResourceLocation::tryParse);
+        var ctx = new MolangContext(new SplittableRandom(123));
+        ctx.set(MolangContext.PARTICLE_RANDOM_1, 0.8);
+        assertEquals(3, d.flipStep[0].eval(ctx));
+        assertEquals(64, d.flipStep[1].eval(ctx));
+        assertEquals(FxDef.Material.EXCLUSION, d.material);
     }
 
     @Test

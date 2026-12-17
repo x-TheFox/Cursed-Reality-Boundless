@@ -128,6 +128,17 @@ def texture_ref(bedrock_path: str | None, mapping: dict) -> str | None:
     lower = {k.lower(): v for k, v in mapping.items()}
     if key.lower() in lower:
         return f"{NS}:{lower[key.lower()]}.png"
+    alias = {"textures/particle/flare_double":"textures/particle/flaredouble",
+             "textures/particle/energy1":"textures/particle/energy",
+             "textures/particle/fuga_spear":"textures/particle/fuga",
+             "textures/particle/waffle2":"textures/particle/waffle",
+             "textures/entity/mysterious_artifact2":"textures/entity/mysterious_artifact",
+             "textures/models/rift_stabilizer2":"textures/models/rift_stabilizer"}.get(key)
+    if alias in mapping:
+        REPORT["texture_substitutions"].append(f"{key} -> {alias}")
+        return f"{NS}:{mapping[alias]}.png"
+    if key == "textures/blocks/wool_colored_white":
+        return "minecraft:textures/block/white_wool.png"
     REPORT["missing_textures"].append(bedrock_path)
     return None
 
@@ -272,10 +283,15 @@ def _player_copy(anim: dict) -> dict | None:
 def _bake_effects(effects: dict, anims: dict) -> dict:
     """Animation keyframe particles/sounds with short names resolved and player locators positioned."""
     particle_ids, sound_ids = {}, {}
-    player_geos = []
-    geo_ids = set()
+    player_order = []
+    owners = {}
+    # Prefer definitions on the actor that actually binds this keyframe track.
+    # Within one context the first declaration in sorted pack order wins.
     for src in files(RP / "entity", ".json"):
         desc = try_load(src).get("minecraft:client_entity", {}).get("description", {})
+        for name in (desc.get("animations") or {}).values():
+            if isinstance(name, str) and (name not in owners or desc.get("identifier") == "minecraft:player"):
+                owners[name] = desc
         for k, v in (desc.get("particle_effects") or {}).items():
             particle_ids.setdefault(k, v)
         for k, v in (desc.get("sound_effects") or {}).items():
@@ -284,7 +300,6 @@ def _bake_effects(effects: dict, anims: dict) -> dict:
             g = desc.get("geometry") or {}
             # the locator model first, then the plain player model, then the rest
             order = ["locator_players", "default"] + [k for k in g if k not in ("locator_players", "default")]
-            geo_ids.update(g.values())
             player_order = [g[k] for k in order if k in g]
     geos = {}
     for src in files(RP / "models", ".json"):
@@ -301,8 +316,23 @@ def _bake_effects(effects: dict, anims: dict) -> dict:
     player_geos = [geos[i] for i in player_order if i in geos]
     locators = playeranim.locator_table(player_geos)
     out = {}
+    model_locators = {}
     for name, raw in effects.items():
-        baked = playeranim.bake_effects(name, raw, anims.get(name), locators, particle_ids, sound_ids)
+        actor = owners.get(name, {})
+        keys = tuple(g for g in (actor.get("geometry") or {}).values() if g in geos)
+        if keys not in model_locators:
+            model_locators[keys] = playeranim.locator_table([geos[i] for i in keys])
+        emitter_ids = particle_ids | (actor.get("particle_effects") or {})
+        audio_ids = sound_ids | {k: v.get("effect") if isinstance(v, dict) else v
+                                for k, v in (actor.get("sound_effects") or {}).items()}
+        anchors = locators if actor.get("identifier") == "minecraft:player" else locators | model_locators[keys]
+        baked = playeranim.bake_effects(name, raw, anims.get(name), anchors, emitter_ids, audio_ids)
+        for frames in (raw.get("particle_effects") or {}).values():
+            for fx in frames if isinstance(frames, list) else [frames]:
+                if isinstance(fx, dict):
+                    ident = fx.get("effect", "")
+                    if ident and ":" not in ident and ident not in emitter_ids:
+                        REPORT["unbound_particle_alias"].append(f"{name}: {ident}")
         if baked:
             out[name] = baked
     REPORT["animation_effects"] = [f"{len(out)} animations with effects, {len(locators)} player locators"]
@@ -318,6 +348,7 @@ def convert_animations():
     effects = {}
     all_anims = {}
     player_count = 0
+    stems = set()
     for src in files(RP / "animations", ".json"):
         d = try_load(src)
         if "__error__" in d:
@@ -326,7 +357,18 @@ def convert_animations():
         stem = sanitize(src.name[: -len(".json")])
         if stem.endswith(".animation"):
             stem = stem[: -len(".animation")]
+        if stem in stems:
+            stem = sanitize(src.relative_to(RP / "animations").as_posix().replace("/", "_").removesuffix(".json").removesuffix(".animation"))
+            if stem in stems:
+                raise ValueError(f"ambiguous animation file {src}")
+        stems.add(stem)
         anims = d.get("animations", {}) or {}
+        for name in list(anims):
+            if name in index:
+                REPORT["duplicate_animation"].append(f"{name}: kept {index[name]['file']}, ignored {src.relative_to(RP)}")
+                del anims[name]
+        if not anims:
+            continue
         gecko = {}
         for name, a in anims.items():
             if not isinstance(a, dict):
@@ -355,6 +397,7 @@ def convert_animations():
                 index.setdefault(name, {})["player"] = f"{NS}:{name}"
             player_count += len(players)
     dump(INDEX / "animations.json", dict(sorted(index.items())), pretty=True)
+    dump(INDEX / "animation_timeline.json", {k: e["timeline"] for k,e in effects.items() if "timeline" in e})
     dump(INDEX / "animation_effects.json", _bake_effects(effects, all_anims))
     print(f"animations: {len(index)} ({player_count} also as player animations)")
     return index
@@ -363,13 +406,10 @@ def convert_animations():
 # ---------------------------------------------------------------------------------------------
 # sounds
 
-def _java_vanilla_sounds() -> set[str] | None:
-    """Sound paths shipped with Java 1.21.1, from the asset index ModDevGradle downloads (if present)."""
-    idx = Path.home() / ".gradle" / "caches" / "neoformruntime" / "assets" / "indexes" / "17.json"
-    if not idx.exists():
-        return None
-    objs = json.loads(idx.read_text())["objects"]
-    return {k[len("minecraft/sounds/"):-len(".ogg")] for k in objs if k.startswith("minecraft/sounds/") and k.endswith(".ogg")}
+def _java_vanilla_sounds():
+    # All RP sound-definition paths also shipped by the 1.21.1 asset index 17.
+    # Pin this tiny intersection so a clean checkout produces the same manifest.
+    return {f"ambient/weather/thunder{i}" for i in range(1,4)}
 
 
 def convert_sounds():
@@ -411,12 +451,9 @@ def convert_sounds():
             elif len(by_basename.get(base, [])) == 1:
                 ref = f"{NS}:{by_basename[base][0]}"
                 REPORT["sounds_found_by_filename"].append(f"{event}: {name} -> {ref}")
-            elif vanilla is not None and vanilla_path in vanilla:
+            elif vanilla_path in vanilla:
                 ref = f"minecraft:{vanilla_path}"
                 REPORT["vanilla_sound_refs"].append(f"{event}: {name}")
-            elif vanilla is None and name.startswith("sounds/"):
-                ref = f"minecraft:{vanilla_path}"
-                REPORT["vanilla_sound_refs_unverified"].append(f"{event}: {name}")
             else:
                 REPORT["missing_sound_files"].append(f"{event}: {name} (missing from the JJA pack)")
                 continue
@@ -464,8 +501,11 @@ def convert_particles(tex_map: dict):
             continue
         brp = pe.get("description", {}).get("basic_render_parameters", {})
         tex = texture_ref(brp.get("texture"), tex_map) if brp.get("texture") else None
-        if tex:
-            brp["texture"] = tex
+        if not tex:
+            # Missing Bedrock references must not become magenta checkerboards.
+            tex = "minecraft:textures/misc/white.png"
+            REPORT["particle_fallback"].append(f"{ident} -> {tex}")
+        brp["texture"] = tex
         dump(out / f"{path}.json", d)
         index[ident] = {"file": f"{NS}:bedrock_particles/{path}.json", "texture": tex, "material": brp.get("material")}
     dump(INDEX / "particles.json", dict(sorted(index.items())), pretty=True)
@@ -488,7 +528,7 @@ def _title_glyph_pages() -> set[int]:
             for ch in line:
                 o = ord(ch)
                 if 0xE000 <= o < 0xF900:
-                    pages.add(o >> 8)
+                    pages.add(o)
     return pages
 
 
@@ -518,12 +558,12 @@ def convert_glyphs():
                     pass  # solid black frame: still a valid (blackout) impact frame
                 code = (page_num << 8) | (row << 4) | col
                 name = f"{row:x}{col:x}"
-                q = c.quantize(colors=128, method=Image.Quantize.FASTOCTREE)
+                q = c
                 target = out / page.lower() / f"{name}.png"
                 target.parent.mkdir(parents=True, exist_ok=True)
-                q.save(target, "PNG", optimize=True)
+                q.save(target, "PNG", compress_level=6)
                 index[f"{code:04X}"] = {"texture": f"{NS}:textures/glyph/{page.lower()}/{name}.png",
-                                        "size": c.size[0], "impact": page_num in used_in_titles}
+                                        "size": c.size[0], "impact": code in used_in_titles}
                 kept += 1
         print(f"glyphs: page {page} -> {kept} cells")
     dump(INDEX / "glyphs.json", index, pretty=True)
@@ -582,9 +622,9 @@ def convert_lang():
             generated[f"jja.{k}"] = v
     added = 0
     for k, v in generated.items():
-        if k not in existing:
-            existing[k] = v
+        if existing.get(k) != v:
             added += 1
+        existing[k] = v
     dump(path, dict(sorted(existing.items())), pretty=True)
     print(f"lang: {added} new keys ({len(existing)} total)")
 
@@ -690,6 +730,11 @@ def write_report():
 def main(argv):
     all_steps = {"textures", "models", "animations", "sounds", "particles", "lang", "glyphs", "items", "index"}
     steps = set(argv) or all_steps
+    for root in (BP, RP):
+        if not (root / "manifest.json").is_file():
+            raise SystemExit(f"JJA_ROOT is missing {root}/manifest.json")
+    if not steps <= all_steps:
+        raise SystemExit(f"Unknown conversion steps: {sorted(steps-all_steps)}")
     INDEX.mkdir(parents=True, exist_ok=True)
     tex_map = convert_textures() if "textures" in steps else json.loads((INDEX / "textures.json").read_text())
     geo = convert_models(tex_map) if "models" in steps else json.loads((INDEX / "geometry.json").read_text())
