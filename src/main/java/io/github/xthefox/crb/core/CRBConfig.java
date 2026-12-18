@@ -26,6 +26,7 @@ public final class CRBConfig {
     public enum Uniqueness { OFF, CANON, ALL }
 
     public static final class Server {
+        public final ModConfigSpec.BooleanValue starterKits;
         public final ModConfigSpec.BooleanValue griefing;
         public final ModConfigSpec.BooleanValue mobEvents;
         public final ModConfigSpec.BooleanValue cooldowns;
@@ -39,6 +40,8 @@ public final class CRBConfig {
 
         Server(ModConfigSpec.Builder b) {
             b.push("gameplay");
+            starterKits = b.comment("Allow a player without a character to choose one playable kit once.")
+                    .define("starterKits", true);
             griefing = b.comment("Techniques destroy blocks (JJA: Block Destruction/Griefing).")
                     .define("griefing", true);
             mobEvents = b.comment("Curse raids and custom mob events spawn (JJA: Custom Mob Event Spawning).")

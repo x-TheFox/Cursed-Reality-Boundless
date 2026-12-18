@@ -101,6 +101,7 @@ public final class DevHarness {
                     if (arg.contains("move play")) moveSeen = false;
                     mc.getConnection().sendCommand(arg.startsWith("/") ? arg.substring(1) : arg);
                 }
+                case "close" -> mc.setScreen(null);
                 case "fx" -> {
                     // fx <effect id> <forward> <up> [right]: spawn a particle effect in front of the player
                     String[] a = arg.trim().split("\\s+");

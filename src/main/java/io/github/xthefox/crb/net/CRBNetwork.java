@@ -12,12 +12,13 @@ import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 
 /** Payload registration and send helpers. Protocol design: research doc 05. */
 public final class CRBNetwork {
-    public static final String PROTOCOL = "2";
+    public static final String PROTOCOL = "3";
 
     private CRBNetwork() {}
 
     public static void register(RegisterPayloadHandlersEvent event) {
         PayloadRegistrar r = event.registrar(PROTOCOL);
+        r.playToClient(RosterPayload.TYPE, RosterPayload.STREAM_CODEC, ClientPayloads::onRoster);
         r.playToClient(SorcererSyncPayload.TYPE, SorcererSyncPayload.STREAM_CODEC, ClientPayloads::onSorcererSync);
         r.playToClient(CombatSyncPayload.TYPE, CombatSyncPayload.STREAM_CODEC, ClientPayloads::onCombatSync);
         r.playToClient(MovePayloads.Scene.TYPE, MovePayloads.Scene.STREAM_CODEC, ClientPayloads::onScene);

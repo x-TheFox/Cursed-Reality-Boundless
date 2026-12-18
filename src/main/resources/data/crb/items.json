@@ -1,0 +1,3579 @@
+{
+  "10shadows_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "With this treasure, I summon....",
+      "- Click to use Ten Shadows Technique",
+      "- Sneak + Click to Advance Ten Shadows Technique [ Cost: 10 Invest Points ]",
+      "[Use while in Creative Mode to unlock all skills]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "9mm_ammo": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [],
+    "slot": "",
+    "stack": 64
+  },
+  "absorption1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 50 Cursed Energy + 5 Stored Energy ]",
+      "Power Counter (Hold-Sneak+Right-Click)",
+      "- Cost: [ 75 Cursed Energy + 5 Stored Energy ]",
+      "Power Leap (Hold-Jump+Right-Click)",
+      "- Cost: [ 50 Cursed Energy + 5 Stored Energy ]",
+      "Deepfry (Hold-Jump+Hold-Sneak+Right-Click)",
+      "- Cost: [ 100 Cursed Energy + 15 Stored Energy ]",
+      "- Close Ranged Attacks"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "absorption2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 100 Cursed Energy + 10 Stored Energy ]",
+      "Power Shock (Hold-Sneak+Right-Click)",
+      "- Cost: [ 200 Cursed Energy + 25 Stored Energy ]",
+      "Power Wave (Hold-Jump+Right-Click)",
+      "- Cost: [ 250 Cursed Energy + 50 Stored Energy ]",
+      "- Long-Ranged Attacks"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "absorption3": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ All your Stored Energy ]",
+      "- Maximum Output"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "absorption_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Allows you to absorb taken damage and convert it into energy for destruction",
+      "does NOT negate damage taken, only stores it.",
+      "- Click to use Technique",
+      "- Sneak + Click to Advance Technique [ Cost: 10 Invest Points ]",
+      "[Use while in Creative Mode to unlock all skills]",
+      "[ Sneak + Punch to Unequip All Skills ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "amberbeast2": {
+    "armor": 1,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "chest",
+    "stack": 1
+  },
+  "amberbeast2a": {
+    "armor": 1,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "chest",
+    "stack": 1
+  },
+  "amberbeastfull": {
+    "armor": 1,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "chest",
+    "stack": 1
+  },
+  "amberbeastfulla": {
+    "armor": 1,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "chest",
+    "stack": 1
+  },
+  "atomic_crystal": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": true,
+    "notes": [
+      "[ Special Grade ]",
+      "- A powerful crystal, remnants of the Shinkyodaiju Curse,",
+      "this crystal acts as a crystallized Cursed Technique from the Special Grade Curse,",
+      "can be imbued with other resources in order to create a Cursed Tool."
+    ],
+    "slot": "",
+    "stack": 64
+  },
+  "atomic_sword": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- I... AM.... ATOMIC!"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "basic_combat": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Strong Punch",
+      "(Right-Click)",
+      "Rush",
+      "(Sneak + Click)",
+      "Downslam",
+      "(Hold Jump + Click)",
+      "- Basic Combat Style"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "beru_daggers": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Two Daggers forged with remains of the Vengeful Ant Curse,",
+      "These daggers are imbued with the Curse's Negative energy",
+      "allowing them to pierce targets with ease and inflict poison.",
+      "Eviscerate (Right-Click)",
+      "(Requires 10+ Agility)",
+      "Mutilation (Hold-Jump + Right-Click)",
+      "(Requires 25+ Agility)",
+      "Dagger Blitz (Hold-Sneak + Right-Click)",
+      "(Requires 35+ Agility)",
+      "Vanishing Fangs (Hold-Sneak + Hold-Jump + Click)",
+      "(Requires 50+ Agility, 50+ Strength)",
+      "Falling Tempest Blitz (Hold-Sneak + Punch)",
+      "(Requires 50+ Agility, 50+ Strength)",
+      "[ Special Grade Cursed Tool ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "birch_tree": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- What a nice tree.",
+      "(This item was created in the architect's work: Clover Legends/Meridia, Item is a Reference to Item Asylum on Roblox)"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "black_blade": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- An Extremely sharp pitch black blade infused with tons of cursed energy.",
+      "Overhead Slice (Right-Click)",
+      "Dark Flourish (Hold-Jump + Right-Click)",
+      "Umbral Rush (Sneak + Right-Click)",
+      "Shadow Assault (Sneak + Jump + Right-Click)",
+      "-=- Requires 10 Shadows Technique -=-",
+      "Shadow Dance (Sneak + Punch)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "[ Grade 2 Cursed Tool ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "black_fists": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Yuji's improved fighting style, allows him to bring out the full potential of the black flash.",
+      "Fierce Strikes (Right-Click)",
+      "Twinkicks (Hold-Sneak+Right-Click)",
+      "Brutal Quake (Hold-Jump+Right-Click)",
+      "Deadly Pursuit (Hold-Sneak+Punch)",
+      "Fists of Vengeance (Hold-Jump+Punch)",
+      "Final Flash (Hold-Sneak+Hold-Jump+Right-Click)"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "blitz_crystal": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A Crystal formed by a strange type of blitz energy.",
+      "+2 Agility on Consumption",
+      "-Cursed Relic-"
+    ],
+    "slot": "",
+    "stack": 64
+  },
+  "bluefist": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [],
+    "slot": "",
+    "stack": 1
+  },
+  "boogie_fists": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Hefty Blow (Right-Click)",
+      "Agile Sweep (Hold-Sneak+Right-Click)",
+      "Divebomb (Hold-Jump+Right-Click)",
+      "Twin-strikes (Hold-Jump+Hold-Sneak+Right-Click)",
+      "Plus Ultra (Hold-Sneak+Punch)",
+      "Requires 120% Potential Trait or Delusional Idol Fan Trait",
+      "(/tag @s add 120percent or /function cheats/give_delusional_trait)",
+      "- Boogie Woogie fighting style"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "boogie_woogie1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Look Straight Down + Double-Sneak to remove target",
+      "Swap (Right-Click / Click again to Feint)",
+      "- If you have a target selected, you will switch with them if in-range.",
+      "If not, you will switch with the closest in view-range.",
+      "- Cost: [ 10 Cursed Energy ]",
+      "Swap Others (Hold-Sneak+Right-Click)",
+      "Switches your selected target with whoever you are looking at.",
+      "- Cost: [ 20 Cursed Energy ]",
+      "Switch Kick (Hold-Jump+Right-Click)",
+      "Switches you with your target to initiate a swift kick in the direction they were facing.",
+      "- Cost: [ 50 Cursed Energy ]",
+      "Pebble Throw (Sneak + Punch)",
+      "Throw a cursed-energy infused pebble, allowing you to swap with it by punching or hitting an enemy with it.",
+      "- Cost: [ 50 Cursed Energy + 1 Cobblestone ]",
+      "ALL SWAPS HAVE A 100 BLOCK DISTANCE CAP",
+      "- 1st Skillset"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "boogie_woogie2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Selecting a 'brother' will allow you to perform combo attacks with them.",
+      "All they have to do is answer an easy question correctly to become your 'brother'",
+      "To select a 'Brother', simply click on a nearby Mob or Player with this item."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "boogie_woogie3": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Swaps with your closest in-range 'Brother'.",
+      "- Cost: [ 20 Cursed Energy ]",
+      "Jujutsu Jumping (Hold-Sneak+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "Stylistic Swap (Hold-Jump + Click)",
+      "- Cost: [ 150 Cursed Energy ]",
+      "Exception (Hold-Sneak + Punch)",
+      "Swap with your Brother as they brutally black flash the enemy.",
+      "- Cost: [ 300 Cursed Energy ]",
+      "- Brother Combos Skillset"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "boogie_woogie_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "We are the exception!",
+      "- Click to use Boogie Woogie Technique",
+      "- Sneak + Click to Advance Boogie Woogie Technique [ Cost: 10 Invest Points ]",
+      "[Use while in Creative Mode to unlock all skills]",
+      "[ Sneak + Punch to Unequip All Skills ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "butter_blade": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Blade Throw (Right-Click)",
+      "Tp Slam (Sneak + Right-Click)",
+      "- ButterJaffa's personal blade."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "calamity_claws": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "-Cursed Tools that resemble 2 gauntlets ending in claw-like gloves.",
+      "Capable of piercing through armour and dealing heavy blunt damage..",
+      "+10 Strength",
+      "Left-Right Goodnight (Right-Click)",
+      "Shoulder Bash (Hold-Jump + Right-Click)",
+      "Two-Palm Strike (Sneak + Right-Click)",
+      "Cruel Combo (Sneak + Jump + Right-Click)",
+      "-=- Requires Yuji Combat OR Physical Heavenly Restriction -=-",
+      "Vicious Claws (Sneak + Punch)",
+      "-=- Requires Yuji Combat OR Physical Heavenly Restriction -=-",
+      "[ Grade 1 Cursed Tool ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "cleave_fists": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Switch Combat Style (Look Down + Sneak)",
+      "Carve (Right-Click)",
+      "Rushing Cleave (Hold-Sneak+Right-Click)",
+      "Dual Slice (Hold-Jump+Right-Click)",
+      "Rapid Cleaves (Hold-Sneak+Punch)",
+      "Cleaving Combo (Hold-Sneak+Jump+Right-Click)",
+      "- Sukuna Combat"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "conflict_essence": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- From a foreign reality,",
+      "this energy seems like it's always at conflict",
+      "may cause disturbances to other foreign types of energy."
+    ],
+    "slot": "",
+    "stack": 16
+  },
+  "cooldown": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [],
+    "slot": "",
+    "stack": 1
+  },
+  "core_component": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Must've been stolen."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "core_of_creation": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- An Object created by the Architect, contains random items.",
+      "Relic - 40 Percent",
+      "Special - 30 Percent",
+      "Unique - 10 Percent",
+      "ᴅɪᴠɪɴᴇ - 5 Percent",
+      "ＯＭＥＧＡ - 1 Percent"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "cough_syrup": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Helps relieve mouth-related pains and coughs",
+      "(Used to temporarily relieve the negative effects of Cursed-Speech)"
+    ],
+    "slot": "",
+    "stack": 16
+  },
+  "crescendo": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Soul Steal [ Click ]",
+      "- Forged with fiery flames and a demon's eye,",
+      "the Crescendo ascends from its ancient sleep with a thundering tone.",
+      "(This item was created in the architect's work: Clover Legends/Meridia, Item is a Reference to the Crescendo on Roblox)"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "crowbar": {
+    "armor": 0,
+    "damage": 4,
+    "durability": 2000,
+    "foil": false,
+    "notes": [
+      "[ Can open Crates Faster ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "cursed_crystal": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A Crystal formed by a strange type of cursed energy.",
+      "+30 Cursed Energy on Consumption",
+      "-Cursed Relic-"
+    ],
+    "slot": "",
+    "stack": 64
+  },
+  "cursed_eye": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": true,
+    "notes": [
+      "- Extremely rare strange cursed eye that allows you to percieve life.",
+      "-Cursed Relic-"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "cursed_object_v1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A Remnant from a past sorcerer or curse lost to time,",
+      "these cursed objects are sought after by curses and sorcerers alike as they contain immense cursed energy.",
+      "Can be used to craft a Curse Warder.",
+      "+ 20 Cursed Energy on consumption.",
+      "-Cursed Relic-"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "cursed_object_v2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A Remnant from a past sorcerer or curse lost to time,",
+      "these cursed objects are sought after by curses and sorcerers alike as they contain immense cursed energy.",
+      "Can be used to craft a Curse Warder.",
+      "+ 40 Cursed Energy on consumption.",
+      "-Cursed Relic-"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "cursed_object_v3": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A Remnant from a past sorcerer or curse lost to time,",
+      "these cursed objects are sought after by curses and sorcerers alike as they contain immense cursed energy.",
+      "Can be used to craft a Curse Warder.",
+      "+ 60 Cursed Energy on consumption.",
+      "-Cursed Relic-"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "cursed_object_v4": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A Remnant from a past sorcerer or curse lost to time,",
+      "these cursed objects are sought after by curses and sorcerers alike as they contain immense cursed energy.",
+      "Can be used to craft a Curse Warder.",
+      "+ 100 Cursed Energy on consumption.",
+      "-Cursed Relic-"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "cursedenergy": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "[ Right-Click to Use ]",
+      "- The advanced manipulation of Cursed Energy without using a cursed technique."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "dackmug": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Heals your health back to full"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "dash": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "(Jump+Look up + Right Click) to Frontflip Dash",
+      "(Sneak + Right Click) to Flashstep"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "deathhorn": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "The Call of Death [ Click ]",
+      "- A Horn that calls forth death and destruction.",
+      "(Item is a Reference to the death horn from craftwars)"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "delusional": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": true,
+    "notes": [
+      "- You definitely have schizophrenia...",
+      "[ Can only use when below 30 Percent of your Max Health. ]",
+      "Type /function cheats/give_delusional_trait if you do not already have the Trait"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "delusional2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": true,
+    "notes": [
+      "(Right-Click)",
+      "Idol's Debut",
+      "(Sneak + Click)",
+      "Hearts",
+      "(Hold Jump + Click)",
+      "Climax Jumping",
+      "(Hold Sneak + Hold Jump + Click)",
+      "Handshake",
+      "(Hold Sneak + Punch)",
+      "- Requires Boogie Woogie to use -",
+      "- Todo's Delusional Combat Style"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "devastator": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Knocked Over!"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "divergentfists": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [],
+    "slot": "",
+    "stack": 1
+  },
+  "divergentfists_green": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [],
+    "slot": "",
+    "stack": 1
+  },
+  "divergentfists_purple": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [],
+    "slot": "",
+    "stack": 1
+  },
+  "divergentfists_red": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [],
+    "slot": "",
+    "stack": 1
+  },
+  "divine_gold": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A Golden ingot radiating with intense Cursed Energy"
+    ],
+    "slot": "",
+    "stack": 64
+  },
+  "domainamplification": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [],
+    "slot": "",
+    "stack": 1
+  },
+  "dread_bell": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": true,
+    "notes": [
+      "- This rare cursed bell harvests the negative energy from creatures nearby,",
+      "weakening cursed spirits and giving power to the user.",
+      "-Cursed Relic-"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "equinox_blade": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Death's Dance (Right-Click)",
+      "Fracture Strike (Hold-Jump + Right-Click)",
+      "Mirrors of Misfortune (Sneak + Right-Click)",
+      "Abyssal Strike (Sneak + Punch)",
+      "Cataclysm (Sneak + Jump + Right-Click)",
+      "- Forged from the origin of light and darkness in several realities,",
+      "the Equinox Edge is a weapon of immeasurable power, existing beyond the confines of mortal understanding.",
+      "This edge bends the fabric of existence itself, capable of rending reality as if it were mere parchment.",
+      "A fusion of countless realms, it pulses with an unstable, destructive energy—each strike threatening to unravel the boundaries between worlds.",
+      "In the right hands, its wrath is boundless, carving through creation itself with every swing.",
+      "(Originating from Craftwars Overhaul)"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "equinox_scythe": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Fangs of Gilgamesh (Right-Click)",
+      "Equinox Slam (Hold-Jump + Right-Click)",
+      "Grasp of Darkness (Sneak + Right-Click)",
+      "Chaotic Vortex (Sneak + Punch)",
+      "Reality Tear (Sneak + Jump + Right-Click)",
+      "- Forged from the origin of light and darkness in several realities,",
+      "the Equinox Slicer is a weapon of unparalleled power—yet merely a prototype of something far greater.",
+      "This scythe bends the fabric of existence itself, capable of rending reality as if it were mere parchment.",
+      "A fusion of countless realms, it pulses with an unstable,",
+      "destructive energy—each strike threatening to unravel the boundaries between worlds.",
+      "Though its design remains incomplete, its wrath is undeniable, and in the right hands,",
+      "even in its unfinished state, nothing can stand in its way.",
+      "(Originating from Craftwars Overhaul)"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "evade": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [],
+    "slot": "",
+    "stack": 1
+  },
+  "executioners_sword": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": true,
+    "notes": [
+      "- The Sword of Execution, granted by Judgeman in order to carry out justice,",
+      "Any successful attack will instantly kill anyone who has been sentenced to death.",
+      "-Strong Character/NPCs will be able to dodge this blade's attacks in order to save their own life.",
+      "Piercing Strike (Right-Click)",
+      "Falling Light (Hold-Jump + Right-Click)",
+      "Flashing Light (Sneak + Right-Click)",
+      "Swift Flash (Sneak + Jump + Right-Click)",
+      "Blinding Strike (Sneak + Punch)"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "explode_staff": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Explosion!"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "explosive1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 80 Cursed Energy ]",
+      "Explosive Release (Hold-Sneak+Right-Click)",
+      "- Cost: [ 150 Cursed Energy ]",
+      "- Close Ranged Attacks"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "explosive2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 50 Cursed Energy ]",
+      "Devastating Arrow (Hold-Sneak+Right-Click)",
+      "- Cost: [ 250 Cursed Energy ]",
+      "Detonation Orb (Hold-Jump+Right-Click)",
+      "- Cost: [ 400 Cursed Energy ]",
+      "- Long-Ranged Attacks"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "explosive3": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 200 Cursed Energy ]",
+      "Flaming Wall (Hold-Sneak+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "- Destructive Attacks"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "explosive_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Pure Cursed Energy manifested into devastating attacks...",
+      "- Click to use Technique",
+      "- Sneak + Click to Advance Technique [ Cost: 10 Invest Points ]",
+      "[Use while in Creative Mode to unlock all skills]",
+      "[ Sneak + Punch to Unequip All Skills ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "extermination_sword": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- The blade attatched to Mahoraga's arm, contains massive amounts of infused positive energy,",
+      "making it extremely lethal to curses.",
+      "Severing Slice (Click)",
+      "Piercing Flourish (Hold-Jump + Click)",
+      "Extermination Combo (Sneak + Jump + Click)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "Curse Exorcism (Sneak + Click)",
+      "[ Special Grade Cursed Tool ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "flames1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 250 Cursed Energy ]",
+      "Firewall (Hold-Jump+Right-Click)",
+      "- Cost: [ 100 Cursed Energy ]",
+      "Scorched Earth (Hold-Sneak+Right-Click)",
+      "- Cost: [ 250 Cursed Energy ]",
+      "Flash-fire Heatwave (Hold-Sneak+Punch)",
+      "- Cost: [ 400 Cursed Energy ]",
+      "Eternal Blaze (Hold-Sneak+Hold Jump+Right-Click)",
+      "- Cost: [ 800 Cursed Energy ]",
+      "- Wildfire Skills"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "flames2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 100 Cursed Energy ]",
+      "Geyser Place (Hold-Sneak+Right-Click)",
+      "Geysers will last for 20 seconds until despawning.",
+      "- Cost: [ 50 Cursed Energy ]",
+      "Minefield (Hold-Jump+Right-Click)",
+      "Geysers will last for 20 seconds until despawning.",
+      "- Cost: [ 200 Cursed Energy ]",
+      "- Volcanic Skills"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "flames3": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 75 Cursed Energy ]",
+      "Chargeable (Use Twice)",
+      "Heatwave (Hold-Jump+Right-Click)",
+      "- Cost: [ 100 Cursed Energy ]",
+      "Inferno Gatling (Hold-Sneak+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "Pyro Cannon (Look Down+Sneak+Right-Click)",
+      "- Cost: [ 400 Cursed Energy ]",
+      "- Ranged Fire Skills"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "flames4": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 125 Cursed Energy ]",
+      "Flame Repulsion (Hold-Jump+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "Blazing Impact (Hold-Sneak+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "Stoic Bomb (Hold-Jump+Sneak+Right-Click)",
+      "- Cost: [ 800 Cursed Energy ]",
+      "- Explosive Skills"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "flames5": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 100 Cursed Energy ]",
+      "Molten Wave (Hold-Sneak+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "Lava Burst (Hold-Jump+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "Volcanic Crush (Hold-Jump+Sneak+Right-Click)",
+      "- Cost: [ 800 Cursed Energy ]",
+      "- Molten Lava Skills"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "flames6": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 500 Cursed Energy ]",
+      "Crimson Sun (Hold-Jump+Right-Click)",
+      "- Cost: [ 800 Cursed Energy ]",
+      "Supreme Art: Maximum Meteor (Hold-Sneak+Right-Click)",
+      "- Cost: [ 1200 Cursed Energy ]",
+      "- Maximum Technique Skills"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "flames7": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 800 Cursed Energy ]",
+      "- Domain Expansion..."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "flames_fists": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Fire Palm",
+      "- Cost [ 30 Cursed Energy ] (Right-Click)",
+      "Flaming Chokehold",
+      "- Cost [ 50 Cursed Energy ] (Hold Jump + Click)",
+      "Blazing Punch",
+      "- Cost [ 75 Cursed Energy ] (Sneak + Click)",
+      "Inferno Quake",
+      "- Cost [ 125 Cursed Energy ] (Sneak + Punch)",
+      "Inferno Kick",
+      "- Cost [ 200 Cursed Energy ] (Sneak + Hold Jump + Right-Click)",
+      "- Disaster Flames Cursed Technique style"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "flames_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "As the strongest curse, Jogoat...",
+      "fought the fraud, the king of curses, he began to open his domain,",
+      "Sukuna shrunk back in fear then Jogoat said...",
+      "Stand Proud Sukuna, You were strong...",
+      "- Click to use Disaster Flames Technique",
+      "- Sneak + Click to Advance Disaster Flames Technique [ Cost: 10 Invest Points ]",
+      "[Use while in Creative Mode to unlock all skills]",
+      "[ Sneak + Punch to Unequip All Skills ]",
+      "Double Sneak to Remove Volcano-Head",
+      "Sneak+Punch+Sneak to add Volcano-Head"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "flyhead_bucket": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [],
+    "slot": "",
+    "stack": 1
+  },
+  "four_fists": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Switch Combat Style (Look Down + Sneak)",
+      "Double Impact (Right-Click)",
+      "Obliterate (Hold-Sneak+Right-Click)",
+      "(Counter)",
+      "Demon's Descent (Sprint+Jump+Right-Click)",
+      "Overwhelming Power (Hold-Jump+Right-Click)",
+      "Forced Roles (Hold-Sneak+Jump+Right-Click)",
+      "- Heian Combat"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "frog_cero": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Cero Beam (Right-Click)",
+      "Big Cero Beam (Sneak + Right-Click)",
+      "- Energy from the renowned Frogdog, allows you to manifest his Cero Beams.",
+      "(Reference to the Addon Creator: Frogdog and his work on Chlorite, yes I had permission to use his VFX)"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "gamblers_hoodie": {
+    "armor": 2,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "chest",
+    "stack": 1
+  },
+  "gamblers_legs": {
+    "armor": 2,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "legs",
+    "stack": 1
+  },
+  "gavel1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Heavy Smack",
+      "- Cost: [ 40 Cursed Energy ] (Right-Click)",
+      "Throw Gavel",
+      "- Cost: [ 40 Cursed Energy ] (Hold-Sneak+Right-Click)",
+      "Head Smash",
+      "- Cost: [ 80 Cursed Energy ] (Hold-Sneak+Punch)",
+      "Judgement Strike",
+      "- Cost: [ 200 Cursed Energy ] (Sprint+Right-Click)",
+      "Switch Forms",
+      "- Cost: [ 10 Cursed Energy ] (Look Down+Sneak)",
+      "- Small-Sized Gavel"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "gavel2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "360 Sweep",
+      "- Cost: [ 40 Cursed Energy ] (Right-Click)",
+      "Spin Feint",
+      "- Cost: [ 40 Cursed Energy ] (Hold-Sneak+Right-Click)",
+      "Cyclone Crush",
+      "- Cost: [ 80 Cursed Energy ] (Hold-Jump+Right-Click)",
+      "Rising Strike",
+      "- Cost: [ 200 Cursed Energy ] (Sprint+Right-Click)",
+      "Switch Forms",
+      "- Cost: [ 10 Cursed Energy ] (Look Down+Sneak)",
+      "- Long-Sized Gavel"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "gavel3": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Thousand-Ton Blow",
+      "- Cost: [ 40 Cursed Energy ] (Right-Click)",
+      "Heavy Combo",
+      "- Cost: [ 40 Cursed Energy ] (Hold-Sneak+Right-Click)",
+      "Ground Slam",
+      "- Cost: [ 80 Cursed Energy ] (Hold-Jump+Right-Click)",
+      "Big Bonk",
+      "- Cost: [ 200 Cursed Energy ] (Sprint+Jump+Right-Click)",
+      "Switch Forms",
+      "- Cost: [ 10 Cursed Energy ] (Look Down+Sneak)",
+      "- Large-Sized Gavel"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "glock": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- America"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "glocks_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 50 Cursed Energy ]",
+      "Limitless Technique Admin Spec",
+      "- Credit to: Sinisterbart on Youtube"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "gojo_cloak": {
+    "armor": 4,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "chest",
+    "stack": 1
+  },
+  "gojo_fists": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Palm Violation (Right-Click)",
+      "Twister Counter (Hold-Sneak + Right-Click)",
+      "Lawnmower (Hold-Jump + Right-Click)",
+      "Limitless Barrage (Hold-Jump + Punch)",
+      "Reversal Red: Point-Blank (Sneak + Punch)",
+      "Requires Reversal Red Unlocked",
+      "- Cost [ 200 Cursed Energy ]",
+      "Strongest Beatdown (not finished) (Sneak + Hold-Jump + Right-Click)",
+      "- Limitless Cursed Technique Advanced style"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "gojo_torso": {
+    "armor": 8,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "legs",
+    "stack": 1
+  },
+  "grade1_seal": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "[ Grade 1]",
+      "- A Cursed seal, used to dispell the negative effects of a cursed object,",
+      "can be used to craft Curse Warders."
+    ],
+    "slot": "",
+    "stack": 64
+  },
+  "grade2_seal": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "[ Grade 2]",
+      "- A Cursed seal, used to dispell the negative effects of a cursed object,",
+      "can be used to craft Curse Warders."
+    ],
+    "slot": "",
+    "stack": 64
+  },
+  "grade3_seal": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "[ Grade 3]",
+      "- A Cursed seal, used to dispell the negative effects of a cursed object,",
+      "can be used to craft Curse Warders."
+    ],
+    "slot": "",
+    "stack": 64
+  },
+  "hakarimode": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [],
+    "slot": "",
+    "stack": 1
+  },
+  "hand_sword": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A Sharp katana-like blade with a hand for a handle.",
+      "The hand is cursed-energy imbued, which allows it to move on its own and return to the user.",
+      "Throw (Right-Click)",
+      "Blunt Force (Hold-Jump + Right-Click)",
+      "Handshake Spin (Sneak + Right-Click)",
+      "[ Grade 2 Cursed Tool ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "heavenly_restriction": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "A Pact made with the heavens, in exchange for your Cursed Energy levels",
+      "being restricted to that of a normal civillian, you gain a body of steel and immeasurable physical prowess...",
+      "- Click to use Technique",
+      "- Sneak + Click to Advance Technique [ Cost: 10 Invest Points ]",
+      "[Use while in Creative Mode to unlock all skills]",
+      "[ Sneak + Punch to Unequip All Skills ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "heian_transformation": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "-==Requirements=--",
+      "50+ Endurance",
+      "20+ Sukuna Fingers",
+      "Kamutoke or Hiten",
+      "This Transformation is not Reversible!"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "hiten": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Hiten, 'Flying Heaven', is a cursed tool",
+      "wielded by sukuna in the heian era. This spear is capable of controlling",
+      "and manipulating the air around causing devastating damage.",
+      "-Sprint + Look Down + Jump to be carried by the wind",
+      "Cyclone Drill (Right-Click)",
+      "Air Passage (Sprint + Right-Click)",
+      "Whirling Winds (Hold-Sneak + Right-Click)",
+      "Heavenly Wind (Hold-Jump + Right-Click)",
+      "Impaling Gale (Hold-Sneak + Punch)",
+      "Shared Cooldown",
+      "Rampaging Tempest (Hold-Sneak + Hold-Jump + Right-Click)",
+      "Shared Cooldown",
+      "[ Special Grade Cursed Tool ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "hr1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Requirements: [ 10 Strength]",
+      "Blockable",
+      "Deadly Strikes (Hold-Sneak+Jump+Right-Click)",
+      "- Requirements: [ 25 Strength, 15 Agility ]",
+      "Vanishing Blow (Hold-Jump + Right-Click)",
+      "- Requirements: [ 15 Strength, 25 Agility ]",
+      "Dempsey Roll (Sneak + Right-Click)",
+      "- Requirements: [ 30 Strength, 5 Agility ]",
+      "- Close-Ranged heavy attacks."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "hr2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Requirements: [ 10 Agility]",
+      "(Melee-Counter)",
+      "Swift Kick (Hold-Sneak+Jump+Right-Click)",
+      "- Requirements: [ 30 Agility, 10 Strength ]",
+      "Prey's Peril (Hold-Jump + Right-Click)",
+      "- Requirements: [ 20 Strength, 35 Agility ]",
+      "Flashstrike (Sneak + Right-Click)",
+      "- Requirements: [ 20 Strength, 50 Agility ]",
+      "- Agile attacks."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "hr3": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Requirements: [ 30 Strength ])",
+      "Final Hunt (Hold-Jump + Right-Click)",
+      "- Requirements: [ 40 Strength, 10 Agility ]",
+      "Rock Cannon (Sneak + Right-Click)",
+      "- Requirements: [ 40 Strength ]",
+      "Rubble Gatling (Sneak + Jump + Right-Click)",
+      "- Requirements: [ 40 Strength, 40 Agility ]",
+      "- Deadly Attacks."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "hr_combat": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Strength Contest (Right-Click)",
+      "Clashable",
+      "Dive Kick (Sprint + Jump + Right-Click)",
+      "- Requirements: [ 5 Strength, 5 Agility ]",
+      "Bone Splitter (Sneak + Right-Click)",
+      "- Requirements: [ 10 Strength, 10 Agility ]",
+      "- Physical combat brought to its limits."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "idle_transfig1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Transfigure Human (Punch or Right-Click)",
+      "- Cost: [ 100 Cursed Energy ]",
+      "Detonation Touch (Hold-Sneak + Right-Click)",
+      "- Cost: [ 300 Cursed Energy ]",
+      "Head-On! (Hold-Jump + Right-Click)",
+      "- Cost: [ 300 Cursed Energy ]",
+      "Soul-Transfiguration will only Kill if the enemy is either: Below 40 HP or 2 Grades Beneath you!",
+      "(You can enable always-instant-kill with /function setting_mahito_insta_kill)",
+      "- Idle Transfiguration"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "idle_transfig2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Trident Rush (Right-Click)",
+      "- Cost: [ 50 Cursed Energy ]",
+      "Spike Pierce (Hold-Jump + Right-Click)",
+      "- Cost: [ 100 Cursed Energy ]",
+      "Drill Breaker (Hold-Sneak + Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "(Spam Right-Click or Punch again to use Close-Range Drill Breaker)",
+      "Murder Manifestation (Hold-Sneak + Punch)",
+      "- Cost: [ 300 Cursed Energy ]",
+      "Decoy Trick (Hold-Sneak+Hold-Jump + Click)",
+      "- Cost: [ 300 Cursed Energy ]",
+      "- Idle Transfiguration"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "idle_transfig3": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Select Target (Punch)",
+      "Dual Clankers (Right-Click)",
+      "- Cost: [ 100 Cursed Energy + 2x Transfigured Humans ]",
+      "Rifle (Hold-Sneak + Right-Click)",
+      "- Cost: [ 100 Cursed Energy + 3x Transfigured Humans ]",
+      "Soul Multiplicity: Body Repel (Hold-Jump + Right-Click)",
+      "- Right-Click again before shooting to ride along with the body repel",
+      "- Cost: [ 300 Cursed Energy + 1x Stable Transfigured Human + 1x Unstable Transfigured Human ]",
+      "Soul Multiplicity: Maximum Body Repel (Hold-Sneak + Hold-Jump + Click)",
+      "- Cost: [ 500 Cursed Energy + 3x Stable Transfigured Humans + 3x Unstable Transfigured Humans ]",
+      "Soul Multiplicity: Polymorphic Soul Isomer (Hold-Sneak + Punch)",
+      "- Cost: [ 500 Cursed Energy + 4x Unstable Transfigured Humans ]",
+      "- Idle Transfiguration"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "idle_transfig4": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 1000 Cursed Energy ]",
+      "0.2 Second Domain Expansion (Hold-Sneak + Right-Click)",
+      "- Cost: [ 500 Cursed Energy ]",
+      "- Domain Expansion"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "idle_transfig5": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 1000 Cursed Energy ]",
+      "-==Requirements=--",
+      "50+ Endurance",
+      "50+ Agility",
+      "Experience landing a Black Flash atleast once",
+      "- Click again to exit the transformation"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "idle_transfig_combat1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Switch Combat Style (Look Down + Sneak)",
+      "Pistol Blow (Right-Click)",
+      "Quad Stamp (Hold-Jump+Right-Click)",
+      "I'm feeling Romantical (Hold-Sneak+Right-Click)",
+      "- Counter",
+      "Focus Strike (Hold-Sneak+Punch)",
+      "- Timing Focus Strike correctly will result in a Black Flash.",
+      "- Landing focus strike on an enemy that is Low-HP (or a dummy)",
+      "will trigger an automatic Black Flash finisher.",
+      "- Mahito Combat"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "idle_transfig_combat2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Switch Combat Style (Look Down + Sneak)",
+      "Bisection (Right-Click)",
+      "Beyblade (Hold-Jump+Right-Click)",
+      "Rushing Blade (Hold-Sneak+Right-Click)",
+      "Rend (Hold-Sneak+Punch)",
+      "- Mahito Combat"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "idle_transfig_combat3": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Switch Combat Style (Look Down + Sneak)",
+      "Malice (Right-Click)",
+      "Brutal Force (Hold-Sneak+Right-Click)",
+      "Cursed Crash (Hold-Jump+Right-Click)",
+      "Wheel of Torment (Hold-Sneak+Punch)",
+      "- Mahito Combat"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "idle_transfiguration_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- ''Thanks to the Hate Spewed Between Humans... I Was Born.''",
+      "- Click to use Idle Transfiguration Technique",
+      "- Sneak + Click to Advance Idle Transfiguration Technique [ Cost: 10 Invest Points ]",
+      "[Use while in Creative Mode to unlock all skills]",
+      "[ Sneak + Punch to Unequip All Skills ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "instant_armour": {
+    "armor": 30,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [],
+    "slot": "legs",
+    "stack": 1
+  },
+  "instant_body_combat": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Impale (Right-Click)",
+      "Ruthless Strikes (Hold-Sneak+Right-Click)",
+      "Takedown (Hold-Jump+Right-Click)",
+      "Rapid Assault (Hold-Sneak+Punch)",
+      "Impenetrable (Hold-Jump+Punch)",
+      "- Counter",
+      "Truly a Curse! (Hold-Sneak+Hold-Jump+Right-Click)",
+      "- Very Difficult to land",
+      "- Mahito Awakened Combat"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "inverted_spear": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- This weapon has been imbued with a cursed technique powered by",
+      "a special foreign type of cursed energy that allows it to force the stoppage",
+      "of any other technique it comes into contact with...",
+      "Deep Pierce (Right-Click)",
+      "Ankle Cutter (Sneak + Right-Click)",
+      "Domain Breaker (Hold-Jump + Right-Click)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "Flash Slashes (Sneak + Jump + Right-Click)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "Wrong Way (Sneak + Punch)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "[ Special Grade Cursed Tool ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "jfk": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [],
+    "slot": "",
+    "stack": 1
+  },
+  "jfk_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 50 Cursed Energy ]",
+      "Limitless Technique Admin Spec",
+      "- Credit to: Sinisterbart on Youtube"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "job_application": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [],
+    "slot": "",
+    "stack": 1
+  },
+  "jogo_fit": {
+    "armor": 3,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "chest",
+    "stack": 1
+  },
+  "judge_fit": {
+    "armor": 2,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "legs",
+    "stack": 1
+  },
+  "judgeman1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 100 Cursed Energy ]",
+      "Confiscation (Hold-Sneak+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "Judgement (Hold-Jump+Right-Click)",
+      "- Cost: [ 300 Cursed Energy ]",
+      "- 1st Skillset"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "judgeman2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 800 Cursed Energy ]",
+      "- Domain Expansion."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "judgeman_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "The Genius.",
+      "- Click to use Judgeman Technique",
+      "- Sneak + Click to Advance Judgeman Technique [ Cost: 10 Invest Points ]",
+      "[Use while in Creative Mode to unlock all skills]",
+      "[ Sneak + Punch to Unequip All Skills ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "kamutoke": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Kamutoke is a small weapon that resembles a tokkosho, wielded by sukuna in the heian era.",
+      "This weapon holds the ability to summon torrents of electricity",
+      "that strike the target from above.",
+      "Electrified Pulse (Punch)",
+      "(Counter)",
+      "Lightning-Strike (Right-Click)",
+      "Storm Slice (Hold-Sneak + Right-Click)",
+      "Electric Discharge (Hold-Jump + Right-Click)",
+      "Electro-Pulse Beam (Hold-Sneak + Hold-Jump + Click)",
+      "[ Special Grade Cursed Tool ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "kashimo_fit": {
+    "armor": 1,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "legs",
+    "stack": 1
+  },
+  "katana": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A Deadly Japanese blade.",
+      "Quickdraw (Right-Click)",
+      "Prominence Draw (Sneak + Right-Click)",
+      "Rapid Cuts (Sneak + Punch)",
+      "-=- Requires Physical Heavenly Restriction -=-"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "keycard": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- You are not supposed to have this."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "kings_cloak": {
+    "armor": 4,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "chest",
+    "stack": 1
+  },
+  "kusakabe_cloak": {
+    "armor": 1,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "chest",
+    "stack": 1
+  },
+  "kusakabe_fit": {
+    "armor": 1,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "legs",
+    "stack": 1
+  },
+  "legacy_scythe": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Stun (Right-Click)",
+      "- The classic scythe from craftwars."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "light1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 100 Cursed Energy ]",
+      "Rapid-Fire (Hold-Jump+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "Glimmering Shower (Hold-Sneak+Right-Click)",
+      "- Cost: [ 300 Cursed Energy ]",
+      "Devastation Ray (Hold-Sneak+Punch)",
+      "- Cost: [ 600 Cursed Energy ]",
+      "Web of Desolation (Hold-Jump+Hold-Sneak+Right-Click)",
+      "- Cost: [ 800 Cursed Energy ]",
+      "- Light-Beam Skills"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "light2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 100 Cursed Energy ]",
+      "Encompassing Light (Hold-Sneak+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "Spears of Simuria (Hold-Jump+Right-Click)",
+      "- Cost: [ 600 Cursed Energy ]",
+      "- Solidified-Light Skills",
+      "- Hold-Sneak+Punch to shatter all constructed light",
+      "and deal damage to nearby enemies."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "light3": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 1000 Cursed Energy ]",
+      "Lightspeed Dance (Hold-Sneak+Right-Click)",
+      "- Cost: [ 2000 Cursed Energy ]",
+      "- Sub-Lightspeed Skills",
+      "May result in major damage to your body!"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "light4": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 700 Cursed Energy ]",
+      "Technique Reversal: Total Eclipse (Hold-Sneak+Right-Click)",
+      "- Cost: [ 2000 Cursed Energy ]",
+      "- By reversing light-energy, you generate an inverted dark construct.",
+      "While compressed, it distorts spacetime,",
+      "creating a gravitational gradient that pulls nearby matter inward.",
+      "Upon release, the unstable region rapidly expands,",
+      "stretching space beyond its limit and tearing apart and devouring",
+      "both matter and cursed energy within."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "light5": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 1000 Cursed Energy ]",
+      "- Domain Expansion"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "light_fists": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 100 Cursed Energy ]",
+      "Blinding Light (Hold-Jump+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "Radiant Nyoibo (Hold-Sneak+Right-Click)",
+      "- Cost: [ 300 Cursed Energy ]",
+      "Celestial Downfall (Hold-Sneak+Punch)",
+      "- Cost: [ 600 Cursed Energy ]",
+      "- Light-Infused Combat Technique"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "light_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Special Techniques that were passed down the Deskunte Tribe on Simuria,",
+      "Murderous Intent given tangible form and the Ability to conjure and control light.",
+      "- Click to use Technique",
+      "- Sneak + Click to Advance Technique [ Cost: 10 Invest Points ]",
+      "[Use while in Creative Mode to unlock all skills]",
+      "[ Sneak + Punch to Unequip All Skills ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "lightning1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Lightning Palm (Right-Click)",
+      "- Cost: [ 70 Cursed Energy ]",
+      "Bolt Barrage (Hold-Sneak+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "Speedblitz (Hold-Jump+Right-Click)",
+      "- Cost: [ 150 Cursed Energy ]",
+      "- Close Ranged Lightning Combat"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "lightning2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 75 Cursed Energy ]",
+      "Static Shocker (Hold-Sneak+Right-Click)",
+      "- Cost: [ 120 Cursed Energy ]",
+      "Electro Carve (Hold-Jump+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "Grand Javelin (Hold-Sneak+Jump+Right-Click)",
+      "- Cost: [ 600 Cursed Energy ]",
+      "- Ranged Lightning Combat"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "lightning3": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 200 Cursed Energy ]",
+      "- Support Skill"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "lightning4": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 750 Cursed Energy ]",
+      "- Technique Release, Mythical Beast Amber... Using this awakening will cost you your life."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "lightning5": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 150 Cursed Energy ]",
+      "Rising Thunder (Hold-Sneak+Right-Click)",
+      "- Cost: [ 250 Cursed Energy ]",
+      "Thunderclap (Hold-Jump+Right-Click)",
+      "- Cost: [ 300 Cursed Energy ]",
+      "- Close Ranged Lightning Combat"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "lightning6": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 100 Cursed Energy ]",
+      "Electromagnetic Hellfire (Hold-Jump+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "Electromagnetic Thunder Cannon (Hold-Sneak+Right-Click)",
+      "- Cost: [ 350 Cursed Energy ]",
+      "- Close Ranged Lightning Combat"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "lightning7": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 800 Cursed Energy ]",
+      "- Domain Expansion."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "lightning_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "The God of Lightning... basically HasanAbi...",
+      "- Click to use Technique",
+      "- Sneak + Click to Advance Technique [ Cost: 10 Invest Points ]",
+      "[Use while in Creative Mode to unlock all skills]",
+      "[ Sneak + Punch to Unequip All Skills ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "limitless1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 50 Cursed Energy ]",
+      "Spacial Levitation (Hold-Jump+Right-Click)",
+      "- Cost: [ 50 Cursed Energy ]",
+      "Infinite Pressure (Hold-Sneak+Right-Click)",
+      "- Cost: [ 60 Cursed Energy ]",
+      "Sneak + Punch to disable infinity",
+      "- 1st Skill"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "limitless2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 50 Cursed Energy ]",
+      "Spacial Pull (Hold-Jump+Right-Click)",
+      "- Cost: [ 50 Cursed Energy ]",
+      "Lapse Blue: Maximum Output (Look Down+Sneak+Right-Click)",
+      "- Cost: [ 250 Cursed Energy ]",
+      "Enchanted Blue (Hold-Sneak+Right-Click)",
+      "- Cost: [ 300 Cursed Energy ]",
+      "- 2nd Skill"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "limitless3": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 30 Cursed Energy ]",
+      "Reversal Red: 50% Output (Hold-Jump+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "Reversal Launch (Look Down+Right-Click)",
+      "- Cost: [ 15 Cursed Energy ]",
+      "Enchanted Red (Hold-Sneak+Right-Click)",
+      "- Cost: [ 300 Cursed Energy ]",
+      "- 3rd Skill"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "limitless4": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 45 Cursed Energy ]",
+      "Spatial Burst (Hold-Sneak+Right-Click)",
+      "- Cost: [ 100 Cursed Energy ]",
+      "Spatial Kick (Hold-Jump+Right-Click)",
+      "- Cost: [ 100 Cursed Energy ]]",
+      "- 4th Skill"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "limitless5": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 80 Cursed Energy ]",
+      "Hollow Purple (Hold-Sneak+Right-Click)",
+      "- Cost: [ 150 Cursed Energy ]",
+      "Hollow Purple, Output: 200 Percent (Look Down+Right-Click)",
+      "- Cost: [ 3500 Cursed Energy ]",
+      "Hollow Purple, Output: Limitless (Hold-Sneak+Look Up+Right-Click)",
+      "- Cost: [ 7500 Cursed Energy ]",
+      "- 5th Skill"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "limitless6": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 800 Cursed Energy ]",
+      "Quick Domain Expansion: Unlimited Void (Hold-Sneak+Right-Click)",
+      "- Cost: [ 800 Cursed Energy ]",
+      "0.2 Second Domain (Hold-Jump+Right-Click)",
+      "- Cost: [ 300 Cursed Energy ]",
+      "- 6th Skill"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "limitless_fists": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Infinity Backhand",
+      "- Cost [ 25 Cursed Energy ] (Right-Click)",
+      "Fury Barrage",
+      "- Cost [ 50 Cursed Energy ] (Hold-Sneak + Click)",
+      "Shockwave Punch",
+      "- Cost [ 30 Cursed Energy ] (Hold-Jump + Click)",
+      "Lapse Blue: Infused Fists",
+      "- Cost [ 200 Cursed Energy ] (Hold-Sneak + Punch)",
+      "- Limitless Cursed Technique style"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "limitless_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Throughout heaven and earth, I alone am the honored one.",
+      "- Click to use Limitless Technique",
+      "- Sneak + Click to Advance Limitless Technique [ Cost: 10 Invest Points ]",
+      "[Use while in Creative Mode to unlock all skills]",
+      "[ Sneak + Punch to Unequip All Skills ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "lovetrain1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 50 Cursed Energy ]",
+      "Target Shutter Doors (Hold-Jump+Right-Click)",
+      "- Cost: [ 120 Cursed Energy ]",
+      "Slicing Door (Hold-Sneak+Right-Click)",
+      "- Cost: [ 100 Cursed Energy ]",
+      "- 1st Skill"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "lovetrain2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 100 Cursed Energy ]",
+      "Pachinko Rush (Hold-Jump+Right-Click)",
+      "- Cost: [ 120 Cursed Energy ]",
+      "Pachinko Cannon (Hold-Sneak+Right-Click)",
+      "- Cost: [ 300 Cursed Energy ]",
+      "- 2nd Skill"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "lovetrain3": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 250 Cursed Energy ]",
+      "Joystick Crash (Hold-Sneak+Right-Click)",
+      "- Cost: [ 150 Cursed Energy ]",
+      "- 3rd Skill"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "lovetrain4": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 200 Cursed Energy ]",
+      "- 4th Skill"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "lovetrain5": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 800 Cursed Energy ]",
+      "- 5th Skill"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "lovetrain_fists": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Lucky Fist",
+      "- Cost: [ 50 Cursed Energy ] (Right-Click)",
+      "Fever Combo",
+      "- Cost: [ 80 Cursed Energy ] (Sneak + Click)",
+      "Devastating Blow",
+      "- Cost: [ 200 Cursed Energy ] (Sprint+Jump+Right-Click)",
+      "Brutal Barrage",
+      "- Cost: [ 300 Cursed Energy ] (Sneak + Punch)",
+      "- Private Pure Lovetrain Cursed Technique style"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "lovetrain_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "If you are unsure on who is going to win, Always bet on Hakari.",
+      "- Click to use Lovetrain Technique",
+      "- Sneak + Click to Advance Lovetrain Technique [ Cost: 10 Invest Points ]",
+      "[Use while in Creative Mode to unlock all skills]",
+      "[ Sneak + Punch to Unequip All Skills ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "mahito_fit": {
+    "armor": 4,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "legs",
+    "stack": 1
+  },
+  "mahoragawheel": {
+    "armor": 6,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- This wheel represents a complete cycle and harmony",
+      "After Defeating Mahoraga while using the 10 Shadows Technique,",
+      "you will be able to take on the process of Mahoraga's adaptation using this wheel,",
+      "upon summoning Mahoraga, he will have already adapted to",
+      "whatever thenomena you experienced with this wheel.",
+      "[ Sacred Treasure ]"
+    ],
+    "slot": "head",
+    "stack": 1
+  },
+  "megaphone": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Increases the range of the Cursed Speech Technique when used.",
+      "[ Grade 4 Cursed Tool ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "miracles_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- This technique erases most little miracles from your life and stores them,",
+      "which is shown by the marks under your eyes.",
+      "These stored miracles are released when your life is in danger,",
+      "altering your luck to ensure you survive or evade would-be fatal blows.",
+      "When a miracle has been used, the marking turns to white.",
+      "- Click to use Miracles Technique",
+      "This technique will not save you from Every Attack, it will only save you when you are already close to death!"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "modulo_yuji_fists": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Yuji's improved fighting style over dozens of years,",
+      "allows him to bring out the full potential of the black flash and soul shrine.",
+      "Touch of Death (Right-Click)",
+      "Rasen-Cleave (Hold-Sneak+Right-Click)",
+      "Not added Yet (Hold-Jump+Right-Click)",
+      "Not added Yet (Hold-Sneak+Punch)",
+      "Not added Yet (Hold-Jump+Punch)",
+      "Not added Yet (Hold-Sneak+Hold-Jump+Right-Click)"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "mountain_buster": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A Railgun created with the energy of the Special Grade Shinkyodaiju Curse,",
+      "capable of creating atomic beams that cause mass devastation.",
+      "[ Special Grade Cursed Tool ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "mysterious_ring": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A foreign object in the shape of a large hollow ring, seems like it might be part of a mechanism?"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "mysterious_shard": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A foreign object in the shape of a shard, maybe it can be fused with something?"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "mysterious_tablet": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A foreign object that seems to look like a tablet or rune of some sort, maybe it's combined with something?"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "mysterious_torch": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- It seems to be an unlit torch, maybe there's some way to light it?"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "nyoi_staff": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A durable staff made of highly conductable metal.",
+      "Low-Blow (Right-Click)",
+      "Pole Strike (Sneak + Right-Click)",
+      "Destructive Blows (Sneak + Punch)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "Shocking Strike (Hold-Jump + Click)",
+      "-=- Requires Electrified Cursed Energy -=-"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "omega_scythe": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Ｏｍｅｇａ－Ｄｅａｔｈ Ｓｃｙｔｈｅ",
+      "??? (Right-Click)",
+      "??? (Hold-Jump + Right-Click)",
+      "??? (Sneak + Right-Click)",
+      "??? (Sneak + Punch)",
+      "??? (Sneak + Jump + Right-Click)",
+      "The Omega-Death Scythe, a relic of unfathomable destruction,",
+      "forged by the Architect as a shadow of something far greater.",
+      "Though merely an echo of Nacker’s true creation,",
+      "its power is anything but diminished—each swing carries the weight of oblivion itself,",
+      "severing fate and existence in an instant. A weapon forgotten across realities,",
+      "its presence alone warps the fabric of creation, leaving only devastation in its wake.",
+      "Note: (Originating From Craftwars, if you are wondering why there are so many craftwars related items,",
+      "well craftwars was a big game in my childhood",
+      "and one of the things I used to make maps/worlds on all the time, I often like to recreate things I find cool but inside minecraft...",
+      "And NO, the rainbow has nothing to do with lgbt or whatever,",
+      "its solely based on what the ORIGINAL looked like, get out)'"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "origin_orb": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A foreign object in the shape of an orb, maybe it can be fused with something?"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "painkiller1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 50 Cursed Energy ]",
+      "Others - Apply",
+      "- Cost: [ 100 Cursed Energy ]",
+      "- Painkiller Technique"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "painkiller_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Allows you to produce a temporary pain-killer to yourself or others, scaling with your cursed energy and",
+      "stopping wounds from getting worse and slowing down negative effects.",
+      "- Click to use Pain-Killer Technique",
+      "- Sneak + Click to Get Pain-Killer Technique",
+      "[Use while in Creative Mode to unlock all skills]",
+      "[ Sneak + Punch to Unequip All Skills ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "phone": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "[ Click to be assigned to a mission ]",
+      "[ Sneak+Punch to cancel current mission ]",
+      "- Used to take on Missions that allow you to gain more EXP and rewards."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "pigs_crown": {
+    "armor": 6,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "head",
+    "stack": 1
+  },
+  "playful_cloud": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- It amplifies the user's strength with its cursed energy,",
+      "allowing even those with little to no cursed energy",
+      "to overpower special grade cursed spirits.",
+      "Playful Strike (Right-Click)",
+      "Cranial Crush (Sneak + Punch)",
+      "Flash Blow (Hold-Jump + Right-Click)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "Giant Killer (Sneak + Jump + Right-Click)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "Onrush (Sneak + Right-Click)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "Sharpen {Irreversible} (Double-Sneak + Look Straight Down + Click)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "[ Special Grade Cursed Tool ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "playful_cloud_sharpened": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- It amplifies the user's strength with its cursed energy,",
+      "allowing even those with little to no cursed energy",
+      "to overpower special grade cursed spirits.",
+      "Puncture (Right-Click)",
+      "Target Practise (Sneak + Punch)",
+      "Repetitive Slashes (Sneak + Right-Click)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "Vorpal Strike (Hold-Jump + Right-Click)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "Overwhelming Intensity (Sneak + Jump + Right-Click)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "[ Special Grade Cursed Tool ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "promotion": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": true,
+    "notes": [
+      "- Promotes you up a Grade in Jujutsu Sorcery.",
+      "Does not grant any of the stats acquired from levelling up normally."
+    ],
+    "slot": "",
+    "stack": 4
+  },
+  "reality_shard1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A foreign object in the shape of a cube,",
+      "clearly does not belong to this reality..",
+      "It feels as if the shard is being attracted to something, like a magnet."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "reality_shard2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A foreign object in the shape of a cube,",
+      "clearly does not belong to this reality.",
+      "It feels as if the shard is being attracted to something, like a magnet."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "reality_shard3": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A foreign object in the shape of a cube,",
+      "clearly does not belong to this reality..",
+      "It feels as if the shard is being attracted to something, like a magnet."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "reality_shard4": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A foreign object in the shape of a cube,",
+      "clearly does not belong to this reality..",
+      "It feels as if the shard is being attracted to something, like a magnet."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "reset_ticket": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- This ticket allows you to reset your entire character,",
+      "allowing you to restart from scratch and reroll your Cursed Technique and Traits"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "rodofdiscord": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Warp [ Click ]",
+      "- A Rod that allows you to teleport 10 blocks infront of you.",
+      "(Item is a Reference to the Rod of Discord from terraria.)"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "rough_crystal": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A Crystal formed by a strange type of cursed energy.",
+      "+2 Strength on Consumption",
+      "-Cursed Relic-"
+    ],
+    "slot": "",
+    "stack": 64
+  },
+  "settings": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [],
+    "slot": "",
+    "stack": 1
+  },
+  "shadow_style_katana": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A Deadly Japanese blade, can be used with Kusakabe's signature techniques.",
+      "Batto Sword Drawing: Quickdraw",
+      "- Cost: [ 20 Cursed Energy ] (Right-Click)",
+      "Batto Sword Drawing: Flashdraw Strike",
+      "- Cost: [ 40 Cursed Energy ] (Hold-Jump + Right-Click)",
+      "Evening Moon Sword Drawing: Intersection",
+      "- Cost: [ 100 Cursed Energy ] (Sneak + Click)",
+      "- Requires Simple Domain to be active",
+      "Evening Moon Sword Drawing: Judgement Cuts§",
+      "- Cost: [ 20 Cursed Energy ] (Sneak + Punch)",
+      "- Requires Simple Domain to be active",
+      "Hazy Moon",
+      "- Cost: [ 200 Cursed Energy ] (Sneak + Jump + Click)"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "shadow_wheel": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "[ Right-Click to Switch Shikigami ]",
+      "[ Sneak + Right-Click to Select Target for Shikigami ]",
+      "[ Punch to Equip Shikigami ]",
+      "[ Sneak + Punch to Unequip All Shikigami ]",
+      "- 10 Shadows Technique, Shadow Wheel"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "shikigami1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 100 Cursed Energy ]",
+      "- 1st Summon"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "shikigami10": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 750 Cursed Energy ]",
+      "- (Untamed) Secret Variant When used when atleast 10 blocks in the air.",
+      "Severing Slice(Hold-Sneak+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "- Among the Generations of Sorcerers, Not a single person has been able to tame this one."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "shikigami11": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 600 Cursed Energy ]",
+      "- Combination of the Shikigami: Nue, Great Serpent, Round Deer, Tiger Funeral",
+      "You cannot summon any of the Shikigami",
+      "that were Merged into this creature while it has been summoned."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "shikigami12": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 500 Cursed Energy ]",
+      "Domain Expansion: Chimera Shadow Garden, Void",
+      "(Hold-Sneak+Right-Click)",
+      "- Cost: [ 800 Cursed Energy ]",
+      "- Don't fall into the abyss..."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "shikigami2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 80 Cursed Energy ]",
+      "Toad Pull (Hold-Sneak+Right-Click)",
+      "- Cost: [ 20 Cursed Energy ]",
+      "- 2nd Summon"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "shikigami3": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 120 Cursed Energy ]",
+      "- 3rd Summon"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "shikigami4": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 60 Cursed Energy ]",
+      "Lightning Bolt (Hold-Sneak+Right-Click)",
+      "- Cost: [ 120 Cursed Energy ]",
+      "- 4th Summon"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "shikigami5": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 120 Cursed Energy ]",
+      "Serpent Trap (Hold-Sneak+Right-Click)",
+      "- Cost: [ 70 Cursed Energy ]",
+      "- 5th Summon"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "shikigami6": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 140 Cursed Energy ]",
+      "- 6th Summon"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "shikigami7": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 325 Cursed Energy ]",
+      "Max Elephant Crush (Hold-Jump+Right-Click)",
+      "- Cost: [ 150 Cursed Energy ]",
+      "Piercing Water (Hold-Sneak+Right-Click)",
+      "- Cost: [ 250 Cursed Energy ]",
+      "- 7th Summon"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "shikigami8": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 500 Cursed Energy ]",
+      "- 8th Summon"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "sight_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Standing still while sneaking and looking at something will freeze them in place until you stop looking at them.",
+      "- Click to use Immobilizing Sight Technique"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "slaughter_demon": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A Sharp knife imbued with cursed energy made to easily exorcise curses.",
+      "Critical Slashes (Right-Click)",
+      "Viper Fang (Hold-Jump + Right-Click)",
+      "Wide Cut (Sneak + Right-Click)",
+      "Thousand Cuts (Sneak + Jump + Right-Click)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "Deadly Piercing (Sneak + Punch)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "[ Grade 2 Cursed Tool ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "sorcerers_outfit": {
+    "armor": 4,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "legs",
+    "stack": 1
+  },
+  "soul_dismantle": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 75 Cursed Energy ]",
+      "Not added Yet (Hold-Sneak+Right-Click)",
+      "- Cost: [ 75 Cursed Energy ]",
+      "Not added Yet (Hold-Jump+Right-Click)",
+      "- Cost: [ 400 Cursed Energy ]",
+      "Strongest's Jurisdiction (Hold-Sneak+Punch)",
+      "- Cost: [ 1000 Cursed Energy ]",
+      "D I S M A N T L E (Hold-Sneak+Jump+Right-Click)",
+      "- Cost: [ 1000 Cursed Energy ]",
+      "- Soul Dismantles"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "soul_shrine1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 75 Cursed Energy ]",
+      "Ankle Cutter (Hold-Sneak+Right-Click)",
+      "- Cost: [ 75 Cursed Energy ]",
+      "Severing Blitz (Hold-Jump+Right-Click)",
+      "- Cost: [ 400 Cursed Energy ]",
+      "Cut-out Throw (Hold-Sneak+Punch)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "Fracture Flash (Hold-Sneak+Jump+Right-Click)",
+      "- Cost: [ 600 Cursed Energy ]",
+      "- Soul Cleaves"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "soul_shrine2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 500 Cursed Energy ]",
+      "- Domain Expansion"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "soul_sword": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- The Split Soul Katana ignores all physical toughness",
+      "through the hardest substances and strike directly at the soul of its target",
+      "Soul Slice (Right-Click)",
+      "Rising Slice (Hold-Jump + Right-Click)",
+      "Throughout Heaven (Sneak + Right-Click)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "Crossway Strikes (Sneak + Jump + Right-Click)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "Storm of Slashes(Sneak + Punch)",
+      "-=- Requires Physical Heavenly Restriction -=-",
+      "[ Special Grade Cursed Tool ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "special_grade_seal": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "[ Special Grade ]",
+      "- A Cursed seal, used to dispell the negative effects of a cursed object,",
+      "can be used to craft Curse Warders."
+    ],
+    "slot": "",
+    "stack": 64
+  },
+  "speech1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 75 Cursed Energy ]",
+      "- Stops the target from moving.",
+      "Run Away! (Hold-Jump+Right-Click)",
+      "- Cost: [ 75 Cursed Energy ]",
+      "- Forces the target to sprint forwards.",
+      "Return. (Hold-Sneak+Right-Click)",
+      "- Cost: [ 150 Cursed Energy ]",
+      "- Dis-spells active shikigami targets.",
+      "Sleep. (Hold-Sneak+Hold-Jump+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "- Forces the target to pass out.",
+      "Heal. (Hold-Sneak+Punch)",
+      "- Cost: [ 750 Cursed Energy ]",
+      "- Forces the target's body to instinctively activate the Reverse Cursed Technique (Lethal towards Curses).",
+      "- Support / Restraining Words"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "speech2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 75 Cursed Energy ]",
+      "- Forces the target's bone(s) to break/take damage.",
+      "Blast Away! (Hold-Jump+Right-Click)",
+      "- Cost: [ 150 Cursed Energy ]",
+      "- Forces the to be launched away with immense force.",
+      "Get Crushed! (Hold-Sneak+Right-Click)",
+      "- Cost: [ 200 Cursed Energy ]",
+      "- Crushes the target inbetween 2 invisible forces of Cursed Energy.",
+      "Plummet! (Hold-Sneak+Hold-Jump+Right-Click)",
+      "- Cost: [ 500 Cursed Energy ]",
+      "- Forces the target to plummet deep into the ground.",
+      "Die. (Hold-Sneak+Punch)",
+      "- Cost: [ 3000 Cursed Energy ]",
+      "- Kills the target if they are atleast 2 grades below you",
+      "If the target is not 2 grades below you, they will just take damage.",
+      "- Offensive Force Words",
+      "Warning, these words can have some serious back-lash!"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "speech3": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 1000 Cursed Energy ]",
+      "- Domain Expansion"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "speech4": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 5000 Cursed Energy ]",
+      "- Uh idk funny"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "speech_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Inherited technique from the Inumaki family.",
+      "Reinforces the user's words with Cursed Energy,",
+      "which compels the listeners to act or be acted upon based on those words.",
+      "- Click to use Cursed Speech Technique",
+      "- Sneak + Click to Advance Cursed Speech Technique [ Cost: 10 Invest Points ]",
+      "[Use while in Creative Mode to unlock all skills]",
+      "[ Sneak + Punch to Unequip All Skills ]",
+      "This Technique has Negative Effects if abused too often.",
+      "You can heal the negative effects to your voice and brain by waiting or using either:",
+      "Reverse Cursed Technique or Cough Syrup"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "stable_transfigured_human": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Souls that tried resisting transfiguration,",
+      "emerging denser and tougher. Ideal tool for defensive applications.",
+      "- Can be fused with Unstable Souls to perform Soul Multiplicity.",
+      "Construct: Block (Right-Click)",
+      "- Cost: [ 1x Stable Soul ]",
+      "Construct: Wall (Hold-Sneak + Right-Click)",
+      "- Cost: [ 1x Stable Soul ]"
+    ],
+    "slot": "",
+    "stack": 64
+  },
+  "starplasma_ingot": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- It's divine, radiating immense cursed energy."
+    ],
+    "slot": "",
+    "stack": 64
+  },
+  "stats_book": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [],
+    "slot": "",
+    "stack": 1
+  },
+  "strange_vile": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- An Extremely rare vial of liquid. Upon consumption, you shall recieve a random trait.",
+      "-Cursed Relic-"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "sukuna1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 10 Cursed Energy ]",
+      "Dismantle (Right-Click)",
+      "Variants: Click + Mid-Air while Looking Straight Down",
+      "- Cost: [ 50 Cursed Energy ]",
+      "Dissect (Hold-Jump + Click)",
+      "Variants: Jump + Click + Backwards / Forwards",
+      "- Cost: [ 75 Cursed Energy ]",
+      "Rapid Dismantles (Hold-Sneak + Click)",
+      "Variants: Sneak + Click Mid-Air Directional",
+      "- Cost: [ 200 Cursed Energy ]",
+      "Heavy Dismantle (Sprint + Jump + Click)",
+      "Variants: Sprint + Jump + Look Straight Down Mid-Air + Click",
+      "- Cost: [ 200 Cursed Energy ]",
+      "Dismantle Pummeling (Hold-Sneak + Punch)",
+      "- Cost: [ 300 Cursed Energy ]",
+      "Maximum Output Dismantle (Hold-Sneak + Hold-Jump + Click)",
+      "(This is not world cutting slash)",
+      "- Chargeable, click to fire",
+      "- Cost: [ 500 Cursed Energy ]",
+      "- 1st Skill"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "sukuna2": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Variants: Click + While Looking Straight Down",
+      "- Cost: [ 30 Cursed Energy ]",
+      "Layered Cleave (Hold Jump + Right-Click)",
+      "- Cost: [ 100 Cursed Energy ]",
+      "Spider-Web (Hold Sneak + Right-Click)",
+      "- Cost: [ 100 Cursed Energy ]",
+      "Carving Combination (Hold Sneak + Punch)",
+      "- Cost: [ 300 Cursed Energy ]",
+      "-Credit to Realm Rampage for this Attack's Inspiration",
+      "Maximum Cleave (Hold Sneak + Hold Jump + Right-Click)",
+      "(This is not world cutting slash)",
+      "- Chargeable, click to release",
+      "- Cost: [ 500 Cursed Energy ]",
+      "- 2nd Skillset"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "sukuna3": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 500 Cursed Energy ]",
+      "(Closed-Barrier Domain)",
+      "Malevolent Shrine/Kitchen (Hold-Sneak + Right-Click)",
+      "- Cost: [ 2500 Cursed Energy ]",
+      "(Open-Barrier Domain)",
+      "Incomplete Malevolent Shrine (Hold-Jump + Right-Click While Under 25 Percent Health)",
+      "- Cost: [ 1500 Cursed Energy ]",
+      "Requires Heian Era Transformation",
+      "(Open-Barrier Domain)",
+      "- Domain Expansion"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "sukuna4": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 1000 Cursed Energy ]",
+      "- Use during an Open Malevolent Shrine to cause mass destruction",
+      "- Special Technique"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "sukuna5": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 200 Cursed Energy ]",
+      "World-Cutting Slash (Punch)",
+      "- Cost: [ 500 Cursed Energy + 3 Chants ]",
+      "MAXIMUM World-Cutting Slash (Hold Sneak + Right-Click)",
+      "- Cost: [ 3333 Cursed Energy + Calamity Grade ]",
+      "MAXIMUM World-Cutting Slash: Vertical (Hold Jump + Right-Click)",
+      "- Cost: [ 3333 Cursed Energy + Calamity Grade ]",
+      "- The slash that cuts through space itself, capable of piercing infinity.",
+      "- Special Technique"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "sukuna_finger": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": true,
+    "notes": [
+      "- One of 20 Fingers from the ancient King of Curses, Sukuna.",
+      "Consuming one of these fingers leads to instant death...",
+      "but with an extremely rare chance, one may become a Vessel for the King of Curses himself.",
+      "-Cursed Relic-"
+    ],
+    "slot": "",
+    "stack": 20
+  },
+  "sukuna_fists": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Switch Combat Style (Look Down + Sneak)",
+      "Demonic Blows (Right-Click)",
+      "Hellish Descent (Sprint+Jump+Right-Click)",
+      "Open Space (Hold-Sneak+Right-Click)",
+      "Seismic Step (Hold-Jump+Right-Click)",
+      "Takedown (Hold-Sneak+Punch)",
+      "Demonic Blitz (Hold-Sneak+Jump+Right-Click)",
+      "- Sukuna Combat"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "sukuna_robes": {
+    "armor": 1,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "legs",
+    "stack": 1
+  },
+  "sukuna_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "After consuming his finger, Sukuna shall lay dormant inside of you,",
+      "however upon consuming 15 of his fingers,",
+      "he shall take full-control of your body.",
+      "- Click to give Sukuna control of your body",
+      "- Hold Sneak for 3 Seconds and Punch a Player or Human (Megumi) to transfer vessel",
+      "( Requires 15+ Fingers + Prince of Black Sparks Trait/Yuji Itadori's Style )",
+      "[ Sneak + Right-Click to Equip/Unequip All Skills ]"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "sukuna_torso": {
+    "armor": 8,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "legs",
+    "stack": 1
+  },
+  "the_shard": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- The final weapon..",
+      "(Reference to Craftwars)"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "trueamulet": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Nullifying Shield [ Click ]",
+      "- A false memory."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "truegrimoire": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Magic Pulse [ Click ]",
+      "- A false memory."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "truephaser": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Shoot [ Click ]",
+      "- A false memory."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "truesword": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Heavy Slash [ Click ]",
+      "- A false memory."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "undying_crystal": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A Crystal formed by a strange type of cursed energy.",
+      "+2 Endurance on Consumption",
+      "-Cursed Relic-"
+    ],
+    "slot": "",
+    "stack": 64
+  },
+  "unobtanium": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A Strange energy-type ore, it fluctuates in and out of reality almost as if it's not real.",
+      "Its completely unmalleable and strong."
+    ],
+    "slot": "",
+    "stack": 16
+  },
+  "unobtanium_ingot": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- A Strange energy-type ingot, it fluctuates in and out of reality almost as if it's not real.",
+      "Its completely unmalleable and strong."
+    ],
+    "slot": "",
+    "stack": 64
+  },
+  "unstable_transfigured_human": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Souls violently warped by transfiguration,",
+      "unstable but aggressive. Ideal tool for offensive techniques.",
+      "- Can be fused with Stable Souls to perform Soul Multiplicity.",
+      "Construct: Spikes (Right-Click)",
+      "- Cost: [ 1x Unstable Soul ]",
+      "Construct: Worms (Hold-Sneak + Right-Click)",
+      "- Cost: [ 1x Unstable Soul ]",
+      "Construct: Multishot-Worms (Hold-Sneak + Punch)",
+      "- Cost: [ 3x Unstable Souls ]"
+    ],
+    "slot": "",
+    "stack": 64
+  },
+  "void_katana": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Void Slash (Right-Click)",
+      "Dark Passage (Sneak + Right-Click)",
+      "Eradicate (Hold-Jump + Right-Click)",
+      "- Created by the architect and handed down to Soulking",
+      "This blade has void-properties, originating from the Clover Legends reality."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "water_fists": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Rushing Current [ Right-Click ]",
+      "Flowing Stream [ Sneak+Right-Click ]",
+      "Crushing Basin [ Jump+Right-Click ]",
+      "Prey's Peril [ Jump+Punch ]",
+      "Typhoon Fang Strike [ Sneak+Jump+Right-Click ]",
+      "Final Smash [ Sneak+Punch ]",
+      "- untrustworthy."
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "windup1": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Cost: [ 50 Cursed Energy ]",
+      "- 1st Skill"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "windup_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "- Imbue strength into your arm that stacks with each use getting stronger and stronger.",
+      "However upon impact the effect vanishes.",
+      "- Click to use Wind-Up Technique",
+      "- Sneak + Click to Advance Wind-Up Technique [ Cost: 10 Invest Points ]",
+      "[Use while in Creative Mode to unlock all skills]",
+      "[ Sneak + Punch to Unequip All Skills ]",
+      "( Not a Canon Cursed Technique )"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "yuji_blood_manipulation": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Piercing Blood ( Not added Yet, will add soon) (Right-Click)",
+      "- Cost: [ 75 Cursed Energy ]",
+      "Supernova ( Not added Yet, will add soon)(Hold-Sneak+Right-Click)",
+      "- Cost: [ 75 Cursed Energy ]",
+      "Bankai: Slaughter Demon ( Not added Yet, will add soon) (Hold-Jump+Right-Click)",
+      "- Cost: [ 400 Cursed Energy ]",
+      "Red Kamehameha ( Not added Yet, will add soon) (Hold-Sneak+Punch)",
+      "- Cost: [ 1000 Cursed Energy ]",
+      "Crimson Pursuit (Hold-Sneak+Jump+Right-Click)",
+      "- Cost: [ 1000 Cursed Energy ]",
+      "- Blood Manipulation"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "yuji_fists": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "Manji Kick (Right-Click)",
+      "Triple Kicks (Hold-Sneak+Right-Click)",
+      "Manji Dropkick (Hold-Jump+Right-Click)",
+      "Fierce Barrage (Hold-Sneak+Jump+Right-Click)",
+      "Divergent Strike",
+      "- Cost: [ 50 Cursed Energy ] (Hold-Sneak+Punch)",
+      "(Right-Clicking to time this move correctly will allow you to perform a controlled black-flash!)"
+    ],
+    "slot": "",
+    "stack": 1
+  },
+  "yuji_fit": {
+    "armor": 1,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "legs",
+    "stack": 1
+  },
+  "yuji_hoodie": {
+    "armor": 8,
+    "damage": 0,
+    "durability": 9999,
+    "foil": false,
+    "notes": [],
+    "slot": "chest",
+    "stack": 1
+  },
+  "yuji_technique": {
+    "armor": 0,
+    "damage": 0,
+    "durability": 0,
+    "foil": false,
+    "notes": [
+      "The Prince of Black Sparks, Yuji Itadori's reawakened Shrine Technique",
+      "Awakening his own version of Sukuna's Shrine, allows him to create soul-piercing attacks",
+      "and push the power of Black Flashes to their limit.",
+      "- Click to use Soul Shrine Technique",
+      "[ Upgrade Cost: 10 Black Flashes Landed on Special-Grade Entities ]",
+      "[Use while in Creative Mode to unlock all skills]",
+      "[ Sneak + Punch to Unequip All Skills ]"
+    ],
+    "slot": "",
+    "stack": 1
+  }
+}

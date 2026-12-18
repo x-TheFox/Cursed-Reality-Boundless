@@ -105,6 +105,7 @@ public final class ServerEvents {
             p.getData(CRBAttachments.SORCERER).setCooldown("domain", 0);
             p.getData(CRBAttachments.SORCERER).setCooldown("clash", 0);
             p.getData(CRBAttachments.SORCERER).markDirty();
+            io.github.xthefox.crb.command.PlayerCommands.welcome(p);
             io.github.xthefox.crb.combat.StatAttributes.apply(p);
             CRBNetwork.syncSorcerer(p);
         }
@@ -126,6 +127,7 @@ public final class ServerEvents {
             MoveEngine.end(p, MoveLogic.EndReason.CANCELLED);
             p.getData(CRBAttachments.COMBAT).unlockInputs();
             io.github.xthefox.crb.combat.StatAttributes.apply(p);
+            if (!event.isEndConquered() && p.getData(CRBAttachments.SORCERER).started()) p.setHealth(p.getMaxHealth());
             CRBNetwork.syncSorcerer(p);
             CRBNetwork.syncCombatTo(p, p);
         }

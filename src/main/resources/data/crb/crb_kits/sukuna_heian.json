@@ -12,7 +12,9 @@
     "crb:rct",
     "crb:domain_amplification",
     "crb:simple_domain",
-    "crb:black_flash_mastery"
+    "crb:black_flash_mastery",
+    "crb:calamity",
+    "crb:sukunacursedtool"
   ],
   "grade": "special",
   "stats": {

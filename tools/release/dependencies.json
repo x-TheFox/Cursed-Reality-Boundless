@@ -1,0 +1,77 @@
+[
+  {
+    "path": "mods/geckolib-neoforge-1.21.1-4.9.3.jar",
+    "hashes": {
+      "sha1": "5cfe835472a5c5457ae9ac192d9d7b317454d5ac",
+      "sha512": "8dfa5f8c57224a5e34e5098367ea9819ca6dc9c11357cd3062c16da3455c8bd1a483098af7383debc4b9ce8e4d7ab3fdc799b415644eb829da83eb72a7335dfd"
+    },
+    "env": {
+      "client": "required",
+      "server": "required"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/8BmcQJ2H/versions/Grwn5rUB/geckolib-neoforge-1.21.1-4.9.3.jar"
+    ],
+    "fileSize": 634531
+  },
+  {
+    "path": "mods/PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
+    "hashes": {
+      "sha1": "856b2e281b405dab7ca1584a7e9d053e76cc268b",
+      "sha512": "82a71d9ff9b6281bdc2d3644846f646eebb44802960a5ffd1c1ada9bfe508408bf7c3e61a50285a3b40cb376c29c169c7f3044474573d50814b1669d6962d38d"
+    },
+    "env": {
+      "client": "required",
+      "server": "required"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/ha1mEyJS/versions/yjxtkvnD/PlayerAnimationLibNeoforge-1.1.6%2Bmc.1.21.1.jar"
+    ],
+    "fileSize": 1156673
+  },
+  {
+    "path": "mods/free_camera_api-neo-1.21.1-3.2.0.jar",
+    "hashes": {
+      "sha512": "fa3a83d8a0fa6601b3833e671ca81c0ad63ab84e3537b3b7ac2d52f33f86f3a671b9fb4f51beb12cc177787c673fc9a9007c9eed22466867731574db1774d8ad",
+      "sha1": "cce70f94640372e3ebdae128c9f72bbf0929ec9f"
+    },
+    "env": {
+      "client": "required",
+      "server": "unsupported"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/KCR6bnbY/versions/YPlk2vkI/free_camera_api-neo-1.21.1-3.2.0.jar"
+    ],
+    "fileSize": 1035388
+  },
+  {
+    "path": "mods/SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
+    "hashes": {
+      "sha512": "bfc76f6fd8c388d01b80601ad1b826f6b3f5ec5ea915e5725af129561e6bc4a10890975e6f6d2a0348d842c13042dcf1a9d0a1574fba76bce60119bee76e2dc2",
+      "sha1": "0310135a01eeceefbc7f1ab017498a65f3ad6836"
+    },
+    "env": {
+      "client": "required",
+      "server": "required"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/PuyPazRT/versions/O5EpeqI3/SmartBrainLib-neoforge-1.21.1-1.16.11.jar"
+    ],
+    "fileSize": 391053
+  },
+  {
+    "path": "mods/veil-neoforge-1.21.1-4.5.2.jar",
+    "hashes": {
+      "sha512": "046de1b45b94431c4faba4dd16b559491a433644a1ea1aa7e1edf2a5c37bde85d192bbf362297d4a4a04b8ab24ba9b6f9ec72a84f8de3affdb87bc72d52aa8c1",
+      "sha1": "b9994fd16bac1f78633e17b69ea04b76c0f2654f"
+    },
+    "env": {
+      "client": "required",
+      "server": "required"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/3KUWeVhG/versions/IpGnlNgK/veil-neoforge-1.21.1-4.5.2.jar"
+    ],
+    "fileSize": 3402614
+  }
+]

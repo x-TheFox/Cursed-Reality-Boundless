@@ -83,6 +83,7 @@ public final class KitApplier {
         }
 
         if (techniqueOnly) {
+            data.markStarted();
             kit.technique().ifPresent(t -> {
                 Technique tech = CRBRegistries.technique(t);
                 data.setTechnique(t, kit.forms() == Kit.MAX_FORMS ? tech.maxForms() : Math.min(kit.forms(), tech.maxForms()));
@@ -91,7 +92,8 @@ public final class KitApplier {
             return new Outcome(true, msgs);
         }
 
-        data.clearTraits();
+        data.wipe();
+        data.markStarted();
         kit.technique().ifPresentOrElse(t -> {
             Technique tech = CRBRegistries.technique(t);
             data.setTechnique(t, kit.forms() == Kit.MAX_FORMS ? tech.maxForms() : Math.min(kit.forms(), tech.maxForms()));
@@ -105,6 +107,10 @@ public final class KitApplier {
         data.clearCooldowns();
         data.setVessel(kit.fingers().isPresent());
         data.setFingers(kit.fingers().orElse(0));
+        // Apply endurance before syncing. Otherwise the first sync clears the dirty flag
+        // and health-gated moves see a newly assigned player at a fraction of max HP.
+        io.github.xthefox.crb.combat.StatAttributes.apply(player);
+        if (player.isAlive()) player.setHealth(player.getMaxHealth());
 
         for (Kit.ItemEntry e : kit.items()) {
             Item item = BuiltInRegistries.ITEM.get(e.id());
@@ -131,6 +137,8 @@ public final class KitApplier {
     private static void releaseClaimsNotIn(ServerPlayer player, SorcererData data, Set<ResourceLocation> keep,
                                            TechniqueOwners owners, List<Component> msgs) {
         Set<ResourceLocation> held = new LinkedHashSet<>(data.traits());
+        // A kit can reserve more than its active technique (e.g. Heian Sukuna and Ten Shadows).
+        owners.book().all().forEach((id, owner) -> { if (owner.equals(player.getUUID())) held.add(id); });
         held.add(data.technique());
         if (data.isVessel()) held.add(CRBRegistries.SHRINE.getId());
         for (ResourceLocation id : held) {
@@ -145,7 +153,7 @@ public final class KitApplier {
     /** Removes a claimed technique/trait from its previous holder after an operator transfer. */
     public static void stripClaim(ServerPlayer holder, ResourceLocation id) {
         SorcererData d = holder.getData(CRBAttachments.SORCERER);
-        if (d.technique().equals(id)) d.clearTechnique();
+        if (d.technique().equals(id)) { d.markStarted(); d.clearTechnique(); }
         d.removeTrait(id);
         if (id.equals(CRBRegistries.SHRINE.getId())) { d.setVessel(false); d.setFingers(0); }
         holder.sendSystemMessage(Component.translatable("crb.owner.lost", id.toString()));

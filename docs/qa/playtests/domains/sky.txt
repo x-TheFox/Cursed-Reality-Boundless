@@ -1,0 +1,17 @@
+cmd crb kit give @s crb:gojo true
+cmd tp @s 130 -60 40 0 0
+cmd time set day
+view back
+look 0 -10
+combat on
+wait 145
+cast 6 sneak
+wait 179
+look 0 -13
+wait 12
+shot celestial
+cast 6
+wait 18
+shot released
+wait 10
+quit

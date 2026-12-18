@@ -1,0 +1,9 @@
+{
+  "display": "Dabura",
+  "technique": "crb:light",
+  "forms": "max",
+  "stats": {
+    "energy_cap": 12000,
+    "strength": 44
+  }
+}

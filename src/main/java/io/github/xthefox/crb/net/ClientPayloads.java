@@ -15,6 +15,10 @@ import net.neoforged.neoforge.network.handling.IPayloadContext;
 final class ClientPayloads {
     private ClientPayloads() {}
 
+    static void onRoster(RosterPayload payload, IPayloadContext ctx) {
+        io.github.xthefox.crb.client.input.RosterScreen.open(payload);
+    }
+
     static void onSorcererSync(SorcererSyncPayload payload, IPayloadContext ctx) {
         Player player = ctx.player();
         SorcererData data = new SorcererData();
