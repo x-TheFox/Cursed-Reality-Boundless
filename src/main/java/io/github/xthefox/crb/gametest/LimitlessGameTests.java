@@ -45,8 +45,17 @@ public final class LimitlessGameTests {
         return p;
     }
 
+    // GameTestServer chooses random world coordinates. Always reproduce the failing
+    // seam: caster z=12.5, target z=15.5, landing z=16.5, wall z=18 (relative to chunk).
+    // StructureUtils only force-loads intersecting chunks. The lane covers all 16 offsets.
+    private static int crossChunkLane(GameTestHelper h, ServerPlayer p) {
+        int offset = Math.floorMod(11 - h.absolutePos(BlockPos.ZERO).getZ(), 16);
+        p.moveTo(p.getX(), p.getY(), p.getZ() + offset, 0, 0);
+        return offset;
+    }
+
     private static LivingEntity dummy(GameTestHelper h, Vec3 at, float yaw) {
-        LivingEntity z = h.spawnWithNoFreeWill(EntityType.ZOMBIE, new BlockPos(2, 1, 2));
+        LivingEntity z = h.spawnWithNoFreeWill(EntityType.HUSK, new BlockPos(2, 1, 2));
         z.moveTo(at.x, at.y, at.z, yaw, 0);
         z.getAttribute(Attributes.MAX_HEALTH).setBaseValue(1000);
         z.setHealth(1000);
@@ -78,11 +87,13 @@ public final class LimitlessGameTests {
         });
     }
 
-    @GameTest(template = "empty5", timeoutTicks = 60, batch = "limitless2")
+    @GameTest(template = "warp_lane", timeoutTicks = 60, batch = "limitless2")
     public static void lapseStopsAtAWallAndImplodes(GameTestHelper h) {
         noGriefing(h);
         ServerPlayer p = gojo(h);
-        for (int y = 0; y < 4; y++) for (int x = 0; x < 5; x++) h.setBlock(new BlockPos(x, y, 7), Blocks.STONE);
+        // Keep the collision and the next tick in the ticking structure, even at a chunk seam.
+        int wall = crossChunkLane(h, p) + 7;
+        for (int y = 0; y < 4; y++) for (int x = 0; x < 5; x++) h.setBlock(new BlockPos(x, y, wall), Blocks.STONE);
         TechniqueProjectile lapse = TechniqueProjectile.spawn(h.getLevel(), "Lapse", p, p.position().add(0, 1, 0.5), 0, 0);
         lapse.setRemaining(45);
         lapse.launch(new Vec3(0, 0, 1));
@@ -90,14 +101,16 @@ public final class LimitlessGameTests {
             List<TechniqueProjectile> blue = projectiles(h, "Lapse2", p.position());
             h.assertTrue(!blue.isEmpty(), "Lapse2 spawns on contact");
             h.assertTrue(blue.getFirst().ownedBy(p), "the implosion keeps its owner");
-            h.assertTrue(blue.getFirst().getZ() < h.absoluteVec(new Vec3(0, 0, 8)).z, "it implodes at the wall, not past it");
+            double face = h.absoluteVec(new Vec3(0, 0, wall)).z;
+            double contact = blue.getFirst().getZ();
+            h.assertTrue(contact >= face && contact < face + 1, "Implosion missed wall at " + face + ", z=" + contact);
             blue.forEach(TechniqueProjectile::discard);
         });
     }
 
     @GameTest(template = "empty5", timeoutTicks = 40, batch = "limitless3")
     public static void infinityStopsDamageButNotBlackFlash(GameTestHelper h) {
-        // mock players are creative (never hurt), so a zombie holds Infinity here; it works on any entity
+        // mock players are creative (never hurt), so a husk holds Infinity here; it works on any entity
         LivingEntity p = dummy(h, h.absoluteVec(new Vec3(2.5, 1, 1.5)), 0);
         LivingEntity z = dummy(h, p.position().add(0, 0, 1.5), 180);
         Infinity.cast(p);
@@ -131,16 +144,18 @@ public final class LimitlessGameTests {
         });
     }
 
-    @GameTest(template = "empty5", timeoutTicks = 60, batch = "limitless5")
+    @GameTest(template = "warp_lane", timeoutTicks = 60, batch = "limitless5")
     public static void spatialWarpLandsBehindTheTarget(GameTestHelper h) {
         noGriefing(h);
         ServerPlayer p = gojo(h);
+        crossChunkLane(h, p);
         LivingEntity side = dummy(h, p.position().add(1.5, 0, 2), 180);
         LivingEntity z = dummy(h, p.position().add(0, 0, 3), 180); // facing Gojo, inside the plot
         // Both bodies are in the first search volume. Only the centered one should be locked.
         h.runAfterDelay(14, () -> h.assertTrue(MoveEngine.active(p).map(m ->
                 z.getUUID().equals(m.get("warp", null))).orElse(false), "warp selects the centered body"));
         MoveEngine.start(p, CRB.id("limitless/limitless4c"), 36);
+        h.runAfterDelay(14, () -> h.assertTrue(!p.chunkPosition().equals(z.chunkPosition()), "Expected a cross-chunk landing"));
         h.runAfterDelay(14, () -> h.assertTrue(p.getZ() > z.getZ(), "Gojo is behind the target (" + p.getZ() + " vs " + z.getZ() + ")"));
         h.runAfterDelay(24, () -> {
             side.discard();

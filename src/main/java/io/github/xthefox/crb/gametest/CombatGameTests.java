@@ -21,12 +21,12 @@ import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
 public final class CombatGameTests {
     private CombatGameTests() {}
 
-    /** A mock player at the south edge facing north (+Z → yaw 0 faces south, so yaw 180) and a zombie 1.6 blocks ahead. */
+    /** Face +Z. Use a husk to keep daylight damage out of damage and stun assertions. */
     private static ServerPlayer attacker(GameTestHelper h, LivingEntity[] target, double distance) {
         ServerPlayer p = h.makeMockServerPlayerInLevel();
         Vec3 base = h.absoluteVec(new Vec3(2.5, 1, 1.5));
         p.moveTo(base.x, base.y, base.z, 0, 0); // yaw 0: facing +Z
-        LivingEntity z = h.spawnWithNoFreeWill(EntityType.ZOMBIE, new BlockPos(2, 1, 1));
+        LivingEntity z = h.spawnWithNoFreeWill(EntityType.HUSK, new BlockPos(2, 1, 1));
         z.moveTo(base.x, base.y, base.z + distance, 180, 0);
         z.getAttribute(Attributes.MAX_HEALTH).setBaseValue(1000);
         z.setHealth(1000);
@@ -34,7 +34,7 @@ public final class CombatGameTests {
         return p;
     }
 
-    @GameTest(template = "empty5", timeoutTicks = 60)
+    @GameTest(template = "empty5", timeoutTicks = 60, batch = "firstStrike")
     public static void m1StringDamagesAndStuns(GameTestHelper h) {
         LivingEntity[] t = new LivingEntity[1];
         ServerPlayer p = attacker(h, t, 1.6);
