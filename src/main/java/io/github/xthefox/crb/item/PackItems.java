@@ -94,6 +94,10 @@ public final class PackItems {
 
         @Override public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
             var stack = player.getItemInHand(hand);
+            if (key.equals("phone")) {
+                if (player instanceof ServerPlayer server) io.github.xthefox.crb.progression.Missions.phone(server);
+                return InteractionResultHolder.sidedSuccess(stack, level.isClientSide());
+            }
             if (key.equals("stats_book")) {
                 if (player instanceof ServerPlayer server) io.github.xthefox.crb.progression.Progression.open(server);
                 return InteractionResultHolder.sidedSuccess(stack, level.isClientSide());

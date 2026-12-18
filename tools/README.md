@@ -37,3 +37,7 @@ The pack references the matching GitHub release JAR and the library versions in 
 ### Ordinary curses
 
 After the model, language and animation conversions, run `python3 tools/jja/curses.py` with `JJA_ROOT` pointing to the Modulo extraction. This rebuilds the 25 ordinary curse records and three NeoForge biome modifiers for 22 of those types. Regeneration checks the referenced models, textures, animations and names, and fails if the source counts change. [ADR 19](../docs/adr/0019-curse-encounters.md) explains the limited parse repair for two spawn rules.
+
+### Sorcerer missions
+
+Run `python3 tools/jja/missions.py` with the same source root to rebuild `data/crb/missions.json`. The nine ordinary hunts link the sorcerer rolls to the grade credit functions, participation ranges, counts and XP. Keep repeated rolls in order. [ADR 20](../docs/adr/0020-phone-hunts.md) lists the assignments outside this pool. The dev client harness also accepts `use` for main hand interaction and `click X Y` for a left click relative to the current screen center in scaled GUI units.

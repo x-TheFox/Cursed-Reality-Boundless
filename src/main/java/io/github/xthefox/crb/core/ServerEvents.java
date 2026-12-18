@@ -11,6 +11,7 @@ import io.github.xthefox.crb.move.MoveLogic;
 import io.github.xthefox.crb.net.CRBNetwork;
 import io.github.xthefox.crb.progression.Traits;
 import io.github.xthefox.crb.progression.Progression;
+import io.github.xthefox.crb.progression.Missions;
 import io.github.xthefox.crb.progression.kit.KitManager;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.LivingEntity;
@@ -44,6 +45,7 @@ public final class ServerEvents {
 
         data.tickCooldowns();
         Progression.tick(player, data);
+        Missions.tick(player, data);
         io.github.xthefox.crb.domain.EnergyArts.tick(player, data);
         int sneak = player.isShiftKeyDown() ? SNEAK_TICKS.merge(player.getUUID(), 1, Integer::sum) : 0;
         if (sneak == 0) SNEAK_TICKS.remove(player.getUUID());
@@ -127,12 +129,14 @@ public final class ServerEvents {
     @SubscribeEvent
     static void onDrops(net.neoforged.neoforge.event.entity.living.LivingDropsEvent event) {
         if (!(event.getEntity() instanceof ServerPlayer p) || !p.getData(CRBAttachments.SORCERER).started()) return;
-        var book = net.minecraft.core.registries.BuiltInRegistries.ITEM.get(CRB.id("stats_book"));
-        for (var drops = event.getDrops().iterator(); drops.hasNext();) {
-            if (!drops.next().getItem().is(book)) continue;
-            drops.remove();
-            p.getData(CRBAttachments.SORCERER).setCounter("return_manual", 1);
-            break;
+        for (String key : java.util.List.of("stats_book", "phone")) {
+            var item = net.minecraft.core.registries.BuiltInRegistries.ITEM.get(CRB.id(key));
+            for (var drops = event.getDrops().iterator(); drops.hasNext();) {
+                if (!drops.next().getItem().is(item)) continue;
+                drops.remove();
+                p.getData(CRBAttachments.SORCERER).setCounter("return_" + key, 1);
+                break;
+            }
         }
     }
 
@@ -141,9 +145,10 @@ public final class ServerEvents {
         if (event.getEntity() instanceof ServerPlayer p) {
             MoveEngine.end(p, MoveLogic.EndReason.CANCELLED);
             var d = p.getData(CRBAttachments.SORCERER);
-            if (d.counter("return_manual") > 0) {
-                Progression.giveBook(p);
-                d.setCounter("return_manual", 0);
+            if (!event.isEndConquered()) Missions.respawn(d);
+            for (String key : java.util.List.of("stats_book", "phone")) {
+                if (d.counter("return_" + key) > 0 && Progression.giveUtility(p, key))
+                    d.setCounter("return_" + key, 0);
             }
             p.getData(CRBAttachments.COMBAT).unlockInputs();
             io.github.xthefox.crb.combat.StatAttributes.apply(p);
