@@ -25,6 +25,7 @@ public final class Techniques {
         Limitless.init();
         Absorption.init();
         PainKiller.init();
+        io.github.xthefox.crb.progression.Progression.registerMoves();
         BoogieWoogie.init();
         io.github.xthefox.crb.technique.shadows.Shadows.init();
         done = true;

@@ -128,25 +128,25 @@
  "blackflash1": {
   "id": "crb:blackflash1",
   "start": 10,
-  "cues": 27,
+  "cues": 26,
   "key": "blackflashing"
  },
  "blackflash2": {
   "id": "crb:blackflash2",
-  "start": 10,
-  "cues": 29,
+  "start": 12,
+  "cues": 28,
   "key": "blackflashing"
  },
  "blackflash3": {
   "id": "crb:blackflash3",
-  "start": 10,
-  "cues": 31,
+  "start": 12,
+  "cues": 30,
   "key": "blackflashing"
  },
  "blackflash4": {
   "id": "crb:blackflash4",
-  "start": 10,
-  "cues": 31,
+  "start": 12,
+  "cues": 30,
   "key": "blackflashing"
  },
  "blackflash_finisher_gojo": {
@@ -2870,7 +2870,7 @@
  "mahoraga_domain_break": {
   "id": "crb:mahoraga_domain_break",
   "start": 122,
-  "cues": 23,
+  "cues": 22,
   "key": "move"
  },
  "mobs/cursed_doll/dash_punch": {
@@ -4130,7 +4130,7 @@
  "sukuna/attacks/domains/mahoraga_shrine_cutscene": {
   "id": "crb:sukuna/attacks/domains/mahoraga_shrine_cutscene",
   "start": 51,
-  "cues": 17,
+  "cues": 16,
   "key": "sukunacutscene"
  },
  "sukuna/attacks/domains/shrine/cutscene": {

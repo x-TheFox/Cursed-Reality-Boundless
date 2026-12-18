@@ -33,7 +33,6 @@ import java.util.Set;
 public final class Melee {
     public static final int BLACK_FLASH_ROLL = 269, BLACK_FLASH_ROLL_TACTICAL = 234, BLACK_FLASH_ROLL_IQ = 230, ZONE_ROLL = 25;
     public static final int BLACK_FLASH_HIT = 7, BLACK_FLASH_MULTIPLIER = 7, BLACK_FLASH_STUN = 30, ZONE_TICKS = 200;
-    static final ResourceLocation BLACK_FLASH_MOVE = CRB.id("blackflash1");
     /** GameTests only: makes the next roll a Black Flash. */
     public static boolean forceNextBlackFlash;
 
@@ -64,7 +63,9 @@ public final class Melee {
             return true;
         }
         SorcererData d = p.hasData(CRBAttachments.SORCERER) ? p.getData(CRBAttachments.SORCERER) : null;
-        if (d != null && d.has(Traits.HEAVENLY_RESTRICTION)) return false; // JJA: no Black Flash without cursed energy
+        // _scores, blackflashTag is rolled at grade score 3 (Grade 2) or higher.
+        if (d != null && (d.has(Traits.HEAVENLY_RESTRICTION)
+                || d.grade().compareTo(io.github.xthefox.crb.progression.Grade.GRADE_2) < 0)) return false;
         int range = state.inTheZone() ? ZONE_ROLL : BLACK_FLASH_ROLL;
         if (d != null && d.has(Traits.IQ_530K)) range = Math.min(range, BLACK_FLASH_ROLL_IQ);
         else if (d != null && d.has(Traits.TACTICAL_INTELLECT)) range = Math.min(range, BLACK_FLASH_ROLL_TACTICAL);
@@ -117,11 +118,12 @@ public final class Melee {
         c.blackFlashPending = false;
     }
 
-    /** Black Flash presentation (JJA's blackflash1 timeline) + The Zone. */
+    /** Black Flash presentation (JJA's blackflash1–4 timelines) + The Zone. */
     static void blackFlash(LivingEntity attacker, LivingEntity target) {
-        attacker.getData(CRBAttachments.COMBAT).zone(ZONE_TICKS);
-        int duration = MoveDurations.INSTANCE.get(BLACK_FLASH_MOVE).orElse(10);
-        MoveEngine.start(attacker, BLACK_FLASH_MOVE, duration, null, Set.of("blackflash1", "if:entity"), Map.of());
+        int variant = attacker.getRandom().nextIntBetweenInclusive(1, 4);
+        var move = CRB.id("blackflash" + variant);
+        int duration = MoveDurations.INSTANCE.get(move).orElse(variant == 1 ? 10 : 12);
+        MoveEngine.start(attacker, move, duration, null, Set.of(move.getPath(), "if:entity"), Map.of());
     }
 
     // ------------------------------------------------------------------ one-shot cues

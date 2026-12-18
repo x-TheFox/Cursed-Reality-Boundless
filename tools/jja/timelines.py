@@ -849,8 +849,8 @@ def dominant_key(text: str):
 
 
 # Countdowns that are not set by a *_click: JJA's dashclick sets Dash 12 (28 for the charge dash),
-# evade sets Evasive 21, Black Flash runs blackflashing from 9.
-SPECIAL_DURATIONS = {"dash": 12, "evade": 21, "blackflash1": 10, "blackflash2": 10, "blackflash3": 10, "blackflash4": 10}
+# evade sets Evasive 21. _scores_blackflash_roll starts the four flash timers at 10/12/12/12.
+SPECIAL_DURATIONS = {"dash": 12, "evade": 21, "blackflash1": 10, "blackflash2": 12, "blackflash3": 12, "blackflash4": 12}
 
 
 def known_durations():
@@ -882,6 +882,11 @@ def extract(path: Path, durations: dict):
         hi = UNBOUNDED_HI if hi_v is None else hi_v
         if hi < lo:
             STATS["skipped:empty_gate"] += 1
+            continue
+        # The server and client already count down once after applying cues. Omit only
+        # the unconditional per-tick decrement. Bounded fast-forward gates still apply.
+        if (lo == 1 and hi == UNBOUNDED_HI and cue["type"] == "counter" and
+                cue["op"] == "remove" and cue["value"] == 1 and not cue.get("cond")):
             continue
         cues.append({"lo": lo, "hi": hi, **cue})
     if not cues:

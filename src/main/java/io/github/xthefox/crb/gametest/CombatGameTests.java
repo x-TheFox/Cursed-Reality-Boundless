@@ -68,9 +68,10 @@ public final class CombatGameTests {
         Melee.press(p);
         h.runAfterDelay(7, () -> {
             h.assertTrue(t[0].getHealth() <= 1000 - 4 * 7, "Black Flash deals x7 (health " + t[0].getHealth() + ")");
+            h.assertTrue(MoveEngine.active(p).map(m -> m.moveId().getPath().matches("blackflash[1-4]")).orElse(false), "Black Flash cinematic plays");
+        });
+        h.runAfterDelay(17, () -> {
             h.assertTrue(p.getData(CRBAttachments.COMBAT).inTheZone(), "attacker enters The Zone");
-            h.assertTrue(MoveEngine.active(p).map(m -> m.moveId().getPath().equals("blackflash1")).orElse(false), "Black Flash cinematic plays");
-            MoveEngine.end(p, io.github.xthefox.crb.move.MoveLogic.EndReason.CANCELLED);
             h.succeed();
         });
     }

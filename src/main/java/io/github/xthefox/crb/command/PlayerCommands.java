@@ -1,6 +1,8 @@
 package io.github.xthefox.crb.command;
 
 import com.mojang.brigadier.CommandDispatcher;
+import com.mojang.brigadier.arguments.IntegerArgumentType;
+import io.github.xthefox.crb.progression.Progression;
 import com.mojang.brigadier.tree.LiteralCommandNode;
 import io.github.xthefox.crb.CRB;
 import io.github.xthefox.crb.ability.Ability;
@@ -36,7 +38,16 @@ public final class PlayerCommands {
     private PlayerCommands() {}
 
     static void register(CommandDispatcher<CommandSourceStack> dispatcher, LiteralCommandNode<CommandSourceStack> admin) {
+        var invest = Commands.literal("invest");
+        for (var stat : Progression.Stat.values()) {
+            invest.then(Commands.literal(stat.key())
+                    .then(Commands.argument("points", IntegerArgumentType.integer(1))
+                            .executes(c -> Progression.invest(c.getSource().getPlayerOrException(), stat,
+                                    IntegerArgumentType.getInteger(c, "points")))));
+        }
         dispatcher.register(Commands.literal("jjk")
+                .then(invest)
+                .then(Commands.literal("stats").executes(c -> Progression.open(c.getSource().getPlayerOrException())))
                 .executes(c -> help(c.getSource().getPlayerOrException()))
                 .then(Commands.literal("help").executes(c -> help(c.getSource().getPlayerOrException())))
                 .then(Commands.literal("start").executes(c -> menu(c.getSource().getPlayerOrException()))
@@ -119,6 +130,8 @@ public final class PlayerCommands {
         var d = p.getData(CRBAttachments.SORCERER);
         p.sendSystemMessage(Component.literal(d.technique().getPath() + "  •  " + d.grade().serializedName()
                 + "  •  " + d.energy() + "/" + d.energyCap() + " CE  •  " + d.forms() + " forms"));
+        p.sendSystemMessage(Component.literal("Level " + d.level() + "  •  " + d.exp() + "/" +
+                Progression.required(d.level()) + " XP  •  " + d.investPoints() + " points  •  /jjk stats"));
         return 1;
     }
 
