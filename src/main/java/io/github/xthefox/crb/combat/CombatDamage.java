@@ -51,6 +51,7 @@ public final class CombatDamage {
 
     public static boolean deal(LivingEntity attacker, LivingEntity target, Hit hit) {
         if (!(target.level() instanceof ServerLevel level) || !target.isAlive()) return false;
+        if (io.github.xthefox.crb.technique.shadows.Shadows.friendly(attacker, target)) return false;
         CombatState state = target.getData(CRBAttachments.COMBAT);
         if (state.invulnerable()) return false;
         if (Infinity.blocks(target, attacker, hit.kind())) {

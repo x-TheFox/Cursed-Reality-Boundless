@@ -12,7 +12,7 @@ import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 
 /** Payload registration and send helpers. Protocol design: research doc 05. */
 public final class CRBNetwork {
-    public static final String PROTOCOL = "3";
+    public static final String PROTOCOL = "4";
 
     private CRBNetwork() {}
 

@@ -37,6 +37,7 @@ public final class Hits {
         AABB search = new AABB(center, center).inflate(radius + 3);
         return attacker.level().getEntitiesOfClass(LivingEntity.class, search, e -> {
             if (e == attacker || !e.isAlive() || e.isSpectator()) return false;
+            if (io.github.xthefox.crb.technique.shadows.Shadows.friendly(attacker, e)) return false;
             if (e instanceof Player p && p.isCreative()) return false;
             if (e.hasData(CRBAttachments.COMBAT) && e.getData(CRBAttachments.COMBAT).invulnerable()) return false;
             return distanceSq(HitHistory.boxAt(e, now, rewind), center) <= r2;

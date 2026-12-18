@@ -1,6 +1,7 @@
 package io.github.xthefox.crb.data;
 
 import io.github.xthefox.crb.CRB;
+import io.github.xthefox.crb.technique.shadows.Shadows;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.attachment.AttachmentType;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -31,6 +32,9 @@ public final class CRBAttachments {
     /** Game time of the player's last ability input (rate limiting); transient. */
     public static final Supplier<AttachmentType<Long>> LAST_INPUT = TYPES.register("last_input",
             () -> AttachmentType.builder(() -> 0L).build());
+
+    public static final Supplier<AttachmentType<Shadows.Roster>> SHADOWS = TYPES.register("shadows",
+            () -> AttachmentType.builder(Shadows.Roster::new).build());
 
     private CRBAttachments() {}
 
