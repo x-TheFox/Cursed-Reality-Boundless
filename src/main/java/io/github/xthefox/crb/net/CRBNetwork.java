@@ -12,12 +12,13 @@ import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 
 /** Payload registration and send helpers. Protocol design: research doc 05. */
 public final class CRBNetwork {
-    public static final String PROTOCOL = "4";
+    public static final String PROTOCOL = "5";
 
     private CRBNetwork() {}
 
     public static void register(RegisterPayloadHandlersEvent event) {
         PayloadRegistrar r = event.registrar(PROTOCOL);
+        r.playToClient(StatsPayload.TYPE, StatsPayload.CODEC, ClientPayloads::onStats);
         r.playToClient(RosterPayload.TYPE, RosterPayload.STREAM_CODEC, ClientPayloads::onRoster);
         r.playToClient(SorcererSyncPayload.TYPE, SorcererSyncPayload.STREAM_CODEC, ClientPayloads::onSorcererSync);
         r.playToClient(CombatSyncPayload.TYPE, CombatSyncPayload.STREAM_CODEC, ClientPayloads::onCombatSync);
@@ -40,6 +41,8 @@ public final class CRBNetwork {
         if (canReceive(player, SorcererSyncPayload.TYPE)) {
             PacketDistributor.sendToPlayer(player, new SorcererSyncPayload(data.serializeNBT(player.registryAccess())));
         }
+        // A menu or command can sync between a stat purchase and the next player tick.
+        if (data.isDirty()) io.github.xthefox.crb.combat.StatAttributes.apply(player);
         data.clearDirty();
     }
 

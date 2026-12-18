@@ -94,6 +94,10 @@ public final class PackItems {
 
         @Override public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
             var stack = player.getItemInHand(hand);
+            if (key.equals("stats_book")) {
+                if (player instanceof ServerPlayer server) io.github.xthefox.crb.progression.Progression.open(server);
+                return InteractionResultHolder.sidedSuccess(stack, level.isClientSide());
+            }
             var data = player.getData(CRBAttachments.SORCERER);
             int page = 0, slot = -1;
             if (key.equals("cursedenergy")) slot = AbilityService.CE_ART_KEY;

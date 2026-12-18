@@ -15,6 +15,10 @@ import net.neoforged.neoforge.network.handling.IPayloadContext;
 final class ClientPayloads {
     private ClientPayloads() {}
 
+    static void onStats(StatsPayload payload, IPayloadContext ctx) {
+        io.github.xthefox.crb.client.input.StatsScreen.open();
+    }
+
     static void onRoster(RosterPayload payload, IPayloadContext ctx) {
         io.github.xthefox.crb.client.input.RosterScreen.open(payload);
     }

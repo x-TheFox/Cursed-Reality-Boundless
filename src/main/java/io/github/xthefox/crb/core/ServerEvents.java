@@ -10,6 +10,7 @@ import io.github.xthefox.crb.move.MoveEngine;
 import io.github.xthefox.crb.move.MoveLogic;
 import io.github.xthefox.crb.net.CRBNetwork;
 import io.github.xthefox.crb.progression.Traits;
+import io.github.xthefox.crb.progression.Progression;
 import io.github.xthefox.crb.progression.kit.KitManager;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.LivingEntity;
@@ -42,6 +43,7 @@ public final class ServerEvents {
         CombatState combat = player.getData(CRBAttachments.COMBAT);
 
         data.tickCooldowns();
+        Progression.tick(player, data);
         io.github.xthefox.crb.domain.EnergyArts.tick(player, data);
         int sneak = player.isShiftKeyDown() ? SNEAK_TICKS.merge(player.getUUID(), 1, Integer::sum) : 0;
         if (sneak == 0) SNEAK_TICKS.remove(player.getUUID());
@@ -58,10 +60,7 @@ public final class ServerEvents {
         if (gain > 0 && data.energy() < data.energyCap()) data.addEnergy(gain);
         data.settleEnergy(player.tickCount % ENERGY_SYNC_INTERVAL == 0);
         io.github.xthefox.crb.combat.StatAttributes.tickSprint(player);
-        if (data.isDirty()) {
-            io.github.xthefox.crb.combat.StatAttributes.apply(player);
-            CRBNetwork.syncSorcerer(player);
-        }
+        if (data.isDirty()) CRBNetwork.syncSorcerer(player);
     }
 
     /** Infinity stops vanilla damage too (mobs, arrows, falls, fire), except what bypasses invulnerability. */
@@ -108,6 +107,7 @@ public final class ServerEvents {
             p.getData(CRBAttachments.SORCERER).setCooldown("domain", 0);
             p.getData(CRBAttachments.SORCERER).setCooldown("clash", 0);
             p.getData(CRBAttachments.SORCERER).markDirty();
+            Progression.initialize(p);
             io.github.xthefox.crb.command.PlayerCommands.welcome(p);
             io.github.xthefox.crb.combat.StatAttributes.apply(p);
             CRBNetwork.syncSorcerer(p);
@@ -125,9 +125,26 @@ public final class ServerEvents {
     }
 
     @SubscribeEvent
+    static void onDrops(net.neoforged.neoforge.event.entity.living.LivingDropsEvent event) {
+        if (!(event.getEntity() instanceof ServerPlayer p) || !p.getData(CRBAttachments.SORCERER).started()) return;
+        var book = net.minecraft.core.registries.BuiltInRegistries.ITEM.get(CRB.id("stats_book"));
+        for (var drops = event.getDrops().iterator(); drops.hasNext();) {
+            if (!drops.next().getItem().is(book)) continue;
+            drops.remove();
+            p.getData(CRBAttachments.SORCERER).setCounter("return_manual", 1);
+            break;
+        }
+    }
+
+    @SubscribeEvent
     static void onRespawn(PlayerEvent.PlayerRespawnEvent event) {
         if (event.getEntity() instanceof ServerPlayer p) {
             MoveEngine.end(p, MoveLogic.EndReason.CANCELLED);
+            var d = p.getData(CRBAttachments.SORCERER);
+            if (d.counter("return_manual") > 0) {
+                Progression.giveBook(p);
+                d.setCounter("return_manual", 0);
+            }
             p.getData(CRBAttachments.COMBAT).unlockInputs();
             io.github.xthefox.crb.combat.StatAttributes.apply(p);
             if (!event.isEndConquered() && p.getData(CRBAttachments.SORCERER).started()) p.setHealth(p.getMaxHealth());

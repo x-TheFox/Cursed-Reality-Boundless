@@ -103,6 +103,7 @@ public final class KitApplier {
         kit.combatStyles().forEach(data::addTrait);
         kit.grade().ifPresent(data::setGrade);
         kit.stats().forEach((k, v) -> applyStat(data, k, v));
+        io.github.xthefox.crb.progression.Progression.initialize(player);
         data.setEnergy(data.energyCap());
         data.clearCooldowns();
         data.setVessel(kit.fingers().isPresent());
