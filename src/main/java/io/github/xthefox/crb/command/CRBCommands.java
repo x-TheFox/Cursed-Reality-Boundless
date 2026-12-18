@@ -152,7 +152,7 @@ public final class CRBCommands {
 
         root.then(Commands.literal("info").then(Commands.argument("target", EntityArgument.player()).executes(CRBCommands::info)));
 
-        d.register(root);
+        PlayerCommands.register(d, d.register(root));
     }
 
     // ---------------------------------------------------------------- kits

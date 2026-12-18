@@ -26,6 +26,7 @@ public final class SorcererData implements INBTSerializable<CompoundTag> {
     public static final int DEFAULT_ENERGY_CAP = 300;
 
     private ResourceLocation technique = CRBRegistries.NO_TECHNIQUE;
+    private boolean started;
     private int forms;
     private int energy;
     private int energyCap = DEFAULT_ENERGY_CAP;
@@ -49,6 +50,8 @@ public final class SorcererData implements INBTSerializable<CompoundTag> {
     public boolean hasTechnique() { return !CRBRegistries.NO_TECHNIQUE.equals(technique); }
     public void setTechnique(ResourceLocation id, int forms) { technique = id; this.forms = forms; page = 0; markDirty(); }
     public void clearTechnique() { setTechnique(CRBRegistries.NO_TECHNIQUE, 0); }
+    public boolean started() { return started || hasTechnique() || isVessel(); }
+    public void markStarted() { started = true; markDirty(); }
     public int forms() { return forms; }
     public void setForms(int f) { forms = Math.max(0, f); markDirty(); }
     public int page() { return page; }
@@ -146,6 +149,7 @@ public final class SorcererData implements INBTSerializable<CompoundTag> {
     /** Resets everything except identity fields an operator might want to keep (used by Reset Ticket). */
     public void wipe() {
         clearTechnique();
+        started = false;
         energy = 0; energyCap = DEFAULT_ENERGY_CAP;
         strength = endurance = agility = investPoints = exp = 0; level = 1;
         grade = Grade.GRADE_4; fingers = 0; vessel = false;
@@ -158,6 +162,7 @@ public final class SorcererData implements INBTSerializable<CompoundTag> {
     public CompoundTag serializeNBT(HolderLookup.Provider provider) {
         CompoundTag t = new CompoundTag();
         t.putString("technique", technique.toString());
+        t.putBoolean("started", started());
         t.putInt("forms", forms);
         t.putInt("page", page);
         t.putInt("energy", energy);
@@ -187,6 +192,7 @@ public final class SorcererData implements INBTSerializable<CompoundTag> {
     public void deserializeNBT(HolderLookup.Provider provider, CompoundTag t) {
         ResourceLocation tech = ResourceLocation.tryParse(t.getString("technique"));
         technique = tech == null ? CRBRegistries.NO_TECHNIQUE : tech;
+        started = t.getBoolean("started") || hasTechnique();
         forms = t.getInt("forms");
         page = t.getInt("page");
         energyCap = t.contains("energyCap") ? t.getInt("energyCap") : DEFAULT_ENERGY_CAP;

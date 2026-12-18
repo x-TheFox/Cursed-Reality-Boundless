@@ -14,3 +14,8 @@
 | 010 | Complete an Unlimited Void opening in a flat world | 1 | Domain lifecycle | Opening and cooldown alone do not keep the arena alive. Open |
 | 011 | Cast Don't Move and read the first particle | 2 | Particle rendering | Correct camera-facing U axis. [Verified in-game](playtests/abilities/word2.png) |
 | 012 | [CI](https://github.com/x-TheFox/Cursed-Reality-Boundless/actions/runs/50086156131) recorded a Spatial Warp target at 998 HP | 2 | Limitless | Target nearest the aim line in the first occupied search volume, lock its UUID, relocate the hold position and kick at counter 15. Two-target regression keeps the original damage assertion |
+
+### Inventory sprites and first-use health
+
+* A fresh survival Jogo profile produced 242 missing sprites. The shared atlas only scans the singular item directory. Explicit registration restored icons for the next survival run. 21 odd-sized source sprites also limited mip levels. AtlasIcons now creates separate compatible copies, keeping HUD art intact. ConvertedAssetsTest verifies each file, atlas reference and dimension.
+* A kit could leave a new character with 20 health, below the 16 percent gate for Shrine. Applying endurance after a sync could also skip the attribute update. KitApplier now sets attributes before syncing and fills health on assignment. StarterGameTests checks the initial 320 HP of Gojo. Respawn restores the matching health pool.

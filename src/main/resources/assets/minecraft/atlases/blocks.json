@@ -1,0 +1,897 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/10shadows_icon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/9mm_ammo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/absorption_icon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/absorption_icon1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/absorption_icon2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/absorption_icon3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/air",
+      "sprite": "crb:items/air"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/atomic_crystal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/atomic_sword_png"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/barrier"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/beru_daggers"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/birch_tree"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/black_blade"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/black_fists"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/blitz_crystal",
+      "sprite": "crb:items/blitz_crystal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/blood_manipulation"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/boogie_fists"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/boogie_woogie"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/boogie_woogie_icon1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/boogie_woogie_icon2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/boogie_woogie_icon3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/butter_blade"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/calamity_claws"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/cleave_fist"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/component",
+      "sprite": "crb:items/component"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/conflict_essence",
+      "sprite": "crb:items/conflict_essence"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/core_of_creation"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/cough_syrup"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/crescendo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/crowbar"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/curse_fist"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/cursed_crystal",
+      "sprite": "crb:items/cursed_crystal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/cursed_eye"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/cursed_icon2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/cursed_object"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/cursed_speech"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/cursed_speech1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/cursed_speech2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/cursed_speech3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/cursed_speech4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/dackmug"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/dash"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/deathhorn"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/delusional_icon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/delusional_icon2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/devastator"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/divine_gold"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/dread_bell"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/equinox_slicer"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/evade"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/executioners_sword",
+      "sprite": "crb:items/executioners_sword"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/explode_staff"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/explosive1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/explosive2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/explosive3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/explosive_technique"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/extermination_sword",
+      "sprite": "crb:items/extermination_sword"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/fire_fist"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/fist"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/flames1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/flames2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/flames3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/flames4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/flames5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/flames6"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/flames7"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/flames_icon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/flyhead_bucket"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/four_fist"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/frog_cero"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/gavel"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/glock"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/glocks_icon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/gojo_fist"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/gojofit_png1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/gojofit_png2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/grade1_seal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/grade2_seal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/grade3_seal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/grade4_seal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/hakarifit_png1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/hakarifit_png2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/hand_sword"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/heavenly_restriction"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/hiten",
+      "sprite": "crb:items/hiten"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/hr_icon1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/hr_icon2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/hr_icon3",
+      "sprite": "crb:items/hr_icon3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/hr_icon4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/idle_transfiguration"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/idle_transfiguration2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/idle_transfiguration3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/idle_transfiguration4",
+      "sprite": "crb:items/idle_transfiguration4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/idle_transfiguration5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/idle_transfiguration6"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/instant_body_combat"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/inverted_spear"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/jfk_icon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/job",
+      "sprite": "crb:items/job"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/jogo_fitpng"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/judgefit_png2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/judgeman1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/judgeman2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/judgeman_icon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/kamutoke"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/kashimo_fit"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/katana"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/katana2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/keycard",
+      "sprite": "crb:items/keycard"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/kusakabe_cloak"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/kusakabe_fit"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/legacy_scythe"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/light1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/light2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/light3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/light4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/light5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/light_fist"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/light_technique"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/lightning1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/lightning2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/lightning3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/lightning4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/lightning5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/lightning6"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/lightning7"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/lightning_technique"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/limitless1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/limitless2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/limitless3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/limitless4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/limitless5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/limitless6"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/limitless_icon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/lovetrain1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/lovetrain2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/lovetrain3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/lovetrain4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/lovetrain5",
+      "sprite": "crb:items/lovetrain5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/lovetrain_icon",
+      "sprite": "crb:items/lovetrain_icon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/mahito_combat2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/mahito_combat3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/mahito_fitpng"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/mahoraga_wheel"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/malevolent_cloak"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/megaphone"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/miracles_icon",
+      "sprite": "crb:items/miracles_icon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/modulo_yuji_fists"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/mountain_buster"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/mysterious_ring"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/mysterious_shard"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/mysterious_torch"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/nyoi_staff"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/omega_scythe"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/origin_blade"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/origin_orb"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/painkiller_icon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/phone"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/pigs_crown"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/playful_cloud"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/playful_cloud_sharpened"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/promotion"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/reality_shard"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/reset_ticket"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/rodofdiscord"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/rough_crystal",
+      "sprite": "crb:items/rough_crystal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/settings"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/shadow_wheel"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/shikigami1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/shikigami10",
+      "sprite": "crb:items/shikigami10"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/shikigami11"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/shikigami12"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/shikigami2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/shikigami3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/shikigami4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/shikigami5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/shikigami6"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/shikigami7"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/shikigami8"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/sight"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/slaughter_demon"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/sorcerers_outfit"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/soul_dismantles"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/soul_shrine1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/soul_shrine2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/soul_sword"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/starry_ingot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/stats_book"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/strange_vile"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/sukuna1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/sukuna2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/sukuna3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/sukuna4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/sukuna5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/sukuna_finger",
+      "sprite": "crb:items/sukuna_finger"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/sukuna_fist"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/sukuna_heian"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/sukuna_technique"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/sukunafit_png1",
+      "sprite": "crb:items/sukunafit_png1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/sukunafit_png2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/tablet",
+      "sprite": "crb:items/tablet"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/the_shard"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/transfigured_human_icon1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/transfigured_human_icon2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/trueamulet"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/truegrimoire"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/truephaser"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/truesword"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:atlas/items/undying_crystal",
+      "sprite": "crb:items/undying_crystal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/unobtanium"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/unobtanium_ingot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/void_katana"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/water_fists"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/windup"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/yuji_fist"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/yuji_hoodie"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/yuji_technique"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "crb:items/yujifit_png"
+    }
+  ]
+}

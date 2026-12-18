@@ -1,0 +1,24 @@
+wait 180
+cmd jjk start
+wait 25
+shot create
+close
+cmd jjk start hakari
+wait 15
+cmd jjk start sukuna
+wait 15
+cmd jjk state
+combat on
+wait 17
+shot selected
+view back
+look 0 0
+cast 1
+wait 27
+shot pachinko
+wait 40
+cmd jjk skills
+wait 17
+shot gestures
+wait 12
+quit

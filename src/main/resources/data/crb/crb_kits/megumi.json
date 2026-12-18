@@ -1,9 +1,18 @@
 {
   "display": "Megumi Fushiguro",
   "technique": "crb:ten_shadows",
-  "forms": 11,
+  "forms": "max",
   "unlocks": [
-    "crb:simple_domain"
+    "crb:simple_domain",
+    "crb:rabbit_tame",
+    "crb:dog_tame",
+    "crb:nue_tame",
+    "crb:toad_tame",
+    "crb:serpent_tame",
+    "crb:elephant_tame",
+    "crb:deer_tame",
+    "crb:ox_tame",
+    "crb:mahoraga_tame"
   ],
   "grade": "grade_2",
   "stats": {

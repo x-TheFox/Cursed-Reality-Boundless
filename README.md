@@ -1,6 +1,14 @@
 # Cursed Reality: Boundless
 
-A Minecraft Java Edition (NeoForge 1.21.1) port of the **Jujutsu Awakening** Bedrock addon: the same techniques, domains, bosses and cinematic timing, rebuilt on Java systems (Combat Mode controls instead of hotbar items, server-authoritative networking, a real cinematic camera, impact-frame shaders and hit-stop).
+A work-in-progress NeoForge port of Heroic Productions’ **Jujutsu Awakening** for Minecraft Java 1.21.1. The first preview focuses on choosing a character, combat controls, cinematic moves and domains. See the [coverage ledger](docs/progress/PARITY.md) and [credits](docs/ATTRIBUTION.md).
+
+## Play the preview
+
+1. Use Java 21 and a new instance. [Download the preview](https://github.com/x-TheFox/Cursed-Reality-Boundless/releases/tag/v0.1.0-preview.1) and import the `.mrpack` into a compatible launcher. [Manual installation and server setup](docs/PLAY.md) are also available.
+2. Join a new world. Press **H** or run `/jjk start`. Your choice persists after death. In multiplayer, named techniques can already belong to someone else.
+3. Press the **grave accent** key to enter combat. Try **1–5** for moves and **6** for a domain. Use `/jjk skills` to find variants. Test destructive moves away from builds.
+
+![First character menu](docs/qa/playtests/roster/create.png)
 
 * Plan and progress: [MASTER_PLAN.md](MASTER_PLAN.md)
 * Research: [architecture_and_research/](architecture_and_research/)
@@ -18,11 +26,11 @@ Runs the unit tests and the server GameTests. `./gradlew runClient` starts a dev
 
 ## Admin quick start
 
-Operators (permission level 2) can turn any player into a full canon character:
+Operators (permission level 2) can give a player a preset.
 
 ```
 /crb kit give <player> crb:gojo        # Limitless (max) + Six Eyes + RCT + outfit
-/crb kit give <player> crb:sukuna      # Shrine, 20 fingers, Ten Shadows (post-Meguna)
+/crb kit give <player> crb:sukuna      # Shrine, 20 fingers
 /crb kit give <player> crb:yuji        # Soul Shrine, Sukuna's vessel with 1 finger
 /crb kit list
 /crb owner list                         # who owns which unique technique

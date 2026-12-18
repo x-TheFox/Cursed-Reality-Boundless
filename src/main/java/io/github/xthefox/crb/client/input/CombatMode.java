@@ -82,6 +82,7 @@ public final class CombatMode {
         }
         while (CRBKeys.RADIAL.consumeClick()) {
             if (technique() != null) mc.setScreen(new RadialMenuScreen());
+            else player.connection.sendCommand("jjk start");
         }
         for (int i = 0; i < CRBKeys.ABILITY.length; i++) {
             while (CRBKeys.ABILITY[i].consumeClick()) cast(i);

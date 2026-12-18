@@ -128,10 +128,22 @@ class ConvertedAssetsTest {
 
     @Test
     void itemModelsHaveTextures() throws IOException {
+        var stitched = new java.util.HashSet<String>();
+        var atlas = json(RES.resolve("assets/minecraft/atlases/blocks.json"));
+        for (JsonElement entry : atlas.getAsJsonArray("sources")) {
+            JsonObject sprite = entry.getAsJsonObject();
+            assertEquals("minecraft:single", sprite.get("type").getAsString());
+            String texture = sprite.get("resource").getAsString();
+            var icon = javax.imageio.ImageIO.read(resolve(texture, "textures/", ".png").toFile());
+            assertEquals(0, icon.getWidth() % 16, texture);
+            assertEquals(0, icon.getHeight() % 16, texture);
+            stitched.add(sprite.has("sprite") ? sprite.get("sprite").getAsString() : texture);
+        }
         List<String> errors = new ArrayList<>();
         try (Stream<Path> s = Files.list(ASSETS.resolve("models/item"))) {
             for (Path p : s.toList()) {
                 String layer = json(p).getAsJsonObject("textures").get("layer0").getAsString();
+                assertTrue(stitched.contains(layer), "Missing from item atlas " + layer);
                 assertExists(errors, "item model " + p.getFileName(), resolve(layer, "textures/", ".png"));
             }
         }

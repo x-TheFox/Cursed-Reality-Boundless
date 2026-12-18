@@ -1,0 +1,17 @@
+cmd crb kit give @s crb:sukuna_heian true
+cmd tp @s 165 -60 40 0 0
+cmd time set day
+view back
+combat on
+wait 105
+look 0 0
+cmd jjk state
+cast 6
+wait 203
+look 180 -16
+wait 12
+shot altar
+cast 6
+wait 17
+shot clearaltar
+quit
