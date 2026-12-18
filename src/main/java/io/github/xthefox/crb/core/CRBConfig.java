@@ -29,6 +29,7 @@ public final class CRBConfig {
         public final ModConfigSpec.BooleanValue starterKits;
         public final ModConfigSpec.BooleanValue griefing;
         public final ModConfigSpec.BooleanValue mobEvents;
+        public final ModConfigSpec.IntValue localCurseLimit;
         public final ModConfigSpec.BooleanValue cooldowns;
         public final ModConfigSpec.BooleanValue missionCooldowns;
         public final ModConfigSpec.BooleanValue onlyOneSukunaVessel;
@@ -44,8 +45,10 @@ public final class CRBConfig {
                     .define("starterKits", true);
             griefing = b.comment("Techniques destroy blocks (JJA: Block Destruction/Griefing).")
                     .define("griefing", true);
-            mobEvents = b.comment("Curse raids and custom mob events spawn (JJA: Custom Mob Event Spawning).")
+            mobEvents = b.comment("Natural curse spawns, raids and custom mob events (JJA: Custom Mob Event Spawning).")
                     .define("mobEvents", true);
+            localCurseLimit = b.comment("Stop natural curse spawns near this many living curses (64 blocks horizontally, 32 vertically). Zero uses only vanilla limits.")
+                    .defineInRange("localCurseLimit", 8, 0, 128);
             cooldowns = b.comment("Ability cooldowns are enforced (JJA: Toggle Cooldowns).")
                     .define("cooldowns", true);
             missionCooldowns = b.comment("Mission cooldowns are enforced (JJA: Toggle Mission Cooldowns).")

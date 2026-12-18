@@ -1,0 +1,1138 @@
+{
+  "azureflames_curse": {
+    "source": "entities/curses/azureflames_curse.json",
+    "hp": 175,
+    "speed": 0.16,
+    "damage": 5,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.shulker.death",
+    "pitch": 0.7,
+    "particles": [
+      {
+        "name": "ds:curse_death_big",
+        "y": 1.0
+      }
+    ],
+    "grade": 1,
+    "credit": 1,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": false,
+    "scale": 3.5,
+    "width": 1,
+    "height": 1.9,
+    "model": "crb:geo/azureflames_curse.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/azureflames_curse.png"
+    ],
+    "animation": "crb:animations/azureflames_curse.animation.json",
+    "idle": "animation.azureflames_curse.idle",
+    "walk": "animation.azureflames_curse.move2",
+    "sprint": "animation.azureflames_curse.move",
+    "minXp": 200,
+    "maxXp": 200,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/azureflames_curse.json",
+      "weight": 1,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "brute4": {
+    "source": "entities/curses/brute (3).json",
+    "hp": 70,
+    "speed": 0.2,
+    "damage": 1,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.shulker.death",
+    "pitch": 0.7,
+    "particles": [
+      {
+        "name": "ds:curse_death_big",
+        "y": 1.0
+      }
+    ],
+    "grade": 2,
+    "credit": 2,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": false,
+    "scale": 2,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/brute4.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/flyhead4.png"
+    ],
+    "animation": "crb:animations/brute.animation.json",
+    "idle": "animation.brute.idle",
+    "walk": "animation.brute.move2",
+    "sprint": "animation.brute.move",
+    "minXp": 10,
+    "maxXp": 10,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/brute - Copy - Copy - Copy.json",
+      "weight": 2,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 7
+    }
+  },
+  "brute3": {
+    "source": "entities/curses/brute - Copy - Copy.json",
+    "hp": 70,
+    "speed": 0.25,
+    "damage": 1,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.shulker.death",
+    "pitch": 0.7,
+    "particles": [
+      {
+        "name": "ds:curse_death_big",
+        "y": 1.0
+      }
+    ],
+    "grade": 2,
+    "credit": 2,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": false,
+    "scale": 1.75,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/brute3.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/flyhead3.png"
+    ],
+    "animation": "crb:animations/brute.animation.json",
+    "idle": "animation.brute.idle",
+    "walk": "animation.brute.move2",
+    "sprint": "animation.brute.move",
+    "minXp": 8,
+    "maxXp": 14,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/brute - Copy - Copy.json",
+      "weight": 2,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 7
+    }
+  },
+  "brute2": {
+    "source": "entities/curses/brute - Copy.json",
+    "hp": 70,
+    "speed": 0.3,
+    "damage": 1,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.shulker.death",
+    "pitch": 0.7,
+    "particles": [
+      {
+        "name": "ds:curse_death_big",
+        "y": 1.0
+      }
+    ],
+    "grade": 2,
+    "credit": 2,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": false,
+    "scale": 1.5,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/brute2.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/flyhead2.png"
+    ],
+    "animation": "crb:animations/brute.animation.json",
+    "idle": "animation.brute.idle",
+    "walk": "animation.brute.move2",
+    "sprint": "animation.brute.move",
+    "minXp": 8,
+    "maxXp": 14,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/brute - Copy.json",
+      "weight": 2,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 7
+    }
+  },
+  "brute": {
+    "source": "entities/curses/brute.json",
+    "hp": 70,
+    "speed": 0.3,
+    "damage": 1,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.shulker.death",
+    "pitch": 0.7,
+    "particles": [
+      {
+        "name": "ds:curse_death_big",
+        "y": 1.0
+      }
+    ],
+    "grade": 2,
+    "credit": 2,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": false,
+    "scale": 1.5,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/brute1.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/flyhead.png"
+    ],
+    "animation": "crb:animations/brute.animation.json",
+    "idle": "animation.brute.idle",
+    "walk": "animation.brute.move2",
+    "sprint": "animation.brute.move",
+    "minXp": 8,
+    "maxXp": 14,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/brute.json",
+      "weight": 2,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 7
+    }
+  },
+  "centipede_curse": {
+    "source": "entities/curses/centipede_curse.json",
+    "hp": 6,
+    "speed": 0.4,
+    "damage": 2,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.spider.death",
+    "pitch": 0.5,
+    "particles": [
+      {
+        "name": "ds:curse_death_small",
+        "y": 1.0
+      }
+    ],
+    "grade": 4,
+    "credit": 3,
+    "effect": "poison",
+    "effectTicks": 30,
+    "flying": false,
+    "scale": 0.8,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/centipede.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/centipede.png"
+    ],
+    "animation": "crb:animations/centipede.animation.json",
+    "idle": "animation.centipede.idle",
+    "walk": "animation.centipede.move2",
+    "sprint": "animation.centipede.move",
+    "minXp": 4,
+    "maxXp": 8,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/centipede_curse.json",
+      "weight": 3,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "centipede_grade1": {
+    "source": "entities/curses/centipede_grade1.json",
+    "hp": 250,
+    "speed": 0.45,
+    "damage": 2,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.spider.death",
+    "pitch": 0.5,
+    "particles": [
+      {
+        "name": "ds:curse_death_small",
+        "y": 1.0
+      }
+    ],
+    "grade": 1,
+    "credit": 1,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": false,
+    "scale": 3.5,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/centipede2.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/centipede_large.png"
+    ],
+    "animation": "crb:animations/centipede.animation.json",
+    "idle": "animation.centipede.idle",
+    "walk": "animation.centipede.move2",
+    "sprint": "animation.centipede.move",
+    "minXp": 180,
+    "maxXp": 180,
+    "xpRange": 20,
+    "excludesLoneWolf": false
+  },
+  "creepy": {
+    "source": "entities/curses/creepy.json",
+    "hp": 80,
+    "speed": 0.7,
+    "damage": 25,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.creepy",
+    "pitch": 0.8,
+    "particles": [
+      {
+        "name": "ds:curse_death_small",
+        "y": 1.0
+      },
+      {
+        "name": "ds:curse_death_small",
+        "y": 0.5
+      },
+      {
+        "name": "ds:curse_death_small",
+        "y": 1.5
+      }
+    ],
+    "grade": 1,
+    "credit": 1,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": false,
+    "scale": 1,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/creepy.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/watcher.png"
+    ],
+    "animation": "crb:animations/watcher.animation.json",
+    "idle": "animation.watcher.idle",
+    "walk": "",
+    "sprint": "",
+    "minXp": 300,
+    "maxXp": 300,
+    "xpRange": 20,
+    "excludesLoneWolf": false
+  },
+  "flyhead3": {
+    "source": "entities/curses/flyhead - Copy - Copy.json",
+    "hp": 3,
+    "speed": 1.1,
+    "damage": 0,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": false,
+    "multiplier": 1,
+    "deathSound": "mob.spider.death",
+    "pitch": 1.2,
+    "particles": [
+      {
+        "name": "ds:curse_death_small",
+        "y": 0.0
+      }
+    ],
+    "grade": 4,
+    "credit": 4,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": true,
+    "scale": 1,
+    "width": 0.4,
+    "height": 0.8,
+    "model": "crb:geo/flyhead3.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/flyhead3.png"
+    ],
+    "animation": "crb:animations/flyhead1.animation.json",
+    "idle": "animation.flyhead",
+    "walk": "animation.flyhead",
+    "sprint": "",
+    "minXp": 2,
+    "maxXp": 2,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/flyheads - Copy (3).json",
+      "weight": 1,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "flyhead2": {
+    "source": "entities/curses/flyhead - Copy.json",
+    "hp": 3,
+    "speed": 1.0,
+    "damage": 0,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": false,
+    "multiplier": 1,
+    "deathSound": "mob.spider.death",
+    "pitch": 1.2,
+    "particles": [
+      {
+        "name": "ds:curse_death_small",
+        "y": 0.0
+      }
+    ],
+    "grade": 4,
+    "credit": 4,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": true,
+    "scale": 1,
+    "width": 0.4,
+    "height": 0.8,
+    "model": "crb:geo/flyhead2.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/flyhead2.png"
+    ],
+    "animation": "crb:animations/flyhead1.animation.json",
+    "idle": "animation.flyhead",
+    "walk": "animation.flyhead",
+    "sprint": "",
+    "minXp": 2,
+    "maxXp": 2,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/flyheads - Copy.json",
+      "weight": 1,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "flyhead": {
+    "source": "entities/curses/flyhead.json",
+    "hp": 3,
+    "speed": 1.0,
+    "damage": 0,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": false,
+    "multiplier": 1,
+    "deathSound": "mob.spider.death",
+    "pitch": 1.2,
+    "particles": [
+      {
+        "name": "ds:curse_death_small",
+        "y": 0.0
+      }
+    ],
+    "grade": 4,
+    "credit": 4,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": true,
+    "scale": 1,
+    "width": 0.4,
+    "height": 0.8,
+    "model": "crb:geo/flyhead1.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/flyhead.png"
+    ],
+    "animation": "crb:animations/flyhead1.animation.json",
+    "idle": "animation.flyhead",
+    "walk": "animation.flyhead",
+    "sprint": "",
+    "minXp": 2,
+    "maxXp": 2,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/flyheads.json",
+      "weight": 1,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "flyhead4": {
+    "source": "entities/curses/flyhead4.json",
+    "hp": 3,
+    "speed": 1.0,
+    "damage": 0,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": false,
+    "multiplier": 1,
+    "deathSound": "mob.spider.death",
+    "pitch": 1.2,
+    "particles": [
+      {
+        "name": "ds:curse_death_small",
+        "y": 0.0
+      }
+    ],
+    "grade": 4,
+    "credit": 4,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": true,
+    "scale": 1,
+    "width": 0.4,
+    "height": 0.8,
+    "model": "crb:geo/flyhead3.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/flyhead4.png"
+    ],
+    "animation": "crb:animations/flyhead1.animation.json",
+    "idle": "animation.flyhead",
+    "walk": "animation.flyhead",
+    "sprint": "",
+    "minXp": 2,
+    "maxXp": 2,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/flyheads - Copy (2).json",
+      "weight": 1,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "grasshopper_curse": {
+    "source": "entities/curses/grasshopper_curse.json",
+    "hp": 100,
+    "speed": 0.5,
+    "damage": 3,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.shulker.death",
+    "pitch": 0.7,
+    "particles": [
+      {
+        "name": "ds:curse_death_big",
+        "y": 1.0
+      }
+    ],
+    "grade": 2,
+    "credit": 2,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": false,
+    "scale": 2,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/grasshopper_curse.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/grasshopper_curse.png"
+    ],
+    "animation": "crb:animations/grasshopper_curse.animation.json",
+    "idle": "animation.grasshopper_curse.idle",
+    "walk": "animation.grasshopper_curse.move",
+    "sprint": "animation.grasshopper_curse.move2",
+    "minXp": 10,
+    "maxXp": 15,
+    "xpRange": 20,
+    "excludesLoneWolf": false
+  },
+  "gremlin_curse1": {
+    "source": "entities/curses/gremlin_curse1.json",
+    "hp": 6,
+    "speed": 0.6,
+    "damage": 2,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.shulker.death",
+    "pitch": 0.7,
+    "particles": [
+      {
+        "name": "ds:curse_death_small",
+        "y": 1.0
+      }
+    ],
+    "grade": 4,
+    "credit": 3,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": false,
+    "scale": 1,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/gremlin_curse1.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/flyhead4.png"
+    ],
+    "animation": "",
+    "idle": "",
+    "walk": "",
+    "sprint": "",
+    "minXp": 1,
+    "maxXp": 3,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/gremlin_curse1.json",
+      "weight": 1,
+      "underground": true,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "hair_curse": {
+    "source": "entities/curses/hair_curse.json",
+    "hp": 40,
+    "speed": 0.3,
+    "damage": 1,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.shulker.death",
+    "pitch": 0.7,
+    "particles": [
+      {
+        "name": "ds:curse_death_big",
+        "y": 1.0
+      }
+    ],
+    "grade": 3,
+    "credit": 3,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": false,
+    "scale": 1.5,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/hair_curse.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/hair_curse.png"
+    ],
+    "animation": "crb:animations/hair_curse.animation.json",
+    "idle": "animation.hair_curse.idle",
+    "walk": "animation.hair_curse.move2",
+    "sprint": "animation.hair_curse.move",
+    "minXp": 4,
+    "maxXp": 6,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/hair_curse.json",
+      "weight": 1,
+      "underground": true,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "kiss_fish": {
+    "source": "entities/curses/kiss_fish.json",
+    "hp": 4,
+    "speed": 1.0,
+    "damage": 3,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.slime.jump",
+    "pitch": 1.2,
+    "particles": [
+      {
+        "name": "ds:curse_death_small",
+        "y": 0.0
+      }
+    ],
+    "grade": 4,
+    "credit": 4,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": true,
+    "scale": 1,
+    "width": 0.4,
+    "height": 0.8,
+    "model": "crb:geo/kiss_fish.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/kiss_fish.png"
+    ],
+    "animation": "",
+    "idle": "",
+    "walk": "",
+    "sprint": "",
+    "minXp": 1,
+    "maxXp": 2,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/kiss_fish.json",
+      "weight": 1,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "leech_curse": {
+    "source": "entities/curses/leech_curse.json",
+    "hp": 4,
+    "speed": 0.3,
+    "damage": 2,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.spider.death",
+    "pitch": 0.5,
+    "particles": [
+      {
+        "name": "ds:curse_death_small",
+        "y": 1.0
+      }
+    ],
+    "grade": 4,
+    "credit": 3,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": false,
+    "scale": 0.8,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/leech_curse.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/leech_curse.png"
+    ],
+    "animation": "crb:animations/leech_curse.animation.json",
+    "idle": "animation.leech_curse.idle",
+    "walk": "animation.leech_curse.move2",
+    "sprint": "animation.leech_curse.move",
+    "minXp": 4,
+    "maxXp": 8,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/leech_curse.json",
+      "weight": 1,
+      "underground": true,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "lizard_curse": {
+    "source": "entities/curses/lizard_curse.json",
+    "hp": 80,
+    "speed": 0.5,
+    "damage": 8,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.shulker.death",
+    "pitch": 0.7,
+    "particles": [
+      {
+        "name": "ds:curse_death_big",
+        "y": 1.0
+      }
+    ],
+    "grade": 2,
+    "credit": 2,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": false,
+    "scale": 2.75,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/lizard_curse.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/lizard_curse.png"
+    ],
+    "animation": "crb:animations/lizard_curse.animation.json",
+    "idle": "animation.lizard_curse.idle",
+    "walk": "animation.lizard_curse.move2",
+    "sprint": "animation.lizard_curse.move",
+    "minXp": 8,
+    "maxXp": 14,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/lizard_curse.json",
+      "weight": 1.5,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 7
+    }
+  },
+  "longshroom_curse": {
+    "source": "entities/curses/longshroom_curse.json",
+    "hp": 75,
+    "speed": 0.25,
+    "damage": 7,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.shulker.death",
+    "pitch": 0.5,
+    "particles": [
+      {
+        "name": "ds:curse_death_big",
+        "y": 1.0
+      }
+    ],
+    "grade": 3,
+    "credit": 3,
+    "effect": "lethal_poison",
+    "effectTicks": 200,
+    "flying": false,
+    "scale": 4,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/longshroom_curse.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/longshroom_curse.png"
+    ],
+    "animation": "crb:animations/longroom_curse.animation.json",
+    "idle": "animation.longshroom_curse.idle",
+    "walk": "animation.longshroom_curse.move2",
+    "sprint": "animation.longshroom_curse.move",
+    "minXp": 4,
+    "maxXp": 7,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/longshroom_curse.json",
+      "weight": 1.5,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 10
+    }
+  },
+  "mouth_curse": {
+    "source": "entities/curses/mouth.json",
+    "hp": 20,
+    "speed": 0.44,
+    "damage": 6,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.shulker.death",
+    "pitch": 0.7,
+    "particles": [
+      {
+        "name": "ds:curse_death_small",
+        "y": 1.0
+      },
+      {
+        "name": "ds:curse_death_small",
+        "y": 0.5
+      },
+      {
+        "name": "ds:curse_death_small",
+        "y": 1.5
+      }
+    ],
+    "grade": 3,
+    "credit": 3,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": false,
+    "scale": 1.75,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/mouth.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/mouth.png"
+    ],
+    "animation": "",
+    "idle": "",
+    "walk": "",
+    "sprint": "",
+    "minXp": 2,
+    "maxXp": 4,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/mouth_curse.json",
+      "weight": 2,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 12
+    }
+  },
+  "mushroom_curse": {
+    "source": "entities/curses/mushroom_curse.json",
+    "hp": 8,
+    "speed": 0.4,
+    "damage": 2,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.shulker.death",
+    "pitch": 0.7,
+    "particles": [
+      {
+        "name": "ds:curse_death_small",
+        "y": 1.0
+      }
+    ],
+    "grade": 3,
+    "credit": 3,
+    "effect": "poison",
+    "effectTicks": 100,
+    "flying": false,
+    "scale": 1,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/mushroom_curse.geo.json",
+    "textures": [
+      "crb:textures/entity/mushroom_curse1.png",
+      "crb:textures/entity/mushroom_curse2.png",
+      "crb:textures/entity/mushroom_curse3.png"
+    ],
+    "animation": "",
+    "idle": "",
+    "walk": "",
+    "sprint": "",
+    "minXp": 4,
+    "maxXp": 6,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/mushroom_curse.json",
+      "weight": 1,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "mushroom_curse_big": {
+    "source": "entities/curses/mushroom_curse_big.json",
+    "hp": 75,
+    "speed": 0.25,
+    "damage": 7,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.shulker.death",
+    "pitch": 0.7,
+    "particles": [
+      {
+        "name": "ds:curse_death_big",
+        "y": 1.0
+      }
+    ],
+    "grade": 3,
+    "credit": 3,
+    "effect": "poison",
+    "effectTicks": 200,
+    "flying": false,
+    "scale": 2.75,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/mushroom_curse2.geo.json",
+    "textures": [
+      "crb:textures/entity/mushroom_curse1.png",
+      "crb:textures/entity/mushroom_curse2.png",
+      "crb:textures/entity/mushroom_curse3.png"
+    ],
+    "animation": "",
+    "idle": "",
+    "walk": "",
+    "sprint": "",
+    "minXp": 5,
+    "maxXp": 8,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/mushroom_curse - Copy.json",
+      "weight": 1,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "ray": {
+    "source": "entities/curses/ray.json",
+    "hp": 12,
+    "speed": 1.5,
+    "damage": 4,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": false,
+    "multiplier": 1,
+    "deathSound": "mob.slime.jump",
+    "pitch": 1.2,
+    "particles": [
+      {
+        "name": "ds:curse_death_small",
+        "y": 0.0
+      }
+    ],
+    "grade": 4,
+    "credit": 4,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": true,
+    "scale": 2,
+    "width": 0.4,
+    "height": 0.8,
+    "model": "crb:geo/ray.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/ray.png"
+    ],
+    "animation": "",
+    "idle": "",
+    "walk": "",
+    "sprint": "",
+    "minXp": 1,
+    "maxXp": 2,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/ray.json",
+      "weight": 1,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "sharko": {
+    "source": "entities/curses/sharko.json",
+    "hp": 85,
+    "speed": 0.4,
+    "damage": 4,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "mob.shulker.death",
+    "pitch": 0.25,
+    "particles": [
+      {
+        "name": "ds:curse_death_big",
+        "y": 1.0
+      },
+      {
+        "name": "ds:curse_death_big",
+        "y": 2.0
+      },
+      {
+        "name": "ds:curse_death_big",
+        "y": 3.0
+      }
+    ],
+    "grade": 2,
+    "credit": 2,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": false,
+    "scale": 2,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/sharko.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/sharko.png"
+    ],
+    "animation": "crb:animations/sharko.animation.json",
+    "idle": "animation.sharko.idle",
+    "walk": "animation.sharko.move2",
+    "sprint": "animation.sharko.move",
+    "minXp": 15,
+    "maxXp": 23,
+    "xpRange": 20,
+    "excludesLoneWolf": false,
+    "spawn": {
+      "source": "spawn_rules/sharko.json",
+      "weight": 1,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "snail_curse": {
+    "source": "entities/curses/snail_curse.json",
+    "hp": 8,
+    "speed": 0.05,
+    "damage": 1,
+    "follow": 300,
+    "radius": 64,
+    "mustSee": true,
+    "multiplier": 1,
+    "deathSound": "random.fizz",
+    "pitch": 0.7,
+    "particles": [
+      {
+        "name": "ds:curse_death_small",
+        "y": 0.0
+      },
+      {
+        "name": "ds:poison_fumes",
+        "y": 0.0
+      }
+    ],
+    "grade": 4,
+    "credit": 4,
+    "effect": "",
+    "effectTicks": 0,
+    "flying": false,
+    "scale": 1,
+    "width": 0.6,
+    "height": 1.9,
+    "model": "crb:geo/snail_curse.geo.json",
+    "textures": [
+      "crb:textures/entity/curses/snail_curse.png"
+    ],
+    "animation": "",
+    "idle": "",
+    "walk": "",
+    "sprint": "",
+    "minXp": 1,
+    "maxXp": 2,
+    "xpRange": 20,
+    "excludesLoneWolf": true,
+    "spawn": {
+      "source": "spawn_rules/snail_curse.json",
+      "weight": 1,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  }
+}

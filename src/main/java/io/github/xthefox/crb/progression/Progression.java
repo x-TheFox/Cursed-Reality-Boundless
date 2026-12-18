@@ -158,8 +158,9 @@ public final class Progression {
         if (!player.isAlive() || player.isSpectator()) return;
         int before = d.investPoints();
         if (!advance(d)) return;
-        player.displayClientMessage(Component.translatable("stats.crb.levelup", d.level(),
-                d.investPoints() - before, d.grade().label()), true);
+        int gain = d.investPoints() - before;
+        player.displayClientMessage(Component.translatable(gain == 1 ? "stats.crb.levelup_one" : "stats.crb.levelup",
+                d.level(), gain, d.grade().label()), true);
         player.level().playSound(null, player.blockPosition(), SoundEvents.PLAYER_LEVELUP, SoundSource.PLAYERS, 1, .5f);
         Melee.cue(player, Movement.particle("ds:level_up"));
     }

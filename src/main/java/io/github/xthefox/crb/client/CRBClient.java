@@ -121,6 +121,8 @@ public final class CRBClient {
     @SubscribeEvent
     static void renderers(net.neoforged.neoforge.client.event.EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(io.github.xthefox.crb.domain.Domains.FIELD.get(), DomainRenderer::new);
+        io.github.xthefox.crb.curse.Curses.forEachType((type, spec) ->
+                event.registerEntityRenderer(type, context -> new CurseRenderer(context, spec)));
         io.github.xthefox.crb.technique.shadows.Shadows.forEachType((type, spec) ->
                 event.registerEntityRenderer(type, context -> new FamiliarRenderer(context, spec.scale())));
         // invisible carriers: everything visible is the runner's particles

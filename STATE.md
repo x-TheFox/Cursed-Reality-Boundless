@@ -58,3 +58,9 @@ A phase remains open until its evidence is recorded. Do not cut parity or elevat
 * Implemented the XP curve, promotions, physical and energy investments, first Black Flash rewards and Stats Manual in [ADR 18](docs/adr/0018-progression.md). Source checks and remaining gaps are in the [parity matrix](docs/qa/parity_matrix.md).
 * Local build passed 58 JUnit tests and 36 required GameTests. [Two profiles, promotion and respawn](docs/qa/playtests/progression/) ran on a dedicated server. Preview 2 clients need an upgrade for the new screen packet.
 * Next work includes natural curse encounters, mission credit, bosses and the outstanding technique, presentation and multiplayer checks. No parity release yet.
+
+## Ordinary curse encounters
+
+* Registered 25 ordinary curses. 22 have biome rules. [Client run and source table](docs/qa/playtests/encounters/) cover the roster, natural daytime spawns and the 200 XP award. The Java [local density limit](docs/adr/0019-curse-encounters.md) is configurable.
+* Local build passed 60 JUnit tests and 41 required GameTests including autonomous pursuit, poison, range and credit exclusion, biome membership, natural density and encounter bypass. Repeating the converter produced identical registry and spawn data.
+* Mission assignment and completion, special attacks, flight, bosses, model timing and sound still need work. Model visibility alone does not establish full combat behavior.

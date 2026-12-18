@@ -1,4 +1,5 @@
 {
+ "effect.crb.lethal_poison": "Fatal Poison",
  "ability.crb.blue_teleport": "Blue Teleport",
  "ability.crb.hollow_purple": "Hollow Purple",
  "ability.crb.infinity": "Infinity",
@@ -2940,6 +2941,7 @@
  "stats.crb.grade_3": "Grade 3",
  "stats.crb.grade_4": "Grade 4",
  "stats.crb.levelup": "Level %s    +%s points    %s",
+ "stats.crb.levelup_one": "Level %s    +%s point    %s",
  "stats.crb.points": "%s points available",
  "stats.crb.special": "Special Grade",
  "stats.crb.start": "Choose a character first with /jjk start.",

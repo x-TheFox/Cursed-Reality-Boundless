@@ -1,0 +1,126 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#minecraft:is_overworld",
+  "spawners": [
+    {
+      "type": "crb:brute4",
+      "weight": 2,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "crb:brute3",
+      "weight": 2,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "crb:brute2",
+      "weight": 2,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "crb:brute",
+      "weight": 2,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "crb:centipede_curse",
+      "weight": 3,
+      "minCount": 2,
+      "maxCount": 3
+    },
+    {
+      "type": "crb:flyhead3",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 2
+    },
+    {
+      "type": "crb:flyhead2",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 2
+    },
+    {
+      "type": "crb:flyhead",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 2
+    },
+    {
+      "type": "crb:flyhead4",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 2
+    },
+    {
+      "type": "crb:gremlin_curse1",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "crb:hair_curse",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "crb:kiss_fish",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "crb:leech_curse",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "crb:lizard_curse",
+      "weight": 2,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "crb:longshroom_curse",
+      "weight": 2,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "crb:mouth_curse",
+      "weight": 2,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "crb:mushroom_curse",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 2
+    },
+    {
+      "type": "crb:mushroom_curse_big",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "crb:ray",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "crb:snail_curse",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

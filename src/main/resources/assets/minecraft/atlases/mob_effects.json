@@ -1,0 +1,5 @@
+{
+  "sources": [
+    { "type": "minecraft:single", "resource": "minecraft:mob_effect/poison", "sprite": "crb:lethal_poison" }
+  ]
+}
