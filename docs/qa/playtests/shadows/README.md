@@ -16,4 +16,11 @@ ShadowGameTests checks timing, attack, team protection within a pair, cleanup on
 
 The screenshots show the Java preview. They do not verify exact Bedrock poses, subjugation, totality, alternate attacks, adaptation or special AI. Mahoraga and Agito currently use contact attacks. Summons are temporary and can disappear on chunk unload. A partially obstructed cast can produce fewer entities. Nue uses the source base health subject to the Java attribute cap.
 
-The two moving charge captures (Nue and Piercing Ox) only showed cast particles and do not establish visibility in flight.
+## Packaged client and server
+
+The first charge captures showed only cast smoke. Retested with the packaged Preview 2 JAR in each mods directory, four pinned libraries on the server and five on the client. The harness used NeoForge’s development launcher without project class or resource directories.
+
+* [Nue](nue8.png) appears above the player eight client ticks after the key press.
+* [Piercing Ox approaching](bull1.png) and [passing through the target](bull2.png) show the same charge from the side. Summon a stationary husk 12 blocks in front of the caster. Use page two, press 1, then move the camera ten blocks to one side. The stationary husk took damage and died. A server check found no husk within 25 blocks.
+
+Together the two test setups show each of the eleven registered models. Screenshots alone do not establish the complete helper movesets.

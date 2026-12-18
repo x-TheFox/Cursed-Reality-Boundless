@@ -15,12 +15,42 @@ def digest(path, algorithm):
         return file_digest(f, algorithm).hexdigest()
 
 
+def verify_familiars(jar):
+    """Resolve the same identifiers as the renderer using only the distributed archive."""
+    specs = json.loads(jar.read("data/crb/familiars.json"))
+    strings = json.loads(jar.read("assets/crb/lang/en_us.json"))
+    book = json.loads(jar.read("data/crb/ability_book.json"))
+    durations = {v["move"]: v["duration"] for group in book["ten_shadows"] for v in group["variants"]}
+    expected = {"rabbitescape", "toad", "white_wolf", "black_wolf", "nue", "serpent",
+                "piercingox", "maxelephant", "rounddeer", "mahoragatamed", "agito"}
+    if not expected.issubset(specs):
+        raise ValueError(f"Missing shikigami: {sorted(expected - specs.keys())}")
+    for name, spec in specs.items():
+        if not strings.get("entity.crb." + name):
+            raise ValueError(f"Missing display name for {name}")
+        if not 1 <= spec["counter"] <= durations.get(spec["move"], 0):
+            raise ValueError(f"Unreachable summon frame for {name}")
+        art = {}
+        for field in ("model", "texture", "file"):
+            ns, path = spec[field].split(":", 1)
+            art[field] = jar.read(f"assets/{ns}/{path}")
+        if not art["texture"].startswith(b"\x89PNG\r\n\x1a\n"):
+            raise ValueError(f"Invalid PNG for {name}")
+        if not json.loads(art["model"])["minecraft:geometry"]:
+            raise ValueError(f"Empty geometry for {name}")
+        clips = json.loads(art["file"])["animations"]
+        if spec["walk"] not in clips or (spec["idle"] and spec["idle"] not in clips):
+            raise ValueError(f"Missing animation for {name}")
+    return len(specs)
+
+
 def main():
     version = PROPS["mod_version"]
     jar = ROOT / "build/libs" / f"crb-{version}.jar"
     pack = jar.with_suffix(".mrpack")
     with ZipFile(jar) as z:
         assert z.testzip() is None
+        print(f"Verified {verify_familiars(z)} shikigami in {jar.name}")
         assert version in z.read("META-INF/neoforge.mods.toml").decode()
         for name in ("items", "domains", "ability_book"):
             assert json.loads(z.read(f"data/crb/{name}.json"))
