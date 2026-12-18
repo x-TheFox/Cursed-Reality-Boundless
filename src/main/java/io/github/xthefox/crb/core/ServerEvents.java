@@ -45,6 +45,7 @@ public final class ServerEvents {
         io.github.xthefox.crb.domain.EnergyArts.tick(player, data);
         int sneak = player.isShiftKeyDown() ? SNEAK_TICKS.merge(player.getUUID(), 1, Integer::sum) : 0;
         if (sneak == 0) SNEAK_TICKS.remove(player.getUUID());
+        io.github.xthefox.crb.technique.Absorption.tick(player, data, sneak);
 
         boolean hr = data.has(Traits.HEAVENLY_RESTRICTION)
                 || data.technique().equals(CRBRegistries.HEAVENLY_RESTRICTION.getId());
@@ -85,6 +86,7 @@ public final class ServerEvents {
             io.github.xthefox.crb.combat.Melee.tick(living);
         }
         if (living.hasData(CRBAttachments.MOVE)) MoveEngine.tick(living);
+        io.github.xthefox.crb.technique.PainKiller.tick(living);
         if (!living.hasData(CRBAttachments.COMBAT)) return;
         CombatState state = living.getData(CRBAttachments.COMBAT);
         state.tick();

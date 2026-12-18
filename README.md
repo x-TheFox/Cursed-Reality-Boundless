@@ -1,12 +1,14 @@
 # Cursed Reality: Boundless
 
-A work-in-progress NeoForge port of Heroic Productions’ **Jujutsu Awakening** for Minecraft Java 1.21.1. The first preview focuses on choosing a character, combat controls, cinematic moves and domains. See the [coverage ledger](docs/progress/PARITY.md) and [credits](docs/ATTRIBUTION.md).
+A work-in-progress NeoForge port of Heroic Productions’ **Jujutsu Awakening** for Minecraft Java 1.21.1. Preview 2 adds Megumi’s summons, Todo’s swaps, Absorption charge and Pain Killer to the character picker, combat controls, cinematic moves and domains. See the [coverage ledger](docs/progress/PARITY.md) and [credits](docs/ATTRIBUTION.md).
 
 ## Play the preview
 
-1. Use Java 21 and a new instance. [Download the preview](https://github.com/x-TheFox/Cursed-Reality-Boundless/releases/tag/v0.1.0-preview.1) and import the `.mrpack` into a compatible launcher. [Manual installation and server setup](docs/PLAY.md) are also available.
+1. Use Java 21 and a new instance. [Download the preview](https://github.com/x-TheFox/Cursed-Reality-Boundless/releases/tag/v0.1.0-preview.2) and import the `.mrpack` into a compatible launcher. [Manual installation and server setup](docs/PLAY.md) are also available.
 2. Join a new world. Press **H** or run `/jjk start`. Your choice persists after death. In multiplayer, named techniques can already belong to someone else.
 3. Press the **grave accent** key to enter combat. Try **1–5** for moves and **6** for a domain. Use `/jjk skills` to find variants. Test destructive moves away from builds.
+
+[Ten Shadows screenshots](docs/qa/playtests/shadows/) · [Swaps and Power Punch](docs/qa/playtests/techniques/)
 
 ![First character menu](docs/qa/playtests/roster/create.png)
 

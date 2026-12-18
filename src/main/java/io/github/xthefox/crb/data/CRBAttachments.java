@@ -36,6 +36,10 @@ public final class CRBAttachments {
     public static final Supplier<AttachmentType<Shadows.Roster>> SHADOWS = TYPES.register("shadows",
             () -> AttachmentType.builder(Shadows.Roster::new).build());
 
+    /** A marked UUID is scoped to this player life. The server checks it again on every clap. */
+    public static final Supplier<AttachmentType<java.util.Optional<java.util.UUID>>> MARK = TYPES.register("mark",
+            () -> AttachmentType.builder(() -> java.util.Optional.<java.util.UUID>empty()).build());
+
     private CRBAttachments() {}
 
     public static void register(IEventBus modBus) {

@@ -18,6 +18,7 @@ import java.util.Optional;
 
 /** Handles {@link MovePayloads.AbilityInput}: picks the variant, charges it, starts the move. */
 public final class AbilityService {
+    public static final int MARK_KEY = 8;
     public static final int CE_ART_KEY = 7;
     public static final int DOMAIN_KEY = 5;
     /** The combat style's arts (JJA: right-click with the style item). */
@@ -76,13 +77,19 @@ public final class AbilityService {
     }
 
     public static void handle(ServerPlayer player, MovePayloads.AbilityInput input) {
-        if (input.key() < 0 || input.key() > CE_ART_KEY || input.page() < 0
+        if (input.key() < 0 || input.key() > MARK_KEY || input.page() < 0
                 || (input.modifierBits() & ~127) != 0 || !player.isAlive() || player.isSpectator()) return;
         long now = player.level().getGameTime();
         if (now - player.getData(CRBAttachments.LAST_INPUT) < MIN_INPUT_INTERVAL) return;
         player.setData(CRBAttachments.LAST_INPUT, now);
 
         SorcererData data = player.getData(CRBAttachments.SORCERER);
+        if (input.key() == MARK_KEY) {
+            if (data.technique().equals(CRBRegistries.BOOGIE_WOOGIE.getId()) && data.cooldown("confiscation") == 0
+                    && data.cooldown("nocts") == 0 && PlayerUser.of(player).canAct())
+                io.github.xthefox.crb.technique.BoogieWoogie.mark(player);
+            return;
+        }
         if (input.key() == DOMAIN_KEY && io.github.xthefox.crb.domain.Domains.withdraw(player)) return;
         if (input.key() == CE_ART_KEY) {
             io.github.xthefox.crb.domain.EnergyArts.press(player, Modifiers.fromBits(input.modifierBits()));

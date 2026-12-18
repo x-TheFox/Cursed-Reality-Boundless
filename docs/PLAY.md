@@ -4,9 +4,9 @@ Use Java 21 and a new Minecraft Java **1.21.1** instance. Back up existing world
 
 ## Installation
 
-[Download the preview](https://github.com/x-TheFox/Cursed-Reality-Boundless/releases/tag/v0.1.0-preview.1). Import the **.mrpack** in a compatible launcher such as Prism. The pack lists the mod and dependencies with hashes. A launcher may ask for a manual download if it restricts GitHub downloads.
+[Download the preview](https://github.com/x-TheFox/Cursed-Reality-Boundless/releases/tag/v0.1.0-preview.2). Import the **.mrpack** in a compatible launcher such as Prism. The pack lists the mod and dependencies with hashes. A launcher may ask for a manual download if it restricts GitHub downloads.
 
-For a manual installation, install **NeoForge 21.1.219**. Put **crb-0.1.0-preview.1.jar** and the following libraries into the instance’s `mods` directory. For multiplayer, the server and every player should use the same versions. Install Free Camera API only on clients.
+For a manual installation, install **NeoForge 21.1.219**. Put **crb-0.1.0-preview.2.jar** and the following libraries into the instance’s `mods` directory. For multiplayer, the server and every player should use the same versions. Install Free Camera API only on clients.
 
 | Dependency | Version | Side |
 |---|---|---|
@@ -25,6 +25,15 @@ The preview includes converted JJKA 1.82 Modulo resources. Players do not need t
 * Press **Shift+6** for quick Unlimited Void. Press **6** again to dismiss an active domain. **C** casts Simple Domain, **Shift+C** activates reverse cursed technique. Each requires an unlock.
 * Use **H** or the scroll wheel to change technique pages. Use **1–5** for moves, **6** for the domain, **R** for a combat style art, **left Alt** to dash and **V** to evade. Controls can be rebound in Minecraft.
 * `/jjk skills` shows input combinations and base energy costs. The list includes locked variants. Check your current technique and CE with `/jjk state`. Operators can assign a replacement with `/crb kit give <player> crb:gojo`. A forced grant can transfer another player's unique claim.
+
+## Try the new techniques
+
+Choose one preset in a fresh world. Use the grave accent key to toggle Combat Mode and put away held items. Both clients and servers need Preview 2 for the new entity types and input mapping.
+
+* **Megumi** has the tame traits. Press **3** for both Divine Dogs, **1** for Rabbit Escape, **2** for Toad, **4** for Nue or **5** for Great Serpent. On page two, **1–5** are Piercing Ox, Max Elephant, Round Deer, Mahoraga and Agito. Use a clear area. The largest summons are easier to see in third person. The same summon replaces the previous one. Leaving the world or changing technique ends it.
+* **Todo** can face a living target and press **1** on the ground to exchange positions. Press **G** to mark a target. Aim at a second and press **Shift+1** to swap those two. Mark the same target again or aim into empty space and press **G** to clear. Protected targets, unloaded chunks and insufficient space can prevent a swap.
+* **Absorption** stores whole points of damage taken. In Creative, sneak to charge. The counter appears above your CE. Grounded **1** costs at least five stored charge and 50 CE for Power Punch. Stored charge and CE decay every five seconds while charged.
+* **Pain Killer** applies Resistance III and shortens long stuns. Press **1** on yourself or aim a few blocks ahead and press **Shift+1** for others. Duration scales with remaining CE.
 
 ## Scope
 

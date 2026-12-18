@@ -170,7 +170,10 @@ public final class MoveSim implements ResourceManagerReloadListener {
         }
         if (hits.isEmpty()) return;
         // lets hit-confirm presentation (JJA `if entity ... run playsound`) play on clients
-        if (hits.flush(caster, kindFor(m.moveId()), null)) m.tag("if:entity", true);
+        int bonus = io.github.xthefox.crb.technique.Absorption.bonus(m.moveId().getPath(), m.counter,
+                scores.getOrDefault("absorption", 0));
+        if (hits.flush(caster, kindFor(m.moveId()), bonus == 0 ? null :
+                (target, amount) -> amount > 0 ? amount + bonus : amount)) m.tag("if:entity", true);
     }
 
     /**
@@ -246,7 +249,7 @@ public final class MoveSim implements ResourceManagerReloadListener {
         if (p.contains("blue") || p.contains("lapse")) return DamageKind.PULL;
         if (p.contains("red") || p.contains("reversal")) return DamageKind.EXPLOSION;
         if (p.startsWith("flames") || p.contains("fire") || p.contains("fuga")) return DamageKind.FIRE;
-        if (p.startsWith("kashimo") || p.contains("lightning")) return DamageKind.ELECTRIC;
+        if (p.startsWith("absorption/") || p.startsWith("kashimo") || p.contains("lightning")) return DamageKind.ELECTRIC;
         if (p.startsWith("explosive")) return DamageKind.EXPLOSION;
         if (p.startsWith("idle_transfig") || p.contains("soul")) return DamageKind.SOUL;
         if (p.startsWith("speech")) return DamageKind.SPEECH;
