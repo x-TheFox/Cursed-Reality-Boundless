@@ -33,3 +33,7 @@ Review the resulting diff. Asset conversion alone cannot show gameplay equivalen
 Run `python3 tools/release/pack.py` after building. It opens the versioned JAR in `build/libs`, checks its ZIP integrity and metadata, resolves the summon templates and emits an importable Modrinth index and `SHA256SUMS`. Run `(cd build/libs && sha256sum --check SHA256SUMS)` to verify the outputs.
 
 The pack references the matching GitHub release JAR and the library versions in [dependencies.json](release/dependencies.json). It requires the JAR to be available at that public URL before launcher import. The [staging workflow](../.github/workflows/preview.yml) uses a successful tagged Verify NeoForge build and a matching draft release. Review the uploaded assets before publication and recheck their checksums from the public download.
+
+### Ordinary curses
+
+After the model, language and animation conversions, run `python3 tools/jja/curses.py` with `JJA_ROOT` pointing to the Modulo extraction. This rebuilds the 25 ordinary curse records and three NeoForge biome modifiers for 22 of those types. Regeneration checks the referenced models, textures, animations and names, and fails if the source counts change. [ADR 19](../docs/adr/0019-curse-encounters.md) explains the limited parse repair for two spawn rules.
