@@ -1,0 +1,64 @@
+name: Stage preview assets
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing preview tag with a draft release
+        type: string
+        required: true
+      run_id:
+        description: Successful tag push run of Verify NeoForge
+        type: string
+        required: true
+
+permissions:
+  actions: read
+  contents: write
+
+jobs:
+  package:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      TAG: ${{ inputs.tag }}
+      RUN_ID: ${{ inputs.run_id }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify the tag and its CI run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+-preview\.[0-9]+$ ]]
+          [[ "$RUN_ID" =~ ^[0-9]+$ ]]
+          sha=$(git rev-parse --verify "refs/tags/$TAG^{commit}")
+          git merge-base --is-ancestor "$sha" HEAD
+          gh api "repos/$GH_REPO/actions/runs/$RUN_ID" | jq -e \
+            --arg tag "$TAG" --arg sha "$sha" \
+            '.conclusion == "success" and .event == "push" and .head_sha == $sha and
+             .head_branch == $tag and .path == ".github/workflows/verify.yml"'
+          test "$(gh release view "$TAG" --json isDraft --jq .isDraft)" = true
+          git show "$sha:gradle.properties" > gradle.properties
+          grep -Fx "mod_version=${TAG#v}" gradle.properties
+          git show "$sha:tools/release/dependencies.json" > tools/release/dependencies.json
+      - name: Download the exact verified mod
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download "$RUN_ID" -n crb-neoforge-1.21.1 -D build/libs
+      - name: Prepare the pack and verify checksums
+        run: |
+          python3 tools/release/pack.py
+          cd build/libs
+          sha256sum --check SHA256SUMS
+          cat SHA256SUMS
+      - name: Attach to the draft for review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd build/libs
+          gh release upload "$TAG" "crb-${TAG#v}.jar" "crb-${TAG#v}.mrpack" SHA256SUMS
