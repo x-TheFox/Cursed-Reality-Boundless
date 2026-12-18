@@ -23,6 +23,9 @@ public final class Techniques {
         if (done) return;
         AbilityBook.install();
         Limitless.init();
+        Absorption.init();
+        PainKiller.init();
+        BoogieWoogie.init();
         io.github.xthefox.crb.technique.shadows.Shadows.init();
         done = true;
     }

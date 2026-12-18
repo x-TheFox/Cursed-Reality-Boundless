@@ -14,6 +14,7 @@ public final class CRBKeys {
     public static final KeyMapping RADIAL = key("radial", GLFW.GLFW_KEY_H);
     public static final KeyMapping DASH = key("dash", GLFW.GLFW_KEY_LEFT_ALT);
     public static final KeyMapping EVADE = key("evade", GLFW.GLFW_KEY_V);
+    public static final KeyMapping MARK = key("mark", GLFW.GLFW_KEY_G);
     public static final KeyMapping CE_ART = key("ce_art", GLFW.GLFW_KEY_C);
     public static final KeyMapping STYLE_ART = key("style_art", GLFW.GLFW_KEY_R);
     /** Optional direct ability keys for players who prefer them over 1-6 in Combat Mode (unbound by default). */
@@ -35,6 +36,7 @@ public final class CRBKeys {
         event.register(DASH);
         event.register(EVADE);
         event.register(CE_ART);
+        event.register(MARK);
         event.register(STYLE_ART);
         for (KeyMapping k : ABILITY) event.register(k);
     }

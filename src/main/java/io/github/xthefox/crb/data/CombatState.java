@@ -51,6 +51,8 @@ public final class CombatState implements INBTSerializable<CompoundTag> {
         moveLock = cameraLock = 0;
     }
 
+    /** BP painkiller removes one extra tick on long stuns, while the user is idle. */
+    public void easeStun() { if (stun >= 22) { stun--; dirty = true; } }
     public void clearStun() { if (stun != 0) { stun = 0; dirty = true; } }
     /** Sets Infinity's remaining ticks (JJA overwrites the score). 0 turns it off. */
     public void infinity(int ticks) { if (ticks != infinity) { infinity = Math.max(0, ticks); dirty = true; } }

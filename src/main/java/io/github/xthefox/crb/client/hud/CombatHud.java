@@ -46,6 +46,9 @@ public final class CombatHud {
             g.fill(bx, by, bx + (int) (bw * frac), by + 4, ENERGY_COLOR);
             if (CombatMode.enabled()) {
                 g.drawString(font, d.energy() + " CE", bx, by - 9, 0xD0C0FF, true);
+                if (d.technique().equals(io.github.xthefox.crb.core.CRBRegistries.ABSORPTION.getId()))
+                    g.drawString(font, Component.translatable("hud.crb.absorbed", d.counter("absorption")),
+                            bx, by - 20, 0x80ECFF, true);
             }
         }
 

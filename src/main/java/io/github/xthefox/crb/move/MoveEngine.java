@@ -57,6 +57,7 @@ public final class MoveEngine {
             var profile = caster.getData(CRBAttachments.SORCERER);
             m.scores().put("finger", profile.fingers());
             m.scores().put("forms", profile.forms());
+            if (m.moveId().getPath().startsWith("absorption/")) m.scores().put("absorption", profile.counter("absorption"));
         }
         // JJA's NPC and some player moves branch on a random `chance` score picked at the start
         m.scores().put("chance", 1 + m.random().nextInt(100));
@@ -132,6 +133,8 @@ public final class MoveEngine {
     /** JJA scores the move lines read (`Sneaking=1..`, `detect_jump=1`, `Stun=1..`, `Energy=..`). */
     private static void refreshLive(MoveInstance m) {
         LivingEntity e = m.caster();
+        if (m.moveId().getPath().startsWith("absorption/"))
+            m.score("absorption", e.getData(CRBAttachments.SORCERER).counter("absorption"));
         m.live.put("Sneaking", e.isShiftKeyDown() ? 1 : 0);
         m.live.put("detect_jump", e.onGround() ? 0 : 1);
         m.live.put("Stun", e.getData(CRBAttachments.COMBAT).stun());
