@@ -21,6 +21,7 @@ public final class CRB {
         CRBRegistries.register(modBus);
         io.github.xthefox.crb.item.PackItems.register(modBus);
         io.github.xthefox.crb.domain.Domains.register(modBus);
+        io.github.xthefox.crb.technique.shadows.Shadows.register(modBus);
         CRBAttachments.register(modBus);
         io.github.xthefox.crb.projectile.ProjectileTypes.register(modBus);
         modBus.addListener(CRBNetwork::register);

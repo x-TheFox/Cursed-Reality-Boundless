@@ -71,7 +71,8 @@ public final class ServerEvents {
         if (src.is(net.minecraft.tags.DamageTypeTags.BYPASSES_INVULNERABILITY)) return;
         var kind = io.github.xthefox.crb.combat.DamageKind.of(src);
         if (kind != null) return; // our own damage was already checked in CombatDamage
-        if (io.github.xthefox.crb.combat.Infinity.blocks(target, src.getEntity(), io.github.xthefox.crb.combat.DamageKind.BLUNT)) {
+        if (io.github.xthefox.crb.technique.shadows.Shadows.friendly(src.getEntity(), target)
+                || io.github.xthefox.crb.combat.Infinity.blocks(target, src.getEntity(), io.github.xthefox.crb.combat.DamageKind.BLUNT)) {
             event.setCanceled(true);
         }
     }

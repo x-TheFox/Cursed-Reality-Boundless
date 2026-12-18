@@ -167,7 +167,7 @@ public final class DomainField extends Entity implements GeoEntity {
                     e.hurtMarked = true;
                 }
             } else if (spec().closed() && e.onGround()) safe.put(id, e.position());
-            if (e == caster || caster.isAlliedTo(e)) continue;
+            if (e == caster || e.isAlliedTo(caster) || caster.isAlliedTo(e)) continue;
             if (active <= 0) {
                 DomainEffects.hold(e, 2);
             } else if (active == 1 || active % 5 == 0) {
