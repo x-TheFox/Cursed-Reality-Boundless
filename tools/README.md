@@ -41,3 +41,7 @@ After the model, language and animation conversions, run `python3 tools/jja/curs
 ### Sorcerer missions
 
 Run `python3 tools/jja/missions.py` with the same source root to rebuild `data/crb/missions.json`. The nine ordinary hunts link the sorcerer rolls to the grade credit functions, participation ranges, counts and XP. Keep repeated rolls in order. [ADR 20](../docs/adr/0020-phone-hunts.md) lists the assignments outside this pool. The dev client harness also accepts `use` for main hand interaction and `click X Y` for a left click relative to the current screen center in scaled GUI units.
+
+### Sorcerer encounters and curse missions
+
+With the same source root, run `python3 tools/jja/sorcerers.py` after entity and language conversion, then `python3 tools/jja/missions.py`. These steps produce the seven sorcerer bindings, five overworld spawn entries and both sides of the phone table. The pack verifier checks all layers and requires a reachable target for each of the 17 assignments. See [ADR 21](../docs/adr/0021-sorcerers.md) for the higher-grade credit repair.

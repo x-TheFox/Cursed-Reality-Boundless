@@ -30,13 +30,12 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.LevelAccessor;
-import net.minecraft.world.level.entity.EntityTypeTest;
+import io.github.xthefox.crb.encounter.EncounterSpawns;
 import software.bernie.geckolib.animatable.GeoEntity;
 import software.bernie.geckolib.animatable.instance.AnimatableInstanceCache;
 import software.bernie.geckolib.animation.*;
 import software.bernie.geckolib.util.GeckoLibUtil;
 
-import java.util.ArrayList;
 import java.util.Comparator;
 
 /** Ordinary curses with direct BP/entities/curses/* death events. */
@@ -74,15 +73,8 @@ public final class Curse extends Monster implements GeoEntity {
     @Override public float getWalkTargetValue(BlockPos pos, LevelReader level) { return 0; }
 
     @Override public boolean checkSpawnRules(LevelAccessor level, MobSpawnType reason) {
-        if (!super.checkSpawnRules(level, reason)) return false;
-        if (reason != MobSpawnType.NATURAL || !(level instanceof ServerLevel server)) return true;
-        int limit = CRBConfig.SERVER.localCurseLimit.get();
-        if (limit == 0) return true;
-        // Only after the placement filter. Bound work to loaded sections and stop at the cap.
-        var nearby = new ArrayList<Curse>();
-        server.getEntities(EntityTypeTest.forClass(Curse.class), getBoundingBox().inflate(64, 32, 64),
-                Curse::isAlive, nearby, limit);
-        return nearby.size() < limit;
+        return super.checkSpawnRules(level, reason) && EncounterSpawns.room(this, Curse.class, level, reason,
+                CRBConfig.SERVER.localCurseLimit.get());
     }
 
     @Override public boolean canAttack(LivingEntity target) {

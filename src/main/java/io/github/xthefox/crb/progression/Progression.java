@@ -81,7 +81,7 @@ public final class Progression {
     public static void initialize(ServerPlayer player) {
         var d = player.getData(CRBAttachments.SORCERER);
         if (!d.started()) return;
-        if (!d.has(Traits.CURSE) && d.counter("phone_initialized") == 0 && giveUtility(player, "phone"))
+        if (d.counter("phone_initialized") == 0 && giveUtility(player, "phone"))
             d.setCounter("phone_initialized", 1);
         if (d.counter(INITIALIZED) > 0) return;
         d.setCounter(INITIALIZED, 1);

@@ -3,6 +3,7 @@
     "killquest_1curse_highgrade": {
       "target": 1,
       "source": "functions/missions/rewards/1_highcurses.mcfunction",
+      "kind": "curse",
       "xp": 575,
       "ranges": {
         "1": 30
@@ -11,6 +12,7 @@
     "killquest_3curses_highgrade": {
       "target": 3,
       "source": "functions/missions/rewards/3_highcurses.mcfunction",
+      "kind": "curse",
       "xp": 1750,
       "ranges": {
         "1": 30
@@ -19,6 +21,7 @@
     "killquest_5curses_highgrade": {
       "target": 5,
       "source": "functions/missions/rewards/5_highcurses.mcfunction",
+      "kind": "curse",
       "xp": 2750,
       "ranges": {
         "1": 30
@@ -27,6 +30,7 @@
     "killquest_5curses_medgrade": {
       "target": 5,
       "source": "functions/missions/rewards/5_medcurses.mcfunction",
+      "kind": "curse",
       "xp": 60,
       "ranges": {
         "2": 30,
@@ -36,6 +40,7 @@
     "killquest_10curses_medgrade": {
       "target": 10,
       "source": "functions/missions/rewards/10_medcurses.mcfunction",
+      "kind": "curse",
       "xp": 140,
       "ranges": {
         "2": 30,
@@ -45,6 +50,7 @@
     "killquest_30curses_medgrade": {
       "target": 30,
       "source": "functions/missions/rewards/30_medcurses.mcfunction",
+      "kind": "curse",
       "xp": 600,
       "ranges": {
         "2": 30,
@@ -54,6 +60,7 @@
     "killquest_5curses_lowgrade": {
       "target": 5,
       "source": "functions/missions/rewards/5_lowcurses.mcfunction",
+      "kind": "curse",
       "xp": 20,
       "ranges": {
         "3": 30,
@@ -63,6 +70,7 @@
     "killquest_10curses_lowgrade": {
       "target": 10,
       "source": "functions/missions/rewards/10_lowcurses.mcfunction",
+      "kind": "curse",
       "xp": 40,
       "ranges": {
         "3": 30,
@@ -72,10 +80,89 @@
     "killquest_30curses_lowgrade": {
       "target": 30,
       "source": "functions/missions/rewards/30_lowcurses.mcfunction",
+      "kind": "curse",
       "xp": 100,
       "ranges": {
         "3": 30,
         "4": 75
+      }
+    },
+    "killquest_5sorcerers_medgrade": {
+      "target": 5,
+      "source": "functions/missions/rewards/5_medsorcerers.mcfunction",
+      "kind": "sorcerer",
+      "xp": 60,
+      "ranges": {
+        "2": 30,
+        "3": 30
+      }
+    },
+    "killquest_10sorcerers_medgrade": {
+      "target": 10,
+      "source": "functions/missions/rewards/10_medsorcerers.mcfunction",
+      "kind": "sorcerer",
+      "xp": 140,
+      "ranges": {
+        "2": 30,
+        "3": 30
+      }
+    },
+    "killquest_30sorcerers_medgrade": {
+      "target": 30,
+      "source": "functions/missions/rewards/30_medsorcerers.mcfunction",
+      "kind": "sorcerer",
+      "xp": 600,
+      "ranges": {
+        "2": 30,
+        "3": 30
+      }
+    },
+    "killquest_5sorcerers_lowgrade": {
+      "target": 5,
+      "source": "functions/missions/rewards/5_lowsorcerers.mcfunction",
+      "kind": "sorcerer",
+      "xp": 20,
+      "ranges": {
+        "3": 30,
+        "4": 30
+      }
+    },
+    "killquest_10sorcerers_lowgrade": {
+      "target": 10,
+      "source": "functions/missions/rewards/10_lowsorcerers.mcfunction",
+      "kind": "sorcerer",
+      "xp": 40,
+      "ranges": {
+        "3": 30,
+        "4": 30
+      }
+    },
+    "killquest_30sorcerers_lowgrade": {
+      "target": 30,
+      "source": "functions/missions/rewards/30_lowsorcerers.mcfunction",
+      "kind": "sorcerer",
+      "xp": 100,
+      "ranges": {
+        "3": 30,
+        "4": 30
+      }
+    },
+    "killquest_5villagers": {
+      "target": 5,
+      "source": "functions/missions/rewards/5villagers.mcfunction",
+      "kind": "villager",
+      "xp": 50,
+      "ranges": {
+        "0": 20
+      }
+    },
+    "killquest_10villagers": {
+      "target": 10,
+      "source": "functions/missions/rewards/10villagers.mcfunction",
+      "kind": "villager",
+      "xp": 150,
+      "ranges": {
+        "0": 20
       }
     }
   },
@@ -116,6 +203,60 @@
       "killquest_1curse_highgrade",
       "killquest_30curses_medgrade",
       "killquest_5curses_highgrade"
+    ]
+  },
+  "watcher": {
+    "1": [
+      "killquest_5sorcerers_lowgrade",
+      "killquest_10sorcerers_lowgrade",
+      "killquest_30sorcerers_lowgrade",
+      "killquest_5sorcerers_medgrade",
+      "killquest_5villagers",
+      "killquest_5villagers",
+      "killquest_5villagers",
+      "killquest_5villagers",
+      "killquest_10villagers"
+    ],
+    "2": [
+      "killquest_5sorcerers_lowgrade",
+      "killquest_10sorcerers_lowgrade",
+      "killquest_30sorcerers_lowgrade",
+      "killquest_5sorcerers_medgrade",
+      "killquest_10sorcerers_medgrade",
+      "killquest_5villagers",
+      "killquest_5villagers",
+      "killquest_5villagers",
+      "killquest_5villagers",
+      "killquest_10villagers"
+    ],
+    "3": [
+      "killquest_5sorcerers_medgrade",
+      "killquest_10sorcerers_medgrade",
+      "killquest_30sorcerers_lowgrade",
+      "killquest_30sorcerers_medgrade",
+      "killquest_10sorcerers_medgrade",
+      "killquest_5villagers",
+      "killquest_5villagers",
+      "killquest_5villagers",
+      "killquest_5villagers",
+      "killquest_10villagers"
+    ],
+    "4": [
+      "killquest_30sorcerers_medgrade",
+      "killquest_30sorcerers_medgrade",
+      "killquest_5villagers",
+      "killquest_5villagers",
+      "killquest_5villagers",
+      "killquest_5villagers",
+      "killquest_10villagers"
+    ],
+    "5": [
+      "killquest_30sorcerers_medgrade",
+      "killquest_5villagers",
+      "killquest_5villagers",
+      "killquest_5villagers",
+      "killquest_5villagers",
+      "killquest_10villagers"
     ]
   }
 }

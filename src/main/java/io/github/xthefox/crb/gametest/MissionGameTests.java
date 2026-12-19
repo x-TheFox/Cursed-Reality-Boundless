@@ -4,7 +4,6 @@ import io.github.xthefox.crb.CRB;
 import io.github.xthefox.crb.curse.Curses;
 import io.github.xthefox.crb.data.CRBAttachments;
 import io.github.xthefox.crb.progression.Missions;
-import io.github.xthefox.crb.progression.Traits;
 import net.minecraft.core.BlockPos;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
@@ -24,9 +23,6 @@ public final class MissionGameTests {
         var d = p.getData(CRBAttachments.SORCERER);
         h.assertTrue(Missions.phone(p) == 0, "Unstarted phone");
         d.markStarted();
-        d.addTrait(Traits.CURSE);
-        h.assertTrue(Missions.phone(p) == 0, "Curse assigned an exorcism");
-        d.removeTrait(Traits.CURSE);
         h.assertTrue(Missions.phone(p) == 1 && Missions.phone(p) == 0, "Repeat call");
         for (int i = 1; i <= 60; i++) {
             d.tickCooldowns();
