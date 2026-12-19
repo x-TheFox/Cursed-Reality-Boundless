@@ -23,6 +23,7 @@ public final class CRB {
         io.github.xthefox.crb.domain.Domains.register(modBus);
         io.github.xthefox.crb.technique.shadows.Shadows.register(modBus);
         io.github.xthefox.crb.curse.Curses.register(modBus);
+        io.github.xthefox.crb.encounter.Sorcerers.register(modBus);
         CRBAttachments.register(modBus);
         io.github.xthefox.crb.projectile.ProjectileTypes.register(modBus);
         modBus.addListener(CRBNetwork::register);

@@ -32,7 +32,7 @@ class CurseAssetsTest {
     }
 
     @Test void fractionalWeightUsesTheRemainingPlacementChance() {
-        var spawn = new Curses.Spawn("test", 1.5, false, 0, 7);
+        var spawn = new io.github.xthefox.crb.encounter.EncounterSpawns.Rule("test", 1.5, false, 0, 7);
         assertTrue(spawn.accepts(7, true, .7499));
         assertFalse(spawn.accepts(7, true, .75));
         assertFalse(spawn.accepts(7, false, 0));

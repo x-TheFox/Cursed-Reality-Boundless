@@ -63,14 +63,32 @@ def verify_encounters(jar):
                 ns, path = asset.split(":", 1)
                 if not jar.getinfo(f"assets/{ns}/{path}").file_size:
                     raise ValueError(f"Empty resource for {name}")
-    offered = {tag for pool in quests["rolls"].values() for tag in pool}
-    grades = {str(v["credit"]) for v in mobs.values() if v.get("spawn")}
-    if len(offered) < 9 or offered != quests["hunts"].keys():
+    people = json.loads(jar.read("data/crb/sorcerers.json"))
+    spawners = json.loads(jar.read("data/crb/neoforge/biome_modifier/sorcerers.json"))["spawners"]
+    if len(people) != 7 or len(spawners) != 5 or {row["type"] for row in spawners} != {
+            "crb:" + name for name, spec in people.items() if spec.get("spawn")}:
+        raise ValueError("Mismatched sorcerer spawn table")
+    for name, spec in people.items():
+        for layer in spec["layers"]:
+            if not layer["textures"]:
+                raise ValueError(f"Empty texture list for {name}")
+            for asset in [layer["model"], *layer["textures"]]:
+                ns, path = asset.split(":", 1)
+                if not jar.getinfo(f"assets/{ns}/{path}").file_size:
+                    raise ValueError(f"Empty resource for {name}")
+    offered = {tag for side in ("rolls", "watcher") for pool in quests[side].values() for tag in pool}
+    grades = {
+        "curse": {str(v["credit"]) for v in mobs.values() if v.get("spawn")},
+        "sorcerer": {str(g) for v in people.values() if v.get("spawn") for g in v["credits"]},
+        "villager": {"0"},
+    }
+    if len(offered) < 17 or offered != quests["hunts"].keys():
         raise ValueError("Missing or unreachable phone hunts")
     for tag in offered:
-        if not grades.intersection(quests["hunts"][tag]["ranges"]):
+        hunt = quests["hunts"][tag]
+        if not grades[hunt["kind"]].intersection(hunt["ranges"]):
             raise ValueError(f"No natural targets for {tag}")
-    print(f"Verified {len(mobs)} ordinary curses, {len(natural)} natural spawns and {len(offered)} phone hunts")
+    print(f"Verified {len(mobs)} ordinary curses, {len(natural)} natural curse spawns, {len(people)} sorcerer types and {len(offered)} phone hunts")
 
 
 def main():

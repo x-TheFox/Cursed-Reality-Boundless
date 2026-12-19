@@ -1,10 +1,10 @@
 {
  "missions.crb.progress": "§b%1$s / %2$s   •   %3$s XP",
  "missions.crb.cancel_hint": "§7/jjk mission cancel halves your current XP.",
- "missions.crb.unavailable": "Exorcism missions require a sorcerer character.",
+ "missions.crb.unavailable": "Choose a character to request a mission.",
  "missions.crb.wait": "Next mission available in %s s",
  "missions.crb.calling": "Calling for a mission…",
- "missions.crb.credit": "Exorcisms   %1$s / %2$s",
+ "missions.crb.credit": "Mission   %1$s / %2$s",
  "missions.crb.completed": "§aMission complete   §b+%s XP",
  "effect.crb.lethal_poison": "Fatal Poison",
  "ability.crb.blue_teleport": "Blue Teleport",

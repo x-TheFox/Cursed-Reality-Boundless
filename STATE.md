@@ -74,3 +74,8 @@ A phase remains open until its evidence is recorded. Do not cut parity or elevat
 ## Preview 3 published
 
 * [Public installer and JAR](https://github.com/x-TheFox/Cursed-Reality-Boundless/releases/tag/v0.1.0-preview.3), [checksums, server tests and clean survival login](docs/qa/playtests/preview3/). All 43 required GameTests passed from the public file. The saved player profile preserved the new mission and investments. This tag is a development preview.
+
+## Preview 4 development · ordinary sorcerers
+
+* [Seven sorcerer bindings and a Watcher mission](docs/qa/playtests/sorcerers/), [ADR 21](docs/adr/0021-sorcerers.md). Five natural spawn entries, two summon-only Grade 1 forms and eight additional assignments. Matched a villager objective on Jogo and verified pursuit and melee contact on a dedicated client.
+* The first local build passed 61 JUnit and 46 GameTests. Protocol 6 requires matching client and server builds. Preview 3 remains the published build. Special attacks, outfit drops, negative fields, story acquisition and waypoint quests still need work.

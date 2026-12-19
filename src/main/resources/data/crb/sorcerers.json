@@ -1,0 +1,559 @@
+{
+  "faceless_sorcerer": {
+    "source": "entities/faceless_sorcerer.json",
+    "death": "mobs/watcher_spawn",
+    "grade": 4,
+    "credits": [],
+    "abnormal": true,
+    "hp": 70,
+    "maxHp": 70,
+    "damage": 1,
+    "speed": 0.2,
+    "radius": 64,
+    "mustSee": true,
+    "scale": 1.1,
+    "width": 0.6,
+    "height": 1.9,
+    "layers": [
+      {
+        "model": "crb:geo/playermodel.geo.json",
+        "textures": [
+          "crb:textures/entity/skincolour_white_faceless.png"
+        ]
+      },
+      {
+        "model": "crb:geo/outfitmale_sorcerer.geo.json",
+        "textures": [
+          "crb:textures/entity/outfitmale_sorcerer.png"
+        ]
+      },
+      {
+        "model": "crb:geo/hair.geo.json",
+        "textures": [
+          "crb:textures/entity/hair_classic.png",
+          "crb:textures/entity/hair_classic2.png",
+          "crb:textures/entity/hair_classic3.png",
+          "crb:textures/entity/hair_classic4.png",
+          "crb:textures/entity/hair_long.png",
+          "crb:textures/entity/hair_long2.png",
+          "crb:textures/entity/hair_long3.png",
+          "crb:textures/entity/hair_long4.png",
+          "crb:textures/entity/hair_long5.png",
+          "crb:textures/entity/hair_normal.png",
+          "crb:textures/entity/hair_normal2.png",
+          "crb:textures/entity/hair_normal3.png",
+          "crb:textures/entity/hair_normal4.png",
+          "crb:textures/entity/hair_straight.png",
+          "crb:textures/entity/hair_straight2.png",
+          "crb:textures/entity/hair_straight3.png",
+          "crb:textures/entity/hair_straight4.png"
+        ]
+      }
+    ],
+    "spawn": {
+      "source": "spawn_rules/faceless_sorcerer.json",
+      "weight": 1,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "sorcerer_female": {
+    "source": "entities/sorcerer_female.json",
+    "death": "mobs/sorcerer_death",
+    "grade": 4,
+    "credits": [
+      3,
+      4
+    ],
+    "abnormal": false,
+    "hp": 30,
+    "maxHp": 35,
+    "damage": 1,
+    "speed": 0.38,
+    "radius": 64,
+    "mustSee": true,
+    "scale": 0.88,
+    "width": 0.6,
+    "height": 1.9,
+    "layers": [
+      {
+        "model": "crb:geo/woman_model.geo.json",
+        "textures": [
+          "crb:textures/entity/skincolour_black.png",
+          "crb:textures/entity/skincolour_tan.png",
+          "crb:textures/entity/skincolour_white.png"
+        ]
+      },
+      {
+        "model": "crb:geo/eyes.geo.json",
+        "textures": [
+          "crb:textures/entity/eyes_blue.png",
+          "crb:textures/entity/eyes_gray.png",
+          "crb:textures/entity/eyes_orange.png",
+          "crb:textures/entity/eyes_red.png",
+          "crb:textures/entity/eyes_serious_blue.png",
+          "crb:textures/entity/eyes_serious_gray.png",
+          "crb:textures/entity/eyes_serious_orange.png",
+          "crb:textures/entity/eyes_serious_red.png",
+          "crb:textures/entity/eyes_serious_teal.png",
+          "crb:textures/entity/eyes_teal.png"
+        ]
+      },
+      {
+        "model": "crb:geo/eyes.geo.json",
+        "textures": [
+          "crb:textures/entity/eyelashes.png"
+        ]
+      },
+      {
+        "model": "crb:geo/woman_model2.geo.json",
+        "textures": [
+          "crb:textures/entity/outfitmale_sorcerer.png"
+        ]
+      },
+      {
+        "model": "crb:geo/hair_female.geo.json",
+        "textures": [
+          "crb:textures/entity/hair_classic.png",
+          "crb:textures/entity/hair_classic2.png",
+          "crb:textures/entity/hair_classic3.png",
+          "crb:textures/entity/hair_classic4.png",
+          "crb:textures/entity/hair_long.png",
+          "crb:textures/entity/hair_long2.png",
+          "crb:textures/entity/hair_long3.png",
+          "crb:textures/entity/hair_long4.png",
+          "crb:textures/entity/hair_long5.png",
+          "crb:textures/entity/hair_normal.png",
+          "crb:textures/entity/hair_normal2.png",
+          "crb:textures/entity/hair_normal3.png",
+          "crb:textures/entity/hair_normal4.png",
+          "crb:textures/entity/hair_straight.png",
+          "crb:textures/entity/hair_straight2.png",
+          "crb:textures/entity/hair_straight3.png",
+          "crb:textures/entity/hair_straight4.png"
+        ]
+      }
+    ],
+    "spawn": {
+      "source": "spawn_rules/sorcerer_male - Copy.json",
+      "weight": 1.5,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "sorcerer_female_grade1": {
+    "source": "entities/sorcerer_female_grade1.json",
+    "death": "mobs/grade1_sorcerer_death",
+    "grade": 1,
+    "credits": [
+      1
+    ],
+    "abnormal": false,
+    "hp": 175,
+    "maxHp": 175,
+    "damage": 1,
+    "speed": 0.5,
+    "radius": 64,
+    "mustSee": true,
+    "scale": 0.9,
+    "width": 0.6,
+    "height": 1.9,
+    "layers": [
+      {
+        "model": "crb:geo/woman_model.geo.json",
+        "textures": [
+          "crb:textures/entity/skincolour_black.png",
+          "crb:textures/entity/skincolour_tan.png",
+          "crb:textures/entity/skincolour_white.png"
+        ]
+      },
+      {
+        "model": "crb:geo/eyes.geo.json",
+        "textures": [
+          "crb:textures/entity/eyes_blue.png",
+          "crb:textures/entity/eyes_gray.png",
+          "crb:textures/entity/eyes_orange.png",
+          "crb:textures/entity/eyes_red.png",
+          "crb:textures/entity/eyes_serious_blue.png",
+          "crb:textures/entity/eyes_serious_gray.png",
+          "crb:textures/entity/eyes_serious_orange.png",
+          "crb:textures/entity/eyes_serious_red.png",
+          "crb:textures/entity/eyes_serious_teal.png",
+          "crb:textures/entity/eyes_teal.png"
+        ]
+      },
+      {
+        "model": "crb:geo/eyes.geo.json",
+        "textures": [
+          "crb:textures/entity/eyelashes.png"
+        ]
+      },
+      {
+        "model": "crb:geo/woman_model2.geo.json",
+        "textures": [
+          "crb:textures/entity/outfitmale_sorcerer.png"
+        ]
+      },
+      {
+        "model": "crb:geo/belt.geo.json",
+        "textures": [
+          "crb:textures/entity/belt.png"
+        ]
+      },
+      {
+        "model": "crb:geo/hair_female.geo.json",
+        "textures": [
+          "crb:textures/entity/hair_classic.png",
+          "crb:textures/entity/hair_classic2.png",
+          "crb:textures/entity/hair_classic3.png",
+          "crb:textures/entity/hair_classic4.png",
+          "crb:textures/entity/hair_long.png",
+          "crb:textures/entity/hair_long2.png",
+          "crb:textures/entity/hair_long3.png",
+          "crb:textures/entity/hair_long4.png",
+          "crb:textures/entity/hair_long5.png",
+          "crb:textures/entity/hair_normal.png",
+          "crb:textures/entity/hair_normal2.png",
+          "crb:textures/entity/hair_normal3.png",
+          "crb:textures/entity/hair_normal4.png",
+          "crb:textures/entity/hair_straight.png",
+          "crb:textures/entity/hair_straight2.png",
+          "crb:textures/entity/hair_straight3.png",
+          "crb:textures/entity/hair_straight4.png"
+        ]
+      }
+    ]
+  },
+  "sorcerer_female_grade2": {
+    "source": "entities/sorcerer_female_grade2.json",
+    "death": "mobs/grade2_sorcerer_death",
+    "grade": 2,
+    "credits": [
+      2
+    ],
+    "abnormal": false,
+    "hp": 75,
+    "maxHp": 75,
+    "damage": 1,
+    "speed": 0.5,
+    "radius": 64,
+    "mustSee": true,
+    "scale": 0.9,
+    "width": 0.6,
+    "height": 1.9,
+    "layers": [
+      {
+        "model": "crb:geo/woman_model.geo.json",
+        "textures": [
+          "crb:textures/entity/skincolour_black.png",
+          "crb:textures/entity/skincolour_tan.png",
+          "crb:textures/entity/skincolour_white.png"
+        ]
+      },
+      {
+        "model": "crb:geo/eyes.geo.json",
+        "textures": [
+          "crb:textures/entity/eyes_blue.png",
+          "crb:textures/entity/eyes_gray.png",
+          "crb:textures/entity/eyes_orange.png",
+          "crb:textures/entity/eyes_red.png",
+          "crb:textures/entity/eyes_serious_blue.png",
+          "crb:textures/entity/eyes_serious_gray.png",
+          "crb:textures/entity/eyes_serious_orange.png",
+          "crb:textures/entity/eyes_serious_red.png",
+          "crb:textures/entity/eyes_serious_teal.png",
+          "crb:textures/entity/eyes_teal.png"
+        ]
+      },
+      {
+        "model": "crb:geo/eyes.geo.json",
+        "textures": [
+          "crb:textures/entity/eyelashes.png"
+        ]
+      },
+      {
+        "model": "crb:geo/woman_model2.geo.json",
+        "textures": [
+          "crb:textures/entity/outfitmale_sorcerer.png"
+        ]
+      },
+      {
+        "model": "crb:geo/belt.geo.json",
+        "textures": [
+          "crb:textures/entity/belt.png"
+        ]
+      },
+      {
+        "model": "crb:geo/hair_female.geo.json",
+        "textures": [
+          "crb:textures/entity/hair_classic.png",
+          "crb:textures/entity/hair_classic2.png",
+          "crb:textures/entity/hair_classic3.png",
+          "crb:textures/entity/hair_classic4.png",
+          "crb:textures/entity/hair_long.png",
+          "crb:textures/entity/hair_long2.png",
+          "crb:textures/entity/hair_long3.png",
+          "crb:textures/entity/hair_long4.png",
+          "crb:textures/entity/hair_long5.png",
+          "crb:textures/entity/hair_normal.png",
+          "crb:textures/entity/hair_normal2.png",
+          "crb:textures/entity/hair_normal3.png",
+          "crb:textures/entity/hair_normal4.png",
+          "crb:textures/entity/hair_straight.png",
+          "crb:textures/entity/hair_straight2.png",
+          "crb:textures/entity/hair_straight3.png",
+          "crb:textures/entity/hair_straight4.png"
+        ]
+      }
+    ],
+    "spawn": {
+      "source": "spawn_rules/sorcerer_male - Copy - Copy.json",
+      "weight": 1,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "sorcerer_male": {
+    "source": "entities/sorcerer_male.json",
+    "death": "mobs/sorcerer_death",
+    "grade": 4,
+    "credits": [
+      3,
+      4
+    ],
+    "abnormal": false,
+    "hp": 35,
+    "maxHp": 40,
+    "damage": 1,
+    "speed": 0.4,
+    "radius": 64,
+    "mustSee": true,
+    "scale": 1.0,
+    "width": 0.6,
+    "height": 1.9,
+    "layers": [
+      {
+        "model": "crb:geo/playermodel.geo.json",
+        "textures": [
+          "crb:textures/entity/skincolour_black.png",
+          "crb:textures/entity/skincolour_tan.png",
+          "crb:textures/entity/skincolour_white.png"
+        ]
+      },
+      {
+        "model": "crb:geo/eyes.geo.json",
+        "textures": [
+          "crb:textures/entity/eyes_blue.png",
+          "crb:textures/entity/eyes_gray.png",
+          "crb:textures/entity/eyes_orange.png",
+          "crb:textures/entity/eyes_red.png",
+          "crb:textures/entity/eyes_serious_blue.png",
+          "crb:textures/entity/eyes_serious_gray.png",
+          "crb:textures/entity/eyes_serious_orange.png",
+          "crb:textures/entity/eyes_serious_red.png",
+          "crb:textures/entity/eyes_serious_teal.png",
+          "crb:textures/entity/eyes_teal.png"
+        ]
+      },
+      {
+        "model": "crb:geo/outfitmale_sorcerer.geo.json",
+        "textures": [
+          "crb:textures/entity/outfitmale_sorcerer.png"
+        ]
+      },
+      {
+        "model": "crb:geo/hair.geo.json",
+        "textures": [
+          "crb:textures/entity/hair_classic.png",
+          "crb:textures/entity/hair_classic2.png",
+          "crb:textures/entity/hair_classic3.png",
+          "crb:textures/entity/hair_classic4.png",
+          "crb:textures/entity/hair_long.png",
+          "crb:textures/entity/hair_long2.png",
+          "crb:textures/entity/hair_long3.png",
+          "crb:textures/entity/hair_long4.png",
+          "crb:textures/entity/hair_long5.png",
+          "crb:textures/entity/hair_normal.png",
+          "crb:textures/entity/hair_normal2.png",
+          "crb:textures/entity/hair_normal3.png",
+          "crb:textures/entity/hair_normal4.png",
+          "crb:textures/entity/hair_straight.png",
+          "crb:textures/entity/hair_straight2.png",
+          "crb:textures/entity/hair_straight3.png",
+          "crb:textures/entity/hair_straight4.png"
+        ]
+      }
+    ],
+    "spawn": {
+      "source": "spawn_rules/sorcerer_male.json",
+      "weight": 1.5,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  },
+  "sorcerer_male_grade1": {
+    "source": "entities/sorcerer_male_grade1.json",
+    "death": "mobs/grade1_sorcerer_death",
+    "grade": 1,
+    "credits": [
+      1
+    ],
+    "abnormal": false,
+    "hp": 175,
+    "maxHp": 175,
+    "damage": 1,
+    "speed": 0.5,
+    "radius": 64,
+    "mustSee": true,
+    "scale": 1.15,
+    "width": 0.6,
+    "height": 1.9,
+    "layers": [
+      {
+        "model": "crb:geo/playermodel.geo.json",
+        "textures": [
+          "crb:textures/entity/skincolour_black.png",
+          "crb:textures/entity/skincolour_tan.png",
+          "crb:textures/entity/skincolour_white.png"
+        ]
+      },
+      {
+        "model": "crb:geo/eyes.geo.json",
+        "textures": [
+          "crb:textures/entity/eyes_blue.png",
+          "crb:textures/entity/eyes_gray.png",
+          "crb:textures/entity/eyes_orange.png",
+          "crb:textures/entity/eyes_red.png",
+          "crb:textures/entity/eyes_serious_blue.png",
+          "crb:textures/entity/eyes_serious_gray.png",
+          "crb:textures/entity/eyes_serious_orange.png",
+          "crb:textures/entity/eyes_serious_red.png",
+          "crb:textures/entity/eyes_serious_teal.png",
+          "crb:textures/entity/eyes_teal.png"
+        ]
+      },
+      {
+        "model": "crb:geo/outfitmale_sorcerer.geo.json",
+        "textures": [
+          "crb:textures/entity/outfitmale_sorcerer.png"
+        ]
+      },
+      {
+        "model": "crb:geo/belt.geo.json",
+        "textures": [
+          "crb:textures/entity/belt.png"
+        ]
+      },
+      {
+        "model": "crb:geo/hair.geo.json",
+        "textures": [
+          "crb:textures/entity/hair_classic.png",
+          "crb:textures/entity/hair_classic2.png",
+          "crb:textures/entity/hair_classic3.png",
+          "crb:textures/entity/hair_classic4.png",
+          "crb:textures/entity/hair_long.png",
+          "crb:textures/entity/hair_long2.png",
+          "crb:textures/entity/hair_long3.png",
+          "crb:textures/entity/hair_long4.png",
+          "crb:textures/entity/hair_long5.png",
+          "crb:textures/entity/hair_normal.png",
+          "crb:textures/entity/hair_normal2.png",
+          "crb:textures/entity/hair_normal3.png",
+          "crb:textures/entity/hair_normal4.png",
+          "crb:textures/entity/hair_straight.png",
+          "crb:textures/entity/hair_straight2.png",
+          "crb:textures/entity/hair_straight3.png",
+          "crb:textures/entity/hair_straight4.png"
+        ]
+      }
+    ]
+  },
+  "sorcerer_male_grade2": {
+    "source": "entities/sorcerer_male_grade2.json",
+    "death": "mobs/grade2_sorcerer_death",
+    "grade": 2,
+    "credits": [
+      2
+    ],
+    "abnormal": false,
+    "hp": 80,
+    "maxHp": 80,
+    "damage": 1,
+    "speed": 0.52,
+    "radius": 64,
+    "mustSee": true,
+    "scale": 1.0,
+    "width": 0.6,
+    "height": 1.9,
+    "layers": [
+      {
+        "model": "crb:geo/playermodel.geo.json",
+        "textures": [
+          "crb:textures/entity/skincolour_black.png",
+          "crb:textures/entity/skincolour_tan.png",
+          "crb:textures/entity/skincolour_white.png"
+        ]
+      },
+      {
+        "model": "crb:geo/eyes.geo.json",
+        "textures": [
+          "crb:textures/entity/eyes_blue.png",
+          "crb:textures/entity/eyes_gray.png",
+          "crb:textures/entity/eyes_orange.png",
+          "crb:textures/entity/eyes_red.png",
+          "crb:textures/entity/eyes_serious_blue.png",
+          "crb:textures/entity/eyes_serious_gray.png",
+          "crb:textures/entity/eyes_serious_orange.png",
+          "crb:textures/entity/eyes_serious_red.png",
+          "crb:textures/entity/eyes_serious_teal.png",
+          "crb:textures/entity/eyes_teal.png"
+        ]
+      },
+      {
+        "model": "crb:geo/outfitmale_sorcerer.geo.json",
+        "textures": [
+          "crb:textures/entity/outfitmale_sorcerer.png"
+        ]
+      },
+      {
+        "model": "crb:geo/belt.geo.json",
+        "textures": [
+          "crb:textures/entity/belt.png"
+        ]
+      },
+      {
+        "model": "crb:geo/hair.geo.json",
+        "textures": [
+          "crb:textures/entity/hair_classic.png",
+          "crb:textures/entity/hair_classic2.png",
+          "crb:textures/entity/hair_classic3.png",
+          "crb:textures/entity/hair_classic4.png",
+          "crb:textures/entity/hair_long.png",
+          "crb:textures/entity/hair_long2.png",
+          "crb:textures/entity/hair_long3.png",
+          "crb:textures/entity/hair_long4.png",
+          "crb:textures/entity/hair_long5.png",
+          "crb:textures/entity/hair_normal.png",
+          "crb:textures/entity/hair_normal2.png",
+          "crb:textures/entity/hair_normal3.png",
+          "crb:textures/entity/hair_normal4.png",
+          "crb:textures/entity/hair_straight.png",
+          "crb:textures/entity/hair_straight2.png",
+          "crb:textures/entity/hair_straight3.png",
+          "crb:textures/entity/hair_straight4.png"
+        ]
+      }
+    ],
+    "spawn": {
+      "source": "spawn_rules/sorcerer_male - Copy - Copy - Copy.json",
+      "weight": 1,
+      "underground": false,
+      "minLight": 0,
+      "maxLight": 15
+    }
+  }
+}
