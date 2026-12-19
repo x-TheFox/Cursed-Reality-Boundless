@@ -70,3 +70,7 @@ A phase remains open until its evidence is recorded. Do not cut parity or elevat
 * Nine ordinary sorcerer hunts are available. [ADR 20](docs/adr/0020-phone-hunts.md) explains the restricted draw and the separate mission and XP selectors. [The client test](docs/qa/playtests/missions/) spent points using the slider and received exactly 100 XP after a 30-curse mission.
 * Local build passed 61 JUnit and 43 server tests. Packaging now verifies phone targets and the 25 ordinary curse bindings in the distributed JAR alongside the 11 shikigami. The candidate requires protocol 5 on clients and servers.
 * Preserve the open [parity gates](docs/qa/parity_matrix.md). Other mission types, natural sorcerer NPCs, full fight behavior, story and presentation checks remain open.
+
+## Preview 3 published
+
+* [Public installer and JAR](https://github.com/x-TheFox/Cursed-Reality-Boundless/releases/tag/v0.1.0-preview.3), [checksums, server tests and clean survival login](docs/qa/playtests/preview3/). All 43 required GameTests passed from the public file. The saved player profile preserved the new mission and investments. This tag is a development preview.
