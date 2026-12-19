@@ -44,6 +44,35 @@ def verify_familiars(jar):
     return len(specs)
 
 
+def verify_encounters(jar):
+    """Ensure the installer contains the target mobs, their art and the playable phone pool."""
+    mobs = json.loads(jar.read("data/crb/curses.json"))
+    quests = json.loads(jar.read("data/crb/missions.json"))
+    items = json.loads(jar.read("data/crb/items.json"))
+    if not {"phone", "stats_book"}.issubset(items):
+        raise ValueError("Missing progression items")
+    natural = set()
+    for group in ("beach", "monster", "soulsand_valley"):
+        data = json.loads(jar.read(f"data/crb/neoforge/biome_modifier/curses_{group}.json"))
+        natural.update(row["type"] for row in data["spawners"])
+    if len(mobs) < 25 or len(natural) < 22 or natural != {"crb:" + k for k, v in mobs.items() if v.get("spawn")}:
+        raise ValueError("Missing ordinary curses or mismatched spawn tables")
+    for name, spec in mobs.items():
+        for asset in [spec["model"], *spec["textures"], spec["animation"]]:
+            if asset:
+                ns, path = asset.split(":", 1)
+                if not jar.getinfo(f"assets/{ns}/{path}").file_size:
+                    raise ValueError(f"Empty resource for {name}")
+    offered = {tag for pool in quests["rolls"].values() for tag in pool}
+    grades = {str(v["credit"]) for v in mobs.values() if v.get("spawn")}
+    if len(offered) < 9 or offered != quests["hunts"].keys():
+        raise ValueError("Missing or unreachable phone hunts")
+    for tag in offered:
+        if not grades.intersection(quests["hunts"][tag]["ranges"]):
+            raise ValueError(f"No natural targets for {tag}")
+    print(f"Verified {len(mobs)} ordinary curses, {len(natural)} natural spawns and {len(offered)} phone hunts")
+
+
 def main():
     version = PROPS["mod_version"]
     jar = ROOT / "build/libs" / f"crb-{version}.jar"
@@ -51,6 +80,7 @@ def main():
     with ZipFile(jar) as z:
         assert z.testzip() is None
         print(f"Verified {verify_familiars(z)} shikigami in {jar.name}")
+        verify_encounters(z)
         assert version in z.read("META-INF/neoforge.mods.toml").decode()
         for name in ("items", "domains", "ability_book"):
             assert json.loads(z.read(f"data/crb/{name}.json"))

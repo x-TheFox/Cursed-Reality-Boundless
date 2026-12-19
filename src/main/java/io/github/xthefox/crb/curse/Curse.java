@@ -108,6 +108,7 @@ public final class Curse extends Monster implements GeoEntity {
         level.players().stream().filter(this::eligible)
                 .min(Comparator.comparingDouble(p -> distanceToSqr(p)))
                 .ifPresent(p -> Progression.award(p, random.nextIntBetweenInclusive(spec.minXp(), spec.maxXp())));
+        io.github.xthefox.crb.progression.Missions.onDeath(level, this);
         deathEffects(level);
     }
 

@@ -80,24 +80,27 @@ public final class Progression {
 
     public static void initialize(ServerPlayer player) {
         var d = player.getData(CRBAttachments.SORCERER);
-        if (!d.started() || d.counter(INITIALIZED) > 0) return;
+        if (!d.started()) return;
+        if (!d.has(Traits.CURSE) && d.counter("phone_initialized") == 0 && giveUtility(player, "phone"))
+            d.setCounter("phone_initialized", 1);
+        if (d.counter(INITIALIZED) > 0) return;
         d.setCounter(INITIALIZED, 1);
         if (d.investPoints() == 0) d.setInvestPoints(d.has(Traits.HEAVENLY_RESTRICTION) ? 32 : 2);
-        giveBook(player);
+        giveUtility(player, "stats_book");
     }
 
-    public static void giveBook(ServerPlayer player) {
-        var book = BuiltInRegistries.ITEM.get(CRB.id("stats_book"));
+    public static boolean giveUtility(ServerPlayer player, String key) {
+        var item = BuiltInRegistries.ITEM.get(CRB.id(key));
         var inventory = player.getInventory();
-        if (inventory.countItem(book) > 0) return;
+        if (inventory.countItem(item) > 0) return true;
         // Keep empty hands available for melee.
         for (int i = 9; i < inventory.items.size(); i++) {
             if (inventory.getItem(i).isEmpty()) {
-                inventory.setItem(i, new ItemStack(book));
-                return;
+                inventory.setItem(i, new ItemStack(item));
+                return true;
             }
         }
-        inventory.add(new ItemStack(book));
+        return inventory.add(new ItemStack(item));
     }
 
     public static int open(ServerPlayer player) {

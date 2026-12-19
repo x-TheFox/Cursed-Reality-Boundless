@@ -23,6 +23,8 @@ import java.util.Deque;
  * view front               # camera: first | back | front (third person)
  * waitmove 56             # until the local player's active move reaches elapsed tick 56
  * cmd crb kit give @s crb:gojo
+ * use                     # use the held item
+ * click 125 78            # left click at a GUI offset from the screen center
  * look 90 10              # yaw pitch
  * combat on               # Combat Mode on/off
  * cast 2 sneak up         # cast skill key 2 with sneak + look-up modifiers (also: air)
@@ -102,6 +104,22 @@ public final class DevHarness {
                     mc.getConnection().sendCommand(arg.startsWith("/") ? arg.substring(1) : arg);
                 }
                 case "close" -> mc.setScreen(null);
+                case "use" -> {
+                    if (mc.gameMode != null && mc.screen == null)
+                        mc.gameMode.useItem(mc.player, net.minecraft.world.InteractionHand.MAIN_HAND);
+                }
+                case "click" -> {
+                    var screen = mc.screen;
+                    if (screen == null) {
+                        CRB.LOG.warn("Dev harness: no open screen to click");
+                        break;
+                    }
+                    String[] a = arg.trim().split("\\s+");
+                    int x = screen.width / 2 + Integer.parseInt(a[0]);
+                    int y = screen.height / 2 + Integer.parseInt(a[1]);
+                    screen.mouseClicked(x, y, 0);
+                    screen.mouseReleased(x, y, 0);
+                }
                 case "fx" -> {
                     // fx <effect id> <forward> <up> [right]: spawn a particle effect in front of the player
                     String[] a = arg.trim().split("\\s+");

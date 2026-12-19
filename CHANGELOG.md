@@ -1,5 +1,24 @@
 # Cursed Reality: Boundless
 
+## 0.1.0-preview.3
+
+**Minecraft Java 1.21.1 · NeoForge 21.1.219 · Java 21**
+
+Import **crb-0.1.0-preview.3.mrpack** in a compatible launcher such as Prism. For manual installation use the JAR with the [listed libraries](https://github.com/x-TheFox/Cursed-Reality-Boundless/blob/v0.1.0-preview.3/docs/PLAY.md). Update both clients and servers to Preview 3. Use a fresh world and back up existing saves.
+
+## A first hunt
+
+1. Press **H** to choose a sorcerer. Find the Missions Phone and Stats Manual in your inventory. You can also use `/jjk mission` and `/jjk stats`.
+2. Take a call and read your assignment. The phone shows progress on subsequent uses. Nine ordinary exorcism hunts are available. Voluntary cancellation halves current XP toward your next level.
+3. Look for curses, including in daylight. The build adds 25 ordinary curse types, 22 with natural spawn rules. Stay near defeated curses for XP. Kill credit follows the original grade-specific mission ranges.
+4. Use the Stats Manual to spend points on Endurance, Strength, Agility or Energy. Progression includes five promotion milestones and a first Black Flash bonus.
+
+Switch combat on with **grave accent**. Use **1–5** for techniques, **6** for a domain and `/jjk skills` for variations. Test destructive moves far from builds.
+
+[Client captures](https://github.com/x-TheFox/Cursed-Reality-Boundless/tree/v0.1.0-preview.3/docs/qa/playtests) · [Coverage and remaining work](https://github.com/x-TheFox/Cursed-Reality-Boundless/blob/v0.1.0-preview.3/docs/progress/PARITY.md)
+
+This is a development preview of the Heroic Productions Jujutsu Awakening 1.82 Modulo port. Curse-side and waypoint missions, bosses, complete world generation, subjugation, adaptation, clothing, special attacks and individual move, audio and cinematic checks remain unfinished.
+
 ## 0.1.0-preview.2
 
 **Minecraft Java 1.21.1 · NeoForge 21.1.219 · Java 21**

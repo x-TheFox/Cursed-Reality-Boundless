@@ -1,0 +1,121 @@
+{
+  "hunts": {
+    "killquest_1curse_highgrade": {
+      "target": 1,
+      "source": "functions/missions/rewards/1_highcurses.mcfunction",
+      "xp": 575,
+      "ranges": {
+        "1": 30
+      }
+    },
+    "killquest_3curses_highgrade": {
+      "target": 3,
+      "source": "functions/missions/rewards/3_highcurses.mcfunction",
+      "xp": 1750,
+      "ranges": {
+        "1": 30
+      }
+    },
+    "killquest_5curses_highgrade": {
+      "target": 5,
+      "source": "functions/missions/rewards/5_highcurses.mcfunction",
+      "xp": 2750,
+      "ranges": {
+        "1": 30
+      }
+    },
+    "killquest_5curses_medgrade": {
+      "target": 5,
+      "source": "functions/missions/rewards/5_medcurses.mcfunction",
+      "xp": 60,
+      "ranges": {
+        "2": 30,
+        "3": 30
+      }
+    },
+    "killquest_10curses_medgrade": {
+      "target": 10,
+      "source": "functions/missions/rewards/10_medcurses.mcfunction",
+      "xp": 140,
+      "ranges": {
+        "2": 30,
+        "3": 30
+      }
+    },
+    "killquest_30curses_medgrade": {
+      "target": 30,
+      "source": "functions/missions/rewards/30_medcurses.mcfunction",
+      "xp": 600,
+      "ranges": {
+        "2": 30,
+        "3": 30
+      }
+    },
+    "killquest_5curses_lowgrade": {
+      "target": 5,
+      "source": "functions/missions/rewards/5_lowcurses.mcfunction",
+      "xp": 20,
+      "ranges": {
+        "3": 30,
+        "4": 75
+      }
+    },
+    "killquest_10curses_lowgrade": {
+      "target": 10,
+      "source": "functions/missions/rewards/10_lowcurses.mcfunction",
+      "xp": 40,
+      "ranges": {
+        "3": 30,
+        "4": 75
+      }
+    },
+    "killquest_30curses_lowgrade": {
+      "target": 30,
+      "source": "functions/missions/rewards/30_lowcurses.mcfunction",
+      "xp": 100,
+      "ranges": {
+        "3": 30,
+        "4": 75
+      }
+    }
+  },
+  "rolls": {
+    "1": [
+      "killquest_5curses_lowgrade",
+      "killquest_10curses_lowgrade",
+      "killquest_30curses_lowgrade",
+      "killquest_5curses_medgrade"
+    ],
+    "2": [
+      "killquest_5curses_lowgrade",
+      "killquest_10curses_lowgrade",
+      "killquest_30curses_lowgrade",
+      "killquest_5curses_medgrade",
+      "killquest_10curses_medgrade",
+      "killquest_1curse_highgrade"
+    ],
+    "3": [
+      "killquest_5curses_medgrade",
+      "killquest_10curses_medgrade",
+      "killquest_30curses_lowgrade",
+      "killquest_30curses_medgrade",
+      "killquest_10curses_medgrade",
+      "killquest_1curse_highgrade"
+    ],
+    "4": [
+      "killquest_1curse_highgrade",
+      "killquest_3curses_highgrade",
+      "killquest_1curse_highgrade",
+      "killquest_30curses_medgrade",
+      "killquest_30curses_medgrade"
+    ],
+    "5": [
+      "killquest_1curse_highgrade",
+      "killquest_3curses_highgrade",
+      "killquest_1curse_highgrade",
+      "killquest_1curse_highgrade",
+      "killquest_30curses_medgrade",
+      "killquest_5curses_highgrade"
+    ]
+  }
+}

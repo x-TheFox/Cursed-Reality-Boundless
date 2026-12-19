@@ -3,6 +3,7 @@ package io.github.xthefox.crb.command;
 import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.arguments.IntegerArgumentType;
 import io.github.xthefox.crb.progression.Progression;
+import io.github.xthefox.crb.progression.Missions;
 import com.mojang.brigadier.tree.LiteralCommandNode;
 import io.github.xthefox.crb.CRB;
 import io.github.xthefox.crb.ability.Ability;
@@ -47,6 +48,8 @@ public final class PlayerCommands {
         }
         dispatcher.register(Commands.literal("jjk")
                 .then(invest)
+                .then(Commands.literal("mission").executes(c -> Missions.phone(c.getSource().getPlayerOrException()))
+                        .then(Commands.literal("cancel").executes(c -> Missions.cancel(c.getSource().getPlayerOrException()))))
                 .then(Commands.literal("stats").executes(c -> Progression.open(c.getSource().getPlayerOrException())))
                 .executes(c -> help(c.getSource().getPlayerOrException()))
                 .then(Commands.literal("help").executes(c -> help(c.getSource().getPlayerOrException())))
@@ -119,7 +122,7 @@ public final class PlayerCommands {
     }
 
     private static int help(ServerPlayer p) {
-        p.sendSystemMessage(Component.literal("Cursed Reality  •  /jjk start   /jjk skills   /jjk state")
+        p.sendSystemMessage(Component.literal("Cursed Reality  •  /jjk start   /jjk skills   /jjk state   /jjk stats   /jjk mission")
                 .withStyle(ChatFormatting.AQUA));
         p.sendSystemMessage(Component.literal("Grave accent toggles combat. Use 1–5 to cast, 6 for your domain and H for pages."));
         p.sendSystemMessage(Component.literal("Left Alt dashes, V evades, R uses a style art. C casts Simple Domain. Shift+C heals if learned."));

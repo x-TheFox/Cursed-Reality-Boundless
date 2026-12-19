@@ -64,3 +64,9 @@ A phase remains open until its evidence is recorded. Do not cut parity or elevat
 * Registered 25 ordinary curses. 22 have biome rules. [Client run and source table](docs/qa/playtests/encounters/) cover the roster, natural daytime spawns and the 200 XP award. The Java [local density limit](docs/adr/0019-curse-encounters.md) is configurable.
 * Local build passed 60 JUnit tests and 41 required GameTests including autonomous pursuit, poison, range and credit exclusion, biome membership, natural density and encounter bypass. Repeating the converter produced identical registry and spawn data.
 * Mission assignment and completion, special attacks, flight, bosses, model timing and sound still need work. Model visibility alone does not establish full combat behavior.
+
+## Phone hunts and Preview 3 candidate
+
+* Nine ordinary sorcerer hunts are available. [ADR 20](docs/adr/0020-phone-hunts.md) explains the restricted draw and the separate mission and XP selectors. [The client test](docs/qa/playtests/missions/) spent points using the slider and received exactly 100 XP after a 30-curse mission.
+* Local build passed 61 JUnit and 43 server tests. Packaging now verifies phone targets and the 25 ordinary curse bindings in the distributed JAR alongside the 11 shikigami. The candidate requires protocol 5 on clients and servers.
+* Preserve the open [parity gates](docs/qa/parity_matrix.md). Other mission types, natural sorcerer NPCs, full fight behavior, story and presentation checks remain open.
